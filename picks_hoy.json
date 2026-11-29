@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T03:18:09.112Z",
+  "last_updated": "2026-11-29T22:55:44.726Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -31,14 +31,15 @@
       "rationale": "Candidato Reto Escalera Paso 9: Roma con invicto en el Olímpico frente a Monza en descenso.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
       "category": "reto_escalera",
       "step": 9,
       "projected_stake": 254512.89,
-      "projected_return": 267238.53
+      "projected_return": 267238.53,
+      "actual_stat": "Roma 4-0 Monza (1X cumplido)"
     },
     {
       "id": "cand_ladder_20261129_depor_barca_x2",
@@ -69,14 +70,15 @@
       "rationale": "Candidato Reto Escalera Paso 9: Cobertura total ante un rival en descenso. Barcelona líder e invicto en salidas recientes.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
       "category": "reto_escalera",
       "step": 9,
       "projected_stake": 254512.89,
-      "projected_return": 267238.53
+      "projected_return": 267238.53,
+      "actual_stat": "Deportivo 1-5 Barcelona (X2 cumplido)"
     },
     {
       "id": "pick_20261129_yamal_sot",
@@ -107,11 +109,12 @@
       "rationale": "Lamine Yamal promedia 1.4 tiros al arco por 90min. Ha cumplido la línea de 1+ remate al arco en 13 de sus últimos 15 partidos con Barcelona.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy"
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "operativos_hoy",
+      "actual_stat": "4 remates al arco (1 gol, 2 asistencias)"
     },
     {
       "id": "pick_20261129_raphinha_sot",
@@ -142,11 +145,12 @@
       "rationale": "Raphinha registra tiros al arco en 12 de sus últimos 15 encuentros, ejecutando tiros libres directos y llegadas diagonales constantes.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy"
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "operativos_hoy",
+      "actual_stat": "4 remates al arco (Hat-trick, 3 goles)"
     },
     {
       "id": "pick_20261129_barcelona_team_goals",
@@ -177,11 +181,12 @@
       "rationale": "Ataque más goleador del torneo promediando 2.65 goles frente a la defensa más castigada de la liga.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy"
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "operativos_hoy",
+      "actual_stat": "5 goles anotados (Deportivo 1-5 Barcelona)"
     },
     {
       "id": "pick_20261129_malen_total_shots",
@@ -212,11 +217,12 @@
       "rationale": "Malen registra 2+ remates totales en 13 de sus últimos 15 partidos. En el mercado verificado de mayor ROI histórico (+31.6%).",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy"
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "operativos_hoy",
+      "actual_stat": "3 remates totales en 45 min (1 gol)"
     },
     {
       "id": "pick_20261129_sassuolo_napoli_x2",
@@ -247,11 +253,12 @@
       "rationale": "Napoli invicto en 8 de sus últimas 9 salidas en Serie A. Sassuolo arrastra 4 partidos sin ganar de local.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy"
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "operativos_hoy",
+      "actual_stat": "Sassuolo 0-0 Napoli (X2 cumplido)"
     },
     {
       "id": "pick_20261129_arsenal_mancity_1x",
@@ -282,11 +289,12 @@
       "rationale": "Fortaleza del Emirates Stadium donde Arsenal suma 11 partidos sin derrota en todas las competencias.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy"
+      "status": "GANADA",
+      "sports_result": "GANADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "operativos_hoy",
+      "actual_stat": "Arsenal 2-2 Manchester City (1X cumplido)"
     },
     {
       "id": "cand_statshub_20261128_dorgu_fouls_won",
