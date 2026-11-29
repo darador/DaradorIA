@@ -2020,7 +2020,7 @@
     "finalResultConfirmed": "PENDIENTE_DE_LIQUIDACION",
     "actualStat": null,
     "profitUnits": 0,
-    "settledAt": "2026-11-27T22:42:35.456Z",
+    "settledAt": "2026-11-29T02:13:53.152Z",
     "verificationSource": "StatsHub MCP",
     "verificationReason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
     "stateHistory": [
@@ -2091,6 +2091,307 @@
         "fromState": "SETTLED",
         "toState": "SETTLED",
         "timestamp": "2026-11-27T22:42:35.456Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T05:13:54.637Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T05:43:54.644Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T06:13:54.645Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T06:43:54.647Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T07:13:54.648Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T07:43:54.653Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T08:13:54.656Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T08:43:54.666Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T09:13:54.674Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T09:43:52.908Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T10:13:52.908Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T10:43:52.915Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T11:13:52.920Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T11:43:52.934Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T12:13:52.939Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T12:43:52.950Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T13:13:52.953Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T13:43:52.965Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T14:13:52.965Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T14:43:52.978Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T15:13:52.979Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T15:43:52.985Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T16:13:52.989Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T16:43:53.003Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T17:13:53.009Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T17:43:53.023Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T18:13:53.038Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T18:43:53.042Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T19:13:53.056Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T19:43:53.060Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T20:13:53.061Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T20:43:53.064Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T21:13:53.074Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T21:43:53.081Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T22:13:53.090Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T22:43:53.104Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T23:13:53.106Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-28T23:43:53.108Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-29T00:13:53.117Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-29T00:43:53.119Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-29T01:13:53.122Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-29T01:43:53.134Z",
+        "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
+        "source": "StatsHub MCP"
+      },
+      {
+        "fromState": "SETTLED",
+        "toState": "SETTLED",
+        "timestamp": "2026-11-29T02:13:53.152Z",
         "reason": "Sin fixture verificable (matchId ausente o sin respuesta de StatsHub para Coritiba vs Santos).",
         "source": "StatsHub MCP"
       }
