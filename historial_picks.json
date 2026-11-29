@@ -1,114 +1,16 @@
 {
-  "updated_at": "2026-11-27T22:42:35.465Z",
+  "updated_at": "2026-11-29T01:43:53.143Z",
   "summary": {
-    "total_bets": 126,
-    "settled_bets": 99,
-    "won_bets": 64,
-    "lost_bets": 35,
-    "void_bets": 27,
+    "total_bets": 132,
+    "settled_bets": 104,
+    "won_bets": 66,
+    "lost_bets": 38,
+    "void_bets": 28,
     "pending_bets": 0,
-    "win_rate_pct": 64.6,
-    "total_staked_units": 99,
-    "net_profit_units": 10.29,
-    "roi_pct": 10.4,
-    "by_market": {
-      "Faltas cometidas": {
-        "total": 14,
-        "won": 6,
-        "lost": 4,
-        "void": 4,
-        "win_rate": "60.0%",
-        "profit": "+3.08U"
-      },
-      "Faltas ganadas": {
-        "total": 6,
-        "won": 3,
-        "lost": 1,
-        "void": 2,
-        "win_rate": "75.0%",
-        "profit": "-0.43U"
-      },
-      "Remates totales": {
-        "total": 26,
-        "won": 13,
-        "lost": 4,
-        "void": 9,
-        "win_rate": "76.5%",
-        "profit": "+6.21U"
-      },
-      "Entradas (Tackles)": {
-        "total": 8,
-        "won": 3,
-        "lost": 1,
-        "void": 4,
-        "win_rate": "75.0%",
-        "profit": "+1.47U"
-      },
-      "Córners de equipo": {
-        "total": 18,
-        "won": 12,
-        "lost": 5,
-        "void": 1,
-        "win_rate": "70.6%",
-        "profit": "+3.33U"
-      },
-      "Tarjetas de equipo": {
-        "total": 4,
-        "won": 3,
-        "lost": 1,
-        "void": 0,
-        "win_rate": "75.0%",
-        "profit": "-1.00U"
-      },
-      "Remates al arco": {
-        "total": 10,
-        "won": 3,
-        "lost": 1,
-        "void": 6,
-        "win_rate": "75.0%",
-        "profit": "+0.87U"
-      },
-      "Remates al arco de equipo": {
-        "total": 16,
-        "won": 8,
-        "lost": 8,
-        "void": 0,
-        "win_rate": "50.0%",
-        "profit": "-2.89U"
-      },
-      "Goles de equipo": {
-        "total": 14,
-        "won": 8,
-        "lost": 6,
-        "void": 0,
-        "win_rate": "57.1%",
-        "profit": "+0.48U"
-      },
-      "Remates de equipo": {
-        "total": 8,
-        "won": 4,
-        "lost": 4,
-        "void": 0,
-        "win_rate": "50.0%",
-        "profit": "-1.56U"
-      },
-      "Tarjetas": {
-        "total": 1,
-        "won": 1,
-        "lost": 0,
-        "void": 0,
-        "win_rate": "100.0%",
-        "profit": "+0.73U"
-      },
-      "Faltas recibidas": {
-        "total": 1,
-        "won": 0,
-        "lost": 0,
-        "void": 1,
-        "win_rate": "0.0%",
-        "profit": "+0.00U"
-      }
-    }
+    "win_rate_pct": 63.5,
+    "total_staked_units": 104,
+    "net_profit_units": 7.95,
+    "roi_pct": 7.6
   },
   "picks": [
     {
@@ -2233,6 +2135,96 @@
       "fair_odds": 1.1,
       "ev_pct": "+7.5%",
       "rationale": "Veto T-60 confirmado: Brian Brobbey no fue titular en el XI inicial de Sunderland."
+    },
+    {
+      "id": "cand_statshub_20261128_cunha_sot",
+      "date": "2026-11-28",
+      "match": "Manchester United vs Brentford",
+      "player": "Matheus Cunha",
+      "market": "Tiros a puerta",
+      "line": "Más de 0.5",
+      "odds": 1.62,
+      "stake": 1,
+      "result": "VOID",
+      "status": "VOID",
+      "profit_units": 0,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.432Z"
+    },
+    {
+      "id": "cand_statshub_20261128_dorgu_fouls_won",
+      "date": "2026-11-28",
+      "match": "Manchester United vs Brentford",
+      "player": "Patrick Dorgu",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.73,
+      "stake": 1,
+      "result": "WON",
+      "status": "WON",
+      "profit_units": 0.73,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z"
+    },
+    {
+      "id": "cand_statshub_20261128_gudmundsson_fouls",
+      "date": "2026-11-28",
+      "match": "Leeds United vs Coventry City",
+      "player": "Gudmundsson",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "stake": 1,
+      "result": "LOST",
+      "status": "LOST",
+      "profit_units": -1,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z"
+    },
+    {
+      "id": "cand_statshub_20261128_tanaka_tackles",
+      "date": "2026-11-28",
+      "match": "Leeds United vs Coventry City",
+      "player": "Ao Tanaka",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 1.5",
+      "odds": 1.62,
+      "stake": 1,
+      "result": "WON",
+      "status": "WON",
+      "profit_units": 0.62,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z"
+    },
+    {
+      "id": "cand_statshub_20261128_bruno_fernandes_sot",
+      "date": "2026-11-28",
+      "match": "Manchester United vs Brentford",
+      "player": "Bruno Fernandes",
+      "market": "Tiros a puerta",
+      "line": "Más de 0.5",
+      "odds": 1.57,
+      "stake": 1,
+      "result": "LOST",
+      "status": "LOST",
+      "profit_units": -1,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z"
+    },
+    {
+      "id": "cand_statshub_20261128_kamara_fouls_won",
+      "date": "2026-11-28",
+      "match": "Ipswich Town vs Aston Villa",
+      "player": "Boubacar Kamara",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.73,
+      "stake": 1,
+      "result": "LOST",
+      "status": "LOST",
+      "profit_units": -1,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z"
     }
   ],
   "history": [
