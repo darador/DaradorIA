@@ -6818,8 +6818,8 @@
       const periodF = historyFilterState.period;
 
       const filtered = historyList.filter(item => {
-        const isWon = item.status === 'GANADA' || item.status === 'ACERTADA';
-        const isLost = item.status === 'PERDIDA' || item.status === 'FALLADA';
+        const isWon = item.status === 'GANADA' || item.status === 'ACERTADA' || item.status === 'WON';
+        const isLost = item.status === 'PERDIDA' || item.status === 'FALLADA' || item.status === 'LOST';
         const isVoid = item.status && (item.status.includes('ANULADA') || item.status.includes('VOID') || item.status === 'CANCELADA');
         const isPending = !isWon && !isLost && !isVoid;
 
@@ -6873,8 +6873,8 @@
         }
         byLeague[l].total++;
 
-        const isWon = b.status === 'GANADA' || b.status === 'ACERTADA';
-        const isLost = b.status === 'PERDIDA' || b.status === 'FALLADA';
+        const isWon = b.status === 'GANADA' || b.status === 'ACERTADA' || b.status === 'WON';
+        const isLost = b.status === 'PERDIDA' || b.status === 'FALLADA' || b.status === 'LOST';
         const isVoid = b.status && (b.status.includes('ANULADA') || b.status.includes('VOID') || b.status === 'CANCELADA');
 
         const bProfit = (typeof b.profit_loss === 'number') ? b.profit_loss : (parseFloat(b.profit) || (isWon ? (Number(b.odds) - 1.0) : (isLost ? -1.0 : 0.0)));
@@ -7057,8 +7057,8 @@
       let cum = 0;
       const points = [{ i: 0, bal: 0, match: 'Punto de Partida', player: 'Inicio', profit: 0, status: 'INICIO', date: '' }];
       chrono.forEach((b, idx) => {
-        const isWon = b.status === 'GANADA' || b.status === 'ACERTADA';
-        const isLost = b.status === 'PERDIDA' || b.status === 'FALLADA';
+        const isWon = b.status === 'GANADA' || b.status === 'ACERTADA' || b.status === 'WON';
+        const isLost = b.status === 'PERDIDA' || b.status === 'FALLADA' || b.status === 'LOST';
         const pNum = (typeof b.profit_loss === 'number') ? b.profit_loss : (parseFloat(b.profit) || (isWon ? (Number(b.odds) - 1.0) : (isLost ? -1.0 : 0.0)));
         cum = Number((cum + pNum).toFixed(2));
         points.push({
@@ -7261,8 +7261,8 @@
 
       // 1. Render Desktop Table
       tbody.innerHTML = filtered.map(item => {
-        const isWon = item.status === 'GANADA' || item.status === 'ACERTADA';
-        const isLost = item.status === 'PERDIDA' || item.status === 'FALLADA';
+        const isWon = item.status === 'GANADA' || item.status === 'ACERTADA' || item.status === 'WON';
+        const isLost = item.status === 'PERDIDA' || item.status === 'FALLADA' || item.status === 'LOST';
 
         let statusBadge = '';
         let profitDisplay = '';
@@ -7310,8 +7310,8 @@
 
       // 2. Render Mobile Cards (Accordion sin scroll horizontal)
       mobileList.innerHTML = filtered.map(item => {
-        const isWon = item.status === 'GANADA' || item.status === 'ACERTADA';
-        const isLost = item.status === 'PERDIDA' || item.status === 'FALLADA';
+        const isWon = item.status === 'GANADA' || item.status === 'ACERTADA' || item.status === 'WON';
+        const isLost = item.status === 'PERDIDA' || item.status === 'FALLADA' || item.status === 'LOST';
         const isVoid = item.status && (item.status.includes('ANULADA') || item.status.includes('VOID') || item.status === 'CANCELADA');
 
         let statusClass = isWon ? 'won' : (isLost ? 'lost' : (isVoid ? 'void' : 'pending'));
