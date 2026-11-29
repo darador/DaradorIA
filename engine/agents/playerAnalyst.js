@@ -171,8 +171,8 @@ class PlayerAnalyst {
       const res = await this._callMcp(
         mcpClient,
         'getPlayerStats',
-        { playerId: String(candidate.playerId), statType, limit: 10, line: rawLine, appearances: 'starts' },
-        `playerStats:${candidate.playerId}:${statType}:${rawLine}`,
+        { playerId: String(candidate.playerId), statType, limit: 15, line: rawLine, appearances: 'starts' },
+        `playerStats:${candidate.playerId}:${statType}:${rawLine}:15`,
         nowMs,
         ttlMs,
         counters

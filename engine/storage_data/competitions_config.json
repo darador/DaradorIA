@@ -17,7 +17,7 @@
       "name": "Championship",
       "country": "England",
       "tier": 2,
-      "status": "TRIAL",
+      "status": "ENABLED",
       "competitionId": "championship.0wn0f9v",
       "stageId": "championship.0asgfjm",
       "supportedMarkets": [
@@ -37,7 +37,7 @@
       "name": "Eredivisie",
       "country": "Netherlands",
       "tier": 1,
-      "status": "TRIAL",
+      "status": "ENABLED",
       "competitionId": "eredivisie.08twh9o",
       "stageId": "eredivisie.167da1r",
       "supportedMarkets": [
@@ -54,7 +54,7 @@
       "name": "Ligue 1",
       "country": "France",
       "tier": 1,
-      "status": "TRIAL",
+      "status": "ENABLED",
       "competitionId": "ligue-1.13zyav8",
       "stageId": "ligue-1.1c0fpyw",
       "supportedMarkets": [
@@ -269,7 +269,7 @@
       "name": "Pro League",
       "country": "Belgium",
       "tier": 1,
-      "status": "CATALOG_DISCOVERED",
+      "status": "ENABLED",
       "competitionId": "pro-league.01ug690",
       "stageId": "pro-league.1o3rvwn",
       "supportedMarkets": [
@@ -285,7 +285,7 @@
       "name": "Scottish Premiership",
       "country": "Scotland",
       "tier": 1,
-      "status": "CATALOG_DISCOVERED",
+      "status": "ENABLED",
       "competitionId": "scottish-premiership.1atdcyn",
       "stageId": "scottish-premiership.0f84z8d",
       "supportedMarkets": [
@@ -337,7 +337,7 @@
       "name": "League Two",
       "country": "England",
       "tier": 4,
-      "status": "CATALOG_DISCOVERED",
+      "status": "ENABLED",
       "competitionId": "league-two.0atylbf",
       "stageId": "league-two.0qzs5dw",
       "supportedMarkets": [
@@ -386,7 +386,7 @@
       "name": "LaLiga 2",
       "country": "Spain",
       "tier": 2,
-      "status": "CATALOG_DISCOVERED",
+      "status": "ENABLED",
       "competitionId": "laliga-2.16i000w",
       "stageId": "laliga-2.0atylbf",
       "supportedMarkets": [
@@ -396,6 +396,62 @@
         "goals"
       ],
       "coverageNotes": "Disponible en catálogo. Cobertura en bookmakers españoles y británicos."
+    },
+    {
+      "id": "primera-federaci-n",
+      "name": "Primera Federación",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "ligue-2",
+      "name": "Ligue 2",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "conmebol-libertadores",
+      "name": "CONMEBOL Libertadores",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "conmebol-sudamericana",
+      "name": "CONMEBOL Sudamericana",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "brasileir-o-s-rie-b",
+      "name": "Brasileirão Série B",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "primera-divisi-n-paraguay-",
+      "name": "Primera División (Paraguay)",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "primera-divisi-n-uruguay-",
+      "name": "Primera División (Uruguay)",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
+    },
+    {
+      "id": "liga-mx",
+      "name": "Liga MX",
+      "status": "ENABLED",
+      "minOdds": 1.1,
+      "maxOdds": 2.5
     }
   ]
 }

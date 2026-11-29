@@ -119,8 +119,8 @@ class TeamAnalyst {
       const res = await this._callMcp(
         mcpClient,
         'getTeamPerformance',
-        { teamId: String(candidate.teamId), limit: 10, venue: venueSplit },
-        `teamPerf:${candidate.teamId}:${venueSplit}:10`,
+        { teamId: String(candidate.teamId), limit: 15, venue: venueSplit },
+        `teamPerf:${candidate.teamId}:${venueSplit}:15`,
         nowMs,
         ttlMs,
         counters
@@ -157,8 +157,8 @@ class TeamAnalyst {
       const res = await this._callMcp(
         mcpClient,
         'getTeamPerformance',
-        { teamId: String(candidate.opponentTeamId), limit: 10, venue: oppVenue },
-        `teamPerf:${candidate.opponentTeamId}:${oppVenue}:10`,
+        { teamId: String(candidate.opponentTeamId), limit: 15, venue: oppVenue },
+        `teamPerf:${candidate.opponentTeamId}:${oppVenue}:15`,
         nowMs,
         ttlMs,
         counters
