@@ -1,17 +1,17 @@
 {
   "status": "ok",
-  "updated_at": "2026-11-29T23:05:44.218Z",
+  "updated_at": "2026-12-01T12:06:33.098Z",
   "summary": {
-    "total_bets": 140,
-    "settled_bets": 140,
-    "won_bets": 74,
+    "total_bets": 145,
+    "settled_bets": 117,
+    "won_bets": 79,
     "lost_bets": 38,
     "void_bets": 28,
     "pending_bets": 0,
-    "win_rate_pct": 66.1,
-    "total_staked_units": 112,
-    "net_profit_units": 9.4,
-    "roi_pct": 8.4,
+    "win_rate_pct": 67.5,
+    "total_staked_units": 117,
+    "net_profit_units": 10.68,
+    "roi_pct": 9.1,
     "by_market": {
       "Faltas cometidas": {
         "total": 15,
@@ -46,12 +46,12 @@
         "profit": "+2.09U"
       },
       "Córners de equipo": {
-        "total": 18,
-        "won": 12,
+        "total": 19,
+        "won": 13,
         "lost": 5,
         "void": 1,
-        "win_rate": "70.6%",
-        "profit": "+3.19U"
+        "win_rate": "72.2%",
+        "profit": "+3.61U"
       },
       "Tarjetas de equipo": {
         "total": 4,
@@ -78,12 +78,12 @@
         "profit": "-2.39U"
       },
       "Goles de equipo": {
-        "total": 15,
-        "won": 9,
+        "total": 16,
+        "won": 10,
         "lost": 6,
         "void": 0,
-        "win_rate": "60.0%",
-        "profit": "-0.07U"
+        "win_rate": "62.5%",
+        "profit": "+0.15U"
       },
       "Remates de equipo": {
         "total": 8,
@@ -118,12 +118,12 @@
         "profit": "-1.00U"
       },
       "Doble Oportunidad": {
-        "total": 4,
-        "won": 4,
+        "total": 7,
+        "won": 7,
         "lost": 0,
         "void": 0,
         "win_rate": "100.0%",
-        "profit": "+0.58U"
+        "profit": "+1.22U"
       }
     }
   },
@@ -161,12 +161,12 @@
       "profit": "+2.09U"
     },
     "Córners de equipo": {
-      "total": 18,
-      "won": 12,
+      "total": 19,
+      "won": 13,
       "lost": 5,
       "void": 1,
-      "win_rate": "70.6%",
-      "profit": "+3.19U"
+      "win_rate": "72.2%",
+      "profit": "+3.61U"
     },
     "Tarjetas de equipo": {
       "total": 4,
@@ -193,12 +193,12 @@
       "profit": "-2.39U"
     },
     "Goles de equipo": {
-      "total": 15,
-      "won": 9,
+      "total": 16,
+      "won": 10,
       "lost": 6,
       "void": 0,
-      "win_rate": "60.0%",
-      "profit": "-0.07U"
+      "win_rate": "62.5%",
+      "profit": "+0.15U"
     },
     "Remates de equipo": {
       "total": 8,
@@ -233,12 +233,12 @@
       "profit": "-1.00U"
     },
     "Doble Oportunidad": {
-      "total": 4,
-      "won": 4,
+      "total": 7,
+      "won": 7,
       "lost": 0,
       "void": 0,
       "win_rate": "100.0%",
-      "profit": "+0.58U"
+      "profit": "+1.22U"
     }
   }
 }

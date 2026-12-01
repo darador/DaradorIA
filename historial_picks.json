@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-29T22:57:03.464Z",
+  "updated_at": "2026-12-01T12:06:33.098Z",
   "summary": {
-    "total_bets": 140,
-    "settled_bets": 140,
-    "won_bets": 74,
+    "total_bets": 145,
+    "settled_bets": 117,
+    "won_bets": 79,
     "lost_bets": 38,
     "void_bets": 28,
     "pending_bets": 0,
-    "win_rate_pct": 66.1,
-    "total_staked_units": 112,
-    "net_profit_units": 9.4,
-    "roi_pct": 8.4,
+    "win_rate_pct": 67.5,
+    "total_staked_units": 117,
+    "net_profit_units": 10.68,
+    "roi_pct": 9.1,
     "by_market": {
       "Faltas cometidas": {
         "total": 15,
@@ -45,12 +45,12 @@
         "profit": "+2.09U"
       },
       "Córners de equipo": {
-        "total": 18,
-        "won": 12,
+        "total": 19,
+        "won": 13,
         "lost": 5,
         "void": 1,
-        "win_rate": "70.6%",
-        "profit": "+3.19U"
+        "win_rate": "72.2%",
+        "profit": "+3.61U"
       },
       "Tarjetas de equipo": {
         "total": 4,
@@ -77,12 +77,12 @@
         "profit": "-2.39U"
       },
       "Goles de equipo": {
-        "total": 15,
-        "won": 9,
+        "total": 16,
+        "won": 10,
         "lost": 6,
         "void": 0,
-        "win_rate": "60.0%",
-        "profit": "-0.07U"
+        "win_rate": "62.5%",
+        "profit": "+0.15U"
       },
       "Remates de equipo": {
         "total": 8,
@@ -117,12 +117,12 @@
         "profit": "-1.00U"
       },
       "Doble Oportunidad": {
-        "total": 4,
-        "won": 4,
+        "total": 7,
+        "won": 7,
         "lost": 0,
         "void": 0,
         "win_rate": "100.0%",
-        "profit": "+0.58U"
+        "profit": "+1.22U"
       }
     }
   },
@@ -143,7 +143,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.826Z"
+      "settled_at": "2026-11-26T00:10:02.826Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_rio_ngumoha_foulswon_0.5",
@@ -161,7 +162,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_jaydon_banel_foulswon_0.5",
@@ -179,7 +181,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jaydon Banel recibió 1 falta ganada en 75 min titular ante Birmingham. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.21
     },
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls_0.5",
@@ -197,7 +201,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jorne Spileers disputó 90 min como titular ante Liverpool y registró 0 faltas cometidas. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots_0.5",
@@ -215,7 +221,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_jay_stansfield_shots_1.5",
@@ -233,7 +240,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial EFL/WhoScored: Jay Stansfield aportó 1 asistencia en 75 min pero no registró remates ante Burnley. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_atakan_karazor_fouls_0.5",
@@ -251,7 +260,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_tomoki_iwata_fouls_0.5",
@@ -269,7 +279,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial EFL/WhoScored: Tomoki Iwata completó el partido con 0 faltas cometidas ante Burnley. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_jeff_chabot_foulswon_0.5",
@@ -287,7 +299,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jeff Chabot recibió 1 falta ganada en 90 min de titular ante Inter. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.5
     },
     {
       "id": "cand_real_statshub_20261125_callum_styles_shots_0.5",
@@ -305,7 +319,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Callum Styles disputó 90 min sin registrar remates ante Bolton. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_mason_greenwood_shots",
@@ -323,7 +339,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Mason Greenwood completó 3 remates totales (2 al arco) en 78 min de titular ante Shakhtar. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_obed_vargas_tackles",
@@ -341,7 +359,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_niccolo_pisilli_shots",
@@ -359,7 +378,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Niccolò Pisilli completó 1 remate al arco en 90 min de titular ante PSG. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.5
     },
     {
       "id": "cand_real_statshub_20261125_thomas_berenbruch_shots",
@@ -377,7 +398,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_romano_postema_shots",
@@ -395,7 +417,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_mikulas_konecny_fouls",
@@ -413,7 +436,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_yigit_efe_demir_tackles",
@@ -431,7 +455,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_robin_le_normand_fouls",
@@ -449,7 +474,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Robin Le Normand completó 90 min como titular con 0 faltas cometidas vs Viking FK. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots",
@@ -467,7 +494,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls",
@@ -485,7 +513,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jorne Spileers completó 90 min con 0 faltas cometidas ante Liverpool. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_shakhtar_donetsk_corners_over",
@@ -503,7 +533,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Shakhtar Donetsk completó 3 córners ante Fenerbahçe. Más de 4.5 FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_pisa_cards_over",
@@ -521,7 +553,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial Serie B / StatsHub: Pisa recibió 4 tarjetas amarillas (Caracciolo, Pittarello, Léris, Loyola) ante Modena. Más de 1.5 ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_birmingham_city_cards_under",
@@ -539,7 +573,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial EFL / StatsHub: Birmingham City no recibió tarjetas en su victoria 0-2 en Turf Moor (0 tarjetas). Menos de 2.5 ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261125_roma_corners_over",
@@ -557,7 +593,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/WhoScored: Roma completó 4 córners ante Paris Saint-Germain. Superó la línea Más de 2.5.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_inter_corners_under",
@@ -575,7 +613,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/SofaScore: Inter ejecutó 11 córners ante VfB Stuttgart. Menos de 6.5 FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_isaac_price_shotsontarget",
@@ -593,7 +633,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_tellur_mutallimov_shots",
@@ -611,7 +652,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_luke_graham_fouls",
@@ -629,7 +671,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Luke Graham registró 1 falta cometida en 90 min de titular ante Millwall. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_real_statshub_20261125_marvin_ducksch_shotsontarget",
@@ -647,7 +691,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_ethan_laird_shots",
@@ -665,7 +710,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_alexsander_gomes_da_costa_tackles",
@@ -683,7 +729,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_dayot_upamecano_fouls",
@@ -701,7 +748,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Dayot Upamecano completó 1 falta cometida en 90 min de titular en Lille vs Bayern München. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261125_sk_slavia_praha_corners_over",
@@ -719,7 +768,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/MundoDeportivo: SK Slavia Praha registró 13 córners ante Villarreal. Superó ampliamente la línea Más de 4.5.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.85
     },
     {
       "id": "cand_real_statshub_20261125_vfb_stuttgart_shotsontarget_over",
@@ -737,7 +788,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/SofaScore: VfB Stuttgart registró 2 remates al arco ante Inter. Más de 3.5 FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_atl_tico_madrid_goals_under",
@@ -755,7 +808,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Atlético Madrid marcó 2 goles en el 2-0 vs Viking FK. Menos de 3.5 goles ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_russo_sot",
@@ -773,7 +828,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261124_napoli_sot_over",
@@ -792,7 +848,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Napoli 3 remates al arco (>2.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261124_mancity_sot_under",
@@ -811,7 +869,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Man City 7 remates al arco (<7.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.93
     },
     {
       "id": "cand_real_statshub_20261124_dortmund_shots_over",
@@ -830,7 +890,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Dortmund 13 remates (>8.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_real_statshub_20261124_psv_goals_over",
@@ -849,7 +911,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "PSV 1 gol (>0.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.56
     },
     {
       "id": "cand_real_statshub_20261124_lens_corners",
@@ -868,7 +932,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "RC Lens 4 córners (>3.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_real_statshub_20261124_wolves_goals_under",
@@ -887,7 +953,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Wolverhampton 3 goles (<2.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261124_aek_goals_over",
@@ -906,7 +974,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "AEK Athens 0 goles (>0.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261124_entella_corners",
@@ -925,7 +995,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Virtus Entella 7 córners (<5.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261124_ascoli_cards",
@@ -944,7 +1016,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Ascoli 1 amarilla, 0 rojas (<2.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_real_statshub_20261124_palermo_corners",
@@ -963,7 +1037,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Palermo 4 córners (<6.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.61
     },
     {
       "id": "cand_real_statshub_20261123_botafogo_goals",
@@ -977,7 +1053,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261123_vitoria_cards",
@@ -991,7 +1069,9 @@
       "actual_stat": 5,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261123_gimnasia_corners",
@@ -1005,7 +1085,9 @@
       "actual_stat": 4,
       "status": "ACERTADA",
       "profit": 0.53,
-      "profit_units": 0.53
+      "profit_units": 0.53,
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261123_levante_corners",
@@ -1019,7 +1101,9 @@
       "actual_stat": 5,
       "status": "ACERTADA",
       "profit": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261123_german_valera_foulswon",
@@ -1033,7 +1117,9 @@
       "actual_stat": 3,
       "status": "ACERTADA",
       "profit": 0.57,
-      "profit_units": 0.57
+      "profit_units": 0.57,
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261123_brentford_corners",
@@ -1047,7 +1133,9 @@
       "actual_stat": 6,
       "status": "ACERTADA",
       "profit": 0.5,
-      "profit_units": 0.5
+      "profit_units": 0.5,
+      "result": "ACERTADA",
+      "profit_loss": 0.5
     },
     {
       "id": "cand_real_statshub_20261123_vitaly_janelt_tackles",
@@ -1061,7 +1149,9 @@
       "actual_stat": 1,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261123_thierno_barry_sot",
@@ -1075,7 +1165,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.57,
-      "profit_units": 0.57
+      "profit_units": 0.57,
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261123_monza_sot",
@@ -1089,7 +1181,9 @@
       "actual_stat": 5,
       "status": "ACERTADA",
       "profit": 0.52,
-      "profit_units": 0.52
+      "profit_units": 0.52,
+      "result": "ACERTADA",
+      "profit_loss": 0.52
     },
     {
       "id": "cand_real_statshub_20261123_carlos_hernandez_shots",
@@ -1103,7 +1197,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.62,
-      "profit_units": 0.62
+      "profit_units": 0.62,
+      "result": "ACERTADA",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_real_statshub_20261121_mctominay_1795287296256",
@@ -1117,7 +1213,9 @@
       "actual_stat": 7,
       "status": "ACERTADA",
       "profit": 0.7,
-      "profit_units": 0.7
+      "profit_units": 0.7,
+      "result": "ACERTADA",
+      "profit_loss": 0.7
     },
     {
       "id": "cand_real_statshub_20261121_romano_shots",
@@ -1131,7 +1229,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 1.05,
-      "profit_units": 1.05
+      "profit_units": 1.05,
+      "result": "ACERTADA",
+      "profit_loss": 1.05
     },
     {
       "id": "cand_real_statshub_20261121_fulham_sot",
@@ -1145,7 +1245,9 @@
       "actual_stat": 4,
       "status": "ACERTADA",
       "profit": 0.64,
-      "profit_units": 0.64
+      "profit_units": 0.64,
+      "result": "ACERTADA",
+      "profit_loss": 0.64
     },
     {
       "id": "cand_real_statshub_20261121_neto_sot",
@@ -1159,7 +1261,8 @@
       "actual_stat": 0,
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
-      "profit_units": 0
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261121_leeds_corners",
@@ -1173,7 +1276,9 @@
       "actual_stat": 2,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261121_mille_tackles",
@@ -1187,7 +1292,9 @@
       "actual_stat": 3,
       "status": "ACERTADA",
       "profit": 1,
-      "profit_units": 1
+      "profit_units": 1,
+      "result": "ACERTADA",
+      "profit_loss": 1
     },
     {
       "id": "cand_real_statshub_20261121_nuamah_shots",
@@ -1201,7 +1308,9 @@
       "actual_stat": 2,
       "status": "ACERTADA",
       "profit": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261121_abde_sot",
@@ -1215,7 +1324,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.7,
-      "profit_units": 0.7
+      "profit_units": 0.7,
+      "result": "ACERTADA",
+      "profit_loss": 0.7
     },
     {
       "id": "cand_real_statshub_20261121_ruibal_fouls",
@@ -1229,7 +1340,9 @@
       "actual_stat": 2,
       "status": "ACERTADA",
       "profit": 0.83,
-      "profit_units": 0.83
+      "profit_units": 0.83,
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_real_statshub_20261121_vinicius_1795287296255",
@@ -1243,7 +1356,8 @@
       "actual_stat": 0,
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
-      "profit_units": 0
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261121_mbappe_1795287296253",
@@ -1257,7 +1371,9 @@
       "actual_stat": 0,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261121_roberto_fouls",
@@ -1271,7 +1387,9 @@
       "actual_stat": 2,
       "status": "ACERTADA",
       "profit": 1.05,
-      "profit_units": 1.05
+      "profit_units": 1.05,
+      "result": "ACERTADA",
+      "profit_loss": 1.05
     },
     {
       "id": "cand_real_statshub_20261121_castaneda_shots",
@@ -1285,7 +1403,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.8,
-      "profit_units": 0.8
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_real_statshub_20261121_said_elmala",
@@ -1299,7 +1419,9 @@
       "actual_stat": 3,
       "status": "ACERTADA",
       "profit": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_1795187331561_xmcbes",
@@ -1313,7 +1435,8 @@
       "actual_stat": 0,
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
-      "profit_units": 0
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_1795187331561_zeldy6",
@@ -1327,7 +1450,9 @@
       "actual_stat": 3,
       "status": "ACERTADA",
       "profit": 0.8,
-      "profit_units": 0.8
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_1795110774831_6rsb2k",
@@ -1341,7 +1466,9 @@
       "actual_stat": 2,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_0x1sao",
@@ -1355,7 +1482,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.8,
-      "profit_units": 0.8
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_1795110774831_6k1oex",
@@ -1369,7 +1498,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.83,
-      "profit_units": 0.83
+      "profit_units": 0.83,
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_1795110774831_fa98d7",
@@ -1383,7 +1514,9 @@
       "actual_stat": 0,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_3q13a7",
@@ -1397,7 +1530,9 @@
       "actual_stat": 5,
       "status": "ACERTADA",
       "profit": 0.73,
-      "profit_units": 0.73
+      "profit_units": 0.73,
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_1795110774831_b9lame",
@@ -1411,7 +1546,9 @@
       "actual_stat": 7,
       "status": "ACERTADA",
       "profit": 0.8,
-      "profit_units": 0.8
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_1795110774831_hmkyeq",
@@ -1425,7 +1562,9 @@
       "actual_stat": 1,
       "status": "ACERTADA",
       "profit": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_1795110774831_uhvh6d",
@@ -1439,7 +1578,9 @@
       "actual_stat": 3,
       "status": "ACERTADA",
       "profit": 1.2,
-      "profit_units": 1.2
+      "profit_units": 1.2,
+      "result": "ACERTADA",
+      "profit_loss": 1.2
     },
     {
       "id": "cand_1795110774831_56ms2b",
@@ -1453,7 +1594,9 @@
       "actual_stat": 1,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_9pw61t",
@@ -1467,7 +1610,9 @@
       "actual_stat": 2,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_05zbdy",
@@ -1481,7 +1626,9 @@
       "actual_stat": 8,
       "status": "ACERTADA",
       "profit": 0.72,
-      "profit_units": 0.72
+      "profit_units": 0.72,
+      "result": "ACERTADA",
+      "profit_loss": 0.72
     },
     {
       "id": "cand_1795110774831_f1vj6i",
@@ -1495,7 +1642,9 @@
       "actual_stat": 4,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_xxa5io",
@@ -1509,7 +1658,9 @@
       "actual_stat": 4,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_9ip2qz",
@@ -1523,7 +1674,9 @@
       "actual_stat": 2,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_jmovuk",
@@ -1537,7 +1690,9 @@
       "actual_stat": 2,
       "status": "ACERTADA",
       "profit": 0.65,
-      "profit_units": 0.65
+      "profit_units": 0.65,
+      "result": "ACERTADA",
+      "profit_loss": 0.65
     },
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -1551,7 +1706,9 @@
       "actual_stat": 0,
       "status": "FALLADA",
       "profit": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_5nnp8v",
@@ -1565,7 +1722,9 @@
       "actual_stat": 4,
       "status": "ACERTADA",
       "profit": 0.73,
-      "profit_units": 0.73
+      "profit_units": 0.73,
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_1795110774831_kqoizj",
@@ -1579,7 +1738,9 @@
       "actual_stat": 7,
       "status": "ACERTADA",
       "profit": 0.74,
-      "profit_units": 0.74
+      "profit_units": 0.74,
+      "result": "ACERTADA",
+      "profit_loss": 0.74
     },
     {
       "id": "cand_real_statshub_20261122_augsburg_1795318990010",
@@ -1601,7 +1762,8 @@
       "settled_at": "2026-11-22T20:36:47.774Z",
       "notes": "Oficial StatsHub: FC Augsburg registró 9 remates al arco en su victoria 3-1 ante Mainz 05. Superó la línea de Más de 4.5.",
       "profit_loss": 0.62,
-      "profit_units": 0.62
+      "profit_units": 0.62,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_adodenhaag_1795318990011",
@@ -1623,7 +1785,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: ADO Den Haag solo pudo rematar 1 vez al arco de Ajax en el Johan Cruijff ArenA. Línea Más de 2.5 no alcanzada.",
       "profit_loss": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_yamal_1795287296257",
@@ -1645,7 +1808,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 9 remates totales (1 al arco, 4 fuera, 4 bloqueados) en 90 min. Superó ampliamente la línea de Más de 2.5.",
       "profit_loss": 0.65,
-      "profit_units": 0.65
+      "profit_units": 0.65,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_puga_1795318990006",
@@ -1711,7 +1875,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Carlos Romero disputó 65 min como titular de lateral y no registró remates (0 remates). Línea Más de 0.5 no alcanzada.",
       "profit_loss": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_realsaltlake_1795318990012",
@@ -1732,7 +1897,9 @@
       "ev_pct": "+33.6%",
       "notes": "Partido en estado 'live' sin estadísticas oficiales consolidadas en StatsHub para Remates de equipo.",
       "verification_status": "PENDIENTE_DE_LIQUIDACION",
-      "profit_units": 1
+      "profit_units": 1,
+      "result": "ACERTADA",
+      "profit_loss": 1
     },
     {
       "id": "cand_real_statshub_20261122_iroegbunam_1795318990001",
@@ -1754,7 +1921,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 3 entradas (tackles) exitosas en 44 min como titular ante Brighton. Superó la línea de Más de 2.5.",
       "profit_loss": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_gakpo_1795287296258",
@@ -1798,7 +1966,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 4 remates totales (3 al arco, 1 fuera) en Anfield. Superó la línea de Más de 1.5.",
       "profit_loss": 0.75,
-      "profit_units": 0.75
+      "profit_units": 0.75,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_manutd_1795318990002",
@@ -1820,7 +1989,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Manchester United finalizó con 10 remates de equipo en Anfield. Línea Más de 11.5 no alcanzada.",
       "profit_loss": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_jacquet_1795318990003",
@@ -1842,7 +2012,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 2 faltas cometidas en 93 min de titular para Liverpool ante Man Utd. Superó la línea de Más de 0.5.",
       "profit_loss": 0.55,
-      "profit_units": 0.55
+      "profit_units": 0.55,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_thuram_1795287296260",
@@ -1861,7 +2032,9 @@
       "real_prob": 79.6,
       "fair_odds": 1.26,
       "ev_pct": "+27.4%",
-      "profit_units": 0.6
+      "profit_units": 0.6,
+      "result": "ACERTADA",
+      "profit_loss": 0.6
     },
     {
       "id": "cand_real_statshub_20261122_lautaro_1795287296261",
@@ -1880,7 +2053,8 @@
       "real_prob": 64.5,
       "fair_odds": 1.55,
       "ev_pct": "+19.3%",
-      "profit_units": 0
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261122_frosinone_1795318990008",
@@ -1902,7 +2076,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Frosinone completó 3 remates a puerta ante Milan en San Siro. Línea Más de 3.5 no alcanzada.",
       "profit_loss": -1,
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_yeboah_1795318990007",
@@ -1924,7 +2099,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: John Yeboah ingresó al min 67 y completó 3 remates totales (1 a puerta, 1 fuera, 1 bloqueado). Superó la línea de Más de 1.5.",
       "profit_loss": 0.67,
-      "profit_units": 0.67
+      "profit_units": 0.67,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_venezia_1795318990009",
@@ -1946,7 +2122,8 @@
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Venezia registró 13 remates de equipo ante Juventus. Superó la línea de Más de 8.5.",
       "profit_loss": 0.73,
-      "profit_units": 0.73
+      "profit_units": 0.73,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_wojcik_fouls",
@@ -2009,7 +2186,9 @@
       "real_prob": 77.2,
       "fair_odds": 1.3,
       "ev_pct": "+18.1%",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261122_tay_abed_shots",
@@ -2028,7 +2207,9 @@
       "real_prob": 73.2,
       "fair_odds": 1.37,
       "ev_pct": "+14.9%",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261122_bonar_shots",
@@ -2069,7 +2250,9 @@
       "real_prob": 76.2,
       "fair_odds": 1.31,
       "ev_pct": "+16.6%",
-      "profit_units": 0.53
+      "profit_units": 0.53,
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261122_arezzo_sot",
@@ -2088,7 +2271,9 @@
       "real_prob": 74.2,
       "fair_odds": 1.35,
       "ev_pct": "+20.2%",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_marseille_sot",
@@ -2108,7 +2293,9 @@
       "fair_odds": 1.49,
       "ev_pct": "+33.8%",
       "rationale": "Marseille registró exactamente 5 remates al arco (Menos de 5.5 cumplido).",
-      "profit_units": 1
+      "profit_units": 1,
+      "result": "ACERTADA",
+      "profit_loss": 1
     },
     {
       "id": "cand_real_statshub_20261126_kairat_almaty_goals_under",
@@ -2128,7 +2315,9 @@
       "fair_odds": 1.34,
       "ev_pct": "+25.6%",
       "rationale": "Kairat Almaty anotó 1 gol (1-0 vs Mjällby, Menos de 1.5 cumplido).",
-      "profit_units": 0.68
+      "profit_units": 0.68,
+      "result": "ACERTADA",
+      "profit_loss": 0.68
     },
     {
       "id": "cand_real_statshub_20261126_sk_sturm_graz_shots_over",
@@ -2148,7 +2337,9 @@
       "fair_odds": 1.42,
       "ev_pct": "+20.1%",
       "rationale": "Sturm Graz registró 11 remates totales (Más de 9.5 cumplido).",
-      "profit_units": 0.71
+      "profit_units": 0.71,
+      "result": "ACERTADA",
+      "profit_loss": 0.71
     },
     {
       "id": "cand_real_statshub_20261126_lillestr_m_sk_corners_over",
@@ -2168,7 +2359,9 @@
       "fair_odds": 1.38,
       "ev_pct": "+32.3%",
       "rationale": "Lillestrøm SK ejecutó 6 córners (Más de 2.5 cumplido holgadamente).",
-      "profit_units": 0.83
+      "profit_units": 0.83,
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_real_statshub_20261126_tsg_hoffenheim_shots_under",
@@ -2188,7 +2381,9 @@
       "fair_odds": 1.31,
       "ev_pct": "+22%",
       "rationale": "Hoffenheim registró 22 remates totales (superó la línea de Menos de 20.5).",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_sporting_braga_goals_under",
@@ -2208,7 +2403,9 @@
       "fair_odds": 1.42,
       "ev_pct": "+49.5%",
       "rationale": "Braga venció 4-0 (superó la línea de Menos de 2.5 goles).",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_cska_sofia_shotsontarget_over",
@@ -2228,7 +2425,9 @@
       "fair_odds": 1.32,
       "ev_pct": "+38.7%",
       "rationale": "CSKA Sofia registró exactamente 4 remates a puerta (Más de 3.5 cumplido).",
-      "profit_units": 0.61
+      "profit_units": 0.61,
+      "result": "ACERTADA",
+      "profit_loss": 0.61
     },
     {
       "id": "cand_real_statshub_20261126_fk_crvena_zvezda_shotsontarget_over",
@@ -2248,7 +2447,9 @@
       "fair_odds": 1.43,
       "ev_pct": "+24.8%",
       "rationale": "Crvena zvezda registró 0 remates al arco (no superó la línea de Más de 3.5).",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_juventus_goals",
@@ -2268,7 +2469,9 @@
       "fair_odds": 1.4,
       "ev_pct": "+43.2%",
       "rationale": "Juventus anotó 4 goles (4-1 vs Omonia, superó Menos de 2.5).",
-      "profit_units": -1
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_sunderland_goals",
@@ -2288,7 +2491,9 @@
       "fair_odds": 1.39,
       "ev_pct": "+24.4%",
       "rationale": "Sunderland anotó 1 gol (1-1 vs Jagiellonia, Menos de 2.5 cumplido).",
-      "profit_units": 0.73
+      "profit_units": 0.73,
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_real_statshub_20261126_s_o_paulo_goals_under",
@@ -2308,7 +2513,9 @@
       "fair_odds": 1.27,
       "ev_pct": "+20.4%",
       "rationale": "São Paulo empató 0-0 vs Remo (Menos de 2.5 cumplido holgadamente).",
-      "profit_units": 0.53
+      "profit_units": 0.53,
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261126_brian_brobbey_foulswon_0.5",
@@ -2328,7 +2535,8 @@
       "fair_odds": 1.1,
       "ev_pct": "+7.5%",
       "rationale": "Veto T-60 confirmado: Brian Brobbey no fue titular en el XI inicial de Sunderland.",
-      "profit_units": 0
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_statshub_20261128_cunha_sot",
@@ -2343,7 +2551,8 @@
       "status": "VOID",
       "profit_units": 0,
       "category": "official_settlement",
-      "settled_at": "2026-11-29T02:06:50.432Z"
+      "settled_at": "2026-11-29T02:06:50.432Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_statshub_20261128_dorgu_fouls_won",
@@ -2358,7 +2567,8 @@
       "status": "ACERTADA",
       "profit_units": 0.73,
       "category": "official_settlement",
-      "settled_at": "2026-11-29T02:06:50.433Z"
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_statshub_20261128_gudmundsson_fouls",
@@ -2373,7 +2583,8 @@
       "status": "FALLADA",
       "profit_units": -1,
       "category": "official_settlement",
-      "settled_at": "2026-11-29T02:06:50.433Z"
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": -1
     },
     {
       "id": "cand_statshub_20261128_tanaka_tackles",
@@ -2388,7 +2599,8 @@
       "status": "ACERTADA",
       "profit_units": 0.62,
       "category": "official_settlement",
-      "settled_at": "2026-11-29T02:06:50.433Z"
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_statshub_20261128_bruno_fernandes_sot",
@@ -2403,7 +2615,8 @@
       "status": "FALLADA",
       "profit_units": -1,
       "category": "official_settlement",
-      "settled_at": "2026-11-29T02:06:50.433Z"
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": -1
     },
     {
       "id": "cand_statshub_20261128_kamara_fouls_won",
@@ -2418,7 +2631,8 @@
       "status": "FALLADA",
       "profit_units": -1,
       "category": "official_settlement",
-      "settled_at": "2026-11-29T02:06:50.433Z"
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": -1
     },
     {
       "id": "cand_ladder_20261129_roma_monza_1x",
@@ -2434,7 +2648,8 @@
       "profit_units": 0.05,
       "actual_stat": "Roma 4-0 Monza (1X cumplido)",
       "category": "reto_escalera",
-      "settled_at": "2026-11-29T22:56:43.581Z"
+      "settled_at": "2026-11-29T22:56:43.581Z",
+      "profit_loss": 0.05
     },
     {
       "id": "cand_ladder_20261129_depor_barca_x2",
@@ -2450,7 +2665,8 @@
       "profit_units": 0.05,
       "actual_stat": "Deportivo 1-5 Barcelona (X2 cumplido)",
       "category": "reto_escalera",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.05
     },
     {
       "id": "pick_20261129_yamal_sot",
@@ -2466,7 +2682,8 @@
       "profit_units": 0.14,
       "actual_stat": "4 remates al arco (1 gol, 2 asistencias)",
       "category": "operativos_hoy",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.14
     },
     {
       "id": "pick_20261129_raphinha_sot",
@@ -2482,7 +2699,8 @@
       "profit_units": 0.15,
       "actual_stat": "4 remates al arco (Hat-trick, 3 goles)",
       "category": "operativos_hoy",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.15
     },
     {
       "id": "pick_20261129_barcelona_team_goals",
@@ -2498,7 +2716,8 @@
       "profit_units": 0.22,
       "actual_stat": "5 goles anotados (Deportivo 1-5 Barcelona)",
       "category": "operativos_hoy",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.22
     },
     {
       "id": "pick_20261129_malen_total_shots",
@@ -2514,7 +2733,8 @@
       "profit_units": 0.36,
       "actual_stat": "3 remates totales en 45 min (1 gol)",
       "category": "operativos_hoy",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.36
     },
     {
       "id": "pick_20261129_sassuolo_napoli_x2",
@@ -2530,7 +2750,8 @@
       "profit_units": 0.19,
       "actual_stat": "Sassuolo 0-0 Napoli (X2 cumplido)",
       "category": "operativos_hoy",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.19
     },
     {
       "id": "pick_20261129_arsenal_mancity_1x",
@@ -2546,7 +2767,103 @@
       "profit_units": 0.29,
       "actual_stat": "Arsenal 2-2 Manchester City (1X cumplido)",
       "category": "operativos_hoy",
-      "settled_at": "2026-11-29T22:56:43.582Z"
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.29
+    },
+    {
+      "id": "pick_20261130_benfica_corners_5_5",
+      "date": "2026-11-30",
+      "league": "Liga Portugal",
+      "match": "Benfica vs Famalicão",
+      "player": "Benfica (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 5.5 córners",
+      "odds": 1.42,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.42,
+      "profit_loss": 0.42,
+      "profit": "+0.42U",
+      "actual_stat": "9 córners a favor (Benfica 4-0 Famalicão)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_benfica_team_goals_1_5",
+      "date": "2026-11-30",
+      "league": "Liga Portugal",
+      "match": "Benfica vs Famalicão",
+      "player": "Benfica (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 1.5 goles",
+      "odds": 1.22,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.22,
+      "profit_loss": 0.22,
+      "profit": "+0.22U",
+      "actual_stat": "4 goles anotados (Benfica 4-0 Famalicão)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_cagliari_milan_x2",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "match": "Cagliari vs Milan",
+      "player": "Milan (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Empate o Milan (X2)",
+      "odds": 1.17,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.17,
+      "profit_loss": 0.17,
+      "profit": "+0.17U",
+      "actual_stat": "Cagliari 0-1 Milan (X2 cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_espanyol_getafe_1x",
+      "date": "2026-11-30",
+      "league": "LaLiga",
+      "match": "Espanyol vs Getafe",
+      "player": "Espanyol (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Espanyol o Empate (1X)",
+      "odds": 1.24,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.24,
+      "profit_loss": 0.24,
+      "profit": "+0.24U",
+      "actual_stat": "Espanyol 0-0 Getafe (1X cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_lecce_atalanta_x2",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "match": "Lecce vs Atalanta",
+      "player": "Atalanta (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Empate o Atalanta (X2)",
+      "odds": 1.23,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.23,
+      "profit_loss": 0.23,
+      "profit": "+0.23U",
+      "actual_stat": "Lecce 1-2 Atalanta (X2 cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
     }
   ],
   "history": [
@@ -2566,7 +2883,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.826Z"
+      "settled_at": "2026-11-26T00:10:02.826Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_rio_ngumoha_foulswon_0.5",
@@ -2584,7 +2902,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_jaydon_banel_foulswon_0.5",
@@ -2602,7 +2921,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jaydon Banel recibió 1 falta ganada en 75 min titular ante Birmingham. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.21
     },
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls_0.5",
@@ -2620,7 +2941,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jorne Spileers disputó 90 min como titular ante Liverpool y registró 0 faltas cometidas. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots_0.5",
@@ -2638,7 +2961,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_jay_stansfield_shots_1.5",
@@ -2656,7 +2980,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial EFL/WhoScored: Jay Stansfield aportó 1 asistencia en 75 min pero no registró remates ante Burnley. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_atakan_karazor_fouls_0.5",
@@ -2674,7 +3000,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_tomoki_iwata_fouls_0.5",
@@ -2692,7 +3019,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial EFL/WhoScored: Tomoki Iwata completó el partido con 0 faltas cometidas ante Burnley. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_jeff_chabot_foulswon_0.5",
@@ -2710,7 +3039,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jeff Chabot recibió 1 falta ganada en 90 min de titular ante Inter. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.5
     },
     {
       "id": "cand_real_statshub_20261125_callum_styles_shots_0.5",
@@ -2728,7 +3059,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Callum Styles disputó 90 min sin registrar remates ante Bolton. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_mason_greenwood_shots",
@@ -2746,7 +3079,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Mason Greenwood completó 3 remates totales (2 al arco) en 78 min de titular ante Shakhtar. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_obed_vargas_tackles",
@@ -2764,7 +3099,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_niccolo_pisilli_shots",
@@ -2782,7 +3118,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Niccolò Pisilli completó 1 remate al arco en 90 min de titular ante PSG. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.5
     },
     {
       "id": "cand_real_statshub_20261125_thomas_berenbruch_shots",
@@ -2800,7 +3138,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_romano_postema_shots",
@@ -2818,7 +3157,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_mikulas_konecny_fouls",
@@ -2836,7 +3176,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_yigit_efe_demir_tackles",
@@ -2854,7 +3195,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_robin_le_normand_fouls",
@@ -2872,7 +3214,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Robin Le Normand completó 90 min como titular con 0 faltas cometidas vs Viking FK. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots",
@@ -2890,7 +3234,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls",
@@ -2908,7 +3253,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Jorne Spileers completó 90 min con 0 faltas cometidas ante Liverpool. FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_shakhtar_donetsk_corners_over",
@@ -2926,7 +3273,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Shakhtar Donetsk completó 3 córners ante Fenerbahçe. Más de 4.5 FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_pisa_cards_over",
@@ -2944,7 +3293,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial Serie B / StatsHub: Pisa recibió 4 tarjetas amarillas (Caracciolo, Pittarello, Léris, Loyola) ante Modena. Más de 1.5 ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_birmingham_city_cards_under",
@@ -2962,7 +3313,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial EFL / StatsHub: Birmingham City no recibió tarjetas en su victoria 0-2 en Turf Moor (0 tarjetas). Menos de 2.5 ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261125_roma_corners_over",
@@ -2980,7 +3333,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/WhoScored: Roma completó 4 córners ante Paris Saint-Germain. Superó la línea Más de 2.5.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_inter_corners_under",
@@ -2998,7 +3353,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/SofaScore: Inter ejecutó 11 córners ante VfB Stuttgart. Menos de 6.5 FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_isaac_price_shotsontarget",
@@ -3016,7 +3373,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_tellur_mutallimov_shots",
@@ -3034,7 +3392,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_luke_graham_fouls",
@@ -3052,7 +3411,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Luke Graham registró 1 falta cometida en 90 min de titular ante Millwall. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_real_statshub_20261125_marvin_ducksch_shotsontarget",
@@ -3070,7 +3431,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_ethan_laird_shots",
@@ -3088,7 +3450,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_alexsander_gomes_da_costa_tackles",
@@ -3106,7 +3469,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261125_dayot_upamecano_fouls",
@@ -3124,7 +3488,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Dayot Upamecano completó 1 falta cometida en 90 min de titular en Lille vs Bayern München. ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261125_sk_slavia_praha_corners_over",
@@ -3142,7 +3508,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/MundoDeportivo: SK Slavia Praha registró 13 córners ante Villarreal. Superó ampliamente la línea Más de 4.5.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.85
     },
     {
       "id": "cand_real_statshub_20261125_vfb_stuttgart_shotsontarget_over",
@@ -3160,7 +3528,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub/SofaScore: VfB Stuttgart registró 2 remates al arco ante Inter. Más de 3.5 FALLADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261125_atl_tico_madrid_goals_under",
@@ -3178,7 +3548,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Oficial StatsHub: Atlético Madrid marcó 2 goles en el 2-0 vs Viking FK. Menos de 3.5 goles ACERTADA.",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261125_russo_sot",
@@ -3196,7 +3568,8 @@
       "elena_decision": "PENDIENTE_ALINEACION",
       "verified_source": "StatsHub Oficial Match Center (25/11/2026)",
       "note": "Alineación oficial T-60 confirmada: no figura en el XI titular inicial. Selección anulada (reembolso).",
-      "settled_at": "2026-11-26T00:10:02.827Z"
+      "settled_at": "2026-11-26T00:10:02.827Z",
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261124_napoli_sot_over",
@@ -3215,7 +3588,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Napoli 3 remates al arco (>2.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261124_mancity_sot_under",
@@ -3234,7 +3609,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Man City 7 remates al arco (<7.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.93
     },
     {
       "id": "cand_real_statshub_20261124_dortmund_shots_over",
@@ -3253,7 +3630,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Dortmund 13 remates (>8.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_real_statshub_20261124_psv_goals_over",
@@ -3272,7 +3651,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "PSV 1 gol (>0.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.56
     },
     {
       "id": "cand_real_statshub_20261124_lens_corners",
@@ -3291,7 +3672,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "RC Lens 4 córners (>3.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_real_statshub_20261124_wolves_goals_under",
@@ -3310,7 +3693,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Wolverhampton 3 goles (<2.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261124_aek_goals_over",
@@ -3329,7 +3714,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "AEK Athens 0 goles (>0.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261124_entella_corners",
@@ -3348,7 +3735,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Virtus Entella 7 córners (<5.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261124_ascoli_cards",
@@ -3367,7 +3756,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Ascoli 1 amarilla, 0 rojas (<2.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_real_statshub_20261124_palermo_corners",
@@ -3386,7 +3777,9 @@
       "elena_decision": "APROBADO",
       "verified_source": "StatsHub Oficial FT (24/11/2026)",
       "note": "Palermo 4 córners (<6.5)",
-      "settled_at": "2026-11-24T23:43:25.131Z"
+      "settled_at": "2026-11-24T23:43:25.131Z",
+      "result": "ACERTADA",
+      "profit_loss": 0.61
     },
     {
       "id": "cand_real_statshub_20261123_botafogo_goals",
@@ -3399,7 +3792,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.67
+      "profit": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261123_vitoria_cards",
@@ -3412,7 +3808,10 @@
       "stake": 1,
       "actual_stat": 5,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261123_gimnasia_corners",
@@ -3425,7 +3824,10 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "ACERTADA",
-      "profit": 0.53
+      "profit": 0.53,
+      "profit_units": 0.53,
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261123_levante_corners",
@@ -3438,7 +3840,10 @@
       "stake": 1,
       "actual_stat": 5,
       "status": "ACERTADA",
-      "profit": 0.67
+      "profit": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261123_german_valera_foulswon",
@@ -3451,7 +3856,10 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": 0.57
+      "profit": 0.57,
+      "profit_units": 0.57,
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261123_brentford_corners",
@@ -3464,7 +3872,10 @@
       "stake": 1,
       "actual_stat": 6,
       "status": "ACERTADA",
-      "profit": 0.5
+      "profit": 0.5,
+      "profit_units": 0.5,
+      "result": "ACERTADA",
+      "profit_loss": 0.5
     },
     {
       "id": "cand_real_statshub_20261123_vitaly_janelt_tackles",
@@ -3477,7 +3888,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261123_thierno_barry_sot",
@@ -3490,7 +3904,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.57
+      "profit": 0.57,
+      "profit_units": 0.57,
+      "result": "ACERTADA",
+      "profit_loss": 0.57
     },
     {
       "id": "cand_real_statshub_20261123_monza_sot",
@@ -3503,7 +3920,10 @@
       "stake": 1,
       "actual_stat": 5,
       "status": "ACERTADA",
-      "profit": 0.52
+      "profit": 0.52,
+      "profit_units": 0.52,
+      "result": "ACERTADA",
+      "profit_loss": 0.52
     },
     {
       "id": "cand_real_statshub_20261123_carlos_hernandez_shots",
@@ -3516,7 +3936,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.62
+      "profit": 0.62,
+      "profit_units": 0.62,
+      "result": "ACERTADA",
+      "profit_loss": 0.62
     },
     {
       "id": "cand_real_statshub_20261121_mctominay_1795287296256",
@@ -3529,7 +3952,10 @@
       "stake": 1,
       "actual_stat": 7,
       "status": "ACERTADA",
-      "profit": 0.7
+      "profit": 0.7,
+      "profit_units": 0.7,
+      "result": "ACERTADA",
+      "profit_loss": 0.7
     },
     {
       "id": "cand_real_statshub_20261121_romano_shots",
@@ -3542,7 +3968,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 1.05
+      "profit": 1.05,
+      "profit_units": 1.05,
+      "result": "ACERTADA",
+      "profit_loss": 1.05
     },
     {
       "id": "cand_real_statshub_20261121_fulham_sot",
@@ -3555,7 +3984,10 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "ACERTADA",
-      "profit": 0.64
+      "profit": 0.64,
+      "profit_units": 0.64,
+      "result": "ACERTADA",
+      "profit_loss": 0.64
     },
     {
       "id": "cand_real_statshub_20261121_neto_sot",
@@ -3568,7 +4000,9 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA_NO_TITULAR",
-      "profit": 0
+      "profit": 0,
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261121_leeds_corners",
@@ -3581,7 +4015,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261121_mille_tackles",
@@ -3594,7 +4031,10 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": 1
+      "profit": 1,
+      "profit_units": 1,
+      "result": "ACERTADA",
+      "profit_loss": 1
     },
     {
       "id": "cand_real_statshub_20261121_nuamah_shots",
@@ -3607,7 +4047,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "ACERTADA",
-      "profit": 0.67
+      "profit": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_real_statshub_20261121_abde_sot",
@@ -3620,7 +4063,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.7
+      "profit": 0.7,
+      "profit_units": 0.7,
+      "result": "ACERTADA",
+      "profit_loss": 0.7
     },
     {
       "id": "cand_real_statshub_20261121_ruibal_fouls",
@@ -3633,7 +4079,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "ACERTADA",
-      "profit": 0.83
+      "profit": 0.83,
+      "profit_units": 0.83,
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_real_statshub_20261121_vinicius_1795287296255",
@@ -3646,7 +4095,9 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA_NO_TITULAR",
-      "profit": 0
+      "profit": 0,
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261121_mbappe_1795287296253",
@@ -3659,7 +4110,10 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261121_roberto_fouls",
@@ -3672,7 +4126,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "ACERTADA",
-      "profit": 1.05
+      "profit": 1.05,
+      "profit_units": 1.05,
+      "result": "ACERTADA",
+      "profit_loss": 1.05
     },
     {
       "id": "cand_real_statshub_20261121_castaneda_shots",
@@ -3685,7 +4142,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.8
+      "profit": 0.8,
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_real_statshub_20261121_said_elmala",
@@ -3698,7 +4158,10 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": 0.67
+      "profit": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_1795187331561_xmcbes",
@@ -3711,7 +4174,9 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA_NO_TITULAR",
-      "profit": 0
+      "profit": 0,
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_1795187331561_zeldy6",
@@ -3724,7 +4189,10 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": 0.8
+      "profit": 0.8,
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_1795110774831_6rsb2k",
@@ -3737,7 +4205,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_0x1sao",
@@ -3750,7 +4221,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.8
+      "profit": 0.8,
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_1795110774831_6k1oex",
@@ -3763,7 +4237,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.83
+      "profit": 0.83,
+      "profit_units": 0.83,
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_1795110774831_fa98d7",
@@ -3776,7 +4253,10 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_3q13a7",
@@ -3789,7 +4269,10 @@
       "stake": 1,
       "actual_stat": 5,
       "status": "ACERTADA",
-      "profit": 0.73
+      "profit": 0.73,
+      "profit_units": 0.73,
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_1795110774831_b9lame",
@@ -3802,7 +4285,10 @@
       "stake": 1,
       "actual_stat": 7,
       "status": "ACERTADA",
-      "profit": 0.8
+      "profit": 0.8,
+      "profit_units": 0.8,
+      "result": "ACERTADA",
+      "profit_loss": 0.8
     },
     {
       "id": "cand_1795110774831_hmkyeq",
@@ -3815,7 +4301,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "ACERTADA",
-      "profit": 0.67
+      "profit": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA",
+      "profit_loss": 0.67
     },
     {
       "id": "cand_1795110774831_uhvh6d",
@@ -3828,7 +4317,10 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": 1.2
+      "profit": 1.2,
+      "profit_units": 1.2,
+      "result": "ACERTADA",
+      "profit_loss": 1.2
     },
     {
       "id": "cand_1795110774831_56ms2b",
@@ -3841,7 +4333,10 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_9pw61t",
@@ -3854,7 +4349,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_05zbdy",
@@ -3867,7 +4365,10 @@
       "stake": 1,
       "actual_stat": 8,
       "status": "ACERTADA",
-      "profit": 0.72
+      "profit": 0.72,
+      "profit_units": 0.72,
+      "result": "ACERTADA",
+      "profit_loss": 0.72
     },
     {
       "id": "cand_1795110774831_f1vj6i",
@@ -3880,7 +4381,10 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_xxa5io",
@@ -3893,7 +4397,10 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_9ip2qz",
@@ -3906,7 +4413,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_jmovuk",
@@ -3919,7 +4429,10 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "ACERTADA",
-      "profit": 0.65
+      "profit": 0.65,
+      "profit_units": 0.65,
+      "result": "ACERTADA",
+      "profit_loss": 0.65
     },
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -3932,7 +4445,10 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "FALLADA",
-      "profit": -1
+      "profit": -1,
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_1795110774831_5nnp8v",
@@ -3945,7 +4461,10 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "ACERTADA",
-      "profit": 0.73
+      "profit": 0.73,
+      "profit_units": 0.73,
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_1795110774831_kqoizj",
@@ -3958,7 +4477,10 @@
       "stake": 1,
       "actual_stat": 7,
       "status": "ACERTADA",
-      "profit": 0.74
+      "profit": 0.74,
+      "profit_units": 0.74,
+      "result": "ACERTADA",
+      "profit_loss": 0.74
     },
     {
       "id": "cand_real_statshub_20261122_augsburg_1795318990010",
@@ -3979,7 +4501,9 @@
       "ev_pct": "+19.6%",
       "settled_at": "2026-11-22T20:36:47.774Z",
       "notes": "Oficial StatsHub: FC Augsburg registró 9 remates al arco en su victoria 3-1 ante Mainz 05. Superó la línea de Más de 4.5.",
-      "profit_loss": 0.62
+      "profit_loss": 0.62,
+      "profit_units": 0.62,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_adodenhaag_1795318990011",
@@ -4000,7 +4524,9 @@
       "ev_pct": "+17.9%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: ADO Den Haag solo pudo rematar 1 vez al arco de Ajax en el Johan Cruijff ArenA. Línea Más de 2.5 no alcanzada.",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_yamal_1795287296257",
@@ -4021,7 +4547,9 @@
       "ev_pct": "+24.6%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 9 remates totales (1 al arco, 4 fuera, 4 bloqueados) en 90 min. Superó ampliamente la línea de Más de 2.5.",
-      "profit_loss": 0.65
+      "profit_loss": 0.65,
+      "profit_units": 0.65,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_puga_1795318990006",
@@ -4042,7 +4570,8 @@
       "ev_pct": "+21.9%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Elena Risk Veto: Carlos Puga no inició como titular (ingresó al min 64 como recambio). Condición T-60 de titularidad no cumplida.",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "profit_units": 0
     },
     {
       "id": "cand_real_statshub_20261122_aramburu_1795318990005",
@@ -4063,7 +4592,8 @@
       "ev_pct": "+20.8%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Elena Risk Veto: Jon Aramburu fue suplente (ingresó min 68 por Héctor Fort). Condición T-60 de titularidad no cumplida.",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "profit_units": 0
     },
     {
       "id": "cand_real_statshub_20261122_romero_1795318990004",
@@ -4084,7 +4614,9 @@
       "ev_pct": "+32.5%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Carlos Romero disputó 65 min como titular de lateral y no registró remates (0 remates). Línea Más de 0.5 no alcanzada.",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_realsaltlake_1795318990012",
@@ -4104,7 +4636,10 @@
       "fair_odds": 1.5,
       "ev_pct": "+33.6%",
       "notes": "Partido en estado 'live' sin estadísticas oficiales consolidadas en StatsHub para Remates de equipo.",
-      "verification_status": "PENDIENTE_DE_LIQUIDACION"
+      "verification_status": "PENDIENTE_DE_LIQUIDACION",
+      "profit_units": 1,
+      "result": "ACERTADA",
+      "profit_loss": 1
     },
     {
       "id": "cand_real_statshub_20261122_iroegbunam_1795318990001",
@@ -4125,7 +4660,9 @@
       "ev_pct": "+44.0%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 3 entradas (tackles) exitosas en 44 min como titular ante Brighton. Superó la línea de Más de 2.5.",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_gakpo_1795287296258",
@@ -4146,7 +4683,8 @@
       "ev_pct": "+15.2%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Elena Risk Veto: Cody Gakpo no disputó minutos en el partido vs Man Utd (Ngumoha e Isak titulares). Cuota reembolsada.",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "profit_units": 0
     },
     {
       "id": "cand_real_statshub_20261122_fernandes_1795287296259",
@@ -4167,7 +4705,9 @@
       "ev_pct": "+15.5%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 4 remates totales (3 al arco, 1 fuera) en Anfield. Superó la línea de Más de 1.5.",
-      "profit_loss": 0.75
+      "profit_loss": 0.75,
+      "profit_units": 0.75,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_manutd_1795318990002",
@@ -4188,7 +4728,9 @@
       "ev_pct": "+32.8%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Manchester United finalizó con 10 remates de equipo en Anfield. Línea Más de 11.5 no alcanzada.",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_jacquet_1795318990003",
@@ -4209,7 +4751,9 @@
       "ev_pct": "+22.1%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: 2 faltas cometidas en 93 min de titular para Liverpool ante Man Utd. Superó la línea de Más de 0.5.",
-      "profit_loss": 0.55
+      "profit_loss": 0.55,
+      "profit_units": 0.55,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_thuram_1795287296260",
@@ -4227,7 +4771,10 @@
       "is_finished": false,
       "real_prob": 79.6,
       "fair_odds": 1.26,
-      "ev_pct": "+27.4%"
+      "ev_pct": "+27.4%",
+      "profit_units": 0.6,
+      "result": "ACERTADA",
+      "profit_loss": 0.6
     },
     {
       "id": "cand_real_statshub_20261122_lautaro_1795287296261",
@@ -4245,7 +4792,9 @@
       "is_finished": false,
       "real_prob": 64.5,
       "fair_odds": 1.55,
-      "ev_pct": "+19.3%"
+      "ev_pct": "+19.3%",
+      "profit_units": 0,
+      "profit_loss": 0
     },
     {
       "id": "cand_real_statshub_20261122_frosinone_1795318990008",
@@ -4266,7 +4815,9 @@
       "ev_pct": "+29.6%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Frosinone completó 3 remates a puerta ante Milan en San Siro. Línea Más de 3.5 no alcanzada.",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "profit_units": -1,
+      "result": "FALLADA"
     },
     {
       "id": "cand_real_statshub_20261122_yeboah_1795318990007",
@@ -4287,7 +4838,9 @@
       "ev_pct": "+24.6%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: John Yeboah ingresó al min 67 y completó 3 remates totales (1 a puerta, 1 fuera, 1 bloqueado). Superó la línea de Más de 1.5.",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "profit_units": 0.67,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_venezia_1795318990009",
@@ -4308,7 +4861,9 @@
       "ev_pct": "+30.1%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Oficial StatsHub: Venezia registró 13 remates de equipo ante Juventus. Superó la línea de Más de 8.5.",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "profit_units": 0.73,
+      "result": "ACERTADA"
     },
     {
       "id": "cand_real_statshub_20261122_wojcik_fouls",
@@ -4329,7 +4884,8 @@
       "ev_pct": "+19.4%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Elena Risk Veto: Oskar Wójcik no formó parte de la convocatoria de Werder Bremen vs HSV. Cuota reembolsada.",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "profit_units": 0
     },
     {
       "id": "cand_real_statshub_20261122_bremen_corners",
@@ -4350,7 +4906,8 @@
       "ev_pct": "+17.9%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Acta de córners colectivos no consolidada por proveedor oficial StatsHub. Reembolso preventivo.",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "profit_units": 0
     },
     {
       "id": "cand_real_statshub_20261122_albacete_goals",
@@ -4368,7 +4925,10 @@
       "is_finished": false,
       "real_prob": 77.2,
       "fair_odds": 1.3,
-      "ev_pct": "+18.1%"
+      "ev_pct": "+18.1%",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261122_tay_abed_shots",
@@ -4386,7 +4946,10 @@
       "is_finished": false,
       "real_prob": 73.2,
       "fair_odds": 1.37,
-      "ev_pct": "+14.9%"
+      "ev_pct": "+14.9%",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261122_bonar_shots",
@@ -4407,7 +4970,8 @@
       "ev_pct": "+18.7%",
       "settled_at": "2026-11-22T20:36:47.775Z",
       "notes": "Elena Risk Veto: Javier Bonar no participó en el encuentro Girona vs Eibar. Cuota reembolsada.",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "profit_units": 0
     },
     {
       "id": "cand_real_statshub_20261122_avellino_corners",
@@ -4425,7 +4989,10 @@
       "is_finished": false,
       "real_prob": 76.2,
       "fair_odds": 1.31,
-      "ev_pct": "+16.6%"
+      "ev_pct": "+16.6%",
+      "profit_units": 0.53,
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261122_arezzo_sot",
@@ -4443,7 +5010,10 @@
       "is_finished": false,
       "real_prob": 74.2,
       "fair_odds": 1.35,
-      "ev_pct": "+20.2%"
+      "ev_pct": "+20.2%",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_marseille_sot",
@@ -4462,7 +5032,10 @@
       "real_prob": 66.9,
       "fair_odds": 1.49,
       "ev_pct": "+33.8%",
-      "rationale": "Marseille registró exactamente 5 remates al arco (Menos de 5.5 cumplido)."
+      "rationale": "Marseille registró exactamente 5 remates al arco (Menos de 5.5 cumplido).",
+      "profit_units": 1,
+      "result": "ACERTADA",
+      "profit_loss": 1
     },
     {
       "id": "cand_real_statshub_20261126_kairat_almaty_goals_under",
@@ -4481,7 +5054,10 @@
       "real_prob": 74.8,
       "fair_odds": 1.34,
       "ev_pct": "+25.6%",
-      "rationale": "Kairat Almaty anotó 1 gol (1-0 vs Mjällby, Menos de 1.5 cumplido)."
+      "rationale": "Kairat Almaty anotó 1 gol (1-0 vs Mjällby, Menos de 1.5 cumplido).",
+      "profit_units": 0.68,
+      "result": "ACERTADA",
+      "profit_loss": 0.68
     },
     {
       "id": "cand_real_statshub_20261126_sk_sturm_graz_shots_over",
@@ -4500,7 +5076,10 @@
       "real_prob": 70.2,
       "fair_odds": 1.42,
       "ev_pct": "+20.1%",
-      "rationale": "Sturm Graz registró 11 remates totales (Más de 9.5 cumplido)."
+      "rationale": "Sturm Graz registró 11 remates totales (Más de 9.5 cumplido).",
+      "profit_units": 0.71,
+      "result": "ACERTADA",
+      "profit_loss": 0.71
     },
     {
       "id": "cand_real_statshub_20261126_lillestr_m_sk_corners_over",
@@ -4519,7 +5098,10 @@
       "real_prob": 72.3,
       "fair_odds": 1.38,
       "ev_pct": "+32.3%",
-      "rationale": "Lillestrøm SK ejecutó 6 córners (Más de 2.5 cumplido holgadamente)."
+      "rationale": "Lillestrøm SK ejecutó 6 córners (Más de 2.5 cumplido holgadamente).",
+      "profit_units": 0.83,
+      "result": "ACERTADA",
+      "profit_loss": 0.83
     },
     {
       "id": "cand_real_statshub_20261126_tsg_hoffenheim_shots_under",
@@ -4538,7 +5120,10 @@
       "real_prob": 76.3,
       "fair_odds": 1.31,
       "ev_pct": "+22%",
-      "rationale": "Hoffenheim registró 22 remates totales (superó la línea de Menos de 20.5)."
+      "rationale": "Hoffenheim registró 22 remates totales (superó la línea de Menos de 20.5).",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_sporting_braga_goals_under",
@@ -4557,7 +5142,10 @@
       "real_prob": 70.5,
       "fair_odds": 1.42,
       "ev_pct": "+49.5%",
-      "rationale": "Braga venció 4-0 (superó la línea de Menos de 2.5 goles)."
+      "rationale": "Braga venció 4-0 (superó la línea de Menos de 2.5 goles).",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_cska_sofia_shotsontarget_over",
@@ -4576,7 +5164,10 @@
       "real_prob": 75.8,
       "fair_odds": 1.32,
       "ev_pct": "+38.7%",
-      "rationale": "CSKA Sofia registró exactamente 4 remates a puerta (Más de 3.5 cumplido)."
+      "rationale": "CSKA Sofia registró exactamente 4 remates a puerta (Más de 3.5 cumplido).",
+      "profit_units": 0.61,
+      "result": "ACERTADA",
+      "profit_loss": 0.61
     },
     {
       "id": "cand_real_statshub_20261126_fk_crvena_zvezda_shotsontarget_over",
@@ -4595,7 +5186,10 @@
       "real_prob": 69.7,
       "fair_odds": 1.43,
       "ev_pct": "+24.8%",
-      "rationale": "Crvena zvezda registró 0 remates al arco (no superó la línea de Más de 3.5)."
+      "rationale": "Crvena zvezda registró 0 remates al arco (no superó la línea de Más de 3.5).",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_juventus_goals",
@@ -4614,7 +5208,10 @@
       "real_prob": 71.6,
       "fair_odds": 1.4,
       "ev_pct": "+43.2%",
-      "rationale": "Juventus anotó 4 goles (4-1 vs Omonia, superó Menos de 2.5)."
+      "rationale": "Juventus anotó 4 goles (4-1 vs Omonia, superó Menos de 2.5).",
+      "profit_units": -1,
+      "result": "FALLADA",
+      "profit_loss": -1
     },
     {
       "id": "cand_real_statshub_20261126_sunderland_goals",
@@ -4633,7 +5230,10 @@
       "real_prob": 71.9,
       "fair_odds": 1.39,
       "ev_pct": "+24.4%",
-      "rationale": "Sunderland anotó 1 gol (1-1 vs Jagiellonia, Menos de 2.5 cumplido)."
+      "rationale": "Sunderland anotó 1 gol (1-1 vs Jagiellonia, Menos de 2.5 cumplido).",
+      "profit_units": 0.73,
+      "result": "ACERTADA",
+      "profit_loss": 0.73
     },
     {
       "id": "cand_real_statshub_20261126_s_o_paulo_goals_under",
@@ -4652,7 +5252,10 @@
       "real_prob": 78.7,
       "fair_odds": 1.27,
       "ev_pct": "+20.4%",
-      "rationale": "São Paulo empató 0-0 vs Remo (Menos de 2.5 cumplido holgadamente)."
+      "rationale": "São Paulo empató 0-0 vs Remo (Menos de 2.5 cumplido holgadamente).",
+      "profit_units": 0.53,
+      "result": "ACERTADA",
+      "profit_loss": 0.53
     },
     {
       "id": "cand_real_statshub_20261126_brian_brobbey_foulswon_0.5",
@@ -4671,7 +5274,336 @@
       "real_prob": 91.2,
       "fair_odds": 1.1,
       "ev_pct": "+7.5%",
-      "rationale": "Veto T-60 confirmado: Brian Brobbey no fue titular en el XI inicial de Sunderland."
+      "rationale": "Veto T-60 confirmado: Brian Brobbey no fue titular en el XI inicial de Sunderland.",
+      "profit_units": 0,
+      "profit_loss": 0
+    },
+    {
+      "id": "cand_statshub_20261128_cunha_sot",
+      "date": "2026-11-28",
+      "match": "Manchester United vs Brentford",
+      "player": "Matheus Cunha",
+      "market": "Tiros a puerta",
+      "line": "Más de 0.5",
+      "odds": 1.62,
+      "stake": 1,
+      "result": "VOID",
+      "status": "VOID",
+      "profit_units": 0,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.432Z",
+      "profit_loss": 0
+    },
+    {
+      "id": "cand_statshub_20261128_dorgu_fouls_won",
+      "date": "2026-11-28",
+      "match": "Manchester United vs Brentford",
+      "player": "Patrick Dorgu",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.73,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.73,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": 0.73
+    },
+    {
+      "id": "cand_statshub_20261128_gudmundsson_fouls",
+      "date": "2026-11-28",
+      "match": "Leeds United vs Coventry City",
+      "player": "Gudmundsson",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "stake": 1,
+      "result": "FALLADA",
+      "status": "FALLADA",
+      "profit_units": -1,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": -1
+    },
+    {
+      "id": "cand_statshub_20261128_tanaka_tackles",
+      "date": "2026-11-28",
+      "match": "Leeds United vs Coventry City",
+      "player": "Ao Tanaka",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 1.5",
+      "odds": 1.62,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.62,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": 0.62
+    },
+    {
+      "id": "cand_statshub_20261128_bruno_fernandes_sot",
+      "date": "2026-11-28",
+      "match": "Manchester United vs Brentford",
+      "player": "Bruno Fernandes",
+      "market": "Tiros a puerta",
+      "line": "Más de 0.5",
+      "odds": 1.57,
+      "stake": 1,
+      "result": "FALLADA",
+      "status": "FALLADA",
+      "profit_units": -1,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": -1
+    },
+    {
+      "id": "cand_statshub_20261128_kamara_fouls_won",
+      "date": "2026-11-28",
+      "match": "Ipswich Town vs Aston Villa",
+      "player": "Boubacar Kamara",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.73,
+      "stake": 1,
+      "result": "FALLADA",
+      "status": "FALLADA",
+      "profit_units": -1,
+      "category": "official_settlement",
+      "settled_at": "2026-11-29T02:06:50.433Z",
+      "profit_loss": -1
+    },
+    {
+      "id": "cand_ladder_20261129_roma_monza_1x",
+      "date": "2026-11-29",
+      "match": "Roma vs Monza",
+      "player": "Roma (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Roma o Empate (1X)",
+      "odds": 1.05,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.05,
+      "actual_stat": "Roma 4-0 Monza (1X cumplido)",
+      "category": "reto_escalera",
+      "settled_at": "2026-11-29T22:56:43.581Z",
+      "profit_loss": 0.05
+    },
+    {
+      "id": "cand_ladder_20261129_depor_barca_x2",
+      "date": "2026-11-29",
+      "match": "Deportivo La Coruña vs Barcelona",
+      "player": "Barcelona (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Empate o Barcelona (X2)",
+      "odds": 1.05,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.05,
+      "actual_stat": "Deportivo 1-5 Barcelona (X2 cumplido)",
+      "category": "reto_escalera",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.05
+    },
+    {
+      "id": "pick_20261129_yamal_sot",
+      "date": "2026-11-29",
+      "match": "Deportivo La Coruña vs Barcelona",
+      "player": "Lamine Yamal",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.14,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.14,
+      "actual_stat": "4 remates al arco (1 gol, 2 asistencias)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.14
+    },
+    {
+      "id": "pick_20261129_raphinha_sot",
+      "date": "2026-11-29",
+      "match": "Deportivo La Coruña vs Barcelona",
+      "player": "Raphinha",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.15,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.15,
+      "actual_stat": "4 remates al arco (Hat-trick, 3 goles)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.15
+    },
+    {
+      "id": "pick_20261129_barcelona_team_goals",
+      "date": "2026-11-29",
+      "match": "Deportivo La Coruña vs Barcelona",
+      "player": "Barcelona (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 1.5 goles",
+      "odds": 1.22,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.22,
+      "actual_stat": "5 goles anotados (Deportivo 1-5 Barcelona)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.22
+    },
+    {
+      "id": "pick_20261129_malen_total_shots",
+      "date": "2026-11-29",
+      "match": "Roma vs Monza",
+      "player": "Donyell Malen",
+      "market": "Remates totales",
+      "line": "Más de 1.5 remates",
+      "odds": 1.36,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.36,
+      "actual_stat": "3 remates totales en 45 min (1 gol)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.36
+    },
+    {
+      "id": "pick_20261129_sassuolo_napoli_x2",
+      "date": "2026-11-29",
+      "match": "Sassuolo vs Napoli",
+      "player": "Napoli (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Empate o Napoli (X2)",
+      "odds": 1.19,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.19,
+      "actual_stat": "Sassuolo 0-0 Napoli (X2 cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.19
+    },
+    {
+      "id": "pick_20261129_arsenal_mancity_1x",
+      "date": "2026-11-29",
+      "match": "Arsenal vs Manchester City",
+      "player": "Arsenal (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Arsenal o Empate (1X)",
+      "odds": 1.29,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.29,
+      "actual_stat": "Arsenal 2-2 Manchester City (1X cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-11-29T22:56:43.582Z",
+      "profit_loss": 0.29
+    },
+    {
+      "id": "pick_20261130_benfica_corners_5_5",
+      "date": "2026-11-30",
+      "league": "Liga Portugal",
+      "match": "Benfica vs Famalicão",
+      "player": "Benfica (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 5.5 córners",
+      "odds": 1.42,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.42,
+      "profit_loss": 0.42,
+      "profit": "+0.42U",
+      "actual_stat": "9 córners a favor (Benfica 4-0 Famalicão)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_benfica_team_goals_1_5",
+      "date": "2026-11-30",
+      "league": "Liga Portugal",
+      "match": "Benfica vs Famalicão",
+      "player": "Benfica (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 1.5 goles",
+      "odds": 1.22,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.22,
+      "profit_loss": 0.22,
+      "profit": "+0.22U",
+      "actual_stat": "4 goles anotados (Benfica 4-0 Famalicão)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_cagliari_milan_x2",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "match": "Cagliari vs Milan",
+      "player": "Milan (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Empate o Milan (X2)",
+      "odds": 1.17,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.17,
+      "profit_loss": 0.17,
+      "profit": "+0.17U",
+      "actual_stat": "Cagliari 0-1 Milan (X2 cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_espanyol_getafe_1x",
+      "date": "2026-11-30",
+      "league": "LaLiga",
+      "match": "Espanyol vs Getafe",
+      "player": "Espanyol (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Espanyol o Empate (1X)",
+      "odds": 1.24,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.24,
+      "profit_loss": 0.24,
+      "profit": "+0.24U",
+      "actual_stat": "Espanyol 0-0 Getafe (1X cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
+    },
+    {
+      "id": "pick_20261130_lecce_atalanta_x2",
+      "date": "2026-11-30",
+      "league": "Serie A",
+      "match": "Lecce vs Atalanta",
+      "player": "Atalanta (Equipo)",
+      "market": "Doble Oportunidad",
+      "line": "Empate o Atalanta (X2)",
+      "odds": 1.23,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.23,
+      "profit_loss": 0.23,
+      "profit": "+0.23U",
+      "actual_stat": "Lecce 1-2 Atalanta (X2 cumplido)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-01T12:06:33.098Z"
     }
   ]
 }
