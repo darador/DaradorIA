@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:06:33.098Z",
+  "updated_at": "2026-12-01T12:32:33.248Z",
   "summary": {
     "total_bets": 145,
     "settled_bets": 117,
@@ -326,7 +326,7 @@
     {
       "id": "cand_real_statshub_20261125_mason_greenwood_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Shakhtar Donetsk vs Fenerbahçe",
       "player": "Mason Greenwood",
       "market": "Remates totales",
@@ -346,7 +346,7 @@
     {
       "id": "cand_real_statshub_20261125_obed_vargas_tackles",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Obed Vargas",
       "market": "Entradas (Tackles)",
@@ -365,7 +365,7 @@
     {
       "id": "cand_real_statshub_20261125_niccolo_pisilli_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Paris Saint-Germain vs Roma",
       "player": "Niccolo Pisilli",
       "market": "Remates totales",
@@ -385,7 +385,7 @@
     {
       "id": "cand_real_statshub_20261125_thomas_berenbruch_shots",
       "date": "2026-11-25",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "match": "Cremonese vs Avellino",
       "player": "Thomas Berenbruch",
       "market": "Remates totales",
@@ -404,7 +404,7 @@
     {
       "id": "cand_real_statshub_20261125_romano_postema_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Romano Postema",
       "market": "Remates totales",
@@ -423,7 +423,7 @@
     {
       "id": "cand_real_statshub_20261125_mikulas_konecny_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "SK Slavia Praha vs Villarreal",
       "player": "Mikulas Konecny",
       "market": "Faltas cometidas",
@@ -442,7 +442,7 @@
     {
       "id": "cand_real_statshub_20261125_yigit_efe_demir_tackles",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Shakhtar Donetsk vs Fenerbahçe",
       "player": "Yigit Efe Demir",
       "market": "Entradas (Tackles)",
@@ -461,7 +461,7 @@
     {
       "id": "cand_real_statshub_20261125_robin_le_normand_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Robin Le Normand",
       "market": "Faltas cometidas",
@@ -481,7 +481,7 @@
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Peter Christiansen",
       "market": "Remates totales",
@@ -500,7 +500,7 @@
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Club Brugge KV vs Liverpool",
       "player": "Jorne Spileers",
       "market": "Faltas cometidas",
@@ -620,7 +620,7 @@
     {
       "id": "cand_real_statshub_20261125_isaac_price_shotsontarget",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Bolton Wanderers vs West Bromwich Albion",
       "player": "Isaac Price",
       "market": "Remates al arco",
@@ -639,7 +639,7 @@
     {
       "id": "cand_real_statshub_20261125_tellur_mutallimov_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Sabah FK vs Barcelona",
       "player": "Tellur Mutallimov",
       "market": "Remates totales",
@@ -658,7 +658,7 @@
     {
       "id": "cand_real_statshub_20261125_luke_graham_fouls",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Stoke City vs Millwall",
       "player": "Luke Graham",
       "market": "Faltas cometidas",
@@ -678,7 +678,7 @@
     {
       "id": "cand_real_statshub_20261125_marvin_ducksch_shotsontarget",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Burnley vs Birmingham City",
       "player": "Marvin Ducksch",
       "market": "Remates al arco",
@@ -697,7 +697,7 @@
     {
       "id": "cand_real_statshub_20261125_ethan_laird_shots",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Burnley vs Birmingham City",
       "player": "Ethan Laird",
       "market": "Remates totales",
@@ -716,7 +716,7 @@
     {
       "id": "cand_real_statshub_20261125_alexsander_gomes_da_costa_tackles",
       "date": "2026-11-25",
-      "league": "Brasileirão Série A (Brazil)",
+      "league": "Brasileirão Série A",
       "match": "Atlético Mineiro vs Corinthians",
       "player": "Alexsander Gomes da Costa",
       "market": "Entradas (Tackles)",
@@ -735,7 +735,7 @@
     {
       "id": "cand_real_statshub_20261125_dayot_upamecano_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Lille vs FC Bayern München",
       "player": "Dayot Upamecano",
       "market": "Faltas cometidas",
@@ -1055,7 +1055,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_real_statshub_20261123_vitoria_cards",
@@ -1071,7 +1072,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_real_statshub_20261123_gimnasia_corners",
@@ -1087,7 +1089,8 @@
       "profit": 0.53,
       "profit_units": 0.53,
       "result": "ACERTADA",
-      "profit_loss": 0.53
+      "profit_loss": 0.53,
+      "league": "Liga Profesional de Fútbol"
     },
     {
       "id": "cand_real_statshub_20261123_levante_corners",
@@ -1103,7 +1106,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261123_german_valera_foulswon",
@@ -1119,7 +1123,8 @@
       "profit": 0.57,
       "profit_units": 0.57,
       "result": "ACERTADA",
-      "profit_loss": 0.57
+      "profit_loss": 0.57,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261123_brentford_corners",
@@ -1135,7 +1140,8 @@
       "profit": 0.5,
       "profit_units": 0.5,
       "result": "ACERTADA",
-      "profit_loss": 0.5
+      "profit_loss": 0.5,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261123_vitaly_janelt_tackles",
@@ -1151,7 +1157,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261123_thierno_barry_sot",
@@ -1167,7 +1174,8 @@
       "profit": 0.57,
       "profit_units": 0.57,
       "result": "ACERTADA",
-      "profit_loss": 0.57
+      "profit_loss": 0.57,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261123_monza_sot",
@@ -1183,7 +1191,8 @@
       "profit": 0.52,
       "profit_units": 0.52,
       "result": "ACERTADA",
-      "profit_loss": 0.52
+      "profit_loss": 0.52,
+      "league": "Serie A"
     },
     {
       "id": "cand_real_statshub_20261123_carlos_hernandez_shots",
@@ -1199,7 +1208,8 @@
       "profit": 0.62,
       "profit_units": 0.62,
       "result": "ACERTADA",
-      "profit_loss": 0.62
+      "profit_loss": 0.62,
+      "league": "LaLiga 2"
     },
     {
       "id": "cand_real_statshub_20261121_mctominay_1795287296256",
@@ -1215,7 +1225,8 @@
       "profit": 0.7,
       "profit_units": 0.7,
       "result": "ACERTADA",
-      "profit_loss": 0.7
+      "profit_loss": 0.7,
+      "league": "Serie A"
     },
     {
       "id": "cand_real_statshub_20261121_romano_shots",
@@ -1231,7 +1242,8 @@
       "profit": 1.05,
       "profit_units": 1.05,
       "result": "ACERTADA",
-      "profit_loss": 1.05
+      "profit_loss": 1.05,
+      "league": "Serie A"
     },
     {
       "id": "cand_real_statshub_20261121_fulham_sot",
@@ -1247,7 +1259,8 @@
       "profit": 0.64,
       "profit_units": 0.64,
       "result": "ACERTADA",
-      "profit_loss": 0.64
+      "profit_loss": 0.64,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261121_neto_sot",
@@ -1262,7 +1275,8 @@
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
       "profit_units": 0,
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261121_leeds_corners",
@@ -1278,7 +1292,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261121_mille_tackles",
@@ -1294,7 +1309,8 @@
       "profit": 1,
       "profit_units": 1,
       "result": "ACERTADA",
-      "profit_loss": 1
+      "profit_loss": 1,
+      "league": "Ligue 1"
     },
     {
       "id": "cand_real_statshub_20261121_nuamah_shots",
@@ -1310,7 +1326,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Ligue 1"
     },
     {
       "id": "cand_real_statshub_20261121_abde_sot",
@@ -1326,7 +1343,8 @@
       "profit": 0.7,
       "profit_units": 0.7,
       "result": "ACERTADA",
-      "profit_loss": 0.7
+      "profit_loss": 0.7,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_ruibal_fouls",
@@ -1342,7 +1360,8 @@
       "profit": 0.83,
       "profit_units": 0.83,
       "result": "ACERTADA",
-      "profit_loss": 0.83
+      "profit_loss": 0.83,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_vinicius_1795287296255",
@@ -1357,7 +1376,8 @@
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
       "profit_units": 0,
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_mbappe_1795287296253",
@@ -1373,7 +1393,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_roberto_fouls",
@@ -1389,7 +1410,8 @@
       "profit": 1.05,
       "profit_units": 1.05,
       "result": "ACERTADA",
-      "profit_loss": 1.05
+      "profit_loss": 1.05,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_castaneda_shots",
@@ -1405,7 +1427,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Bundesliga"
     },
     {
       "id": "cand_real_statshub_20261121_said_elmala",
@@ -1421,7 +1444,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Bundesliga"
     },
     {
       "id": "cand_1795187331561_xmcbes",
@@ -1436,7 +1460,8 @@
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
       "profit_units": 0,
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "LaLiga"
     },
     {
       "id": "cand_1795187331561_zeldy6",
@@ -1452,7 +1477,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Ligue 1"
     },
     {
       "id": "cand_1795110774831_6rsb2k",
@@ -1468,7 +1494,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_0x1sao",
@@ -1484,7 +1511,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_6k1oex",
@@ -1500,7 +1528,8 @@
       "profit": 0.83,
       "profit_units": 0.83,
       "result": "ACERTADA",
-      "profit_loss": 0.83
+      "profit_loss": 0.83,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_fa98d7",
@@ -1516,7 +1545,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Algerian Ligue 1"
     },
     {
       "id": "cand_1795110774831_3q13a7",
@@ -1532,7 +1562,8 @@
       "profit": 0.73,
       "profit_units": 0.73,
       "result": "ACERTADA",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "league": "Uruguayan Primera División"
     },
     {
       "id": "cand_1795110774831_b9lame",
@@ -1548,7 +1579,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Uruguayan Primera División"
     },
     {
       "id": "cand_1795110774831_hmkyeq",
@@ -1564,7 +1596,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Danish 1st Division"
     },
     {
       "id": "cand_1795110774831_uhvh6d",
@@ -1580,7 +1613,8 @@
       "profit": 1.2,
       "profit_units": 1.2,
       "result": "ACERTADA",
-      "profit_loss": 1.2
+      "profit_loss": 1.2,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_56ms2b",
@@ -1596,7 +1630,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_9pw61t",
@@ -1612,7 +1647,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_05zbdy",
@@ -1628,7 +1664,8 @@
       "profit": 0.72,
       "profit_units": 0.72,
       "result": "ACERTADA",
-      "profit_loss": 0.72
+      "profit_loss": 0.72,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_f1vj6i",
@@ -1644,7 +1681,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_xxa5io",
@@ -1660,7 +1698,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_9ip2qz",
@@ -1676,7 +1715,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_jmovuk",
@@ -1692,7 +1732,8 @@
       "profit": 0.65,
       "profit_units": 0.65,
       "result": "ACERTADA",
-      "profit_loss": 0.65
+      "profit_loss": 0.65,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -1708,7 +1749,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_5nnp8v",
@@ -1724,7 +1766,8 @@
       "profit": 0.73,
       "profit_units": 0.73,
       "result": "ACERTADA",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_kqoizj",
@@ -1740,13 +1783,14 @@
       "profit": 0.74,
       "profit_units": 0.74,
       "result": "ACERTADA",
-      "profit_loss": 0.74
+      "profit_loss": 0.74,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_real_statshub_20261122_augsburg_1795318990010",
       "date": "2026-11-22",
       "match": "FC Augsburg vs 1. FSV Mainz 05",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "player": "FC Augsburg (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Más de 4.5",
@@ -1754,7 +1798,6 @@
       "stake": 1,
       "actual_stat": 9,
       "status": "ACERTADA",
-      "profit": "+0.62U",
       "is_finished": false,
       "real_prob": 73.8,
       "fair_odds": 1.36,
@@ -1769,7 +1812,7 @@
       "id": "cand_real_statshub_20261122_adodenhaag_1795318990011",
       "date": "2026-11-22",
       "match": "ADO Den Haag vs AFC Ajax",
-      "league": "Eredivisie (Netherlands)",
+      "league": "Eredivisie",
       "player": "ADO Den Haag (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Más de 2.5",
@@ -1777,7 +1820,6 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 74.6,
       "fair_odds": 1.34,
@@ -1792,7 +1834,7 @@
       "id": "cand_real_statshub_20261122_yamal_1795287296257",
       "date": "2026-11-22",
       "match": "Barcelona vs Villarreal",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Lamine Yamal",
       "market": "Remates totales",
       "line": "Más de 2.5",
@@ -1800,7 +1842,6 @@
       "stake": 1,
       "actual_stat": 9,
       "status": "ACERTADA",
-      "profit": "+0.65U",
       "is_finished": false,
       "real_prob": 75.5,
       "fair_odds": 1.32,
@@ -1815,7 +1856,7 @@
       "id": "cand_real_statshub_20261122_puga_1795318990006",
       "date": "2026-11-22",
       "match": "Málaga vs Osasuna",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Carlos Puga",
       "market": "Entradas (Tackles)",
       "line": "Más de 2.5",
@@ -1823,7 +1864,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 76.2,
       "fair_odds": 1.31,
@@ -1837,7 +1877,7 @@
       "id": "cand_real_statshub_20261122_aramburu_1795318990005",
       "date": "2026-11-22",
       "match": "Real Sociedad vs Racing de Santander",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Jon Aramburu",
       "market": "Faltas recibidas",
       "line": "Más de 1.5",
@@ -1845,7 +1885,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 69.8,
       "fair_odds": 1.43,
@@ -1859,7 +1898,7 @@
       "id": "cand_real_statshub_20261122_romero_1795318990004",
       "date": "2026-11-22",
       "match": "Villarreal vs Barcelona",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Carlos Romero",
       "market": "Remates totales",
       "line": "Más de 0.5",
@@ -1867,7 +1906,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 72.4,
       "fair_odds": 1.38,
@@ -1882,7 +1920,7 @@
       "id": "cand_real_statshub_20261122_realsaltlake_1795318990012",
       "date": "2026-11-22",
       "match": "Vancouver Whitecaps vs Real Salt Lake",
-      "league": "MLS (USA)",
+      "league": "MLS",
       "player": "Real Salt Lake (Equipo)",
       "market": "Remates de equipo",
       "line": "Más de 10.5",
@@ -1905,7 +1943,7 @@
       "id": "cand_real_statshub_20261122_iroegbunam_1795318990001",
       "date": "2026-11-22",
       "match": "Hull City vs Brighton & Hove Albion",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Timothy Iroegbunam",
       "market": "Entradas (Tackles)",
       "line": "Más de 2.5",
@@ -1913,7 +1951,6 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": "+0.67U",
       "is_finished": false,
       "real_prob": 86.2,
       "fair_odds": 1.16,
@@ -1928,7 +1965,7 @@
       "id": "cand_real_statshub_20261122_gakpo_1795287296258",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Cody Gakpo",
       "market": "Remates totales",
       "line": "Más de 1.5",
@@ -1936,7 +1973,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 64,
       "fair_odds": 1.56,
@@ -1950,7 +1986,7 @@
       "id": "cand_real_statshub_20261122_fernandes_1795287296259",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Bruno Fernandes",
       "market": "Remates totales",
       "line": "Más de 1.5",
@@ -1958,7 +1994,6 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "ACERTADA",
-      "profit": "+0.75U",
       "is_finished": false,
       "real_prob": 66,
       "fair_odds": 1.52,
@@ -1973,7 +2008,7 @@
       "id": "cand_real_statshub_20261122_manutd_1795318990002",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Manchester United (Equipo)",
       "market": "Remates de equipo",
       "line": "Más de 11.5",
@@ -1981,7 +2016,6 @@
       "stake": 1,
       "actual_stat": 10,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 73.8,
       "fair_odds": 1.36,
@@ -1996,7 +2030,7 @@
       "id": "cand_real_statshub_20261122_jacquet_1795318990003",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Jeremy Jacquet",
       "market": "Faltas cometidas",
       "line": "Más de 0.5",
@@ -2004,7 +2038,6 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "ACERTADA",
-      "profit": "+0.55U",
       "is_finished": false,
       "real_prob": 78.8,
       "fair_odds": 1.27,
@@ -2019,7 +2052,7 @@
       "id": "cand_real_statshub_20261122_thuram_1795287296260",
       "date": "2026-11-22",
       "match": "Atalanta vs Inter",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Marcus Thuram",
       "market": "Remates al arco",
       "line": "Más de 0.5",
@@ -2040,7 +2073,7 @@
       "id": "cand_real_statshub_20261122_lautaro_1795287296261",
       "date": "2026-11-22",
       "match": "Atalanta vs Inter",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Lautaro Martínez",
       "market": "Remates totales",
       "line": "Más de 2.5",
@@ -2060,7 +2093,7 @@
       "id": "cand_real_statshub_20261122_frosinone_1795318990008",
       "date": "2026-11-22",
       "match": "Frosinone vs Milan",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Frosinone (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Más de 3.5",
@@ -2068,7 +2101,6 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 71.2,
       "fair_odds": 1.4,
@@ -2083,7 +2115,7 @@
       "id": "cand_real_statshub_20261122_yeboah_1795318990007",
       "date": "2026-11-22",
       "match": "Venezia vs Juventus",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "John Yeboah",
       "market": "Remates totales",
       "line": "Más de 1.5",
@@ -2091,7 +2123,6 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": "+0.67U",
       "is_finished": false,
       "real_prob": 74.6,
       "fair_odds": 1.34,
@@ -2106,7 +2137,7 @@
       "id": "cand_real_statshub_20261122_venezia_1795318990009",
       "date": "2026-11-22",
       "match": "Venezia vs Juventus",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Venezia (Equipo)",
       "market": "Remates de equipo",
       "line": "Más de 8.5",
@@ -2114,7 +2145,6 @@
       "stake": 1,
       "actual_stat": 13,
       "status": "ACERTADA",
-      "profit": "+0.73U",
       "is_finished": false,
       "real_prob": 75.2,
       "fair_odds": 1.33,
@@ -2129,7 +2159,7 @@
       "id": "cand_real_statshub_20261122_wojcik_fouls",
       "date": "2026-11-22",
       "match": "SV Werder Bremen vs Hamburger SV",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "player": "Oskar Wojcik",
       "market": "Faltas cometidas",
       "line": "Más de 0.5",
@@ -2137,7 +2167,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 79.6,
       "fair_odds": 1.26,
@@ -2151,7 +2180,7 @@
       "id": "cand_real_statshub_20261122_bremen_corners",
       "date": "2026-11-22",
       "match": "SV Werder Bremen vs Hamburger SV",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "player": "SV Werder Bremen (Equipo)",
       "market": "Córners de equipo",
       "line": "Menos de 6.5",
@@ -2159,7 +2188,6 @@
       "stake": 1,
       "actual_stat": null,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 74.6,
       "fair_odds": 1.34,
@@ -2173,7 +2201,7 @@
       "id": "cand_real_statshub_20261122_albacete_goals",
       "date": "2026-11-22",
       "match": "Burgos CF vs Albacete Balompié",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "player": "Albacete Balompié (Equipo)",
       "market": "Goles de equipo",
       "line": "Más de 0.5",
@@ -2194,7 +2222,7 @@
       "id": "cand_real_statshub_20261122_tay_abed_shots",
       "date": "2026-11-22",
       "match": "Celta Vigo B vs Real Valladolid",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "player": "Tay Abed",
       "market": "Remates totales",
       "line": "Más de 2.5",
@@ -2215,7 +2243,7 @@
       "id": "cand_real_statshub_20261122_bonar_shots",
       "date": "2026-11-22",
       "match": "Girona FC vs Eibar",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "player": "Javier Bonar",
       "market": "Remates totales",
       "line": "Más de 0.5",
@@ -2223,7 +2251,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 75.6,
       "fair_odds": 1.32,
@@ -2237,7 +2264,7 @@
       "id": "cand_real_statshub_20261122_avellino_corners",
       "date": "2026-11-22",
       "match": "Avellino vs Mantova",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "player": "Avellino (Equipo)",
       "market": "Córners de equipo",
       "line": "Menos de 5.5",
@@ -2258,7 +2285,7 @@
       "id": "cand_real_statshub_20261122_arezzo_sot",
       "date": "2026-11-22",
       "match": "Arezzo vs Padova",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "player": "Arezzo (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Menos de 4.5",
@@ -2552,7 +2579,8 @@
       "profit_units": 0,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.432Z",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_dorgu_fouls_won",
@@ -2568,7 +2596,8 @@
       "profit_units": 0.73,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_gudmundsson_fouls",
@@ -2584,7 +2613,8 @@
       "profit_units": -1,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_tanaka_tackles",
@@ -2600,7 +2630,8 @@
       "profit_units": 0.62,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": 0.62
+      "profit_loss": 0.62,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_bruno_fernandes_sot",
@@ -2616,7 +2647,8 @@
       "profit_units": -1,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_kamara_fouls_won",
@@ -2632,7 +2664,8 @@
       "profit_units": -1,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_ladder_20261129_roma_monza_1x",
@@ -2649,7 +2682,8 @@
       "actual_stat": "Roma 4-0 Monza (1X cumplido)",
       "category": "reto_escalera",
       "settled_at": "2026-11-29T22:56:43.581Z",
-      "profit_loss": 0.05
+      "profit_loss": 0.05,
+      "league": "Serie A"
     },
     {
       "id": "cand_ladder_20261129_depor_barca_x2",
@@ -2666,7 +2700,8 @@
       "actual_stat": "Deportivo 1-5 Barcelona (X2 cumplido)",
       "category": "reto_escalera",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.05
+      "profit_loss": 0.05,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_yamal_sot",
@@ -2683,7 +2718,8 @@
       "actual_stat": "4 remates al arco (1 gol, 2 asistencias)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.14
+      "profit_loss": 0.14,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_raphinha_sot",
@@ -2700,7 +2736,8 @@
       "actual_stat": "4 remates al arco (Hat-trick, 3 goles)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.15
+      "profit_loss": 0.15,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_barcelona_team_goals",
@@ -2717,7 +2754,8 @@
       "actual_stat": "5 goles anotados (Deportivo 1-5 Barcelona)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.22
+      "profit_loss": 0.22,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_malen_total_shots",
@@ -2734,7 +2772,8 @@
       "actual_stat": "3 remates totales en 45 min (1 gol)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.36
+      "profit_loss": 0.36,
+      "league": "Serie A"
     },
     {
       "id": "pick_20261129_sassuolo_napoli_x2",
@@ -2751,7 +2790,8 @@
       "actual_stat": "Sassuolo 0-0 Napoli (X2 cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.19
+      "profit_loss": 0.19,
+      "league": "Serie A"
     },
     {
       "id": "pick_20261129_arsenal_mancity_1x",
@@ -2768,7 +2808,8 @@
       "actual_stat": "Arsenal 2-2 Manchester City (1X cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.29
+      "profit_loss": 0.29,
+      "league": "Premier League"
     },
     {
       "id": "pick_20261130_benfica_corners_5_5",
@@ -2784,7 +2825,6 @@
       "status": "ACERTADA",
       "profit_units": 0.42,
       "profit_loss": 0.42,
-      "profit": "+0.42U",
       "actual_stat": "9 córners a favor (Benfica 4-0 Famalicão)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -2803,7 +2843,6 @@
       "status": "ACERTADA",
       "profit_units": 0.22,
       "profit_loss": 0.22,
-      "profit": "+0.22U",
       "actual_stat": "4 goles anotados (Benfica 4-0 Famalicão)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -2822,7 +2861,6 @@
       "status": "ACERTADA",
       "profit_units": 0.17,
       "profit_loss": 0.17,
-      "profit": "+0.17U",
       "actual_stat": "Cagliari 0-1 Milan (X2 cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -2841,7 +2879,6 @@
       "status": "ACERTADA",
       "profit_units": 0.24,
       "profit_loss": 0.24,
-      "profit": "+0.24U",
       "actual_stat": "Espanyol 0-0 Getafe (1X cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -2860,7 +2897,6 @@
       "status": "ACERTADA",
       "profit_units": 0.23,
       "profit_loss": 0.23,
-      "profit": "+0.23U",
       "actual_stat": "Lecce 1-2 Atalanta (X2 cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -3066,7 +3102,7 @@
     {
       "id": "cand_real_statshub_20261125_mason_greenwood_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Shakhtar Donetsk vs Fenerbahçe",
       "player": "Mason Greenwood",
       "market": "Remates totales",
@@ -3086,7 +3122,7 @@
     {
       "id": "cand_real_statshub_20261125_obed_vargas_tackles",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Obed Vargas",
       "market": "Entradas (Tackles)",
@@ -3105,7 +3141,7 @@
     {
       "id": "cand_real_statshub_20261125_niccolo_pisilli_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Paris Saint-Germain vs Roma",
       "player": "Niccolo Pisilli",
       "market": "Remates totales",
@@ -3125,7 +3161,7 @@
     {
       "id": "cand_real_statshub_20261125_thomas_berenbruch_shots",
       "date": "2026-11-25",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "match": "Cremonese vs Avellino",
       "player": "Thomas Berenbruch",
       "market": "Remates totales",
@@ -3144,7 +3180,7 @@
     {
       "id": "cand_real_statshub_20261125_romano_postema_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Romano Postema",
       "market": "Remates totales",
@@ -3163,7 +3199,7 @@
     {
       "id": "cand_real_statshub_20261125_mikulas_konecny_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "SK Slavia Praha vs Villarreal",
       "player": "Mikulas Konecny",
       "market": "Faltas cometidas",
@@ -3182,7 +3218,7 @@
     {
       "id": "cand_real_statshub_20261125_yigit_efe_demir_tackles",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Shakhtar Donetsk vs Fenerbahçe",
       "player": "Yigit Efe Demir",
       "market": "Entradas (Tackles)",
@@ -3201,7 +3237,7 @@
     {
       "id": "cand_real_statshub_20261125_robin_le_normand_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Robin Le Normand",
       "market": "Faltas cometidas",
@@ -3221,7 +3257,7 @@
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Atlético Madrid vs Viking FK",
       "player": "Peter Christiansen",
       "market": "Remates totales",
@@ -3240,7 +3276,7 @@
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Club Brugge KV vs Liverpool",
       "player": "Jorne Spileers",
       "market": "Faltas cometidas",
@@ -3360,7 +3396,7 @@
     {
       "id": "cand_real_statshub_20261125_isaac_price_shotsontarget",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Bolton Wanderers vs West Bromwich Albion",
       "player": "Isaac Price",
       "market": "Remates al arco",
@@ -3379,7 +3415,7 @@
     {
       "id": "cand_real_statshub_20261125_tellur_mutallimov_shots",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Sabah FK vs Barcelona",
       "player": "Tellur Mutallimov",
       "market": "Remates totales",
@@ -3398,7 +3434,7 @@
     {
       "id": "cand_real_statshub_20261125_luke_graham_fouls",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Stoke City vs Millwall",
       "player": "Luke Graham",
       "market": "Faltas cometidas",
@@ -3418,7 +3454,7 @@
     {
       "id": "cand_real_statshub_20261125_marvin_ducksch_shotsontarget",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Burnley vs Birmingham City",
       "player": "Marvin Ducksch",
       "market": "Remates al arco",
@@ -3437,7 +3473,7 @@
     {
       "id": "cand_real_statshub_20261125_ethan_laird_shots",
       "date": "2026-11-25",
-      "league": "Championship (England)",
+      "league": "Championship",
       "match": "Burnley vs Birmingham City",
       "player": "Ethan Laird",
       "market": "Remates totales",
@@ -3456,7 +3492,7 @@
     {
       "id": "cand_real_statshub_20261125_alexsander_gomes_da_costa_tackles",
       "date": "2026-11-25",
-      "league": "Brasileirão Série A (Brazil)",
+      "league": "Brasileirão Série A",
       "match": "Atlético Mineiro vs Corinthians",
       "player": "Alexsander Gomes da Costa",
       "market": "Entradas (Tackles)",
@@ -3475,7 +3511,7 @@
     {
       "id": "cand_real_statshub_20261125_dayot_upamecano_fouls",
       "date": "2026-11-25",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "match": "Lille vs FC Bayern München",
       "player": "Dayot Upamecano",
       "market": "Faltas cometidas",
@@ -3795,7 +3831,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_real_statshub_20261123_vitoria_cards",
@@ -3811,7 +3848,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_real_statshub_20261123_gimnasia_corners",
@@ -3827,7 +3865,8 @@
       "profit": 0.53,
       "profit_units": 0.53,
       "result": "ACERTADA",
-      "profit_loss": 0.53
+      "profit_loss": 0.53,
+      "league": "Liga Profesional de Fútbol"
     },
     {
       "id": "cand_real_statshub_20261123_levante_corners",
@@ -3843,7 +3882,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261123_german_valera_foulswon",
@@ -3859,7 +3899,8 @@
       "profit": 0.57,
       "profit_units": 0.57,
       "result": "ACERTADA",
-      "profit_loss": 0.57
+      "profit_loss": 0.57,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261123_brentford_corners",
@@ -3875,7 +3916,8 @@
       "profit": 0.5,
       "profit_units": 0.5,
       "result": "ACERTADA",
-      "profit_loss": 0.5
+      "profit_loss": 0.5,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261123_vitaly_janelt_tackles",
@@ -3891,7 +3933,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261123_thierno_barry_sot",
@@ -3907,7 +3950,8 @@
       "profit": 0.57,
       "profit_units": 0.57,
       "result": "ACERTADA",
-      "profit_loss": 0.57
+      "profit_loss": 0.57,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261123_monza_sot",
@@ -3923,7 +3967,8 @@
       "profit": 0.52,
       "profit_units": 0.52,
       "result": "ACERTADA",
-      "profit_loss": 0.52
+      "profit_loss": 0.52,
+      "league": "Serie A"
     },
     {
       "id": "cand_real_statshub_20261123_carlos_hernandez_shots",
@@ -3939,7 +3984,8 @@
       "profit": 0.62,
       "profit_units": 0.62,
       "result": "ACERTADA",
-      "profit_loss": 0.62
+      "profit_loss": 0.62,
+      "league": "LaLiga 2"
     },
     {
       "id": "cand_real_statshub_20261121_mctominay_1795287296256",
@@ -3955,7 +4001,8 @@
       "profit": 0.7,
       "profit_units": 0.7,
       "result": "ACERTADA",
-      "profit_loss": 0.7
+      "profit_loss": 0.7,
+      "league": "Serie A"
     },
     {
       "id": "cand_real_statshub_20261121_romano_shots",
@@ -3971,7 +4018,8 @@
       "profit": 1.05,
       "profit_units": 1.05,
       "result": "ACERTADA",
-      "profit_loss": 1.05
+      "profit_loss": 1.05,
+      "league": "Serie A"
     },
     {
       "id": "cand_real_statshub_20261121_fulham_sot",
@@ -3987,7 +4035,8 @@
       "profit": 0.64,
       "profit_units": 0.64,
       "result": "ACERTADA",
-      "profit_loss": 0.64
+      "profit_loss": 0.64,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261121_neto_sot",
@@ -4002,7 +4051,8 @@
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
       "profit_units": 0,
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261121_leeds_corners",
@@ -4018,7 +4068,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_real_statshub_20261121_mille_tackles",
@@ -4034,7 +4085,8 @@
       "profit": 1,
       "profit_units": 1,
       "result": "ACERTADA",
-      "profit_loss": 1
+      "profit_loss": 1,
+      "league": "Ligue 1"
     },
     {
       "id": "cand_real_statshub_20261121_nuamah_shots",
@@ -4050,7 +4102,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Ligue 1"
     },
     {
       "id": "cand_real_statshub_20261121_abde_sot",
@@ -4066,7 +4119,8 @@
       "profit": 0.7,
       "profit_units": 0.7,
       "result": "ACERTADA",
-      "profit_loss": 0.7
+      "profit_loss": 0.7,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_ruibal_fouls",
@@ -4082,7 +4136,8 @@
       "profit": 0.83,
       "profit_units": 0.83,
       "result": "ACERTADA",
-      "profit_loss": 0.83
+      "profit_loss": 0.83,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_vinicius_1795287296255",
@@ -4097,7 +4152,8 @@
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
       "profit_units": 0,
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_mbappe_1795287296253",
@@ -4113,7 +4169,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_roberto_fouls",
@@ -4129,7 +4186,8 @@
       "profit": 1.05,
       "profit_units": 1.05,
       "result": "ACERTADA",
-      "profit_loss": 1.05
+      "profit_loss": 1.05,
+      "league": "LaLiga"
     },
     {
       "id": "cand_real_statshub_20261121_castaneda_shots",
@@ -4145,7 +4203,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Bundesliga"
     },
     {
       "id": "cand_real_statshub_20261121_said_elmala",
@@ -4161,7 +4220,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Bundesliga"
     },
     {
       "id": "cand_1795187331561_xmcbes",
@@ -4176,7 +4236,8 @@
       "status": "ANULADA_NO_TITULAR",
       "profit": 0,
       "profit_units": 0,
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "LaLiga"
     },
     {
       "id": "cand_1795187331561_zeldy6",
@@ -4192,7 +4253,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Ligue 1"
     },
     {
       "id": "cand_1795110774831_6rsb2k",
@@ -4208,7 +4270,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_0x1sao",
@@ -4224,7 +4287,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_6k1oex",
@@ -4240,7 +4304,8 @@
       "profit": 0.83,
       "profit_units": 0.83,
       "result": "ACERTADA",
-      "profit_loss": 0.83
+      "profit_loss": 0.83,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_fa98d7",
@@ -4256,7 +4321,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Algerian Ligue 1"
     },
     {
       "id": "cand_1795110774831_3q13a7",
@@ -4272,7 +4338,8 @@
       "profit": 0.73,
       "profit_units": 0.73,
       "result": "ACERTADA",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "league": "Uruguayan Primera División"
     },
     {
       "id": "cand_1795110774831_b9lame",
@@ -4288,7 +4355,8 @@
       "profit": 0.8,
       "profit_units": 0.8,
       "result": "ACERTADA",
-      "profit_loss": 0.8
+      "profit_loss": 0.8,
+      "league": "Uruguayan Primera División"
     },
     {
       "id": "cand_1795110774831_hmkyeq",
@@ -4304,7 +4372,8 @@
       "profit": 0.67,
       "profit_units": 0.67,
       "result": "ACERTADA",
-      "profit_loss": 0.67
+      "profit_loss": 0.67,
+      "league": "Danish 1st Division"
     },
     {
       "id": "cand_1795110774831_uhvh6d",
@@ -4320,7 +4389,8 @@
       "profit": 1.2,
       "profit_units": 1.2,
       "result": "ACERTADA",
-      "profit_loss": 1.2
+      "profit_loss": 1.2,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_56ms2b",
@@ -4336,7 +4406,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_9pw61t",
@@ -4352,7 +4423,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_05zbdy",
@@ -4368,7 +4440,8 @@
       "profit": 0.72,
       "profit_units": 0.72,
       "result": "ACERTADA",
-      "profit_loss": 0.72
+      "profit_loss": 0.72,
+      "league": "UEFA Women's Champions League"
     },
     {
       "id": "cand_1795110774831_f1vj6i",
@@ -4384,7 +4457,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_xxa5io",
@@ -4400,7 +4474,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_9ip2qz",
@@ -4416,7 +4491,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_jmovuk",
@@ -4432,7 +4508,8 @@
       "profit": 0.65,
       "profit_units": 0.65,
       "result": "ACERTADA",
-      "profit_loss": 0.65
+      "profit_loss": 0.65,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -4448,7 +4525,8 @@
       "profit": -1,
       "profit_units": -1,
       "result": "FALLADA",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_5nnp8v",
@@ -4464,7 +4542,8 @@
       "profit": 0.73,
       "profit_units": 0.73,
       "result": "ACERTADA",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_1795110774831_kqoizj",
@@ -4480,13 +4559,14 @@
       "profit": 0.74,
       "profit_units": 0.74,
       "result": "ACERTADA",
-      "profit_loss": 0.74
+      "profit_loss": 0.74,
+      "league": "Brasileirão Série A"
     },
     {
       "id": "cand_real_statshub_20261122_augsburg_1795318990010",
       "date": "2026-11-22",
       "match": "FC Augsburg vs 1. FSV Mainz 05",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "player": "FC Augsburg (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Más de 4.5",
@@ -4494,7 +4574,6 @@
       "stake": 1,
       "actual_stat": 9,
       "status": "ACERTADA",
-      "profit": "+0.62U",
       "is_finished": false,
       "real_prob": 73.8,
       "fair_odds": 1.36,
@@ -4509,7 +4588,7 @@
       "id": "cand_real_statshub_20261122_adodenhaag_1795318990011",
       "date": "2026-11-22",
       "match": "ADO Den Haag vs AFC Ajax",
-      "league": "Eredivisie (Netherlands)",
+      "league": "Eredivisie",
       "player": "ADO Den Haag (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Más de 2.5",
@@ -4517,7 +4596,6 @@
       "stake": 1,
       "actual_stat": 1,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 74.6,
       "fair_odds": 1.34,
@@ -4532,7 +4610,7 @@
       "id": "cand_real_statshub_20261122_yamal_1795287296257",
       "date": "2026-11-22",
       "match": "Barcelona vs Villarreal",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Lamine Yamal",
       "market": "Remates totales",
       "line": "Más de 2.5",
@@ -4540,7 +4618,6 @@
       "stake": 1,
       "actual_stat": 9,
       "status": "ACERTADA",
-      "profit": "+0.65U",
       "is_finished": false,
       "real_prob": 75.5,
       "fair_odds": 1.32,
@@ -4555,7 +4632,7 @@
       "id": "cand_real_statshub_20261122_puga_1795318990006",
       "date": "2026-11-22",
       "match": "Málaga vs Osasuna",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Carlos Puga",
       "market": "Entradas (Tackles)",
       "line": "Más de 2.5",
@@ -4563,7 +4640,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 76.2,
       "fair_odds": 1.31,
@@ -4577,7 +4653,7 @@
       "id": "cand_real_statshub_20261122_aramburu_1795318990005",
       "date": "2026-11-22",
       "match": "Real Sociedad vs Racing de Santander",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Jon Aramburu",
       "market": "Faltas recibidas",
       "line": "Más de 1.5",
@@ -4585,7 +4661,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 69.8,
       "fair_odds": 1.43,
@@ -4599,7 +4674,7 @@
       "id": "cand_real_statshub_20261122_romero_1795318990004",
       "date": "2026-11-22",
       "match": "Villarreal vs Barcelona",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "player": "Carlos Romero",
       "market": "Remates totales",
       "line": "Más de 0.5",
@@ -4607,7 +4682,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 72.4,
       "fair_odds": 1.38,
@@ -4622,7 +4696,7 @@
       "id": "cand_real_statshub_20261122_realsaltlake_1795318990012",
       "date": "2026-11-22",
       "match": "Vancouver Whitecaps vs Real Salt Lake",
-      "league": "MLS (USA)",
+      "league": "MLS",
       "player": "Real Salt Lake (Equipo)",
       "market": "Remates de equipo",
       "line": "Más de 10.5",
@@ -4645,7 +4719,7 @@
       "id": "cand_real_statshub_20261122_iroegbunam_1795318990001",
       "date": "2026-11-22",
       "match": "Hull City vs Brighton & Hove Albion",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Timothy Iroegbunam",
       "market": "Entradas (Tackles)",
       "line": "Más de 2.5",
@@ -4653,7 +4727,6 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": "+0.67U",
       "is_finished": false,
       "real_prob": 86.2,
       "fair_odds": 1.16,
@@ -4668,7 +4741,7 @@
       "id": "cand_real_statshub_20261122_gakpo_1795287296258",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Cody Gakpo",
       "market": "Remates totales",
       "line": "Más de 1.5",
@@ -4676,7 +4749,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 64,
       "fair_odds": 1.56,
@@ -4690,7 +4762,7 @@
       "id": "cand_real_statshub_20261122_fernandes_1795287296259",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Bruno Fernandes",
       "market": "Remates totales",
       "line": "Más de 1.5",
@@ -4698,7 +4770,6 @@
       "stake": 1,
       "actual_stat": 4,
       "status": "ACERTADA",
-      "profit": "+0.75U",
       "is_finished": false,
       "real_prob": 66,
       "fair_odds": 1.52,
@@ -4713,7 +4784,7 @@
       "id": "cand_real_statshub_20261122_manutd_1795318990002",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Manchester United (Equipo)",
       "market": "Remates de equipo",
       "line": "Más de 11.5",
@@ -4721,7 +4792,6 @@
       "stake": 1,
       "actual_stat": 10,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 73.8,
       "fair_odds": 1.36,
@@ -4736,7 +4806,7 @@
       "id": "cand_real_statshub_20261122_jacquet_1795318990003",
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "player": "Jeremy Jacquet",
       "market": "Faltas cometidas",
       "line": "Más de 0.5",
@@ -4744,7 +4814,6 @@
       "stake": 1,
       "actual_stat": 2,
       "status": "ACERTADA",
-      "profit": "+0.55U",
       "is_finished": false,
       "real_prob": 78.8,
       "fair_odds": 1.27,
@@ -4759,7 +4828,7 @@
       "id": "cand_real_statshub_20261122_thuram_1795287296260",
       "date": "2026-11-22",
       "match": "Atalanta vs Inter",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Marcus Thuram",
       "market": "Remates al arco",
       "line": "Más de 0.5",
@@ -4780,7 +4849,7 @@
       "id": "cand_real_statshub_20261122_lautaro_1795287296261",
       "date": "2026-11-22",
       "match": "Atalanta vs Inter",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Lautaro Martínez",
       "market": "Remates totales",
       "line": "Más de 2.5",
@@ -4800,7 +4869,7 @@
       "id": "cand_real_statshub_20261122_frosinone_1795318990008",
       "date": "2026-11-22",
       "match": "Frosinone vs Milan",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Frosinone (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Más de 3.5",
@@ -4808,7 +4877,6 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "FALLADA",
-      "profit": "-1.00U",
       "is_finished": false,
       "real_prob": 71.2,
       "fair_odds": 1.4,
@@ -4823,7 +4891,7 @@
       "id": "cand_real_statshub_20261122_yeboah_1795318990007",
       "date": "2026-11-22",
       "match": "Venezia vs Juventus",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "John Yeboah",
       "market": "Remates totales",
       "line": "Más de 1.5",
@@ -4831,7 +4899,6 @@
       "stake": 1,
       "actual_stat": 3,
       "status": "ACERTADA",
-      "profit": "+0.67U",
       "is_finished": false,
       "real_prob": 74.6,
       "fair_odds": 1.34,
@@ -4846,7 +4913,7 @@
       "id": "cand_real_statshub_20261122_venezia_1795318990009",
       "date": "2026-11-22",
       "match": "Venezia vs Juventus",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "player": "Venezia (Equipo)",
       "market": "Remates de equipo",
       "line": "Más de 8.5",
@@ -4854,7 +4921,6 @@
       "stake": 1,
       "actual_stat": 13,
       "status": "ACERTADA",
-      "profit": "+0.73U",
       "is_finished": false,
       "real_prob": 75.2,
       "fair_odds": 1.33,
@@ -4869,7 +4935,7 @@
       "id": "cand_real_statshub_20261122_wojcik_fouls",
       "date": "2026-11-22",
       "match": "SV Werder Bremen vs Hamburger SV",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "player": "Oskar Wojcik",
       "market": "Faltas cometidas",
       "line": "Más de 0.5",
@@ -4877,7 +4943,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 79.6,
       "fair_odds": 1.26,
@@ -4891,7 +4956,7 @@
       "id": "cand_real_statshub_20261122_bremen_corners",
       "date": "2026-11-22",
       "match": "SV Werder Bremen vs Hamburger SV",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "player": "SV Werder Bremen (Equipo)",
       "market": "Córners de equipo",
       "line": "Menos de 6.5",
@@ -4899,7 +4964,6 @@
       "stake": 1,
       "actual_stat": null,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 74.6,
       "fair_odds": 1.34,
@@ -4913,7 +4977,7 @@
       "id": "cand_real_statshub_20261122_albacete_goals",
       "date": "2026-11-22",
       "match": "Burgos CF vs Albacete Balompié",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "player": "Albacete Balompié (Equipo)",
       "market": "Goles de equipo",
       "line": "Más de 0.5",
@@ -4934,7 +4998,7 @@
       "id": "cand_real_statshub_20261122_tay_abed_shots",
       "date": "2026-11-22",
       "match": "Celta Vigo B vs Real Valladolid",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "player": "Tay Abed",
       "market": "Remates totales",
       "line": "Más de 2.5",
@@ -4955,7 +5019,7 @@
       "id": "cand_real_statshub_20261122_bonar_shots",
       "date": "2026-11-22",
       "match": "Girona FC vs Eibar",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "player": "Javier Bonar",
       "market": "Remates totales",
       "line": "Más de 0.5",
@@ -4963,7 +5027,6 @@
       "stake": 1,
       "actual_stat": 0,
       "status": "ANULADA",
-      "profit": "0.00U",
       "is_finished": false,
       "real_prob": 75.6,
       "fair_odds": 1.32,
@@ -4977,7 +5040,7 @@
       "id": "cand_real_statshub_20261122_avellino_corners",
       "date": "2026-11-22",
       "match": "Avellino vs Mantova",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "player": "Avellino (Equipo)",
       "market": "Córners de equipo",
       "line": "Menos de 5.5",
@@ -4998,7 +5061,7 @@
       "id": "cand_real_statshub_20261122_arezzo_sot",
       "date": "2026-11-22",
       "match": "Arezzo vs Padova",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "player": "Arezzo (Equipo)",
       "market": "Remates al arco de equipo",
       "line": "Menos de 4.5",
@@ -5292,7 +5355,8 @@
       "profit_units": 0,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.432Z",
-      "profit_loss": 0
+      "profit_loss": 0,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_dorgu_fouls_won",
@@ -5308,7 +5372,8 @@
       "profit_units": 0.73,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": 0.73
+      "profit_loss": 0.73,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_gudmundsson_fouls",
@@ -5324,7 +5389,8 @@
       "profit_units": -1,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_tanaka_tackles",
@@ -5340,7 +5406,8 @@
       "profit_units": 0.62,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": 0.62
+      "profit_loss": 0.62,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_bruno_fernandes_sot",
@@ -5356,7 +5423,8 @@
       "profit_units": -1,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_statshub_20261128_kamara_fouls_won",
@@ -5372,7 +5440,8 @@
       "profit_units": -1,
       "category": "official_settlement",
       "settled_at": "2026-11-29T02:06:50.433Z",
-      "profit_loss": -1
+      "profit_loss": -1,
+      "league": "Premier League"
     },
     {
       "id": "cand_ladder_20261129_roma_monza_1x",
@@ -5389,7 +5458,8 @@
       "actual_stat": "Roma 4-0 Monza (1X cumplido)",
       "category": "reto_escalera",
       "settled_at": "2026-11-29T22:56:43.581Z",
-      "profit_loss": 0.05
+      "profit_loss": 0.05,
+      "league": "Serie A"
     },
     {
       "id": "cand_ladder_20261129_depor_barca_x2",
@@ -5406,7 +5476,8 @@
       "actual_stat": "Deportivo 1-5 Barcelona (X2 cumplido)",
       "category": "reto_escalera",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.05
+      "profit_loss": 0.05,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_yamal_sot",
@@ -5423,7 +5494,8 @@
       "actual_stat": "4 remates al arco (1 gol, 2 asistencias)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.14
+      "profit_loss": 0.14,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_raphinha_sot",
@@ -5440,7 +5512,8 @@
       "actual_stat": "4 remates al arco (Hat-trick, 3 goles)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.15
+      "profit_loss": 0.15,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_barcelona_team_goals",
@@ -5457,7 +5530,8 @@
       "actual_stat": "5 goles anotados (Deportivo 1-5 Barcelona)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.22
+      "profit_loss": 0.22,
+      "league": "LaLiga"
     },
     {
       "id": "pick_20261129_malen_total_shots",
@@ -5474,7 +5548,8 @@
       "actual_stat": "3 remates totales en 45 min (1 gol)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.36
+      "profit_loss": 0.36,
+      "league": "Serie A"
     },
     {
       "id": "pick_20261129_sassuolo_napoli_x2",
@@ -5491,7 +5566,8 @@
       "actual_stat": "Sassuolo 0-0 Napoli (X2 cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.19
+      "profit_loss": 0.19,
+      "league": "Serie A"
     },
     {
       "id": "pick_20261129_arsenal_mancity_1x",
@@ -5508,7 +5584,8 @@
       "actual_stat": "Arsenal 2-2 Manchester City (1X cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-11-29T22:56:43.582Z",
-      "profit_loss": 0.29
+      "profit_loss": 0.29,
+      "league": "Premier League"
     },
     {
       "id": "pick_20261130_benfica_corners_5_5",
@@ -5524,7 +5601,6 @@
       "status": "ACERTADA",
       "profit_units": 0.42,
       "profit_loss": 0.42,
-      "profit": "+0.42U",
       "actual_stat": "9 córners a favor (Benfica 4-0 Famalicão)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -5543,7 +5619,6 @@
       "status": "ACERTADA",
       "profit_units": 0.22,
       "profit_loss": 0.22,
-      "profit": "+0.22U",
       "actual_stat": "4 goles anotados (Benfica 4-0 Famalicão)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -5562,7 +5637,6 @@
       "status": "ACERTADA",
       "profit_units": 0.17,
       "profit_loss": 0.17,
-      "profit": "+0.17U",
       "actual_stat": "Cagliari 0-1 Milan (X2 cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -5581,7 +5655,6 @@
       "status": "ACERTADA",
       "profit_units": 0.24,
       "profit_loss": 0.24,
-      "profit": "+0.24U",
       "actual_stat": "Espanyol 0-0 Getafe (1X cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"
@@ -5600,7 +5673,6 @@
       "status": "ACERTADA",
       "profit_units": 0.23,
       "profit_loss": 0.23,
-      "profit": "+0.23U",
       "actual_stat": "Lecce 1-2 Atalanta (X2 cumplido)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-01T12:06:33.098Z"

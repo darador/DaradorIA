@@ -5421,7 +5421,7 @@
     {
       "id": "cand_real_statshub_20261125_alexsander_gomes_da_costa_tackles",
       "matchId": "atletico-mineiro-v-corinthians.14jth85",
-      "league": "Brasileirão Série A (Brazil)",
+      "league": "Brasileirão Série A",
       "league_badge": "⚽ Brasileirão Série A (Brazil)",
       "match": "Atlético Mineiro vs Corinthians",
       "time": "20:00 hs (ART)",
@@ -6752,7 +6752,7 @@
     {
       "id": "cand_real_statshub_20261125_mason_greenwood_shots",
       "matchId": "shakhtar-donetsk-v-fenerbahce.0zqd1to",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Shakhtar Donetsk vs Fenerbahçe",
       "time": "17:00 hs (ART)",
@@ -6803,7 +6803,7 @@
     {
       "id": "cand_real_statshub_20261125_obed_vargas_tackles",
       "matchId": "atletico-madrid-v-viking-fk.143n3za",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Atlético Madrid vs Viking FK",
       "time": "17:00 hs (ART)",
@@ -6854,7 +6854,7 @@
     {
       "id": "cand_real_statshub_20261125_niccolo_pisilli_shots",
       "matchId": "paris-saint-germain-v-roma.0y2gadj",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Paris Saint-Germain vs Roma",
       "time": "17:00 hs (ART)",
@@ -6905,7 +6905,7 @@
     {
       "id": "cand_real_statshub_20261125_romano_postema_shots",
       "matchId": "atletico-madrid-v-viking-fk.143n3za",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Atlético Madrid vs Viking FK",
       "time": "17:00 hs (ART)",
@@ -6956,7 +6956,7 @@
     {
       "id": "cand_real_statshub_20261125_yigit_efe_demir_tackles",
       "matchId": "shakhtar-donetsk-v-fenerbahce.0zqd1to",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Shakhtar Donetsk vs Fenerbahçe",
       "time": "17:00 hs (ART)",
@@ -7007,7 +7007,7 @@
     {
       "id": "cand_real_statshub_20261125_robin_le_normand_fouls",
       "matchId": "atletico-madrid-v-viking-fk.143n3za",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Atlético Madrid vs Viking FK",
       "time": "17:00 hs (ART)",
@@ -7058,7 +7058,7 @@
     {
       "id": "cand_real_statshub_20261125_peter_christiansen_shots",
       "matchId": "atletico-madrid-v-viking-fk.143n3za",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Atlético Madrid vs Viking FK",
       "time": "17:00 hs (ART)",
@@ -7109,7 +7109,7 @@
     {
       "id": "cand_real_statshub_20261125_jorne_spileers_fouls",
       "matchId": "club-brugge-kv-v-liverpool.1hffkf8",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Club Brugge KV vs Liverpool",
       "time": "17:00 hs (ART)",
@@ -7310,7 +7310,7 @@
     {
       "id": "cand_real_statshub_20261125_luke_graham_fouls",
       "matchId": "stoke-city-v-millwall.0aon8mp",
-      "league": "Championship (England)",
+      "league": "Championship",
       "league_badge": "⚽ Championship (England)",
       "match": "Stoke City vs Millwall",
       "time": "17:00 hs (ART)",
@@ -7361,7 +7361,7 @@
     {
       "id": "cand_real_statshub_20261125_dayot_upamecano_fouls",
       "matchId": "lille-v-fc-bayern-munchen.0gz1wfg",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Lille vs FC Bayern München",
       "time": "17:00 hs (ART)",
@@ -8586,7 +8586,7 @@
     {
       "id": "cand_real_statshub_20261125_isaac_price_shotsontarget",
       "matchId": "bolton-wanderers-v-west-bromwich-albion.16wg7kk",
-      "league": "Championship (England)",
+      "league": "Championship",
       "league_badge": "⚽ Championship (England)",
       "match": "Bolton Wanderers vs West Bromwich Albion",
       "time": "16:45 hs (ART)",
@@ -8637,7 +8637,7 @@
     {
       "id": "cand_real_statshub_20261125_marvin_ducksch_shotsontarget",
       "matchId": "burnley-v-birmingham-city.0vio51a",
-      "league": "Championship (England)",
+      "league": "Championship",
       "league_badge": "⚽ Championship (England)",
       "match": "Burnley vs Birmingham City",
       "time": "16:45 hs (ART)",
@@ -8688,7 +8688,7 @@
     {
       "id": "cand_real_statshub_20261125_ethan_laird_shots",
       "matchId": "burnley-v-birmingham-city.0vio51a",
-      "league": "Championship (England)",
+      "league": "Championship",
       "league_badge": "⚽ Championship (England)",
       "match": "Burnley vs Birmingham City",
       "time": "16:45 hs (ART)",
@@ -8789,7 +8789,7 @@
     {
       "id": "cand_real_statshub_20261125_thomas_berenbruch_shots",
       "matchId": "cremonese-v-avellino.0ykndx9",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "league_badge": "⚽ Serie B (Italy)",
       "match": "Cremonese vs Avellino",
       "time": "15:00 hs (ART)",
@@ -9145,7 +9145,7 @@
     {
       "id": "cand_real_statshub_20261125_mikulas_konecny_fouls",
       "matchId": "sk-slavia-praha-v-villarreal.0dw9kpj",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "SK Slavia Praha vs Villarreal",
       "time": "14:45 hs (ART)",
@@ -9196,7 +9196,7 @@
     {
       "id": "cand_real_statshub_20261125_tellur_mutallimov_shots",
       "matchId": "sabah-fk-v-barcelona.0xuoptq",
-      "league": "UEFA Champions League (Europe)",
+      "league": "UEFA Champions League",
       "league_badge": "⚽ UEFA Champions League (Europe)",
       "match": "Sabah FK vs Barcelona",
       "time": "14:45 hs (ART)",
@@ -10788,7 +10788,7 @@
     },
     {
       "id": "cand_real_statshub_20261123_thierno_barry_sot",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Brentford vs Everton",
       "time": "17:00 hs (ART)",
@@ -10834,7 +10834,7 @@
     },
     {
       "id": "cand_real_statshub_20261123_vitaly_janelt_tackles",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Brentford vs Everton",
       "time": "17:00 hs (ART)",
@@ -10880,7 +10880,7 @@
     },
     {
       "id": "cand_real_statshub_20261123_german_valera_foulswon",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Levante UD vs Elche",
       "time": "17:00 hs (ART)",
@@ -11110,7 +11110,7 @@
     },
     {
       "id": "cand_real_statshub_20261123_carlos_hernandez_shots",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "league_badge": "🇪🇸 LaLiga",
       "match": "AD Ceuta vs Almería",
       "time": "16:30 hs (ART)",
@@ -11156,7 +11156,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_realsaltlake_1795318990012",
-      "league": "MLS (USA)",
+      "league": "MLS",
       "league_badge": "⚽ MLS (USA)",
       "match": "Vancouver Whitecaps vs Real Salt Lake",
       "time": "Finalizado",
@@ -11191,7 +11191,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_thuram_1795287296260",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "league_badge": "🇮🇹 Serie A",
       "match": "Atalanta vs Inter",
       "time": "Finalizado",
@@ -11226,7 +11226,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_lautaro_1795287296261",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "league_badge": "🇮🇹 Serie A",
       "match": "Atalanta vs Inter",
       "time": "Finalizado",
@@ -11261,7 +11261,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_albacete_goals",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Burgos CF vs Albacete Balompié",
       "time": "Finalizado",
@@ -11296,7 +11296,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_tay_abed_shots",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Celta Vigo B vs Real Valladolid",
       "time": "Finalizado",
@@ -11331,7 +11331,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_avellino_corners",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "league_badge": "⚽ Serie B (Italy)",
       "match": "Avellino vs Mantova",
       "time": "Finalizado",
@@ -11366,7 +11366,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_arezzo_sot",
-      "league": "Serie B (Italy)",
+      "league": "Serie B",
       "league_badge": "⚽ Serie B (Italy)",
       "match": "Arezzo vs Padova",
       "time": "Finalizado",
@@ -11401,7 +11401,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_augsburg_1795318990010",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "league_badge": "🇩🇪 Bundesliga",
       "match": "FC Augsburg vs 1. FSV Mainz 05",
       "time": "Finalizado",
@@ -11436,7 +11436,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_adodenhaag_1795318990011",
-      "league": "Eredivisie (Netherlands)",
+      "league": "Eredivisie",
       "league_badge": "⚽ Eredivisie (Netherlands)",
       "match": "ADO Den Haag vs AFC Ajax",
       "time": "Finalizado",
@@ -11471,7 +11471,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_yamal_1795287296257",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Barcelona vs Villarreal",
       "time": "Finalizado",
@@ -11506,7 +11506,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_puga_1795318990006",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Málaga vs Osasuna",
       "time": "Finalizado",
@@ -11541,7 +11541,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_aramburu_1795318990005",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Real Sociedad vs Racing de Santander",
       "time": "Finalizado",
@@ -11576,7 +11576,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_romero_1795318990004",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Villarreal vs Barcelona",
       "time": "Finalizado",
@@ -11611,7 +11611,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_iroegbunam_1795318990001",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Hull City vs Brighton & Hove Albion",
       "time": "Finalizado",
@@ -11646,7 +11646,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_gakpo_1795287296258",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Liverpool vs Manchester United",
       "time": "Finalizado",
@@ -11681,7 +11681,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_fernandes_1795287296259",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Liverpool vs Manchester United",
       "time": "Finalizado",
@@ -11716,7 +11716,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_manutd_1795318990002",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Liverpool vs Manchester United",
       "time": "Finalizado",
@@ -11751,7 +11751,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_jacquet_1795318990003",
-      "league": "Premier League (England)",
+      "league": "Premier League",
       "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
       "match": "Liverpool vs Manchester United",
       "time": "Finalizado",
@@ -11786,7 +11786,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_frosinone_1795318990008",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "league_badge": "🇮🇹 Serie A",
       "match": "Frosinone vs Milan",
       "time": "Finalizado",
@@ -11821,7 +11821,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_yeboah_1795318990007",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "league_badge": "🇮🇹 Serie A",
       "match": "Venezia vs Juventus",
       "time": "Finalizado",
@@ -11856,7 +11856,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_venezia_1795318990009",
-      "league": "Serie A (Italy)",
+      "league": "Serie A",
       "league_badge": "🇮🇹 Serie A",
       "match": "Venezia vs Juventus",
       "time": "Finalizado",
@@ -11891,7 +11891,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_wojcik_fouls",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "league_badge": "🇩🇪 Bundesliga",
       "match": "SV Werder Bremen vs Hamburger SV",
       "time": "Finalizado",
@@ -11926,7 +11926,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_bremen_corners",
-      "league": "Bundesliga (Germany)",
+      "league": "Bundesliga",
       "league_badge": "🇩🇪 Bundesliga",
       "match": "SV Werder Bremen vs Hamburger SV",
       "time": "Finalizado",
@@ -11961,7 +11961,7 @@
     },
     {
       "id": "cand_real_statshub_20261122_bonar_shots",
-      "league": "LaLiga 2 (Spain)",
+      "league": "LaLiga 2",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Girona FC vs Eibar",
       "time": "Finalizado",
@@ -11996,7 +11996,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_mctominay_1795287296256",
-      "league": "Liga Destacada",
+      "league": "Serie A",
       "league_badge": "⚽ Fútbol",
       "match": "Napoli vs Torino",
       "time": "Finalizado",
@@ -12031,7 +12031,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_romano_shots",
-      "league": "Liga Destacada",
+      "league": "Serie A",
       "league_badge": "⚽ Fútbol",
       "match": "Como vs Cagliari",
       "time": "Finalizado",
@@ -12066,7 +12066,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_fulham_sot",
-      "league": "Liga Destacada",
+      "league": "Premier League",
       "league_badge": "⚽ Fútbol",
       "match": "Manchester City vs Fulham",
       "time": "Finalizado",
@@ -12101,7 +12101,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_neto_sot",
-      "league": "Liga Destacada",
+      "league": "Premier League",
       "league_badge": "⚽ Fútbol",
       "match": "Chelsea vs Leeds United",
       "time": "Finalizado",
@@ -12136,7 +12136,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_leeds_corners",
-      "league": "Liga Destacada",
+      "league": "Premier League",
       "league_badge": "⚽ Fútbol",
       "match": "Chelsea vs Leeds United",
       "time": "Finalizado",
@@ -12171,7 +12171,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_mille_tackles",
-      "league": "Liga Destacada",
+      "league": "Ligue 1",
       "league_badge": "⚽ Fútbol",
       "match": "Troyes vs Le Havre",
       "time": "Finalizado",
@@ -12206,7 +12206,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_nuamah_shots",
-      "league": "Liga Destacada",
+      "league": "Ligue 1",
       "league_badge": "⚽ Fútbol",
       "match": "Lille vs Olympique Lyonnais",
       "time": "Finalizado",
@@ -12241,7 +12241,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_abde_sot",
-      "league": "Liga Destacada",
+      "league": "LaLiga",
       "league_badge": "⚽ Fútbol",
       "match": "Sevilla vs Real Betis",
       "time": "Finalizado",
@@ -12276,7 +12276,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_ruibal_fouls",
-      "league": "Liga Destacada",
+      "league": "LaLiga",
       "league_badge": "⚽ Fútbol",
       "match": "Sevilla vs Real Betis",
       "time": "Finalizado",
@@ -12311,7 +12311,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_vinicius_1795287296255",
-      "league": "Liga Destacada",
+      "league": "LaLiga",
       "league_badge": "⚽ Fútbol",
       "match": "Real Madrid vs Celta Vigo",
       "time": "Finalizado",
@@ -12346,7 +12346,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_mbappe_1795287296253",
-      "league": "Liga Destacada",
+      "league": "LaLiga",
       "league_badge": "⚽ Fútbol",
       "match": "Real Madrid vs Celta Vigo",
       "time": "Finalizado",
@@ -12381,7 +12381,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_roberto_fouls",
-      "league": "Liga Destacada",
+      "league": "LaLiga",
       "league_badge": "⚽ Fútbol",
       "match": "Espanyol vs Athletic Club",
       "time": "Finalizado",
@@ -12416,7 +12416,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_castaneda_shots",
-      "league": "Liga Destacada",
+      "league": "Bundesliga",
       "league_badge": "⚽ Fútbol",
       "match": "Bayer 04 Leverkusen vs SC Paderborn 07",
       "time": "Finalizado",
@@ -12451,7 +12451,7 @@
     },
     {
       "id": "cand_real_statshub_20261121_said_elmala",
-      "league": "Liga Destacada",
+      "league": "Bundesliga",
       "league_badge": "⚽ Fútbol",
       "match": "1. FC Köln vs FC Bayern München",
       "time": "Finalizado",
@@ -12486,7 +12486,7 @@
     },
     {
       "id": "cand_1795187331561_xmcbes",
-      "league": "LaLiga (Spain)",
+      "league": "LaLiga",
       "league_badge": "🇪🇸 LaLiga",
       "match": "Espanyol vs Athletic Club",
       "time": "Fri 20 Nov 2026, 20:00 UTC (Fri 20 Nov, 20:00 Europe/London)",
@@ -12638,7 +12638,7 @@
     },
     {
       "id": "cand_1795187331561_zeldy6",
-      "league": "Ligue 1 (France)",
+      "league": "Ligue 1",
       "league_badge": "⚽ Ligue 1 (France)",
       "match": "Troyes vs Le Havre",
       "time": "Fri 20 Nov 2026, 19:45 UTC (Fri 20 Nov, 19:45 Europe/London)",
