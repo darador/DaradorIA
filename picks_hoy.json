@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T13:37:39.256Z",
+  "last_updated": "2026-12-01T19:42:49.093Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -28,14 +28,16 @@
       "ev_pct": "+20.7%",
       "fair_odds": 1.33,
       "confidence": "93%",
-      "rationale": "Mercado #1 histórico (+5.74U). Con Ipswich en Premier promedia 3.42 remates/p y superó 2.5 en 5/5 últimos partidos de liga (5, 4, 4, 5, 4). Confirmar titularidad T-60.",
+      "rationale": "Mercado #1 histórico (+5.74U). Con Ipswich en Premier promedia 3.42 remates/p y superó 2.5 en 5/5 últimos partidos de liga (5, 4, 4, 5, 4). ✅ XI CONFIRMADO T-30: Julio Enciso titular (#10 CAM).",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_enciso_shots_1_5",
@@ -63,14 +65,16 @@
       "ev_pct": "+10.0%",
       "fair_odds": 1.09,
       "confidence": "96%",
-      "rationale": "Línea conservadora de altísima frecuencia: 11 de 12 titularidades en Premier con Ipswich logrando 2+ remates totales. Confirmar XI T-60.",
+      "rationale": "Línea conservadora de altísima frecuencia: 11 de 12 titularidades en Premier con Ipswich logrando 2+ remates totales. ✅ XI CONFIRMADO T-30: Julio Enciso titular (#10 CAM).",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_mfuni_tackles_1_5",
@@ -98,14 +102,16 @@
       "ev_pct": "+7.4%",
       "fair_odds": 1.27,
       "confidence": "90%",
-      "rationale": "Mercado top ROI (80% WR, +2.09U). Mfuni promedia 2.60 entradas/p y cumplió 2+ entradas en 5 de 6 titularidades con Coventry (83%). Confirmar XI T-60.",
+      "rationale": "Mercado top ROI (80% WR, +2.09U). Mfuni promedia 2.60 entradas/p y cumplió 2+ entradas en 5 de 6 titularidades con Coventry (83%). ✅ XI CONFIRMADO T-30: Stephen Mfuni titular (#12 LB) marcando a Fatawu Issahaku.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_lukic_tackles_1_5",
@@ -133,14 +139,16 @@
       "ev_pct": "+8.8%",
       "fair_odds": 1.25,
       "confidence": "91%",
-      "rationale": "Racha explosiva en entradas: 6 titularidades seguidas con 3 o más entradas (3, 3, 5, 4, 4, 3) y 15/15 con al menos 1 entrada. Confirmar XI T-60.",
+      "rationale": "Racha explosiva en entradas: 6 titularidades seguidas con 3 o más entradas (3, 3, 5, 4, 4, 3) y 15/15 con al menos 1 entrada. ✅ XI CONFIRMADO T-30: Saša Lukić titular (#23 LCDM).",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_inter_corners_5_5",
@@ -168,14 +176,16 @@
       "ev_pct": "+9.0%",
       "fair_odds": 1.45,
       "confidence": "89%",
-      "rationale": "Mercado comprobado (+3.61U). Inter promedia 6.20 córners y 19.13 remates por partido en L15; asedio constante por bandas en San Siro.",
+      "rationale": "Mercado comprobado (+3.61U). Inter promedia 6.20 córners y 19.13 remates por partido en L15; asedio constante por bandas en San Siro. ✅ XI CONFIRMADO T-30: Inter con Lautaro Martínez, Zieliński, Mkhitaryan y carrileros Diouf/Spence.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_bayern_corners_6_5",
@@ -203,14 +213,16 @@
       "ev_pct": "+7.9%",
       "fair_odds": 1.49,
       "confidence": "88%",
-      "rationale": "Bayern promedia 6.93 córners y 21.13 remates por juego con 64% de posesión frente a un Hertha BSC de 2. Bundesliga encerrado atrás.",
+      "rationale": "Bayern promedia 6.93 córners y 21.13 remates por juego con 64% de posesión frente a un Hertha BSC de 2. Bundesliga encerrado atrás. ✅ XI CONFIRMADO T-30: Bayern con Michael Olise, Luis Díaz y Kimmich titulares.",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_inter_team_goals_1_5",
@@ -238,14 +250,16 @@
       "ev_pct": "+9.1%",
       "fair_odds": 1.22,
       "confidence": "92%",
-      "rationale": "Inter superó los 1.5 goles en 12 de sus últimos 15 juegos (7/8 en San Siro) y le anotó 4 goles a Genoa hace solo 3 días.",
+      "rationale": "Inter superó los 1.5 goles en 12 de sus últimos 15 juegos (7/8 en San Siro) y le anotó 4 goles a Genoa hace solo 3 días. ✅ XI CONFIRMADO T-30: Inter con Lautaro Martínez titular ante Genoa con arquero suplente (Stolz).",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261201_bayern_team_goals_1_5",
@@ -273,14 +287,16 @@
       "ev_pct": "+8.4%",
       "fair_odds": 1.19,
       "confidence": "92%",
-      "rationale": "En el Allianz Arena Bayern suma 29 goles en 7 partidos (4.14/p) con promedio general de 2.69 xG/p.",
+      "rationale": "En el Allianz Arena Bayern suma 29 goles en 7 partidos (4.14/p) con promedio general de 2.69 xG/p. ⚠️ XI CONFIRMADO T-30: Olise y Luis Díaz titulares, pero rota el 9 (juega Codjo-Evora #36).",
       "elena_decision": "APROBADO",
       "operational_status": "APROBADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
-      "category": "operativos_hoy"
+      "category": "operativos_hoy",
+      "lineup_status": "CONFIRMADA",
+      "lineup_confirmed": true
     },
     {
       "id": "pick_20261130_benfica_corners_5_5",
@@ -23486,9 +23502,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (75% PL (9/12)) a cuota 1.61.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 75% PL (9/12) · EV +20.7% · Mercado #1 histórico (+5.74U). Con Ipswich en Premier promedia 3.42 remates/p y superó 2.5 en 5/5 últimos partidos de liga (5, 4, 4, 5, 4). Confirmar titularidad T-60.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 75% PL (9/12) · EV +20.7% · Mercado #1 histórico (+5.74U). Con Ipswich en Premier promedia 3.42 remates/p y superó 2.5 en 5/5 últimos partidos de liga (5, 4, 4, 5, 4). · ✅ XI CONFIRMADO T-30: Julio Enciso titular (#10 CAM).",
       "evPercentage": 20.7,
-      "fairOdds": 1.33
+      "fairOdds": 1.33,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_enciso_shots_1_5",
@@ -23505,9 +23522,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (92% PL (11/12)) a cuota 1.2.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 92% PL (11/12) · EV +10.0% · Línea conservadora de altísima frecuencia: 11 de 12 titularidades en Premier con Ipswich logrando 2+ remates totales. Confirmar XI T-60.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 92% PL (11/12) · EV +10.0% · Línea conservadora de altísima frecuencia: 11 de 12 titularidades en Premier con Ipswich logrando 2+ remates totales. · ✅ XI CONFIRMADO T-30: Julio Enciso titular (#10 CAM).",
       "evPercentage": 10,
-      "fairOdds": 1.09
+      "fairOdds": 1.09,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_mfuni_tackles_1_5",
@@ -23524,9 +23542,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (73% (11/15)) a cuota 1.36.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 73% (11/15) · EV +7.4% · Mercado top ROI (80% WR, +2.09U). Mfuni promedia 2.60 entradas/p y cumplió 2+ entradas en 5 de 6 titularidades con Coventry (83%). Confirmar XI T-60.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 73% (11/15) · EV +7.4% · Mercado top ROI (80% WR, +2.09U). Mfuni promedia 2.60 entradas/p y cumplió 2+ entradas en 5 de 6 titularidades con Coventry (83%). · ✅ XI CONFIRMADO T-30: Stephen Mfuni titular (#12 LB) marcando a Fatawu Issahaku.",
       "evPercentage": 7.4,
-      "fairOdds": 1.27
+      "fairOdds": 1.27,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_lukic_tackles_1_5",
@@ -23543,9 +23562,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (60% L15 / 100% L6) a cuota 1.36.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 60% L15 / 100% L6 · EV +8.8% · Racha explosiva en entradas: 6 titularidades seguidas con 3 o más entradas (3, 3, 5, 4, 4, 3) y 15/15 con al menos 1 entrada. Confirmar XI T-60.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 60% L15 / 100% L6 · EV +8.8% · Racha explosiva en entradas: 6 titularidades seguidas con 3 o más entradas (3, 3, 5, 4, 4, 3) y 15/15 con al menos 1 entrada. · ✅ XI CONFIRMADO T-30: Saša Lukić titular (#23 LCDM).",
       "evPercentage": 8.8,
-      "fairOdds": 1.25
+      "fairOdds": 1.25,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_inter_corners_5_5",
@@ -23562,9 +23582,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (73% (11/15)) a cuota 1.58.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 73% (11/15) · EV +9.0% · Mercado comprobado (+3.61U). Inter promedia 6.20 córners y 19.13 remates por partido en L15; asedio constante por bandas en San Siro.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 73% (11/15) · EV +9.0% · Mercado comprobado (+3.61U). Inter promedia 6.20 córners y 19.13 remates por partido en L15; asedio constante por bandas en San Siro. · ✅ XI CONFIRMADO T-30: Inter con Lautaro Martínez, Zieliński, Mkhitaryan y carrileros Diouf/Spence.",
       "evPercentage": 9,
-      "fairOdds": 1.45
+      "fairOdds": 1.45,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_bayern_corners_6_5",
@@ -23581,9 +23602,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (67% (10/15)) a cuota 1.61.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 67% (10/15) · EV +7.9% · Bayern promedia 6.93 córners y 21.13 remates por juego con 64% de posesión frente a un Hertha BSC de 2. Bundesliga encerrado atrás.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 67% (10/15) · EV +7.9% · Bayern promedia 6.93 córners y 21.13 remates por juego con 64% de posesión frente a un Hertha BSC de 2. Bundesliga encerrado atrás. · ✅ XI CONFIRMADO T-30: Bayern con Michael Olise, Luis Díaz y Kimmich titulares.",
       "evPercentage": 7.9,
-      "fairOdds": 1.49
+      "fairOdds": 1.49,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_inter_team_goals_1_5",
@@ -23600,9 +23622,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (80% (12/15)) a cuota 1.33.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 80% (12/15) · EV +9.1% · Inter superó los 1.5 goles en 12 de sus últimos 15 juegos (7/8 en San Siro) y le anotó 4 goles a Genoa hace solo 3 días.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 80% (12/15) · EV +9.1% · Inter superó los 1.5 goles en 12 de sus últimos 15 juegos (7/8 en San Siro) y le anotó 4 goles a Genoa hace solo 3 días. · ✅ XI CONFIRMADO T-30: Inter con Lautaro Martínez titular ante Genoa con arquero suplente (Stolz).",
       "evPercentage": 9.1,
-      "fairOdds": 1.22
+      "fairOdds": 1.22,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261201_bayern_team_goals_1_5",
@@ -23619,9 +23642,10 @@
       "sports_result": "PENDIENTE",
       "actual_stat": "",
       "discoveryReason": "Escaneo StatsHub L15 (80% (12/15)) a cuota 1.29.",
-      "decisionReason": "APROBADO L15 · Muestra L15: 80% (12/15) · EV +8.4% · En el Allianz Arena Bayern suma 29 goles en 7 partidos (4.14/p) con promedio general de 2.69 xG/p.",
+      "decisionReason": "APROBADO L15 · Muestra L15: 80% (12/15) · EV +8.4% · En el Allianz Arena Bayern suma 29 goles en 7 partidos (4.14/p) con promedio general de 2.69 xG/p. · ⚠️ XI CONFIRMADO T-30: Olise y Luis Díaz titulares, pero rota el 9 (juega Codjo-Evora #36).",
       "evPercentage": 8.4,
-      "fairOdds": 1.19
+      "fairOdds": 1.19,
+      "lineupConfirmed": true
     },
     {
       "id": "pick_20261130_benfica_corners_5_5",
@@ -24146,7 +24170,7 @@
       "status": "RECHAZADO",
       "sports_result": "PENDIENTE",
       "discoveryReason": "Evaluado como delantero centro proyectado de Coventry City.",
-      "decisionReason": "VETADO POR FILTRO L15: Solo logró 2+ remates en 7 de sus últimas 15 titularidades (46.7% Hit Rate, 1.60 remates/p) y registró exactamente 1 remate en cada uno de sus últimos 3 partidos de Premier. Prob. implícita 69.4% → EV muy negativo.",
+      "decisionReason": "VETADO POR FILTRO L15: Solo logró 2+ remates en 7 de sus últimas 15 titularidades (46.7% Hit Rate, 1.60 remates/p) y registró exactamente 1 remate en cada uno de sus últimos 3 partidos de Premier. Prob. implícita 69.4% → EV muy negativo. · ✅ T-30 CONFIRMADO: Cherif ni siquiera va de titular (juega Thomas-Asante).",
       "evPercentage": -32.7,
       "fairOdds": 2.14
     },
