@@ -925,7 +925,7 @@ body.ds-sidebar-collapsed .ds-collapse-btn svg {
 .ds-agent-photo-wrap {
   width: 100%;
   height: auto;
-  aspect-ratio: 295 / 560;
+  aspect-ratio: 295 / 504;
   border-radius: 0;
   overflow: hidden;
   background: var(--ds-bg);
