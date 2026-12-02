@@ -1300,35 +1300,34 @@ body.ds-institutional .input-control:focus {
 }
 
 /* ==========================================================================
-   7. PROTECTED PICKS & RESULTS ZONE — STRICT CSS ISOLATION
-   Guarantees 100% preservation of original match cards, colors, progress
-   bars, odds, EV badges, Elena pill, Ver button, and final stats.
+   7. DAILY BOARD PICKS & RESULTS — INSTITUTIONAL DARK CHROMATIC UNIFICATION
+   Preserves exact layout, dimensions, typography, and won/lost semantics
+   while eliminating legacy electric blue/cyan/violet colors.
    ========================================================================== */
 .protected-picks-zone {
-  /* Restore exact original tokens inside the protected boundary */
-  --bg-pitch-black: #050813;
-  --bg-terminal: #070c1a;
-  --bg-surface-card: rgba(14, 21, 42, 0.82);
-  --bg-surface-hover: rgba(26, 38, 72, 0.95);
-  --border-terminal: #1c2744;
-  --border-violet: rgba(139, 92, 246, 0.45);
-  --border-cyan: rgba(0, 242, 254, 0.35);
-  --accent-violet: #8b5cf6;
-  --accent-violet-deep: #7c3aed;
-  --accent-cyan: #00f2fe;
-  --accent-cyan-dim: #38bdf8;
-  --neon-turf: #22c55e;
-  --neon-gold: #f59e0b;
-  --neon-red: #ef4444;
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
+  /* Institutional Dark chromatic tokens + preserved original typography */
+  --bg-pitch-black: #101310;
+  --bg-terminal: #181D19;
+  --bg-surface-card: #181D19;
+  --bg-surface-hover: #29322B;
+  --border-terminal: #252C26;
+  --border-violet: #303831;
+  --border-cyan: #303831;
+  --accent-violet: #159B70;
+  --accent-violet-deep: #159B70;
+  --accent-cyan: #38B987;
+  --accent-cyan-dim: #38B987;
+  --neon-turf: #38B987;
+  --neon-gold: #D5A64B;
+  --neon-red: #D65B5B;
+  --text-main: #F0F2ED;
+  --text-muted: #9AA49B;
+  --text-dim: #737E74;
   --font-display: 'Inter', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 }
 
-/* Subtle institutional wrapper around the protected table without altering its inner cards */
 .protected-picks-zone .daily-board-container {
   background: transparent !important;
   border: none !important;
@@ -1339,50 +1338,119 @@ body.ds-institutional .input-control:focus {
 
 .protected-picks-zone .daily-board-table thead th {
   background: transparent !important;
+  color: #9AA49B !important;
   border-bottom-color: var(--ds-border-subtle) !important;
+}
+
+.protected-picks-zone .daily-board-table thead th:hover {
+  color: #F0F2ED !important;
 }
 
 .protected-picks-zone .daily-board-table tbody tr.match-group-row:hover {
   background: transparent !important;
 }
 
-/* Re-assert exact original styles for protected pick classes */
+/* Unified Institutional Dark colors for Daily Board pick elements (dimensions & fonts untouched) */
 .protected-picks-zone .board-match-league {
   font-size: 0.7rem;
   font-weight: 700;
-  color: #00f2fe;
+  color: #38B987;
 }
 
 .protected-picks-zone .board-match-teams {
   font-weight: 700;
-  color: #ffffff;
+  color: #F0F2ED;
 }
 
 .protected-picks-zone .board-odds {
   font-family: 'JetBrains Mono', monospace;
   font-weight: 800;
-  color: #facc15;
-  text-shadow: 0 0 10px rgba(250, 204, 21, 0.3);
+  color: #D5A64B;
+  text-shadow: none;
 }
 
 .protected-picks-zone .board-edge-badge {
   font-family: 'JetBrains Mono', monospace;
   font-weight: 800;
-  background: rgba(34, 197, 94, 0.15);
-  color: #4ade80;
-  border: 1px solid rgba(34, 197, 94, 0.4);
+  background: #193D2F;
+  color: #38B987;
+  border: 1px solid rgba(56, 185, 135, 0.36);
 }
 
+.protected-picks-zone .board-edge-badge.neg {
+  background: rgba(214, 91, 91, 0.14);
+  color: #D65B5B;
+  border: 1px solid rgba(214, 91, 91, 0.38);
+}
+
+/* Badges inside Daily Board: neutral graphite for pending/meta, emerald for won/approved, red for lost, gold for warning */
+.protected-picks-zone .sem-blue {
+  background: #222923;
+  color: #9AA49B;
+  border: 1px solid #303831;
+}
+
+.protected-picks-zone .sem-gray {
+  background: #222923;
+  color: #9AA49B;
+  border: 1px solid #303831;
+}
+
+.protected-picks-zone .sem-green {
+  background: #193D2F;
+  color: #38B987;
+  border: 1px solid rgba(56, 185, 135, 0.38);
+}
+
+.protected-picks-zone .sem-red {
+  background: rgba(214, 91, 91, 0.16);
+  color: #D65B5B;
+  border: 1px solid rgba(214, 91, 91, 0.42);
+}
+
+.protected-picks-zone .sem-amber {
+  background: rgba(213, 166, 75, 0.14);
+  color: #D5A64B;
+  border: 1px solid rgba(213, 166, 75, 0.38);
+}
+
+.protected-picks-zone .sem-violet,
+.protected-picks-zone .sem-purple {
+  background: #222923;
+  color: #D5A64B;
+  border: 1px solid rgba(213, 166, 75, 0.35);
+}
+
+/* Institutional emerald action button "Ver" */
 .protected-picks-zone .btn-audit {
-  background: rgba(139, 92, 246, 0.15);
-  border: 1px solid #8b5cf6;
-  color: #c084fc;
+  background: #193D2F;
+  border: 1px solid #159B70;
+  color: #F0F2ED;
 }
 
 .protected-picks-zone .btn-audit:hover {
-  background: rgba(139, 92, 246, 0.3);
-  border-color: #d8b4fe;
-  color: #ffffff;
+  background: #159B70;
+  border-color: #1AB381;
+  color: #061A13;
+}
+
+/* Ensure Daily Board view-toggle / reset buttons also use Institutional Dark emerald/graphite */
+body.ds-institutional #viewPicks .view-toggle-btn.active {
+  background: #193D2F !important;
+  border-color: #159B70 !important;
+  color: #38B987 !important;
+}
+
+body.ds-institutional #viewPicks .btn-clear-filters {
+  background: #222923 !important;
+  border-color: #303831 !important;
+  color: #F0F2ED !important;
+}
+
+body.ds-institutional #viewPicks .btn-clear-filters:hover {
+  background: #29322B !important;
+  border-color: #159B70 !important;
+  color: #38B987 !important;
 }
 
 /* ==========================================================================
