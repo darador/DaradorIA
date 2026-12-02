@@ -1,0 +1,1620 @@
+/* ==========================================================================
+   DARADORBET 2.0 — RETO ESCALERA: THE CLIMB
+   Gamified Progression Experience · Institutional Dark Identity
+   Emerald (Completed) · Gold (Active / Ranks / Summit) · Graphite (Future)
+   ========================================================================== */
+
+.climb-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--ds-fg, #F0F2ED);
+  font-family: var(--ds-font-sans, 'Inter', sans-serif);
+}
+
+/* ==========================================================================
+   1. HERO PRINCIPAL — EL JUGADOR Y SU PROGRESO HACIA LOS $10M
+   ========================================================================== */
+.climb-hero {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.climb-hero-accent-line {
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, #159B70 0%, #38B987 55%, #D5A64B 100%);
+}
+
+.climb-hero-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.climb-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.climb-player-block {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.climb-avatar-trigger {
+  position: relative;
+  width: 68px;
+  height: 68px;
+  padding: 0;
+  border: 2px solid var(--ds-warning, #D5A64B);
+  border-radius: 12px;
+  background: var(--ds-surface-elevated, #222923);
+  cursor: pointer;
+  flex-shrink: 0;
+  overflow: visible;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.climb-avatar-trigger:hover {
+  transform: translateY(-1px);
+  border-color: #E9C46A;
+}
+
+.climb-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.climb-avatar-tag {
+  position: absolute;
+  bottom: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1C1A11;
+  border: 1px solid rgba(213, 166, 75, 0.7);
+  color: #F3D48B;
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 1px 6px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.climb-player-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.climb-badges-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.climb-cycle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--ds-primary-muted, #193D2F);
+  border: 1px solid rgba(56, 185, 135, 0.35);
+  color: var(--ds-success, #38B987);
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.climb-rank-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(213, 166, 75, 0.14);
+  border: 1px solid rgba(213, 166, 75, 0.42);
+  color: #F3D48B;
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.climb-complete-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #159B70;
+  color: #071A13;
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.climb-hero-title {
+  margin: 0;
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ds-fg, #F0F2ED);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.climb-hero-subtitle-tag {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ds-warning, #D5A64B);
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(213, 166, 75, 0.1);
+  border: 1px solid rgba(213, 166, 75, 0.3);
+}
+
+.climb-player-meta {
+  font-size: 12px;
+  color: var(--ds-muted, #9AA49B);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.climb-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--ds-success, #38B987);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.climb-link-btn:hover {
+  color: #5CE0AB;
+}
+
+.climb-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Institutional Climb Buttons */
+.climb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 13px;
+  border-radius: 8px;
+  font-family: var(--ds-font-sans, 'Inter', sans-serif);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--ds-border, #303831);
+  background: var(--ds-surface-elevated, #222923);
+  color: var(--ds-fg, #F0F2ED);
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.climb-btn:hover:not(:disabled) {
+  background: var(--ds-surface-hover, #29322B);
+  border-color: #425044;
+}
+
+.climb-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.climb-btn-primary {
+  background: var(--ds-primary, #159B70);
+  border-color: var(--ds-primary-hover, #1AB381);
+  color: #061A13;
+  font-weight: 700;
+}
+
+.climb-btn-primary:hover:not(:disabled) {
+  background: var(--ds-primary-hover, #1AB381);
+  border-color: #38B987;
+}
+
+.climb-btn-gold {
+  background: rgba(213, 166, 75, 0.15);
+  border-color: rgba(213, 166, 75, 0.5);
+  color: #F3D48B;
+  font-weight: 700;
+}
+
+.climb-btn-gold:hover:not(:disabled) {
+  background: rgba(213, 166, 75, 0.24);
+  border-color: #E9C46A;
+}
+
+.climb-btn-danger {
+  background: rgba(214, 91, 91, 0.14);
+  border-color: rgba(214, 91, 91, 0.42);
+  color: #F2A3A3;
+}
+
+.climb-btn-danger:hover:not(:disabled) {
+  background: rgba(214, 91, 91, 0.24);
+  border-color: #D65B5B;
+}
+
+.climb-btn-sm {
+  padding: 5px 10px;
+  font-size: 11.5px;
+}
+
+/* Summit Progress Box */
+.climb-summit-box {
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.climb-summit-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.climb-capital-display {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.climb-capital-now {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.climb-capital-goal {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 13px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-capital-goal strong {
+  color: #F3D48B;
+  font-weight: 700;
+}
+
+.climb-progress-pct-pill {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ds-success, #38B987);
+  background: var(--ds-primary-muted, #193D2F);
+  border: 1px solid rgba(56, 185, 135, 0.35);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.climb-bar-track {
+  position: relative;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--ds-surface-elevated, #222923);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  overflow: hidden;
+}
+
+.climb-bar-fill {
+  height: 100%;
+  min-width: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #159B70 0%, #38B987 72%, #D5A64B 100%);
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.climb-bar-markers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  font-size: 11px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-bar-marker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.climb-bar-marker.reached {
+  color: var(--ds-success, #38B987);
+}
+
+.climb-bar-marker.summit {
+  justify-content: flex-end;
+  color: #F3D48B;
+}
+
+.climb-bar-marker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ds-border, #303831);
+  flex-shrink: 0;
+}
+
+.climb-bar-marker.reached .climb-bar-marker-dot {
+  background: var(--ds-success, #38B987);
+}
+
+.climb-bar-marker.summit .climb-bar-marker-dot {
+  background: var(--ds-warning, #D5A64B);
+}
+
+.climb-summit-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--ds-border-subtle, #252C26);
+  font-size: 12px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-summit-footer strong {
+  color: var(--ds-fg, #F0F2ED);
+  font-weight: 600;
+}
+
+/* Unified Financial Band inside Hero */
+.climb-metrics-band {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: 1px solid var(--ds-border-subtle, #252C26);
+  background: #141815;
+}
+
+.climb-metric-cell {
+  padding: 11px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.climb-metric-cell:not(:first-child) {
+  border-left: 1px solid var(--ds-border-subtle, #252C26);
+}
+
+.climb-metric-lbl {
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-metric-val {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.climb-metric-val.pos { color: var(--ds-success, #38B987); }
+.climb-metric-val.gold { color: #F3D48B; }
+.climb-metric-val.neg { color: var(--ds-danger, #D65B5B); }
+
+/* ==========================================================================
+   2. SUB-NAVIGATION TABS
+   ========================================================================== */
+.climb-tabs-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 6px;
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 10px;
+}
+
+.climb-tabs-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.climb-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ds-muted, #9AA49B);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.climb-tab-btn:hover {
+  background: var(--ds-surface-hover, #29322B);
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-tab-btn.active {
+  background: var(--ds-primary-muted, #193D2F);
+  border-color: rgba(56, 185, 135, 0.38);
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-tab-count {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--ds-surface-elevated, #222923);
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-tab-btn.active .climb-tab-count {
+  background: rgba(56, 185, 135, 0.22);
+  color: var(--ds-success, #38B987);
+}
+
+/* Notices & Victory Celebration */
+.climb-notice {
+  padding: 10px 14px;
+  border-radius: 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.climb-notice.ok {
+  background: rgba(21, 155, 112, 0.14);
+  border: 1px solid rgba(56, 185, 135, 0.4);
+  color: var(--ds-success, #38B987);
+}
+
+.climb-notice.err {
+  background: rgba(214, 91, 91, 0.14);
+  border: 1px solid rgba(214, 91, 91, 0.45);
+  color: #F2A3A3;
+}
+
+.climb-victory-banner {
+  background: linear-gradient(90deg, rgba(21, 155, 112, 0.22) 0%, rgba(24, 29, 25, 0.96) 65%, rgba(213, 166, 75, 0.14) 100%);
+  border: 1px solid rgba(56, 185, 135, 0.55);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  animation: climbPopIn 0.35s ease;
+}
+
+@keyframes climbPopIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes climbGoldBeacon {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(213, 166, 75, 0.45); }
+  50% { box-shadow: 0 0 0 6px rgba(213, 166, 75, 0); }
+}
+
+/* ==========================================================================
+   3. ESCALERA VISUAL ASCENDENTE — COMPONENTE CENTRAL
+   ========================================================================== */
+.climb-stairs-panel {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 12px;
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.climb-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.climb-panel-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.climb-panel-title {
+  margin: 0;
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.climb-panel-sub {
+  font-size: 12px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-stairs-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* Ascending Staircase Stage (Desktop: 6 rising connected rungs) */
+.climb-stairs-stage {
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 10px;
+  padding: 26px 16px 14px;
+  position: relative;
+  overflow: hidden;
+}
+
+.climb-stairs-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  align-items: end;
+  position: relative;
+  z-index: 1;
+}
+
+.climb-rung-col {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  position: relative;
+}
+
+/* Architectural Riser Plinth beneath each rung so it literally reads as a rising staircase */
+.climb-rung-riser {
+  height: var(--rung-rise, 0px);
+  margin: 0 6px;
+  border-left: 1px dashed rgba(48, 56, 49, 0.75);
+  border-right: 1px dashed rgba(48, 56, 49, 0.75);
+  background: linear-gradient(180deg, rgba(34, 41, 35, 0.45) 0%, rgba(16, 19, 16, 0.1) 100%);
+  position: relative;
+}
+
+.climb-rung-col.is-won .climb-rung-riser {
+  border-color: rgba(56, 185, 135, 0.35);
+  background: linear-gradient(180deg, rgba(21, 155, 112, 0.16) 0%, rgba(16, 19, 16, 0.05) 100%);
+}
+
+.climb-rung-col.is-active .climb-rung-riser {
+  border-color: rgba(213, 166, 75, 0.45);
+  background: linear-gradient(180deg, rgba(213, 166, 75, 0.18) 0%, rgba(16, 19, 16, 0.05) 100%);
+}
+
+.climb-player-marker {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: center;
+  margin-bottom: 6px;
+  padding: 2px 8px 2px 3px;
+  border-radius: 999px;
+  background: #1D1A10;
+  border: 1px solid rgba(213, 166, 75, 0.65);
+  color: #F3D48B;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.climb-player-marker img {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.climb-rung {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  padding: 11px 11px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-top-width: 3px;
+  background: var(--ds-surface, #181D19);
+  color: var(--ds-fg, #F0F2ED);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+
+.climb-rung:hover {
+  transform: translateY(-2px);
+  border-color: var(--ds-border, #303831);
+}
+
+/* Rung States */
+.climb-rung.is-won {
+  background: #13231C;
+  border-color: rgba(56, 185, 135, 0.36);
+  border-top-color: #38B987;
+}
+
+.climb-rung.is-won:hover {
+  background: #172B22;
+  border-color: rgba(56, 185, 135, 0.6);
+}
+
+.climb-rung.is-active {
+  background: #1D1A11;
+  border-color: rgba(213, 166, 75, 0.72);
+  border-top-color: #D5A64B;
+  padding: 13px 12px 12px;
+}
+
+.climb-rung.is-active:hover {
+  border-color: #E9C46A;
+}
+
+.climb-rung.is-future {
+  background: #151916;
+  border-color: #252C26;
+  border-top-color: #364037;
+  opacity: 0.88;
+}
+
+.climb-rung.is-selected {
+  outline: 2px solid var(--ds-primary, #159B70);
+  outline-offset: 2px;
+}
+
+.climb-rung.is-active.is-selected {
+  outline-color: #D5A64B;
+}
+
+.climb-rung-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.climb-rung-num {
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-rung.is-active .climb-rung-num {
+  color: #F3D48B;
+}
+
+.climb-rung-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border-radius: 999px;
+}
+
+.climb-rung-state.won {
+  background: rgba(56, 185, 135, 0.18);
+  color: #38B987;
+}
+
+.climb-rung-state.active {
+  background: rgba(213, 166, 75, 0.2);
+  color: #F3D48B;
+}
+
+.climb-rung-state.active .climb-beacon {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #D5A64B;
+  animation: climbGoldBeacon 1.8s infinite;
+}
+
+.climb-rung-state.future {
+  background: rgba(154, 164, 155, 0.1);
+  color: #7E897F;
+}
+
+.climb-rung-cap-lbl {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-rung-cap {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+  line-height: 1.15;
+}
+
+.climb-rung.is-won .climb-rung-cap {
+  color: #38B987;
+}
+
+.climb-rung.is-active .climb-rung-cap {
+  font-size: 14px;
+  color: #F0F2ED;
+}
+
+.climb-rung.is-future .climb-rung-cap {
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-rung-foot {
+  padding-top: 6px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 10.5px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-rung-foot strong {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 10.5px;
+  font-weight: 600;
+}
+
+.climb-rung.is-won .climb-rung-foot strong { color: #7BE0B6; }
+.climb-rung.is-active .climb-rung-foot strong { color: #F3D48B; }
+
+/* ==========================================================================
+   4. PANEL DEL ESCALÓN ACTIVO / DETALLE DEL NIVEL SELECCIONADO
+   ========================================================================== */
+.climb-detail-card {
+  border-radius: 10px;
+  padding: 16px 18px;
+  border: 1px solid var(--ds-border, #303831);
+  background: var(--ds-bg, #101310);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.climb-detail-card.is-active {
+  border-color: rgba(213, 166, 75, 0.55);
+  background: linear-gradient(135deg, rgba(213, 166, 75, 0.07) 0%, #111511 55%);
+}
+
+.climb-detail-card.is-won {
+  border-color: rgba(56, 185, 135, 0.45);
+  background: linear-gradient(135deg, rgba(21, 155, 112, 0.09) 0%, #111511 55%);
+}
+
+.climb-detail-card.is-future {
+  border-color: var(--ds-border-subtle, #252C26);
+  background: #131714;
+}
+
+.climb-detail-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.climb-detail-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.climb-detail-kicker.active {
+  background: rgba(213, 166, 75, 0.16);
+  border: 1px solid rgba(213, 166, 75, 0.45);
+  color: #F3D48B;
+}
+
+.climb-detail-kicker.won {
+  background: rgba(21, 155, 112, 0.18);
+  border: 1px solid rgba(56, 185, 135, 0.42);
+  color: #38B987;
+}
+
+.climb-detail-kicker.future {
+  background: var(--ds-surface-elevated, #222923);
+  border: 1px solid var(--ds-border, #303831);
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-detail-heading {
+  margin: 0;
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-detail-copy {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--ds-muted, #9AA49B);
+  line-height: 1.5;
+}
+
+.climb-detail-copy strong {
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-detail-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.climb-detail-stat {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.climb-detail-stat:not(:first-child) {
+  border-left: 1px solid var(--ds-border-subtle, #252C26);
+}
+
+.climb-detail-stat-lbl {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-detail-stat-val {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-detail-stat-val.gold { color: #F3D48B; }
+.climb-detail-stat-val.green { color: #38B987; }
+
+.climb-detail-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--ds-border-subtle, #252C26);
+}
+
+.climb-detail-btn-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ==========================================================================
+   5. RANGOS Y RECOMPENSAS — MILESTONES TRACK
+   ========================================================================== */
+.climb-ranks-panel {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.climb-ranks-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 11px 18px;
+  border-bottom: 1px solid var(--ds-border-subtle, #252C26);
+}
+
+.climb-ranks-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.climb-rank-node {
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.climb-rank-node:not(:first-child) {
+  border-left: 1px solid var(--ds-border-subtle, #252C26);
+}
+
+.climb-rank-node.unlocked {
+  background: rgba(21, 155, 112, 0.05);
+}
+
+.climb-rank-node.current {
+  background: rgba(213, 166, 75, 0.09);
+  box-shadow: inset 0 2px 0 #D5A64B;
+}
+
+.climb-rank-step {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-rank-node.unlocked .climb-rank-step { color: #38B987; }
+.climb-rank-node.current .climb-rank-step { color: #F3D48B; }
+
+.climb-rank-name {
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-rank-node.locked .climb-rank-name { color: var(--ds-muted, #9AA49B); }
+
+.climb-rank-desc {
+  font-size: 10.5px;
+  color: var(--ds-muted, #9AA49B);
+  line-height: 1.3;
+}
+
+.climb-rank-status {
+  margin-top: 2px;
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.climb-rank-status.unlocked { color: #38B987; }
+.climb-rank-status.current { color: #F3D48B; }
+.climb-rank-status.locked { color: #6F7B70; }
+
+/* ==========================================================================
+   6. OPORTUNIDADES DEL RETO
+   ========================================================================== */
+.climb-cov-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 10px;
+  font-size: 11.5px;
+  margin-bottom: 12px;
+}
+
+.climb-cov-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-opps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.climb-opp-card {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1.3fr) auto;
+  align-items: center;
+  gap: 14px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.climb-opp-card:hover {
+  border-color: var(--ds-border, #303831);
+  background: #1C221D;
+}
+
+.climb-opp-card.is-top {
+  border-color: rgba(56, 185, 135, 0.45);
+}
+
+.climb-opp-card.is-selected {
+  border-color: rgba(213, 166, 75, 0.65);
+  background: #1B1A12;
+}
+
+.climb-opp-card.is-pending {
+  opacity: 0.78;
+}
+
+.climb-opp-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.climb-opp-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.climb-opp-match {
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-opp-pick {
+  font-size: 13px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-opp-pick strong {
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-opp-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 8px 12px;
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 8px;
+}
+
+.climb-opp-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.climb-opp-metric span {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-opp-metric strong {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-opp-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+/* ==========================================================================
+   7. HISTORIAL DE AVENTURA
+   ========================================================================== */
+.climb-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.climb-hist-row {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-left: 3px solid #38B987;
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1.8fr) minmax(0, 1.4fr) auto;
+  align-items: center;
+  gap: 14px;
+}
+
+.climb-hist-row.is-lost {
+  border-left-color: #D65B5B;
+}
+
+.climb-hist-row.is-void {
+  border-left-color: #7E897F;
+}
+
+.climb-hist-level {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.climb-hist-step-num {
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-hist-cycle {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 10.5px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-hist-cap {
+  font-family: var(--ds-font-mono, 'Geist Mono', monospace);
+  font-size: 12.5px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* ==========================================================================
+   8. MODALES (AVATAR, MAPA COMPLETO $10M, PICK EN VIVO, CONFIRMACIÓN)
+   ========================================================================== */
+.climb-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 10, 8, 0.8);
+  backdrop-filter: blur(4px);
+  z-index: 100000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.climb-modal {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border, #303831);
+  border-radius: 12px;
+  width: 100%;
+  max-width: 620px;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.55);
+}
+
+.climb-modal.wide {
+  max-width: 920px;
+}
+
+.climb-modal-head {
+  padding: 15px 18px;
+  border-bottom: 1px solid var(--ds-border-subtle, #252C26);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #141815;
+}
+
+.climb-modal-title {
+  margin: 0;
+  font-family: var(--ds-font-display, 'Geist', sans-serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-modal-sub {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: var(--ds-muted, #9AA49B);
+}
+
+.climb-modal-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  border: 1px solid var(--ds-border, #303831);
+  background: var(--ds-surface-elevated, #222923);
+  color: var(--ds-muted, #9AA49B);
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.climb-modal-close:hover {
+  color: var(--ds-fg, #F0F2ED);
+  border-color: var(--ds-primary, #159B70);
+}
+
+.climb-modal-body {
+  padding: 16px 18px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.climb-modal-foot {
+  padding: 12px 18px;
+  border-top: 1px solid var(--ds-border-subtle, #252C26);
+  background: #141815;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Expedition Map Grid inside Modal */
+.climb-map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.climb-map-node {
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-top: 2px solid #303831;
+  border-radius: 9px;
+  padding: 11px 12px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--ds-fg, #F0F2ED);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.climb-map-node:hover {
+  background: #141915;
+  border-color: var(--ds-border, #303831);
+}
+
+.climb-map-node.won {
+  border-color: rgba(56, 185, 135, 0.35);
+  border-top-color: #38B987;
+  background: #122019;
+}
+
+.climb-map-node.active {
+  border-color: rgba(213, 166, 75, 0.7);
+  border-top-color: #D5A64B;
+  background: #1C1A11;
+}
+
+.climb-map-node.summit {
+  border-color: rgba(213, 166, 75, 0.55);
+  border-top-color: #E9C46A;
+}
+
+/* Avatar Grid inside Modal */
+.climb-avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.climb-avatar-option {
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 10px;
+  padding: 12px 10px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: var(--ds-fg, #F0F2ED);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.climb-avatar-option:hover {
+  border-color: var(--ds-primary, #159B70);
+  background: #141915;
+}
+
+.climb-avatar-option.selected {
+  border-color: var(--ds-warning, #D5A64B);
+  background: #1B1911;
+}
+
+.climb-avatar-option img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center 15%;
+  border: 1px solid var(--ds-border, #303831);
+}
+
+/* Form controls inside modals */
+.climb-field-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ds-muted, #9AA49B);
+  margin-bottom: 4px;
+}
+
+.climb-input {
+  width: 100%;
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border, #303831);
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: var(--ds-fg, #F0F2ED);
+  font-family: var(--ds-font-sans, 'Inter', sans-serif);
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.climb-input:focus {
+  outline: none;
+  border-color: var(--ds-primary, #159B70);
+}
+
+.climb-rules-box {
+  background: var(--ds-surface, #181D19);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 12px;
+  padding: 18px 20px;
+  font-size: 13px;
+  color: var(--ds-muted, #9AA49B);
+  line-height: 1.65;
+}
+
+.climb-rules-box ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.climb-rules-box strong {
+  color: var(--ds-fg, #F0F2ED);
+}
+
+/* ==========================================================================
+   9. RESPONSIVE (DESKTOP 1366, TABLET 820, MOBILE 390)
+   ========================================================================== */
+@media (max-width: 1200px) {
+  .climb-ranks-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .climb-rank-node:nth-child(5) {
+    border-left: none;
+  }
+  .climb-rank-node:nth-child(n + 5) {
+    border-top: 1px solid var(--ds-border-subtle, #252C26);
+  }
+}
+
+@media (max-width: 980px) {
+  .climb-metrics-band {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .climb-metric-cell:nth-child(4) {
+    border-left: none;
+  }
+  .climb-metric-cell:nth-child(n + 4) {
+    border-top: 1px solid var(--ds-border-subtle, #252C26);
+  }
+
+  /* Vertical connected progression staircase on tablet & mobile */
+  .climb-stairs-stage {
+    padding: 14px;
+  }
+  .climb-stairs-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-left: 18px;
+    border-left: 2px solid var(--ds-border, #303831);
+  }
+  .climb-rung-riser {
+    display: none;
+  }
+  .climb-rung-col::before {
+    content: '';
+    position: absolute;
+    left: -25px;
+    top: 18px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #303831;
+    border: 2px solid var(--ds-bg, #101310);
+  }
+  .climb-rung-col.is-won::before {
+    background: #38B987;
+  }
+  .climb-rung-col.is-active::before {
+    background: #D5A64B;
+  }
+  .climb-player-marker {
+    align-self: flex-start;
+  }
+
+  .climb-opp-card {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+  .climb-opp-actions {
+    align-items: flex-start;
+    flex-direction: row;
+  }
+  .climb-hist-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 720px) {
+  .climb-hero-body {
+    padding: 14px;
+  }
+  .climb-capital-now {
+    font-size: 21px;
+  }
+  .climb-metrics-band {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .climb-metric-cell:nth-child(n) {
+    border-left: none;
+    border-top: none;
+  }
+  .climb-metric-cell:nth-child(even) {
+    border-left: 1px solid var(--ds-border-subtle, #252C26);
+  }
+  .climb-metric-cell:nth-child(n + 3) {
+    border-top: 1px solid var(--ds-border-subtle, #252C26);
+  }
+  .climb-detail-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .climb-detail-stat:nth-child(3) {
+    border-left: none;
+  }
+  .climb-detail-stat:nth-child(n + 3) {
+    border-top: 1px solid var(--ds-border-subtle, #252C26);
+  }
+  .climb-ranks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .climb-rank-node:nth-child(n) {
+    border-left: none;
+    border-top: none;
+  }
+  .climb-rank-node:nth-child(even) {
+    border-left: 1px solid var(--ds-border-subtle, #252C26);
+  }
+  .climb-rank-node:nth-child(n + 3) {
+    border-top: 1px solid var(--ds-border-subtle, #252C26);
+  }
+  .climb-bar-markers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .climb-avatar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .climb-opp-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .climb-victory-banner,
+  .climb-rung-state.active .climb-beacon,
+  .climb-bar-fill,
+  .climb-rung {
+    animation: none !important;
+    transition: none !important;
+  }
+}
