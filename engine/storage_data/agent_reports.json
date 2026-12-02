@@ -9639,5 +9639,122 @@
         "recommendation": "FAVORABLE"
       }
     }
+  },
+  {
+    "id": "rep_20261202_diego_gomez_sot_0_5",
+    "candidateId": "pick_20261202_diego_gomez_sot_0_5",
+    "playerOrTeam": "Diego Gómez",
+    "match": "Bournemouth vs Brighton & Hove Albion",
+    "timestamp": "2026-12-02T17:34:13.464Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Diego Gómez registra 1+ remate al arco en 8/10 titularidades recientes (Super Sub) y 24/40 en muestra larga L40 (60.0%).",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Brighton sostiene volumen ofensivo alto con llegadas de segunda línea en un derbi abierto ante Bournemouth.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Premier League (17:15 ART), arbitraje de Tony Harrington. Titular en el XI predicho con cobertura Super Sub en bet365.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates al arco Más de 0.5 @ 2.00 (bet365). Probabilidad conservadora 65.0% vs 50.0% implícita → Cuota justa 1.54 · Edge +15.0% · EV +30.0%.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Aprobado tras auditar la lista viral de StatsHub: titular predicho sin alertas físicas ni riesgo de rotación reciente.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_branthwaite_foulswon_0_5",
+    "candidateId": "pick_20261202_branthwaite_foulswon_0_5",
+    "playerOrTeam": "Jarrad Branthwaite",
+    "match": "Aston Villa vs Everton",
+    "timestamp": "2026-12-02T17:34:13.464Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Jarrad Branthwaite recibió 1+ falta en 4/5 L5, 7/10 L10 (Super Sub) y 22/40 en L40 (55.0%), muy por encima del 44.4% implícito.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Everton disputa alto volumen de duelos aéreos y salidas bajo presión ante Aston Villa, escenario propicio para faltas sobre el central.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Visita a Villa Park (17:15 ART, árbitro Thomas Bramall). Central titular indiscutido de 90 minutos.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Faltas ganadas Más de 0.5 @ 2.25 (bet365). Probabilidad conservadora 60.0% vs 44.4% implícita → Cuota justa 1.67 · Edge +15.6% · EV +35.0%.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmado en el XI predicho del Everton sin rotación ni molestias; se descartó su línea de faltas cometidas y se priorizó faltas recibidas por valor puro.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_tyrick_mitchell_foulswon_0_5",
+    "candidateId": "pick_20261202_tyrick_mitchell_foulswon_0_5",
+    "playerOrTeam": "Tyrick Mitchell",
+    "match": "Chelsea vs Crystal Palace",
+    "timestamp": "2026-12-02T17:34:13.464Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Tyrick Mitchell completó los 900 minutos en sus últimas 10 titularidades con 10 faltas recibidas (1.00/p), 7/10 L10 y 22/40 L40 (55.0%).",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "En Stamford Bridge, Crystal Palace saldrá frecuentemente por el carril izquierdo donde Pedro Neto (Chelsea) registra 80% L10 cometiendo 1+ falta.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Derbi londinense (16:30 ART, árbitro Thomas Kirk). Mitchell nunca es sustituido y cubre Super Sub en bet365.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Faltas ganadas Más de 0.5 @ 2.00 (bet365). Probabilidad proyectada 61.0% vs 50.0% implícita → Cuota justa 1.64 · Edge +11.0% · EV +22.0%.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmado en el XI predicho del Palace; enfrentamiento directo favorable ante presión alta del extremo derecho de Chelsea.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      }
+    }
   }
 ]

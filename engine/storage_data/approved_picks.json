@@ -631,5 +631,41 @@
     "fecha": "2026-12-02",
     "timestamp": "2026-12-02T13:51:36.013Z",
     "rationale": "Cuota de alto valor @2.10 (implícita 47.6%): suma 6 titularidades seguidas rematando (1.00/p, 1.11/90), 8/10 L10 y 56.5% en Coritiba (13/23)."
+  },
+  {
+    "id": "pick_20261202_diego_gomez_sot_0_5",
+    "seleccion": "Diego Gómez (Bournemouth vs Brighton)",
+    "partido": "Bournemouth vs Brighton & Hove Albion",
+    "mercado": "Remates al arco",
+    "linea": "Más de 0.5",
+    "cuota": 2,
+    "evPercentage": 30,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T17:34:13.464Z",
+    "rationale": "Aprobado estructural (auditoría lista X StatsHub): 80% L5, 80% L10 (8/10 Super Sub) y 60.0% en L40 (24/40) frente a 50.0% implícito en @2.00."
+  },
+  {
+    "id": "pick_20261202_branthwaite_foulswon_0_5",
+    "seleccion": "Jarrad Branthwaite (Aston Villa vs Everton)",
+    "partido": "Aston Villa vs Everton",
+    "mercado": "Faltas ganadas",
+    "linea": "Más de 0.5",
+    "cuota": 2.25,
+    "evPercentage": 35,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T17:34:13.464Z",
+    "rationale": "Cuota mal ajustada @2.25 (44.4% implícita): cumple 80% L5, 70% L10 (7/10) y 55.0% en L40 (22/40) con titularidad fija en Everton."
+  },
+  {
+    "id": "pick_20261202_tyrick_mitchell_foulswon_0_5",
+    "seleccion": "Tyrick Mitchell (Chelsea vs Crystal Palace)",
+    "partido": "Chelsea vs Crystal Palace",
+    "mercado": "Faltas ganadas",
+    "linea": "Más de 0.5",
+    "cuota": 2,
+    "evPercentage": 22,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T17:34:13.464Z",
+    "rationale": "900/900 min en L10 (1.00 falta recibida/p), 80% L5, 70% L10 y 55.0% L40 (22/40) vs 50% implícito en @2.00. Emparejado por banda ante Pedro Neto (80% L10 en faltas cometidas)."
   }
 ]
