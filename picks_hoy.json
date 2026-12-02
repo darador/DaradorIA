@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T19:03:06.735Z",
+  "last_updated": "2026-12-02T23:02:25.540Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -32,15 +32,15 @@
       "rationale": "Aprobado estructural (auditoría lista X StatsHub): 80% L5, 80% L10 (8/10 Super Sub) y 60.0% en L40 (24/40) frente a 50.0% implícito en @2.00.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-02T20:15:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 80,
       "sample_size": 40,
@@ -81,7 +81,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "0 remates al arco (3 remates desviados · 79 min · Bournemouth 0-0 Brighton)",
+      "profit_units": -1,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_branthwaite_foulswon_0_5",
@@ -113,15 +116,15 @@
       "rationale": "Cuota mal ajustada @2.25 (44.4% implícita): cumple 80% L5, 70% L10 (7/10) y 55.0% en L40 (22/40) con titularidad fija en Everton.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-02T20:15:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.19,
       "minutes_expected": 90,
       "sample_size": 40,
@@ -162,7 +165,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "1 falta recibida (90 min · Aston Villa 2-1 Everton)",
+      "profit_units": 1.25,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_tyrick_mitchell_foulswon_0_5",
@@ -194,15 +200,15 @@
       "rationale": "900/900 min en L10 (1.00 falta recibida/p), 80% L5, 70% L10 y 55.0% L40 (22/40) vs 50% implícito en @2.00. Emparejado por banda ante Pedro Neto (80% L10 en faltas cometidas).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-02T19:30:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 90,
       "sample_size": 40,
@@ -244,7 +250,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "0 faltas recibidas (salió reemplazado al min 50 · Chelsea 2-1 Palace)",
+      "profit_units": -1,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_artur_shots_1_5",
@@ -519,15 +528,15 @@
       "rationale": "Racha imparable: 7 goles y 2 asistencias en L10 (0.90 G+A/p, 3.20 remates/p), 5/5 L5 y 8/10 L10 en Premier/Europa. Titular predicho en casa.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-02T20:15:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.21,
       "minutes_expected": 82,
       "sample_size": 20,
@@ -568,7 +577,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "0 goles, 0 asistencias (1 remate · 79 min · Bournemouth 0-0 Brighton)",
+      "profit_units": -1,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_kaio_cesar_sot_0_5",
@@ -681,15 +693,15 @@
       "rationale": "Consistencia máxima en muestra larga: 80% L5, 70% L10 club (80% all-comps), 70% L20 y 70% L40 (28/40) con 900/900 min y árbitro Samuel Barrott.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-02T20:15:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 90,
       "sample_size": 40,
@@ -730,7 +742,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "1 falta cometida (90 min · Brentford 1-1 Arsenal)",
+      "profit_units": 0.67,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_tinga_shots_0_5",
@@ -842,16 +857,16 @@
       "rationale": "Aprobado L15: 6 titularidades seguidas con 3+ remates (4.02/90) en LaLiga (84.6% WR histórico).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -893,7 +908,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "4 remates totales (2 al arco, 1 gol · 90 min · R. Sociedad 0-4 R. Madrid)",
+      "profit_units": 0.44,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_mbappe_shots_3_5",
@@ -924,16 +942,16 @@
       "rationale": "Aprobado L15: 7 titularidades consecutivas superando 3.5 remates (4.67 remates/90).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -975,7 +993,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "4 remates totales (3 al arco · 83 min · R. Sociedad 0-4 R. Madrid)",
+      "profit_units": 0.27,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_tanaka_tackles_1_5",
@@ -1006,16 +1027,16 @@
       "rationale": "Aprobado L15: 14/15 titularidades con 2+ entradas (93.3%) en mercado de mayor WR histórico (85.7%, +2.81U).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -1057,7 +1078,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "4 entradas completadas (45 min · Man City 2-0 Leeds)",
+      "profit_units": 0.4,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_isak_shots_2_5",
@@ -1088,16 +1112,16 @@
       "rationale": "Aprobado L15: 15/15 con 2+ remates y racha de 3, 5 y 6 remates en los últimos 3 juegos con Liverpool.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -1139,7 +1163,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "1 remate total (90 min · Liverpool 2-1 Sunderland)",
+      "profit_units": -1,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_liverpool_corners_5_5",
@@ -1170,16 +1197,16 @@
       "rationale": "Aprobado L15 (Liga regular, sin rotaciones de copa): Liverpool promedia 7.33 córners/p en Anfield.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -1221,7 +1248,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "10 córners a favor (Liverpool 2-1 Sunderland · 27 remates)",
+      "profit_units": 0.5,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_rangers_corners_6_5",
@@ -1252,16 +1282,16 @@
       "rationale": "Aprobado Scottish Premiership: Rangers 7/7 de local en Ibrox con 6.87 córners/p y 2.79 xG a favor.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -1303,7 +1333,10 @@
         }
       },
       "lineup_status": "CONFIRMADA",
-      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z",
+      "actual_stat": "4 córners a favor (Rangers 3-0 Dundee Utd · goleó rápido)",
+      "profit_units": -1,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_yamal_shots_3_5",
@@ -1334,16 +1367,16 @@
       "rationale": "Aprobado L15: 10/10 titularidades en Barcelona con 4+ remates (5.50/p) en mercado #1 histórico (+6.55U, 80% WR).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": false,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -1384,7 +1417,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "3 remates totales (2 al arco, 1 gol · salió al min 62 · Barcelona 2-1 Atl. Madrid)",
+      "profit_units": -1,
+      "settled_at": "2026-12-02T23:02:25.540Z"
     },
     {
       "id": "pick_20261202_flamengo_corners_6_5",
@@ -16445,9 +16481,9 @@
   "summary_metrics": {
     "total_picks": 210,
     "approved_count": 156,
-    "pending_count": 18,
+    "pending_count": 6,
     "expired_count": 1,
-    "settled_count": 173,
+    "settled_count": 185,
     "rejected_count": 22,
     "avg_odds": 1.64,
     "avg_hit_rate_l5": "88.0%",
@@ -16458,7 +16494,7 @@
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-02T19:03:06.735Z",
+  "updated_at": "2026-12-02T23:02:25.540Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -25377,28 +25413,29 @@
       }
     }
   ],
-  "last_settled_at": "2026-11-29T02:02:03.242Z",
+  "last_settled_at": "2026-12-02T23:02:25.540Z",
   "parlays": [
     {
       "id": "parlay-safe-20261202",
       "name": "Combinada Conservadora",
       "type": "Conservadora",
-      "confidence": "Confianza Máxima · Hit Rate 85%–90%",
+      "confidence": "✅ GANADA (+1.10 U) · 2/2 Acertadas",
       "target_odds": 2.1,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "Barcelona vs Atlético Madrid (LaLiga · 17:30 ART)",
-          "selection": "Lamine Yamal — Gol o Asistencia (Más de 0.5)",
+          "selection": "✅ Lamine Yamal — Gol o Asistencia (1 gol, 62 min)",
           "odds": 1.4
         },
         {
           "match": "Eintracht Frankfurt vs Borussia Dortmund (DFB Pokal · 16:45 ART)",
-          "selection": "Eintracht Frankfurt — Más de 1.5 Tarjetas",
+          "selection": "✅ Eintracht Frankfurt — Más de 1.5 Tarjetas (2 amarillas: 43' y 66')",
           "odds": 1.5
         }
       ],
-      "rationale": "Dos selecciones independientes de máxima solidez: Yamal registra 6G+9A en sus últimas 10 titularidades (90% L10, 80% L40) y Frankfurt superó 1.5 tarjetas en 9/10 L10 bajo el arbitraje de Felix Zwayer (4.83 tarjetas/p en 229 partidos, 2.50 al local en L10)."
+      "rationale": "Dos selecciones independientes de máxima solidez: Yamal registra 6G+9A en sus últimas 10 titularidades (90% L10, 80% L40) y Frankfurt superó 1.5 tarjetas en 9/10 L10 bajo el arbitraje de Felix Zwayer (4.83 tarjetas/p en 229 partidos, 2.50 al local en L10).",
+      "status": "GANADA"
     },
     {
       "id": "parlay-value-20261202",
