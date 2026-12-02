@@ -195,12 +195,12 @@
   // ================= GAMIFICATION, AVATARS & EXISTING RANKS =================
   const AVATAR_STORAGE_KEY = 'darador_ladder_avatar_v1';
   const AVATARS = [
-    { id: 'elena', name: 'Elena', role: 'Risk Boss', img: 'assets/agents/elena.jpg?v=2', title: 'Comandante de Riesgo', badge: 'BOSS', unlockStep: 1 },
-    { id: 'sofia', name: 'Sofía', role: 'Player Hunter', img: 'assets/agents/sofia.jpg?v=2', title: 'Cazadora de Props', badge: 'SNIPER', unlockStep: 1 },
-    { id: 'renata', name: 'Renata', role: 'Odds Master', img: 'assets/agents/renata.jpg?v=2', title: 'Maestra de Cuotas', badge: 'SHARP', unlockStep: 1 },
-    { id: 'valentina', name: 'Valentina', role: 'Team Tactician', img: 'assets/agents/valentina.jpg?v=2', title: 'Estratega de Equipos', badge: 'TACTIC', unlockStep: 2 },
-    { id: 'lucia', name: 'Lucía', role: 'Match Intel', img: 'assets/agents/lucia.jpg?v=2', title: 'Espía de Líneas', badge: 'INTEL', unlockStep: 3 },
-    { id: 'camila', name: 'Camila', role: 'Context Scout', img: 'assets/agents/camila.jpg?v=2', title: 'Exploradora de Contexto', badge: 'SCOUT', unlockStep: 4 }
+    { id: 'elena', name: 'Elena', role: 'Risk Boss', img: 'assets/agents/elena.png', title: 'Comandante de Riesgo', badge: 'BOSS', unlockStep: 1 },
+    { id: 'sofia', name: 'Sofía', role: 'Player Hunter', img: 'assets/agents/sofia.png', title: 'Cazadora de Props', badge: 'SNIPER', unlockStep: 1 },
+    { id: 'renata', name: 'Renata', role: 'Odds Master', img: 'assets/agents/renata.png', title: 'Maestra de Cuotas', badge: 'SHARP', unlockStep: 1 },
+    { id: 'valentina', name: 'Valentina', role: 'Team Tactician', img: 'assets/agents/valentina.png', title: 'Estratega de Equipos', badge: 'TACTIC', unlockStep: 2 },
+    { id: 'lucia', name: 'Lucía', role: 'Match Intel', img: 'assets/agents/lucia.png', title: 'Espía de Líneas', badge: 'INTEL', unlockStep: 3 },
+    { id: 'camila', name: 'Camila', role: 'Context Scout', img: 'assets/agents/camila.png', title: 'Exploradora de Contexto', badge: 'SCOUT', unlockStep: 4 }
   ];
 
   // Rangos oficiales existentes (exactamente los mismos de getMilestoneReward)
