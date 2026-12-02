@@ -1713,6 +1713,465 @@ body.ds-institutional .m-nav-item.active {
   }
 }
 
+/* ==========================================================================
+   11. ESTADÍSTICAS MODULE (#viewHistory) — INSTITUTIONAL DARK ALIGNMENT
+   Preserves all analytical structure, metrics, formulas, filters & charts
+   ========================================================================== */
+body.ds-institutional #viewHistory {
+  font-family: var(--ds-font-sans);
+  color: var(--ds-fg);
+}
+
+/* Header & Audit Verification Bar */
+body.ds-institutional #viewHistory .stats-section-header {
+  background: var(--ds-surface) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-lg) !important;
+  padding: 18px 20px !important;
+  margin-bottom: 14px !important;
+  box-shadow: none !important;
+}
+
+body.ds-institutional #viewHistory .stats-header-tag,
+body.ds-institutional #viewHistory .stats-block-tag {
+  font-family: var(--ds-font-sans) !important;
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase;
+  color: var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .stats-header-title {
+  font-family: var(--ds-font-display) !important;
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+  color: var(--ds-fg) !important;
+  margin: 4px 0 !important;
+}
+
+body.ds-institutional #viewHistory .stats-header-desc {
+  color: var(--ds-muted) !important;
+  font-size: 13px !important;
+}
+
+body.ds-institutional #viewHistory .stats-header-pills .status-pill.approved {
+  background: var(--ds-primary-muted) !important;
+  border: 1px solid rgba(56, 185, 135, 0.38) !important;
+  color: var(--ds-success) !important;
+  box-shadow: none !important;
+}
+
+body.ds-institutional #viewHistory .stats-header-pills .live-dot {
+  background: var(--ds-success) !important;
+  box-shadow: none !important;
+}
+
+body.ds-institutional #viewHistory .stats-sample-pill {
+  background: var(--ds-surface-elevated) !important;
+  border: 1px solid var(--ds-border) !important;
+  color: var(--ds-fg) !important;
+  font-family: var(--ds-font-mono) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory #statsLiveStatus {
+  background: var(--ds-primary-muted) !important;
+  border-color: rgba(56, 185, 135, 0.36) !important;
+  color: var(--ds-success) !important;
+  font-family: var(--ds-font-sans) !important;
+}
+
+/* 4 Main Performance KPIs */
+body.ds-institutional #viewHistory .stats-overview-grid {
+  gap: 12px !important;
+  margin-bottom: 14px !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-card {
+  background: var(--ds-surface) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-lg) !important;
+  padding: 15px 18px !important;
+  box-shadow: none !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-card:hover {
+  background: var(--ds-surface-elevated) !important;
+  border-color: var(--ds-border) !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-label {
+  color: var(--ds-muted) !important;
+  font-family: var(--ds-font-sans) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-icon {
+  stroke: var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-val,
+body.ds-institutional #viewHistory .stats-won-num,
+body.ds-institutional #viewHistory .stats-lost-num {
+  font-family: var(--ds-font-mono) !important;
+  font-weight: 700 !important;
+  font-size: 24px !important;
+  letter-spacing: -0.02em;
+}
+
+body.ds-institutional #viewHistory .stats-won-num {
+  color: var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .stats-lost-num {
+  color: var(--ds-danger) !important;
+}
+
+body.ds-institutional #viewHistory .stats-split-divider {
+  color: var(--ds-border) !important;
+}
+
+body.ds-institutional #viewHistory .stats-split-lbl {
+  color: var(--ds-muted) !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-sub {
+  color: var(--ds-muted) !important;
+  font-family: var(--ds-font-mono) !important;
+  font-size: 11.5px !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-note {
+  color: var(--ds-dim) !important;
+  font-size: 11px !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-bar {
+  background: var(--ds-surface-elevated) !important;
+  height: 4px !important;
+}
+
+body.ds-institutional #viewHistory .stats-kpi-fill {
+  background: var(--ds-primary) !important;
+}
+
+/* Equity Curve Card & Chart */
+body.ds-institutional #viewHistory .stats-chart-card,
+body.ds-institutional #viewHistory .stats-markets-card,
+body.ds-institutional #viewHistory .history-section-card {
+  background: var(--ds-surface) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-lg) !important;
+  padding: 16px 18px !important;
+  margin-bottom: 14px !important;
+  box-shadow: none !important;
+}
+
+body.ds-institutional #viewHistory .stats-chart-title {
+  font-family: var(--ds-font-display) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  color: var(--ds-fg) !important;
+}
+
+body.ds-institutional #viewHistory .chart-pill {
+  font-family: var(--ds-font-mono) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory .chart-pill.peak {
+  background: rgba(213, 166, 75, 0.14) !important;
+  color: var(--ds-warning) !important;
+  border: 1px solid rgba(213, 166, 75, 0.36) !important;
+}
+
+body.ds-institutional #viewHistory .chart-pill.current {
+  background: var(--ds-primary-muted) !important;
+  color: var(--ds-success) !important;
+  border: 1px solid rgba(56, 185, 135, 0.36) !important;
+}
+
+body.ds-institutional #viewHistory .chart-pill.sample {
+  background: var(--ds-surface-elevated) !important;
+  color: var(--ds-muted) !important;
+  border: 1px solid var(--ds-border) !important;
+}
+
+body.ds-institutional #viewHistory .equity-chart-wrapper {
+  background: var(--ds-bg) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+}
+
+body.ds-institutional #viewHistory .equity-tooltip {
+  background: var(--ds-surface) !important;
+  border: 1px solid var(--ds-border) !important;
+  color: var(--ds-fg) !important;
+  font-family: var(--ds-font-sans) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Breakdown Tabs & Rows (Markets / Leagues) */
+body.ds-institutional #viewHistory .breakdown-tabs-nav {
+  background: var(--ds-bg) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+}
+
+body.ds-institutional #viewHistory .breakdown-tab-btn {
+  color: var(--ds-muted) !important;
+  font-family: var(--ds-font-sans) !important;
+}
+
+body.ds-institutional #viewHistory .breakdown-tab-btn:hover {
+  color: var(--ds-fg) !important;
+  background: var(--ds-surface-hover) !important;
+}
+
+body.ds-institutional #viewHistory .breakdown-tab-btn.active {
+  background: var(--ds-primary-muted) !important;
+  color: var(--ds-fg) !important;
+  border: 1px solid rgba(56, 185, 135, 0.38) !important;
+  box-shadow: none !important;
+}
+
+body.ds-institutional #viewHistory .breakdown-tab-badge {
+  font-family: var(--ds-font-mono) !important;
+  background: var(--ds-surface-elevated) !important;
+  color: var(--ds-muted) !important;
+}
+
+body.ds-institutional #viewHistory .breakdown-tab-btn.active .breakdown-tab-badge {
+  background: rgba(56, 185, 135, 0.22) !important;
+  color: var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .market-row-item {
+  background: var(--ds-bg) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+}
+
+body.ds-institutional #viewHistory .market-row-item:hover {
+  background: var(--ds-surface-elevated) !important;
+  border-color: var(--ds-primary) !important;
+}
+
+body.ds-institutional #viewHistory .market-name {
+  color: var(--ds-fg) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory .sample-pill.limited {
+  background: rgba(213, 166, 75, 0.14) !important;
+  color: var(--ds-warning) !important;
+  border: 1px solid rgba(213, 166, 75, 0.36) !important;
+}
+
+body.ds-institutional #viewHistory .sample-pill.prelim {
+  background: var(--ds-surface-elevated) !important;
+  color: var(--ds-muted) !important;
+  border: 1px solid var(--ds-border) !important;
+}
+
+body.ds-institutional #viewHistory .sample-pill.solid {
+  background: var(--ds-primary-muted) !important;
+  color: var(--ds-success) !important;
+  border: 1px solid rgba(56, 185, 135, 0.34) !important;
+}
+
+body.ds-institutional #viewHistory .market-ratio-box,
+body.ds-institutional #viewHistory .market-rate-val,
+body.ds-institutional #viewHistory .market-profit-val {
+  font-family: var(--ds-font-mono) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory .market-bar-track {
+  background: var(--ds-surface-elevated) !important;
+}
+
+body.ds-institutional #viewHistory .markets-footnote {
+  color: var(--ds-dim) !important;
+  border-top-color: var(--ds-border-subtle) !important;
+}
+
+/* History Filter Bar, Table & Mobile Cards */
+body.ds-institutional #viewHistory .history-controls-bar,
+body.ds-institutional #viewHistory .history-mobile-filter-panel {
+  background: var(--ds-bg) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+}
+
+body.ds-institutional #viewHistory .btn-reset-filters,
+body.ds-institutional #viewHistory .btn-mobile-filter-toggle {
+  background: var(--ds-surface-elevated) !important;
+  border: 1px solid var(--ds-border) !important;
+  color: var(--ds-fg) !important;
+  border-radius: var(--ds-radius-sm) !important;
+}
+
+body.ds-institutional #viewHistory .btn-reset-filters:hover,
+body.ds-institutional #viewHistory .btn-mobile-filter-toggle:hover {
+  background: var(--ds-surface-hover) !important;
+  border-color: var(--ds-primary) !important;
+  color: var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .history-desktop-table-wrap {
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+  background: var(--ds-bg) !important;
+}
+
+body.ds-institutional #viewHistory .history-table th {
+  background: #141815 !important;
+  color: var(--ds-muted) !important;
+  border-bottom: 1px solid var(--ds-border-subtle) !important;
+  font-family: var(--ds-font-sans) !important;
+}
+
+body.ds-institutional #viewHistory .history-table td {
+  border-bottom: 1px solid var(--ds-border-subtle) !important;
+  color: var(--ds-fg) !important;
+}
+
+body.ds-institutional #viewHistory .history-table tbody tr:hover {
+  background: var(--ds-surface-elevated) !important;
+}
+
+body.ds-institutional #viewHistory .badge-status.ganada {
+  background: var(--ds-primary-muted) !important;
+  color: var(--ds-success) !important;
+  border: 1px solid rgba(56, 185, 135, 0.38) !important;
+}
+
+body.ds-institutional #viewHistory .badge-status.perdida {
+  background: rgba(214, 91, 91, 0.15) !important;
+  color: var(--ds-danger) !important;
+  border: 1px solid rgba(214, 91, 91, 0.4) !important;
+}
+
+body.ds-institutional #viewHistory .badge-status.pendiente {
+  background: rgba(213, 166, 75, 0.14) !important;
+  color: var(--ds-warning) !important;
+  border: 1px solid rgba(213, 166, 75, 0.36) !important;
+}
+
+body.ds-institutional #viewHistory .profit-positive {
+  font-family: var(--ds-font-mono) !important;
+  color: var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .profit-negative {
+  font-family: var(--ds-font-mono) !important;
+  color: var(--ds-danger) !important;
+}
+
+body.ds-institutional #viewHistory .profit-neutral {
+  font-family: var(--ds-font-mono) !important;
+  color: var(--ds-muted) !important;
+}
+
+body.ds-institutional #viewHistory .history-mobile-card {
+  background: var(--ds-bg) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+}
+
+body.ds-institutional #viewHistory .history-mobile-card.won {
+  border-left: 3px solid var(--ds-success) !important;
+}
+
+body.ds-institutional #viewHistory .history-mobile-card.lost {
+  border-left: 3px solid var(--ds-danger) !important;
+}
+
+body.ds-institutional #viewHistory .history-mobile-card.pending {
+  border-left: 3px solid var(--ds-warning) !important;
+}
+
+body.ds-institutional #viewHistory .history-mobile-card.void {
+  border-left: 3px solid var(--ds-border) !important;
+}
+
+body.ds-institutional #viewHistory .hm-card-kpi-bar {
+  background: var(--ds-surface) !important;
+  border-color: var(--ds-border-subtle) !important;
+}
+
+body.ds-institutional #viewHistory .hm-kpi-val.odds {
+  color: var(--ds-warning) !important;
+  font-family: var(--ds-font-mono) !important;
+}
+
+body.ds-institutional #viewHistory .hm-kpi-val.stat {
+  font-family: var(--ds-font-mono) !important;
+}
+
+body.ds-institutional #viewHistory .history-mobile-filter-panel {
+  background: var(--ds-bg) !important;
+  border: 1px solid var(--ds-border-subtle) !important;
+  border-radius: var(--ds-radius-md) !important;
+}
+
+body.ds-institutional #viewHistory .hm-filter-field label {
+  color: var(--ds-muted) !important;
+  font-family: var(--ds-font-ui) !important;
+}
+
+body.ds-institutional #viewHistory .btn-clear-filters {
+  background: var(--ds-surface-elevated) !important;
+  color: var(--ds-fg) !important;
+  border: 1px solid var(--ds-border) !important;
+  border-radius: var(--ds-radius-sm) !important;
+  font-family: var(--ds-font-ui) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory .btn-clear-filters:hover {
+  border-color: var(--ds-muted) !important;
+}
+
+body.ds-institutional #viewHistory .btn-apply-filters {
+  background: var(--ds-primary) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--ds-primary) !important;
+  border-radius: var(--ds-radius-sm) !important;
+  font-family: var(--ds-font-ui) !important;
+  font-weight: 600 !important;
+}
+
+body.ds-institutional #viewHistory .btn-apply-filters:hover {
+  background: var(--ds-primary-hover) !important;
+  border-color: var(--ds-primary-hover) !important;
+}
+
+body.ds-institutional #viewHistory .hm-card-accordion-content {
+  background: var(--ds-surface) !important;
+  border-top: 1px solid var(--ds-border-subtle) !important;
+}
+
+body.ds-institutional #viewHistory .hm-detail-val {
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
+
+@media (max-width: 1024px) {
+  body.ds-institutional #viewHistory .stats-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body.ds-institutional #viewHistory .stats-overview-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     transition-duration: 0.01ms !important;
