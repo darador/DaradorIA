@@ -109,6 +109,97 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // API Reto Escalera: Liquidación manual directa (abre y liquida WON en un paso)
+  if (reqPath === '/api/ladder/settle-direct' && req.method === 'POST') {
+    let body = '';
+    req.on('data', chunk => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const payload = body ? JSON.parse(body) : {};
+        const { ProspectiveLadderEngine } = require('./engine/experimental/prospective/prospectiveLadderEngine');
+        const { ProspectiveAnalyticsExporter } = require('./engine/experimental/prospective/prospectiveAnalyticsExporter');
+        const engine = new ProspectiveLadderEngine();
+        const state = engine.getState();
+
+        // Idempotencia: si el escalón solicitado ya fue liquidado en el ciclo actual, responder OK sin duplicar
+        const reqStep = Number(payload.step || state.currentStep);
+        const existingStep = (state.stepHistory || []).find(
+          h => Number(h.step) === reqStep && Number(h.cycle || 1) === Number(state.currentCycle || 1)
+        );
+        if (existingStep) {
+          res.writeHead(200, {
+            'Content-Type': 'application/json; charset=utf-8',
+            'Access-Control-Allow-Origin': '*',
+            'Cache-Control': 'no-store, no-cache, must-revalidate'
+          });
+          res.end(JSON.stringify({
+            status: 'ok',
+            alreadySettled: true,
+            message: `Escalón ${reqStep} ya se encontraba liquidado (${existingStep.status}).`,
+            record: existingStep,
+            state
+          }, null, 2));
+          return;
+        }
+
+        // 1. Si no hay apuesta abierta activa, abrirla con los datos enviados
+        let betId = state.openBet && state.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES'
+          ? state.openBet.betId
+          : null;
+
+        if (!betId) {
+          const opened = engine.openManualBet({
+            match: payload.match,
+            competition: payload.competition || 'Manual',
+            market: payload.market || 'Apuesta en Vivo',
+            selection: payload.selection,
+            line: payload.line || '',
+            odds: payload.odds,
+            notes: payload.rationale || payload.notes || 'Liquidación manual directa ganada.'
+          });
+          betId = opened.bet.betId;
+        }
+
+        // 2. Liquidar inmediatamente como WON y exportar dashboard JSON
+        const nowIso = payload.settledAtUtc || new Date().toISOString();
+        const result = engine.settleOpenBet(betId, {
+          confirmed: true,
+          outcome: 'WON',
+          settledAtUtc: nowIso,
+          source: payload.source || 'Registro Manual Directo de Usuario',
+          settlementType: 'MANUAL',
+          settledBy: payload.settledBy || 'Usuario (Manual)',
+          manualNotes: payload.rationale || payload.notes || 'Liquidación manual directa ganada.'
+        });
+
+        try {
+          const exporter = new ProspectiveAnalyticsExporter();
+          exporter.export();
+        } catch (expErr) {
+          console.warn('[Server] Error sincronizando export analítico (settle-direct):', expErr.message);
+        }
+
+        res.writeHead(200, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*',
+          'Cache-Control': 'no-store, no-cache, must-revalidate'
+        });
+        res.end(JSON.stringify({
+          status: 'ok',
+          message: `Escalón ${result.record.step} conquistado y persistido en disco. Capital: ${result.state.currentCapital}. Avanzado al Escalón ${result.state.currentStep}.`,
+          result
+        }, null, 2));
+      } catch (err) {
+        res.writeHead(400, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*'
+        });
+        res.end(JSON.stringify({ status: 'error', message: err.message }));
+      }
+    });
+    return;
+  }
+
   // API Reto Escalera: Agregar pick manual en vivo
   if (reqPath === '/api/ladder/open-manual' && req.method === 'POST') {
     res.writeHead(200, {

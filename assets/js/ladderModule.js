@@ -1517,11 +1517,15 @@
     });
 
     try {
-      await fetch('/api/ladder/settle-direct', {
+      const resp = await fetch('/api/ladder/settle-direct', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(wonItem)
       });
+      if (resp && resp.ok) {
+        // Persistido en servidor: limpiar override local para leer estado canónico
+        saveLocalOverride(null);
+      }
     } catch (e) {}
 
     showManualBetModal = false;
