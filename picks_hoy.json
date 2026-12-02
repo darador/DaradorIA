@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T17:34:13.464Z",
+  "last_updated": "2026-12-02T19:03:06.735Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -38,7 +38,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-02T20:15:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.16,
@@ -80,7 +80,8 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_branthwaite_foulswon_0_5",
@@ -118,7 +119,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-02T20:15:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.19,
@@ -160,7 +161,8 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_tyrick_mitchell_foulswon_0_5",
@@ -198,8 +200,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-02T19:30:00Z",
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.18,
       "minutes_expected": 90,
@@ -207,7 +209,7 @@
       "model_applied": "StatsHub-Structural-EV",
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Minutaje íntegro (900/900 min), piso estructural L40 superior al breakeven (55% vs 50%) y cruce táctico directo ante Pedro Neto."
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -236,11 +238,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Confirmado en el XI predicho del Palace; enfrentamiento directo favorable ante presión alta del extremo derecho de Chelsea.",
+          "summary": "XI OFICIAL CONFIRMADO (Crystal Palace 3-4-2-1, 16:30 ART): Tyrick Mitchell (#3, LWB) titular; Pedro Neto (#7, RW) también titular confirmado en Chelsea sobre su carril.",
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_artur_shots_1_5",
@@ -278,7 +282,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-03T00:30:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.14,
@@ -320,7 +324,8 @@
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_matheus_pereira_shots_2_5",
@@ -358,7 +363,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-03T00:30:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.16,
@@ -400,7 +405,8 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_vitoria_shots_10_5",
@@ -438,7 +444,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-03T00:30:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.17,
@@ -480,7 +486,8 @@
           "confidenceScore": 0.87,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_evanilson_ga_0_5",
@@ -518,7 +525,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-02T20:15:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.21,
@@ -560,7 +567,8 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_kaio_cesar_sot_0_5",
@@ -598,7 +606,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-03T00:30:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.18,
@@ -640,7 +648,8 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_gabriel_fouls_0_5",
@@ -678,7 +687,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-02T20:15:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.15,
@@ -720,7 +729,8 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_tinga_shots_0_5",
@@ -758,7 +768,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-03T00:30:00Z",
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "proximity_badge": "Próximo",
       "uncertainty_index": 0.22,
@@ -800,7 +810,8 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_vinicius_shots_2_5",
@@ -837,8 +848,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
       "uncertainty_index": null,
@@ -847,7 +858,7 @@
       "model_applied": null,
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Validado por el comité de riesgos"
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -876,11 +887,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Duelo favorable en banda izquierda ante H. Fort; LaLiga es nuestra segunda liga más rentable (84.6% WR, +3.27U).",
+          "summary": "XI OFICIAL CONFIRMADO (Real Madrid 4-2-3-1): Vinícius Jr. (#7, LW) titular en juego ante H. Fort (Real Sociedad). Pick mantenido y ACEPTADO (no anulado).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_mbappe_shots_3_5",
@@ -917,8 +930,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
       "uncertainty_index": null,
@@ -927,7 +940,7 @@
       "model_applied": null,
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Validado por el comité de riesgos"
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -956,11 +969,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Con 10 de 13 titularidades en Real Madrid superando 3.5 remates y ejecución de penales/tiros libres, mantiene piso estadístico altísimo.",
+          "summary": "XI OFICIAL CONFIRMADO (Real Madrid 4-2-3-1): Kylian Mbappé (#10, ST) titular en juego ante Real Sociedad. Pick mantenido y ACEPTADO (no anulado).",
           "confidenceScore": 0.92,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_tanaka_tackles_1_5",
@@ -997,8 +1012,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
       "uncertainty_index": null,
@@ -1007,7 +1022,7 @@
       "model_applied": null,
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Validado por el comité de riesgos"
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -1036,11 +1051,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Mercado Entradas lidera el ROI histórico de DaradorBET (85.7% WR, +2.81U). Tanaka enfrentará directamente a Cherki y Kovačić en zona interior.",
+          "summary": "XI OFICIAL CONFIRMADO (Leeds United 3-4-2-1, 16:30 ART): Ao Tanaka (#22, LCM) titular confirmado ante Manchester City.",
           "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_isak_shots_2_5",
@@ -1077,8 +1094,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
       "uncertainty_index": null,
@@ -1087,7 +1104,7 @@
       "model_applied": null,
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Validado por el comité de riesgos"
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -1116,11 +1133,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Los centrales de Sunderland (O'Nien / Mukiele) sufren ante delanteros con desmarque diagonal; volumen proyectado superior a 3.4 tiros.",
+          "summary": "XI OFICIAL CONFIRMADO (Liverpool 4-2-3-1, 16:30 ART): Alexander Isak (#9, ST) titular confirmado junto a Wirtz y Szoboszlai ante Sunderland.",
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_liverpool_corners_5_5",
@@ -1157,8 +1176,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
       "uncertainty_index": null,
@@ -1167,7 +1186,7 @@
       "model_applied": null,
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Validado por el comité de riesgos"
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -1196,11 +1215,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Sunderland defenderá en bloque bajo cerca de su área; Tsimikas y Barcola fuerzan despejes constantes a línea de fondo.",
+          "summary": "XI OFICIAL CONFIRMADO (Liverpool 4-2-3-1, 16:30 ART): Alisson, Van Dijk, Wirtz, Szoboszlai, Ngumoha e Isak titulares ante Sunderland.",
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_rangers_corners_6_5",
@@ -1237,8 +1258,8 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
-      "is_operative_recommendation": false,
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
       "uncertainty_index": null,
@@ -1247,7 +1268,7 @@
       "model_applied": null,
       "risk_verdict": {
         "finalStatus": "APROBADO",
-        "finalReason": "Validado por el comité de riesgos"
+        "finalReason": "XI oficial confirmado y selección aceptada por Elena (CRO)."
       },
       "agent_reports": {
         "playerAnalyst": {
@@ -1276,11 +1297,13 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Dundee United concede amplio dominio territorial en Ibrox; partido ideal tanto para cobertura de escalera como volumen de córners.",
+          "summary": "XI OFICIAL CONFIRMADO (Rangers 4-2-3-1, 16:45 ART): formación ofensiva confirmada con Gassama, Kim, Naderi y Kelsy ante Dundee United.",
           "confidenceScore": 0.92,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "CONFIRMADA",
+      "lineup_verified_at": "2026-12-02T19:03:06.735Z"
     },
     {
       "id": "pick_20261202_yamal_shots_3_5",
@@ -1317,7 +1340,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
@@ -1360,7 +1383,8 @@
           "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "pick_20261202_flamengo_corners_6_5",
@@ -1397,7 +1421,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": null,
-      "shadow_mode": true,
+      "shadow_mode": false,
       "is_operative_recommendation": false,
       "avg_per_game": null,
       "proximity_badge": "Próximo",
@@ -1440,7 +1464,8 @@
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "lineup_status": "PREDICHA"
     },
     {
       "id": "cand_statshub_20261128_vinicius_sot",
@@ -16427,12 +16452,13 @@
     "avg_odds": 1.64,
     "avg_hit_rate_l5": "88.0%",
     "avg_edge_pct": "21.6%",
-    "today_count": 18
+    "today_count": 18,
+    "lineups_confirmed_today": 7
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-02T17:34:13.464Z",
+  "updated_at": "2026-12-02T19:03:06.735Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
