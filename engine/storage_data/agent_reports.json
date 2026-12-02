@@ -9366,5 +9366,278 @@
         "recommendation": "FAVORABLE"
       }
     }
+  },
+  {
+    "id": "rep_20261202_artur_shots_1_5",
+    "candidateId": "pick_20261202_artur_shots_1_5",
+    "playerOrTeam": "Artur Guimarães",
+    "match": "Athletico vs São Paulo",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Artur promedia 2.50 remates/p (2.82/90) en L10 club (79.8 min/p), superando 1.5 remates en 8/10 L10, 16/20 L20 y 28/40 L40 (70%).",
+        "confidenceScore": 0.93,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "En São Paulo registra 22/31 titularidades (71%) con 2+ remates, manteniendo volumen alto tanto de local como de visitante.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Jornada nocturna del Brasileirão (21:30 ART), arbitraje de Wilton Pereira Sampaio. Titular en el XI predicho; confirmar planilla T-60.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 1.5 @ 1.83 (bet365). Probabilidad real conservadora 74.0% vs 54.6% implícita → Cuota justa 1.35 · Edge +19.4% · EV +35.4%.",
+        "confidenceScore": 0.94,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Sin alertas de lesión ni rotación; fue titular en el último partido (26/11 vs Remo) y acumula 90% de acierto en competencia local L10.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_matheus_pereira_shots_2_5",
+    "candidateId": "pick_20261202_matheus_pereira_shots_2_5",
+    "playerOrTeam": "Matheus Pereira",
+    "match": "Cruzeiro vs Internacional",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Matheus Pereira disputó los 900 minutos posibles en sus últimas 10 titularidades con 34 remates totales (3.40/p) y 5/5 recientes con 3+ remates.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Cruzeiro suma 8 victorias en los últimos 10 partidos con Pereira como eje ofensivo y ejecutor de pelota parada en casa.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Localía en Mineirão (21:30 ART), arbitraje de Davi de Oliveira Lacerda. En casa registró 3 vs Palmeiras, 3 vs Remo y 4 vs São Paulo.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 2.5 @ 1.91 (bet365). Probabilidad proyectada 69.0% vs 52.4% implícita → Cuota justa 1.45 · Edge +16.6% · EV +31.8%.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmado en el XI predicho sin molestias físicas; cero sustituciones en los últimos 10 partidos.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_vitoria_shots_10_5",
+    "candidateId": "pick_20261202_vitoria_shots_10_5",
+    "playerOrTeam": "Vitória",
+    "match": "Vasco da Gama vs Vitória",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Mercado de equipo: Vitória sostiene volumen constante de remates con Diego Tarzia y sus extremos generando transiciones rápidas.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Vitória supera 10.5 remates en 4/5 L5, 8/10 L10 y 80% en Brasileirão L15; Vasco da Gama concedió 11+ tiros en 5/5 L5 y 9/10 L10.",
+        "confidenceScore": 0.93,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Cruce directo en Río (21:30 ART, árbitro Savio Pereira Sampaio). Guion de partido abierto con espacios al contragolpe para Vitória.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates de equipo Más de 10.5 @ 1.83 (bet365). Probabilidad combinada 74.0% vs 54.6% implícita → Cuota justa 1.35 · Edge +19.4% · EV +35.4%.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Sin bajas ofensivas clave reportadas; las alineaciones predichas confirman estructura ofensiva habitual en ambos conjuntos.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_evanilson_ga_0_5",
+    "candidateId": "pick_20261202_evanilson_ga_0_5",
+    "playerOrTeam": "Evanilson",
+    "match": "Bournemouth vs Brighton & Hove Albion",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Evanilson suma 7G+2A en sus últimas 10 titularidades (0.99 G+A/90), con 5/5 consecutivos participando en gol (Fulham, Forest, Ipswich, Leeds, Man Utd).",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Bournemouth ganó 8 de sus últimos 10 partidos con Evanilson de titular, generando alto volumen ofensivo en el Vitality Stadium.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Derbi de la costa sur (17:15 ART, árbitro Tony Harrington). Titular predicho promediando 81.7 min/p; cubre Super Sub en bet365.",
+        "confidenceScore": 0.85,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Gol o Asistencia Más de 0.5 @ 1.95 (bet365). Probabilidad ajustada 66.0% vs 51.3% implícita → Cuota justa 1.52 · Edge +14.7% · EV +28.7%.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Titular indiscutido en el XI predicho, sin lesiones; anotó o asistió en 8 de los últimos 9 encuentros de Premier League.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_kaio_cesar_sot_0_5",
+    "candidateId": "pick_20261202_kaio_cesar_sot_0_5",
+    "playerOrTeam": "Kaio César",
+    "match": "Remo vs Corinthians",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Kaio César suma 35 remates y 13 al arco en L10 (1.30/p, 7 goles), superando 0.5 al arco en 4/5 L5 y 8/10 L10.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "En Corinthians registra 15/23 titularidades (65.2%) con al menos 1 tiro al arco, beneficiado por la alta producción ofensiva ante Remo.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Visita a Remo (21:30 ART, árbitro Paulo Cesar Zanovelli da Silva). Promedia 84.9 minutos por titularidad reciente.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates al arco Más de 0.5 @ 1.67 (bet365). Probabilidad proyectada 71.0% vs 59.9% implícita → Cuota justa 1.41 · Edge +11.1% · EV +18.6%.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmado en el XI predicho; viene de marcar 5 goles en sus últimos 3 partidos de Brasileirão (Grêmio, Atlético-MG y Botafogo).",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_gabriel_fouls_0_5",
+    "candidateId": "pick_20261202_gabriel_fouls_0_5",
+    "playerOrTeam": "Gabriel Magalhães",
+    "match": "Brentford vs Arsenal",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Gabriel promedia 1.10 faltas/p jugando los 90 min en sus últimas 10 titularidades, cumpliendo +0.5 faltas en 28/40 (70%) con Super Sub.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Brentford exige duelos físicos directos sobre centrales rivales en juego aéreo y transiciones (Dango Ouattara 80% L10 en faltas recibidas).",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Derbi londinense en Gtech Community Stadium (17:15 ART). Árbitro Samuel Barrott promedia 3.90 tarjetas/p en L10 y 2.30 al visitante.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Faltas cometidas Más de 0.5 @ 1.67 (bet365). Probabilidad estable 71.0% vs 59.9% implícita → Cuota justa 1.41 · Edge +11.1% · EV +18.6%.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Titular fijo en el XI predicho del Arsenal (900/900 min recientes); sin rotación ni sanción.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_tinga_shots_0_5",
+    "candidateId": "pick_20261202_tinga_shots_0_5",
+    "playerOrTeam": "Tinga",
+    "match": "Palmeiras vs Coritiba",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Tinga remató en 6 partidos consecutivos (incluyendo visitas a Bahia e Internacional y gol vs Flamengo), promediando 1.11 remates/90.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "En Coritiba acumula 13/23 titularidades (56.5%) con 1+ remate, llegando en pelota parada y proyecciones por banda derecha.",
+        "confidenceScore": 0.84,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Visita exigente ante Palmeiras (21:30 ART); aunque Coritiba cederá posesión, la pelota parada favorece el intento de Tinga (cuota @2.10 compensa el riesgo).",
+        "confidenceScore": 0.8,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 0.5 @ 2.10 (bet365). Probabilidad conservadora 60.0% vs 47.6% implícita → Cuota justa 1.67 · Edge +12.4% · EV +26.0%.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Titular confirmado en XI predicho tras completar 90 minutos y convertir ante Flamengo el 29/11.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      }
+    }
   }
 ]

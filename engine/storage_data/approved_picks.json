@@ -547,5 +547,89 @@
     "fecha": "2026-12-02",
     "timestamp": "2026-12-02T01:08:03.975Z",
     "rationale": "Aprobado Scottish Premiership: Rangers 7/7 de local en Ibrox con 6.87 córners/p y 2.79 xG a favor."
+  },
+  {
+    "id": "pick_20261202_artur_shots_1_5",
+    "seleccion": "Artur Guimarães (Athletico vs São Paulo)",
+    "partido": "Athletico vs São Paulo",
+    "mercado": "Remates totales",
+    "linea": "Más de 1.5",
+    "cuota": 1.83,
+    "evPercentage": 35.4,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "Aprobado estructural: 80% L10, 80% L20 y 70% L40 (28/40) con media de 2.50 remates/p (2.82/90). En São Paulo cumplió en 22/31 titularidades (71%)."
+  },
+  {
+    "id": "pick_20261202_matheus_pereira_shots_2_5",
+    "seleccion": "Matheus Pereira (Cruzeiro vs Internacional)",
+    "partido": "Cruzeiro vs Internacional",
+    "mercado": "Remates totales",
+    "linea": "Más de 2.5",
+    "cuota": 1.91,
+    "evPercentage": 31.8,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "900/900 min en L10 con 3.40 remates/p. Racha de 5/5 (3, 5, 3, 5, 3), 8/10 L10 y 57.5% en L40 por encima del 52.4% implícito en @1.91."
+  },
+  {
+    "id": "pick_20261202_vitoria_shots_10_5",
+    "seleccion": "Vitória (Equipo)",
+    "partido": "Vasco da Gama vs Vitória",
+    "mercado": "Remates de equipo",
+    "linea": "Más de 10.5",
+    "cuota": 1.83,
+    "evPercentage": 35.4,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "Doble convergencia: Vitória supera 10.5 remates en 80% L10 (80% en Brasileirão L15) y Vasco da Gama concede 11+ remates en 100% L5 y 90% L10."
+  },
+  {
+    "id": "pick_20261202_evanilson_ga_0_5",
+    "seleccion": "Evanilson (Bournemouth vs Brighton)",
+    "partido": "Bournemouth vs Brighton & Hove Albion",
+    "mercado": "Gol o Asistencia",
+    "linea": "Más de 0.5",
+    "cuota": 1.95,
+    "evPercentage": 28.7,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "Racha imparable: 7 goles y 2 asistencias en L10 (0.90 G+A/p, 3.20 remates/p), 5/5 L5 y 8/10 L10 en Premier/Europa. Titular predicho en casa."
+  },
+  {
+    "id": "pick_20261202_kaio_cesar_sot_0_5",
+    "seleccion": "Kaio César (Remo vs Corinthians)",
+    "partido": "Remo vs Corinthians",
+    "mercado": "Remates al arco",
+    "linea": "Más de 0.5",
+    "cuota": 1.67,
+    "evPercentage": 18.6,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "Media de 3.50 remates y 1.30 al arco/p (1.38/90) con 7 goles en L10. Cumplió en 8/10 L10 y 15/23 (65.2%) desde que llegó a Corinthians."
+  },
+  {
+    "id": "pick_20261202_gabriel_fouls_0_5",
+    "seleccion": "Gabriel Magalhães (Brentford vs Arsenal)",
+    "partido": "Brentford vs Arsenal",
+    "mercado": "Faltas cometidas",
+    "linea": "Más de 0.5",
+    "cuota": 1.67,
+    "evPercentage": 18.6,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "Consistencia máxima en muestra larga: 80% L5, 70% L10 club (80% all-comps), 70% L20 y 70% L40 (28/40) con 900/900 min y árbitro Samuel Barrott."
+  },
+  {
+    "id": "pick_20261202_tinga_shots_0_5",
+    "seleccion": "Tinga (Palmeiras vs Coritiba)",
+    "partido": "Palmeiras vs Coritiba",
+    "mercado": "Remates totales",
+    "linea": "Más de 0.5",
+    "cuota": 2.1,
+    "evPercentage": 26,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T13:51:36.013Z",
+    "rationale": "Cuota de alto valor @2.10 (implícita 47.6%): suma 6 titularidades seguidas rematando (1.00/p, 1.11/90), 8/10 L10 y 56.5% en Coritiba (13/23)."
   }
 ]
