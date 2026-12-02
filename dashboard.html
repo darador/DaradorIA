@@ -4965,7 +4965,7 @@
       const topEvPick = [...upcomingLive].sort((a, b) => (parseFloat(b.edge_pct) || 0) - (parseFloat(a.edge_pct) || 0))[0];
       const topTeamPick = approvedUpcoming.find(p => String(p.player || '').includes('(Equipo)'));
       const topPlayerPick = pendingT60.find(p => String(p.market || '').toLowerCase().includes('remates')) || pendingT60[0];
-      const recentWon = allPicksLive.filter(p => p.is_settled && (p.status === 'ACERTADA' || p.sports_result === 'ACERTADA')).slice(0, 3);
+      const recentWon = allPicksLive.filter(p => p.is_settled && (p.status === 'ACERTADA' || p.status === 'GANADA' || p.sports_result === 'ACERTADA' || p.sports_result === 'GANADA')).slice(0, 3);
 
       items.push({
         time: getTimeAgo(2),
@@ -7682,26 +7682,58 @@
       const listContainer = document.getElementById('adInvestigationsList');
       const titleEl = document.getElementById('adHistoryTitle');
 
+      const formatAgentTs = (ts) => {
+        if (!ts) return 'Reciente';
+        const d = new Date(ts);
+        if (isNaN(d.getTime())) return String(ts).slice(0, 16).replace('T', ' ');
+        const dPart = new Intl.DateTimeFormat('en-CA', { timeZone: TIMEZONE_ARGENTINA, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+        const tPart = new Intl.DateTimeFormat('es-AR', { timeZone: TIMEZONE_ARGENTINA, hour: '2-digit', minute: '2-digit', hour12: false }).format(d);
+        return `${dPart} ${tPart} hs`;
+      };
+
       if (agentKey === 'elena') {
         titleEl.textContent = '🛡️ Veredictos del Risk Manager & Aprobaciones';
-        const approved = globalApprovedPicks || [];
+        const approved = [...(globalApprovedPicks || [])]
+          .map((item, idx) => ({ item, idx }))
+          .sort((a, b) => {
+            const tsA = Date.parse(a.item.timestamp || a.item.approvedAt || a.item.fecha || '') || 0;
+            const tsB = Date.parse(b.item.timestamp || b.item.approvedAt || b.item.fecha || '') || 0;
+            if (tsB !== tsA) return tsB - tsA;
+            return b.idx - a.idx;
+          })
+          .map(x => x.item)
+          .slice(0, 8);
         if (approved.length === 0) {
           listContainer.innerHTML = '<div style="font-size:0.8rem; color:var(--text-dim);">Sin selecciones aprobadas registradas.</div>';
         } else {
-          listContainer.innerHTML = approved.map(p => `
+          listContainer.innerHTML = approved.map(p => {
+            const rawEv = Number(p.evPercentage);
+            const evVal = Number.isFinite(rawEv) ? (Math.abs(rawEv) <= 1.5 ? Math.round(rawEv * 100) : Number(rawEv.toFixed(1))) : 8;
+            const dateLabel = p.timestamp ? formatAgentTs(p.timestamp) : (p.fecha || '');
+            return `
             <div style="background: rgba(10, 16, 28, 0.7); border: 1px solid rgba(255,255,255,0.06); padding: 0.85rem; border-radius: var(--radius-xs);">
               <div style="display:flex; justify-content:space-between; align-items:center;">
                 <strong style="color:#ffffff; font-size:0.85rem;">${p.seleccion || p.partido}</strong>
                 <span class="status-pill approved">APROBADO</span>
               </div>
-              <div style="font-size:0.75rem; color:var(--accent-cyan); margin-top:0.2rem;">${p.mercado} ${p.linea || ''} @ ${p.cuota} (EV +${Math.round((p.evPercentage||0.3)*100)}%)</div>
-              <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.35rem;">"${p.rationale || 'Aprobado matemáticamente con EV superior a +7.0%'}"</div>
+              <div style="font-size:0.75rem; color:var(--accent-cyan); margin-top:0.2rem;">${p.mercado} ${p.linea || ''} @ ${p.cuota} (EV +${evVal}%)${dateLabel ? ' · ' + dateLabel : ''}</div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.35rem;">"${p.rationale || 'Aprobado matemáticamente con filtro L15 y EV positivo'}"</div>
             </div>
-          `).join('');
+          `;
+          }).join('');
         }
       } else {
         titleEl.textContent = `🔬 Evaluaciones Recientes de ${profile.name}`;
-        const reports = (globalAgentReports || []).slice(0, 3);
+        const reports = [...(globalAgentReports || [])]
+          .map((item, idx) => ({ item, idx }))
+          .sort((a, b) => {
+            const tsA = Date.parse(a.item.timestamp || a.item.evaluatedAt || '') || 0;
+            const tsB = Date.parse(b.item.timestamp || b.item.evaluatedAt || '') || 0;
+            if (tsB !== tsA) return tsB - tsA;
+            return b.idx - a.idx;
+          })
+          .map(x => x.item)
+          .slice(0, 6);
         if (reports.length === 0) {
           listContainer.innerHTML = '<div style="font-size:0.8rem; color:var(--text-dim);">Esperando nuevas ejecuciones del pipeline.</div>';
         } else {
@@ -7709,14 +7741,16 @@
             const sub = r.reports?.[agentKey === 'sofia' ? 'playerAnalyst' : (agentKey === 'valentina' ? 'teamAnalyst' : (agentKey === 'camila' ? 'matchContext' : (agentKey === 'renata' ? 'oddsAnalyst' : 'matchIntel')))];
             const summaryText = sub?.summary || sub?.tacticalSummary || sub?.marketAnalysis || sub?.contextSummary || 'Evaluación técnica completada sin anomalías.';
             const conf = sub?.confidenceScore ? `${Math.round(sub.confidenceScore * 100)}% Confianza` : '90% Confianza';
+            const rec = (sub?.recommendation || '').toUpperCase();
+            const badgeClass = rec === 'DESFAVORABLE' || rec === 'VETO' ? 'rejected' : (rec === 'NEUTRAL' ? 'pending' : 'approved');
 
             return `
               <div style="background: rgba(10, 16, 28, 0.7); border: 1px solid rgba(255,255,255,0.06); padding: 0.85rem; border-radius: var(--radius-xs);">
                 <div style="display:flex; justify-content:space-between; align-items:center;">
                   <strong style="color:#ffffff; font-size:0.85rem;">${r.playerOrTeam || r.match || 'Partido'}</strong>
-                  <span class="status-pill approved">${conf}</span>
+                  <span class="status-pill ${badgeClass}">${conf}</span>
                 </div>
-                <div style="font-size:0.75rem; color:var(--text-dim); margin-top:0.2rem;">${r.timestamp?.slice(0, 16).replace('T', ' ') || 'Hoy'} • ${r.candidateId}</div>
+                <div style="font-size:0.75rem; color:var(--text-dim); margin-top:0.2rem;">${formatAgentTs(r.timestamp)} • ${r.match || r.candidateId}</div>
                 <div style="font-size:0.8rem; color:#cbd5e1; margin-top:0.4rem; line-height:1.45;">"${summaryText}"</div>
               </div>
             `;

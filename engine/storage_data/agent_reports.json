@@ -9054,5 +9054,239 @@
     },
     "id": "rep_1795696114779_w2etd",
     "timestamp": "2026-11-26T12:28:34.779Z"
+  },
+  {
+    "id": "rep_20261202_yamal_shots_3_5",
+    "candidateId": "pick_20261202_yamal_shots_3_5",
+    "playerOrTeam": "Lamine Yamal",
+    "match": "Barcelona vs Atlético Madrid",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Lamine Yamal registra 10 de 10 titularidades con Barcelona superando 3.5 remates (promedio 5.50/p, 5.47/90) y 12/15 en muestra L15 total.",
+        "confidenceScore": 0.96,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Barcelona domina con 69.5% de posesión, 21.0 remates/p y 3.80 goles/p en L15 (13V-0E-2D, 6 victorias seguidas).",
+        "confidenceScore": 0.95,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Duelo directo de LaLiga (17:30 ART). Alineación predicha titular (4-3-3 con Pedri, Olmo y Raphinha); confirmar planilla oficial T-60.",
+        "confidenceScore": 0.85,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 3.5 @ 1.44 (BetMGM UK). Probabilidad real proyectada 88.0% vs 69.4% implícita → Cuota justa 1.14 · EV +26.7%.",
+        "confidenceScore": 0.95,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "En el último cruce ante Atlético Madrid (08/11, victoria 2-1), Yamal completó 5 remates en 90 min atacando constantemente el perfil izquierdo rival.",
+        "confidenceScore": 0.93,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_tanaka_tackles_1_5",
+    "candidateId": "pick_20261202_tanaka_tackles_1_5",
+    "playerOrTeam": "Ao Tanaka",
+    "match": "Manchester City vs Leeds United",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Ao Tanaka superó 1.5 entradas en 14 de sus últimas 15 titularidades (93.3%, 2.73 entradas/p, 3.18/90) con racha activa de 8 partidos seguidos.",
+        "confidenceScore": 0.95,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Leeds visitará el Etihad Stadium frente a un Manchester City que monopoliza la posesión (>65%), disparando el volumen defensivo del mediocampo visitante.",
+        "confidenceScore": 0.94,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Premier League (16:30 ART). Proyectado titular en el 3-4-2-1 junto a Ampadu; requiere verificación de planilla oficial T-60.",
+        "confidenceScore": 0.84,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Entradas Más de 1.5 @ 1.40 (Bet365). Probabilidad implícita 71.4% frente a 90.0% real L15 → Cuota justa 1.11 · EV +26.0%.",
+        "confidenceScore": 0.96,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Mercado Entradas lidera el ROI histórico de DaradorBET (85.7% WR, +2.81U). Tanaka enfrentará directamente a Cherki y Kovačić en zona interior.",
+        "confidenceScore": 0.93,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_liverpool_corners_5_5",
+    "candidateId": "pick_20261202_liverpool_corners_5_5",
+    "playerOrTeam": "Liverpool (Equipo)",
+    "match": "Liverpool vs Sunderland",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Tridente ofensivo proyectado con Alexander Isak (3.07 remates/p), Florian Wirtz y Bradley Barcola generando amplitud constante por bandas.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Liverpool lidera el volumen de córners en L15 con 7.33 córners a favor por partido y 17.6 remates/p frente a un recién ascendido en Anfield.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Partido de liga regular (Premier League · 16:30 ART), sin riesgo de rotaciones masivas de copa nacional. Localía fuerte en Anfield.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Córners de equipo Más de 5.5 @ 1.50 (Coral). Probabilidad implícita 66.7% vs 74.0% proyectada → Cuota justa 1.35 · EV +11.0%.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Sunderland defenderá en bloque bajo cerca de su área; Tsimikas y Barcola fuerzan despejes constantes a línea de fondo.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_vinicius_shots_2_5",
+    "candidateId": "pick_20261202_vinicius_shots_2_5",
+    "playerOrTeam": "Vinícius Júnior",
+    "match": "Real Sociedad vs Real Madrid",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Vinícius Júnior suma 6 titularidades consecutivas con 3+ remates (4, 4, 7, 4, 3, 3) y 11/15 en L15 con media de 4.02 remates/90.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Real Madrid acumula 13V-0E-2D en L15 con 18.33 remates/p y 2.61 xG/p (6V-0E-1D como visitante).",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "LaLiga (15:00 ART). Real Madrid llega tras caer 1-2 vs Alavés y sale con urgencia competitiva total; confirmar XI T-60.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 2.5 @ 1.44 (BetVictor). Probabilidad real 76.0% vs 69.4% implícita → Cuota justa 1.32 · EV +9.4%.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Duelo favorable en banda izquierda ante H. Fort; LaLiga es nuestra segunda liga más rentable (84.6% WR, +3.27U).",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_mbappe_shots_3_5",
+    "candidateId": "pick_20261202_mbappe_shots_3_5",
+    "playerOrTeam": "Kylian Mbappé",
+    "match": "Real Sociedad vs Real Madrid",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Kylian Mbappé encadena 7 titularidades consecutivas logrando 4+ remates (5, 9, 4, 5, 6, 7, 6) con media de 4.67 remates por 90 min.",
+        "confidenceScore": 0.93,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Real Madrid promedia 2.80 goles/p y 13.07 remates dentro del área en L15; Mbappé absorbe el mayor volumen de finalización.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Real Sociedad plantea línea adelantada en Anoeta (4-4-2), escenario ideal para rupturas al espacio de Mbappé. Confirmar XI T-60.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 3.5 @ 1.27 (All British Casino). Probabilidad proyectada 83.0% vs 78.7% implícita → Cuota justa 1.20 · EV +5.4%.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Con 10 de 13 titularidades en Real Madrid superando 3.5 remates y ejecución de penales/tiros libres, mantiene piso estadístico altísimo.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_isak_shots_2_5",
+    "candidateId": "pick_20261202_isak_shots_2_5",
+    "playerOrTeam": "Alexander Isak",
+    "match": "Liverpool vs Sunderland",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Alexander Isak cumplió 2+ remates en 15/15 (100%) y 3+ remates en 10/15 (67%, 3.07/p), viniendo de 3 vs Everton, 5 vs Brujas y 6 vs Man Utd.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Liverpool genera 12.2 remates dentro del área por partido en L15 y enfrenta en Anfield a un Sunderland vulnerable en transiciones.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Premier League en Anfield (16:30 ART). Isak proyectado como referencia #9 titular junto a Wirtz; validar XI T-60.",
+        "confidenceScore": 0.85,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 2.5 @ 1.45 (BetVictor). Probabilidad estimada en Anfield 75.0% vs 69.0% implícita → Cuota justa 1.33 · EV +8.8%.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Los centrales de Sunderland (O'Nien / Mukiele) sufren ante delanteros con desmarque diagonal; volumen proyectado superior a 3.4 tiros.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      }
+    }
   }
 ]

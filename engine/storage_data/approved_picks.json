@@ -451,5 +451,77 @@
     "player_analysis": "Mercado colectivo (Goles de equipo). La contribución se evalúa como bloque de equipo.",
     "match_intel": "Lucía 2.0 completó investigación (COMPLETA) sin alertas críticas confirmadas para Sunderland (Equipo).",
     "approvedAt": "2026-11-26T12:28:34.792Z"
+  },
+  {
+    "id": "pick_20261202_yamal_shots_3_5",
+    "seleccion": "Lamine Yamal (Barcelona vs Atlético Madrid)",
+    "partido": "Barcelona vs Atlético Madrid",
+    "mercado": "Remates totales",
+    "linea": "Más de 3.5",
+    "cuota": 1.44,
+    "evPercentage": 26.7,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "rationale": "Aprobado L15: 10/10 titularidades en Barcelona con 4+ remates (5.50/p) en mercado #1 histórico (+6.55U, 80% WR)."
+  },
+  {
+    "id": "pick_20261202_tanaka_tackles_1_5",
+    "seleccion": "Ao Tanaka (Man City vs Leeds United)",
+    "partido": "Manchester City vs Leeds United",
+    "mercado": "Entradas (Tackles)",
+    "linea": "Más de 1.5",
+    "cuota": 1.4,
+    "evPercentage": 26,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "rationale": "Aprobado L15: 14/15 titularidades con 2+ entradas (93.3%) en mercado de mayor WR histórico (85.7%, +2.81U)."
+  },
+  {
+    "id": "pick_20261202_liverpool_corners_5_5",
+    "seleccion": "Liverpool (Liverpool vs Sunderland)",
+    "partido": "Liverpool vs Sunderland",
+    "mercado": "Córners de equipo",
+    "linea": "Más de 5.5",
+    "cuota": 1.5,
+    "evPercentage": 11,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "rationale": "Aprobado L15 (Liga regular, sin rotaciones de copa): Liverpool promedia 7.33 córners/p en Anfield."
+  },
+  {
+    "id": "pick_20261202_vinicius_shots_2_5",
+    "seleccion": "Vinícius Júnior (Real Sociedad vs Real Madrid)",
+    "partido": "Real Sociedad vs Real Madrid",
+    "mercado": "Remates totales",
+    "linea": "Más de 2.5",
+    "cuota": 1.44,
+    "evPercentage": 9.4,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "rationale": "Aprobado L15: 6 titularidades seguidas con 3+ remates (4.02/90) en LaLiga (84.6% WR histórico)."
+  },
+  {
+    "id": "pick_20261202_isak_shots_2_5",
+    "seleccion": "Alexander Isak (Liverpool vs Sunderland)",
+    "partido": "Liverpool vs Sunderland",
+    "mercado": "Remates totales",
+    "linea": "Más de 2.5",
+    "cuota": 1.45,
+    "evPercentage": 8.8,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "rationale": "Aprobado L15: 15/15 con 2+ remates y racha de 3, 5 y 6 remates en los últimos 3 juegos con Liverpool."
+  },
+  {
+    "id": "pick_20261202_mbappe_shots_3_5",
+    "seleccion": "Kylian Mbappé (Real Sociedad vs Real Madrid)",
+    "partido": "Real Sociedad vs Real Madrid",
+    "mercado": "Remates totales",
+    "linea": "Más de 3.5",
+    "cuota": 1.27,
+    "evPercentage": 5.4,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T00:51:17.392Z",
+    "rationale": "Aprobado L15: 7 titularidades consecutivas superando 3.5 remates (4.67 remates/90)."
   }
 ]
