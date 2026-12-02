@@ -9288,5 +9288,83 @@
         "recommendation": "FAVORABLE"
       }
     }
+  },
+  {
+    "id": "rep_20261202_flamengo_corners_6_5",
+    "candidateId": "pick_20261202_flamengo_corners_6_5",
+    "playerOrTeam": "Flamengo (Equipo)",
+    "match": "Flamengo vs Chapecoense",
+    "timestamp": "2026-12-02T01:08:03.975Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Desborde constante de extremos y laterales de Flamengo en el Maracaná frente a la zaga más goleada del Brasileirão (74 GC).",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Flamengo encadena 15 partidos invicto (10V-5E-0D) promediando 7.47 córners a favor por juego y 57.5% de posesión.",
+        "confidenceScore": 0.94,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Fecha 38 Brasileirão (21:30 ART · 00:30 UTC 03-12). Fiesta de cierre de campeón en el Maracaná ante Chapecoense ya descendido.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Córners de equipo Más de 6.5 @ 1.50 (Sky Bet) con EV +9.5% y Flamengo ML @ 1.10 (EV +2.3%) para Reto Escalera.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Chapecoense concede alto volumen de centros y remates bloqueados; Flamengo genera 15.5 tiros y 3.73 grandes ocasiones/p.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261202_rangers_corners_6_5",
+    "candidateId": "pick_20261202_rangers_corners_6_5",
+    "playerOrTeam": "Rangers (Equipo)",
+    "match": "Rangers vs Dundee United",
+    "timestamp": "2026-12-02T01:08:03.975Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Rangers genera 19.6 remates por partido (13.67 dentro del área) con presión alta sostenida en Ibrox.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Registro perfecto de 7V-0E-0D en casa (15 GF / 4 GA), 13 partidos invicto, 2.79 xG a favor vs 0.93 en contra y 6.87 córners/p.",
+        "confidenceScore": 0.96,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Scottish Premiership (16:45 ART). Rangers pelea en lo más alto tras superar ampliamente la regularidad de Celtic y Hearts.",
+        "confidenceScore": 0.93,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Rangers ML @ 1.25 (EV +5.6%), 1X @ 1.05 (EV +1.3%) para Reto Escalera y Córners Más de 6.5 @ 1.55 (EV +8.5%) para Daily Board.",
+        "confidenceScore": 0.94,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Dundee United concede amplio dominio territorial en Ibrox; partido ideal tanto para cobertura de escalera como volumen de córners.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      }
+    }
   }
 ]

@@ -523,5 +523,29 @@
     "fecha": "2026-12-02",
     "timestamp": "2026-12-02T00:51:17.392Z",
     "rationale": "Aprobado L15: 7 titularidades consecutivas superando 3.5 remates (4.67 remates/90)."
+  },
+  {
+    "id": "pick_20261202_flamengo_corners_6_5",
+    "seleccion": "Flamengo (Flamengo vs Chapecoense)",
+    "partido": "Flamengo vs Chapecoense",
+    "mercado": "Córners de equipo",
+    "linea": "Más de 6.5",
+    "cuota": 1.5,
+    "evPercentage": 9.5,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T01:08:03.975Z",
+    "rationale": "Aprobado Fecha 38 Brasileirão: Flamengo invicto 15 partidos promediando 7.47 córners/p ante Chapecoense descendido."
+  },
+  {
+    "id": "pick_20261202_rangers_corners_6_5",
+    "seleccion": "Rangers (Rangers vs Dundee United)",
+    "partido": "Rangers vs Dundee United",
+    "mercado": "Córners de equipo",
+    "linea": "Más de 6.5",
+    "cuota": 1.55,
+    "evPercentage": 8.5,
+    "fecha": "2026-12-02",
+    "timestamp": "2026-12-02T01:08:03.975Z",
+    "rationale": "Aprobado Scottish Premiership: Rangers 7/7 de local en Ibrox con 6.87 córners/p y 2.79 xG a favor."
   }
 ]
