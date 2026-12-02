@@ -1108,10 +1108,15 @@
               </div>
 
               <div class="climb-hist-cap">
-                <span style="color:var(--ds-muted);">${formatArs(capBefore)} → <strong style="color:${isWon ? '#38B987' : (isLost ? '#D65B5B' : 'var(--ds-fg)')};">${formatArs(capAfter)}</strong></span>
-                <span style="font-size:11.5px; color:${delta >= 0 ? '#38B987' : '#D65B5B'}; font-weight:700;">
-                  ${delta >= 0 ? '+' : ''}${formatArs(delta)} · Cuota @${Number(h.odds || 0).toFixed(2)}
-                </span>
+                <div class="climb-hist-cap-flow">
+                  <span class="climb-hist-cap-before">${formatArs(capBefore)}</span>
+                  <span class="climb-hist-cap-arrow" aria-hidden="true">→</span>
+                  <strong class="climb-hist-cap-after ${isWon ? 'is-won' : (isLost ? 'is-lost' : '')}">${formatArs(capAfter)}</strong>
+                </div>
+                <div class="climb-hist-cap-meta">
+                  <span class="climb-hist-delta ${delta >= 0 ? 'is-pos' : 'is-neg'}">${delta >= 0 ? '+' : ''}${formatArs(delta)}</span>
+                  <span class="climb-hist-odds-badge">Cuota <strong>@${Number(h.odds || 0).toFixed(2)}</strong></span>
+                </div>
               </div>
 
               <div style="text-align:right;">

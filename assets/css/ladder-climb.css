@@ -1215,9 +1215,15 @@
   border-radius: 10px;
   padding: 12px 16px;
   display: grid;
-  grid-template-columns: 84px minmax(0, 1.8fr) minmax(0, 1.4fr) auto;
+  grid-template-columns: 84px minmax(0, 1.4fr) minmax(305px, 1.6fr) auto;
   align-items: center;
   gap: 14px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.climb-hist-row:hover {
+  background: rgba(34, 41, 35, 0.6);
+  border-color: var(--ds-border, #303831);
 }
 
 .climb-hist-row.is-lost {
@@ -1249,10 +1255,97 @@
 
 .climb-hist-cap {
   font-family: var(--ds-font-mono, 'Geist Mono', monospace);
-  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  background: var(--ds-bg, #101310);
+  border: 1px solid var(--ds-border-subtle, #252C26);
+  border-radius: 8px;
+  padding: 9px 13px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 6px;
+}
+
+.climb-hist-cap-flow {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  line-height: 1.2;
+}
+
+.climb-hist-cap-before {
+  font-size: 13px;
+  font-weight: 600;
+  color: #C4CEC5;
+}
+
+.climb-hist-cap-arrow {
+  font-size: 13px;
+  font-weight: 600;
+  color: #7E897F;
+}
+
+.climb-hist-cap-after {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ds-fg, #F0F2ED);
+}
+
+.climb-hist-cap-after.is-won {
+  color: #38B987;
+}
+
+.climb-hist-cap-after.is-lost {
+  color: #D65B5B;
+}
+
+.climb-hist-cap-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.climb-hist-delta {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.climb-hist-delta.is-pos {
+  background: rgba(56, 185, 135, 0.14);
+  border: 1px solid rgba(56, 185, 135, 0.34);
+  color: #38B987;
+}
+
+.climb-hist-delta.is-neg {
+  background: rgba(214, 91, 91, 0.14);
+  border: 1px solid rgba(214, 91, 91, 0.36);
+  color: #D65B5B;
+}
+
+.climb-hist-odds-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 6px;
+  background: rgba(213, 166, 75, 0.14);
+  border: 1px solid rgba(213, 166, 75, 0.45);
+  color: #DFB55E;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.climb-hist-odds-badge strong {
+  color: #F3D48B;
+  font-size: 13px;
+  font-weight: 800;
 }
 
 /* ==========================================================================
