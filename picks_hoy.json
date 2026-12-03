@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T02:43:45.550Z",
+  "last_updated": "2026-12-03T22:07:13.355Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -38,7 +38,7 @@
       "is_finished": false,
       "category": "proximos",
       "eventDateUtc": "2026-12-03T20:00:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "PENDIENTE_ACTA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Mañana",
@@ -113,16 +113,16 @@
       "rationale": "Piso estructural muy superior a @2.38 (42.0% implícita): 100% L5, 80% L10, 80% L15, 57.5% L40 (23/40) y 60.0% en Al-Diraiyah (21/35).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T17:30:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.19,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -162,7 +162,10 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 remate total (90 min · Al-Hilal 3-0 Al-Diraiyah)",
+      "profit_units": -1,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261203_abdoulaye_kante_shots_0_5",
@@ -194,16 +197,16 @@
       "rationale": "Consistencia sobresaliente: 9/10 L10 (90%), 13/15 L15 (87%), 26/40 L40 (65%) y 7/8 titularidades (87.5%) desde su llegada a Al-Ettifaq vs 55.6% implícito.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T14:40:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -243,7 +246,10 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "2 remates totales (1 al arco · 89 min · Al-Shabab 1-0 Al-Ettifaq)",
+      "profit_units": 0.8,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261203_al_ettifaq_cards_1_5",
@@ -275,16 +281,16 @@
       "rationale": "Doble convergencia perfecta: Al-Ettifaq vio 2+ tarjetas en 100% L5 y 80% L10, mientras Al-Shabab provocó 2+ tarjetas rivales en 100% L5 y 80% L10.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T14:40:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 90,
       "sample_size": 10,
@@ -324,7 +330,10 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "2 tarjetas amarillas (37' Harun, 84' Al Madani · Al-Shabab 1-0 Al-Ettifaq)",
+      "profit_units": 0.57,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261203_lauriente_shots_2_5",
@@ -356,16 +365,16 @@
       "rationale": "Volumen sostenido en todas las ventanas: 80% L5, 70% L10, 73% L15 y 52.5% L40 (21/40) frente a 47.6% implícito en @2.10. Confirmar XI T-60 en Coppa.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ANULADA",
+      "sports_result": "ANULADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T20:00:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.2,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -405,7 +414,10 @@
           "confidenceScore": 0.85,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "No titular en Coppa Italia (fuera del XI confirmado · Juventus vs Sassuolo)",
+      "profit_units": 0,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261203_sander_berge_shots_0_5",
@@ -437,16 +449,16 @@
       "rationale": "Outlier de cuota en bet365 (@2.20 vs @1.67 en BetMGM/BoyleSports y @1.91 en Ladbrokes/Paddy): 5/5 titularidades, 80% L5 all-comps, 70% L10 y 50% L40 Super Sub vs 45.5% implícito.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T20:00:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.21,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -486,7 +498,10 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 remate total (94 min · Tottenham 1-1 Fulham · Outlier @2.20)",
+      "profit_units": 1.2,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261203_gonzalo_garcia_shots_1_5",
@@ -518,16 +533,16 @@
       "rationale": "Piso sólido con Super Sub bet365: 7/10 L10 (70%), 26/40 L40 (65%) y 8/11 titularidades en Fulham (72.7%) frente a 61.7% implícito en @1.62.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ANULADA",
+      "sports_result": "ANULADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T20:00:00Z",
-      "lineup_status": "PREDICHA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 80,
       "sample_size": 40,
@@ -567,7 +582,10 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "No titular (ingresó 23 min desde el banco, 0 remates · Tottenham 1-1 Fulham)",
+      "profit_units": 0,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261202_diego_gomez_sot_0_5",
@@ -852,15 +870,15 @@
       "rationale": "Aprobado estructural: 80% L10, 80% L20 y 70% L40 (28/40) con media de 2.50 remates/p (2.82/90). En São Paulo cumplió en 22/31 titularidades (71%).",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ANULADA",
+      "sports_result": "ANULADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T00:30:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 80,
       "sample_size": 40,
@@ -901,7 +919,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "No participó (No titular · 0 min · Athletico 1-1 São Paulo)",
+      "profit_units": 0,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261202_matheus_pereira_shots_2_5",
@@ -933,15 +954,15 @@
       "rationale": "900/900 min en L10 con 3.40 remates/p. Racha de 5/5 (3, 5, 3, 5, 3), 8/10 L10 y 57.5% en L40 por encima del 52.4% implícito en @1.91.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T00:30:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 90,
       "sample_size": 40,
@@ -982,7 +1003,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "2 remates totales (80 min · Cruzeiro 3-2 Internacional)",
+      "profit_units": -1,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261202_vitoria_shots_10_5",
@@ -1014,15 +1038,15 @@
       "rationale": "Doble convergencia: Vitória supera 10.5 remates en 80% L10 (80% en Brasileirão L15) y Vasco da Gama concede 11+ remates en 100% L5 y 90% L10.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T00:30:00Z",
       "shadow_mode": false,
       "is_operative_recommendation": false,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1063,7 +1087,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "8 remates totales (5 al arco · Vasco da Gama 3-0 Vitória)",
+      "profit_units": -1,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "pick_20261202_evanilson_ga_0_5",
@@ -2024,16 +2051,16 @@
       "rationale": "Aprobado Fecha 38 Brasileirão: Flamengo invicto 15 partidos promediando 7.47 córners/p ante Chapecoense descendido.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": null,
       "shadow_mode": false,
       "is_operative_recommendation": false,
       "avg_per_game": null,
-      "proximity_badge": "Próximo",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": null,
       "minutes_expected": null,
       "sample_size": null,
@@ -2074,7 +2101,10 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "lineup_status": "PREDICHA"
+      "lineup_status": "PREDICHA",
+      "actual_stat": "14 córners a favor (Flamengo 0-0 Chapecoense · 22 remates)",
+      "profit_units": 0.5,
+      "settled_at": "2026-12-03T22:07:13.355Z"
     },
     {
       "id": "cand_statshub_20261128_vinicius_sot",
@@ -17054,9 +17084,9 @@
   "summary_metrics": {
     "total_picks": 217,
     "approved_count": 163,
-    "pending_count": 11,
+    "pending_count": 1,
     "expired_count": 1,
-    "settled_count": 187,
+    "settled_count": 197,
     "rejected_count": 22,
     "avg_odds": 1.64,
     "avg_hit_rate_l5": "88.0%",
@@ -17067,7 +17097,7 @@
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-03T02:43:45.550Z",
+  "updated_at": "2026-12-03T22:07:13.355Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -25986,7 +26016,7 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-03T02:43:45.550Z",
+  "last_settled_at": "2026-12-03T22:07:13.355Z",
   "parlays": [
     {
       "id": "parlay-safe-20261203",
@@ -26013,13 +26043,13 @@
       "id": "parlay-value-20261203",
       "name": "Combinada de Valor (+EV) (03-12)",
       "type": "Valor",
-      "confidence": "Alto Valor Estructural · 3 Partidos Independientes",
+      "confidence": "⏳ EN CURSO · 1 Acertada · 1 Anulada · 1 Pendiente",
       "target_odds": 6.41,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "Al-Shabab vs Al-Ettifaq (Saudi Pro League · 11:40 ART)",
-          "selection": "Abdoulaye Kante — Más de 0.5 Remates",
+          "selection": "✅ Abdoulaye Kanté — 2 remates (89 min)",
           "odds": 1.8
         },
         {
@@ -26029,7 +26059,7 @@
         },
         {
           "match": "Tottenham Hotspur vs Fulham (Premier League · 17:00 ART)",
-          "selection": "Gonzalo García — Más de 1.5 Remates",
+          "selection": "🚫 Gonzalo García — No titular (anulada)",
           "odds": 1.62
         }
       ],
@@ -26061,29 +26091,30 @@
       "id": "parlay-value-20261202",
       "name": "Combinada de Valor (+EV)",
       "type": "Valor",
-      "confidence": "Alto Valor Estructural · 3 Partidos Independientes",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Acertada · 1 Anulada · 1 Fallada",
       "target_odds": 5.84,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "Athletico vs São Paulo (Brasileirão · 21:30 ART)",
-          "selection": "Artur Guimarães — Más de 1.5 Remates",
+          "selection": "🚫 Artur Guimarães — Anulada (No titular)",
           "odds": 1.83
         },
         {
           "match": "Cruzeiro vs Internacional (Brasileirão · 21:30 ART)",
-          "selection": "Matheus Pereira — Más de 2.5 Remates",
+          "selection": "❌ Matheus Pereira — 2 remates (faltó 1)",
           "odds": 1.91
         },
         {
           "match": "Remo vs Corinthians (Brasileirão · 21:30 ART)",
-          "selection": "Kaio César — Más de 0.5 Remates al Arco",
+          "selection": "✅ Kaio César — 1 remate al arco",
           "odds": 1.67
         }
       ],
-      "rationale": "Trío independiente del Brasileirão (21:30 ART) con titulares predichos y edges estructurales superiores al +11%: Artur (80% L10/L20, 70% L40), Matheus Pereira (100% L5, 3.40 remates/p en 90 min) y Kaio César (80% L10, 1.30 al arco/p)."
+      "rationale": "Trío independiente del Brasileirão (21:30 ART) con titulares predichos y edges estructurales superiores al +11%: Artur (80% L10/L20, 70% L40), Matheus Pereira (100% L5, 3.40 remates/p en 90 min) y Kaio César (80% L10, 1.30 al arco/p).",
+      "status": "PERDIDA"
     }
   ],
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "bookmaker": "bet365"
 }
