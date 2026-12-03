@@ -9756,5 +9756,278 @@
         "recommendation": "FAVORABLE"
       }
     }
+  },
+  {
+    "id": "rep_20261203_den_bosch_corners_2_5",
+    "candidateId": "pick_20261203_den_bosch_corners_2_5",
+    "playerOrTeam": "FC Den Bosch",
+    "match": "AFC Ajax vs FC Den Bosch",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Mercado colectivo de córners: Den Bosch ataca por bandas generando alto volumen de saques de esquina.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Den Bosch cumple +2.5 córners en 5/5 L5, 9/10 L10 y 14/15 L15; Ajax concede 3+ córners en 9/10 L10.",
+        "confidenceScore": 0.94,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Eliminatoria KNVB Beker a partido único (17:00 ART): incentivo total visitante para buscar área rival incluso en desventaja.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Córners de equipo Más de 2.5 @ 2.20 (bet365). Probabilidad 75.0% vs 45.5% implícita → Cuota justa 1.33 · Edge +29.5% · EV +65.0%.",
+        "confidenceScore": 0.94,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmar XI T-60; incluso ante rotación copera de Ajax, la línea corta de 2.5 córners ofrece altísimo margen.",
+        "confidenceScore": 0.89,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261203_clayton_diandy_shots_1_5",
+    "candidateId": "pick_20261203_clayton_diandy_shots_1_5",
+    "playerOrTeam": "Clayton Diandy",
+    "match": "Al-Hilal vs Al-Diraiyah Club",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Clayton Diandy superó 1.5 remates en 5/5 L5, 8/10 L10, 12/15 L15 y 23/40 en L40 (57.5%).",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "En Al-Diraiyah registra 21/35 titularidades (60.0%) con 2+ remates, principal vía de remate al contragolpe.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Saudi Pro League (14:30 ART). Visita a Al-Hilal que juega con línea adelantada dejando espacios en transición.",
+        "confidenceScore": 0.85,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 1.5 @ 2.38 (bet365). Probabilidad conservadora 62.0% vs 42.0% implícita → Cuota justa 1.61 · Edge +20.0% · EV +47.6%.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Fue titular en el último encuentro liguero; confirmar planilla oficial T-60 antes de operar.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261203_abdoulaye_kante_shots_0_5",
+    "candidateId": "pick_20261203_abdoulaye_kante_shots_0_5",
+    "playerOrTeam": "Abdoulaye Kante",
+    "match": "Al-Shabab vs Al-Ettifaq",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Abdoulaye Kante registra 1+ remate en 9/10 L10 (90%), 13/15 L15 (87%) y 26/40 L40 (65%).",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Desde su incorporación a Al-Ettifaq cumplió en 7 de 8 titularidades (87.5%), llegando desde segunda línea.",
+        "confidenceScore": 0.91,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Saudi Pro League (11:40 ART). Partido parejo de ida y vuelta en Riad ante Al-Shabab.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 0.5 @ 1.80 (bet365). Probabilidad conservadora 75.0% vs 55.6% implícita → Cuota justa 1.33 · Edge +19.4% · EV +35.0%.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Fue titular en el último partido de Al-Ettifaq; validar XI oficial a las 10:40 ART.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261203_al_ettifaq_cards_1_5",
+    "candidateId": "pick_20261203_al_ettifaq_cards_1_5",
+    "playerOrTeam": "Al-Ettifaq",
+    "match": "Al-Shabab vs Al-Ettifaq",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Mercado colectivo de tarjetas: Al-Ettifaq mantiene alta intensidad defensiva en mediocampo.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Al-Ettifaq supera 1.5 tarjetas en 5/5 L5 y 8/10 L10; Al-Shabab provoca 2+ tarjetas al rival en 5/5 L5 y 8/10 L10.",
+        "confidenceScore": 0.92,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Cruce directo de alta fricción en Riad (11:40 ART).",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Tarjetas de equipo Más de 1.5 @ 1.57 (bet365). Probabilidad combinada 78.0% vs 63.7% implícita → Cuota justa 1.28 · Edge +14.3% · EV +22.5%.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Tarjetas de equipo es un mercado históricamente rentable en nuestro track record (75% WR).",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261203_lauriente_shots_2_5",
+    "candidateId": "pick_20261203_lauriente_shots_2_5",
+    "playerOrTeam": "Armand Laurienté",
+    "match": "Juventus vs Sassuolo",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Armand Laurienté cumplió +2.5 remates en 4/5 L5, 7/10 L10, 11/15 L15 y 21/40 L40 (52.5%).",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Juventus concedió 9+ remates en 100% L5 y 90% L10; Laurienté es el rematador principal y ejecutor de pelota parada de Sassuolo.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Coppa Italia a partido único (17:00 ART). Confirmar titularidad oficial a las 16:00 ART.",
+        "confidenceScore": 0.83,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 2.5 @ 2.10 (bet365). Probabilidad conservadora 61.0% vs 47.6% implícita → Cuota justa 1.64 · Edge +13.4% · EV +28.1%.",
+        "confidenceScore": 0.88,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Titular en el último encuentro de Sassuolo; validar planilla oficial T-60 por tratarse de torneo de copa.",
+        "confidenceScore": 0.85,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261203_sander_berge_shots_0_5",
+    "candidateId": "pick_20261203_sander_berge_shots_0_5",
+    "playerOrTeam": "Sander Berge",
+    "match": "Tottenham Hotspur vs Fulham",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Sander Berge promedia 1.00 remate/p en L10 club (Super Sub 60% L10/L20, 50% L40; 80% L5 all-comps).",
+        "confidenceScore": 0.85,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Fulham supera 10.5 remates en 80% L10/L15 y Berge aporta remate de media distancia y pelota parada.",
+        "confidenceScore": 0.84,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Derbi londinense en Tottenham Hotspur Stadium (17:00 ART, ref Paul Tierney). Titular fijo (5/5 últimos partidos).",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Precio outlier en bet365 @ 2.20 frente a 1.67–1.91 en resto del mercado. Probabilidad 56.0% vs 45.5% implícita → Edge +10.5% · EV +23.2%.",
+        "confidenceScore": 0.9,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmado en XI predicho y cubierto por Super Sub de bet365; recomendado con stake 1%.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      }
+    }
+  },
+  {
+    "id": "rep_20261203_gonzalo_garcia_shots_1_5",
+    "candidateId": "pick_20261203_gonzalo_garcia_shots_1_5",
+    "playerOrTeam": "Gonzalo García",
+    "match": "Tottenham Hotspur vs Fulham",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "reports": {
+      "playerAnalyst": {
+        "agentName": "Sofía (Player Analyst)",
+        "summary": "Gonzalo García cumplió +1.5 remates en 7/10 L10, 26/40 L40 (65%) y 8/11 titularidades en Fulham (72.7%) con Super Sub.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "teamAnalyst": {
+        "agentName": "Valentina (Team Analyst)",
+        "tacticalSummary": "Fulham registra 80% L10 superando 10.5 remates de equipo y Tottenham permite 70% L10 en ese umbral.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "matchContext": {
+        "agentName": "Camila (Match Context)",
+        "contextSummary": "Derbi de Londres (17:00 ART). Titular en el último encuentro y en el XI predicho.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      },
+      "oddsAnalyst": {
+        "agentName": "Renata (Odds Analyst)",
+        "marketAnalysis": "Remates totales Más de 1.5 @ 1.62 (bet365). Probabilidad proyectada 70.0% vs 61.7% implícita → Cuota justa 1.43 · Edge +8.3% · EV +13.4%.",
+        "confidenceScore": 0.87,
+        "recommendation": "FAVORABLE"
+      },
+      "matchIntel": {
+        "agentName": "Lucía (Match Intelligence)",
+        "summary": "Confirmado en XI predicho con cobertura Super Sub en bet365.",
+        "confidenceScore": 0.86,
+        "recommendation": "FAVORABLE"
+      }
+    }
   }
 ]

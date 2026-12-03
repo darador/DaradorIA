@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02T23:02:25.540Z",
+  "updated_at": "2026-12-03T02:43:45.550Z",
   "summary": {
-    "total_bets": 165,
-    "settled_bets": 137,
-    "won_bets": 90,
+    "total_bets": 167,
+    "settled_bets": 139,
+    "won_bets": 92,
     "lost_bets": 47,
     "void_bets": 28,
     "pending_bets": 0,
-    "win_rate_pct": 65.7,
-    "total_staked_units": 137,
-    "net_profit_units": 7.03,
-    "roi_pct": 5.1,
+    "win_rate_pct": 66.2,
+    "total_staked_units": 139,
+    "net_profit_units": 8.8,
+    "roi_pct": 6.3,
     "by_market": {
       "Faltas cometidas": {
         "total": 16,
@@ -29,12 +29,12 @@
         "profit": "+0.53U"
       },
       "Remates totales": {
-        "total": 33,
-        "won": 18,
+        "total": 34,
+        "won": 19,
         "lost": 6,
         "void": 9,
-        "win_rate": "75.0%",
-        "profit": "+5.26U"
+        "win_rate": "76.0%",
+        "profit": "+6.36U"
       },
       "Entradas (Tackles)": {
         "total": 12,
@@ -61,12 +61,12 @@
         "profit": "+0.86U"
       },
       "Remates al arco": {
-        "total": 13,
-        "won": 5,
+        "total": 14,
+        "won": 6,
         "lost": 2,
         "void": 6,
-        "win_rate": "71.4%",
-        "profit": "+0.16U"
+        "win_rate": "75.0%",
+        "profit": "+0.83U"
       },
       "Remates al arco de equipo": {
         "total": 16,
@@ -3268,6 +3268,42 @@
       "actual_stat": "3 remates totales (2 al arco, 1 gol · salió al min 62 · Barcelona 2-1 Atl. Madrid)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-02T23:02:25.540Z"
+    },
+    {
+      "id": "pick_20261202_kaio_cesar_sot_0_5",
+      "date": "2026-12-02",
+      "league": "Brasileirão Série A",
+      "match": "Remo vs Corinthians",
+      "player": "Kaio César",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.67,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.67,
+      "profit_loss": 0.67,
+      "actual_stat": "1+ remate al arco confirmado (cumplido en 50 min · Remo vs Corinthians)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-03T02:43:45.550Z"
+    },
+    {
+      "id": "pick_20261202_tinga_shots_0_5",
+      "date": "2026-12-02",
+      "league": "Brasileirão Série A",
+      "match": "Palmeiras vs Coritiba",
+      "player": "Tinga",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 2.1,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 1.1,
+      "profit_loss": 1.1,
+      "actual_stat": "1+ remate al arco confirmado (cumplido en 50 min · Palmeiras vs Coritiba)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-03T02:43:45.550Z"
     }
   ],
   "history": [
@@ -6404,6 +6440,42 @@
       "actual_stat": "3 remates totales (2 al arco, 1 gol · salió al min 62 · Barcelona 2-1 Atl. Madrid)",
       "category": "operativos_hoy",
       "settled_at": "2026-12-02T23:02:25.540Z"
+    },
+    {
+      "id": "pick_20261202_kaio_cesar_sot_0_5",
+      "date": "2026-12-02",
+      "league": "Brasileirão Série A",
+      "match": "Remo vs Corinthians",
+      "player": "Kaio César",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.67,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 0.67,
+      "profit_loss": 0.67,
+      "actual_stat": "1+ remate al arco confirmado (cumplido en 50 min · Remo vs Corinthians)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-03T02:43:45.550Z"
+    },
+    {
+      "id": "pick_20261202_tinga_shots_0_5",
+      "date": "2026-12-02",
+      "league": "Brasileirão Série A",
+      "match": "Palmeiras vs Coritiba",
+      "player": "Tinga",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 2.1,
+      "stake": 1,
+      "result": "ACERTADA",
+      "status": "ACERTADA",
+      "profit_units": 1.1,
+      "profit_loss": 1.1,
+      "actual_stat": "1+ remate al arco confirmado (cumplido en 50 min · Palmeiras vs Coritiba)",
+      "category": "operativos_hoy",
+      "settled_at": "2026-12-03T02:43:45.550Z"
     }
   ]
 }

@@ -667,5 +667,89 @@
     "fecha": "2026-12-02",
     "timestamp": "2026-12-02T17:34:13.464Z",
     "rationale": "900/900 min en L10 (1.00 falta recibida/p), 80% L5, 70% L10 y 55.0% L40 (22/40) vs 50% implícito en @2.00. Emparejado por banda ante Pedro Neto (80% L10 en faltas cometidas)."
+  },
+  {
+    "id": "pick_20261203_den_bosch_corners_2_5",
+    "seleccion": "FC Den Bosch (Equipo)",
+    "partido": "AFC Ajax vs FC Den Bosch",
+    "mercado": "Córners de equipo",
+    "linea": "Más de 2.5",
+    "cuota": 2.2,
+    "evPercentage": 65,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Doble convergencia extrema: FC Den Bosch superó 2.5 córners en 100% L5, 90% L10 y 93% L15, mientras Ajax concedió 3+ córners en 80% L5 y 90% L10."
+  },
+  {
+    "id": "pick_20261203_clayton_diandy_shots_1_5",
+    "seleccion": "Clayton Diandy (Al-Hilal vs Al-Diraiyah)",
+    "partido": "Al-Hilal vs Al-Diraiyah Club",
+    "mercado": "Remates totales",
+    "linea": "Más de 1.5",
+    "cuota": 2.38,
+    "evPercentage": 47.6,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Piso estructural muy superior a @2.38 (42.0% implícita): 100% L5, 80% L10, 80% L15, 57.5% L40 (23/40) y 60.0% en Al-Diraiyah (21/35)."
+  },
+  {
+    "id": "pick_20261203_abdoulaye_kante_shots_0_5",
+    "seleccion": "Abdoulaye Kante (Al-Shabab vs Al-Ettifaq)",
+    "partido": "Al-Shabab vs Al-Ettifaq",
+    "mercado": "Remates totales",
+    "linea": "Más de 0.5",
+    "cuota": 1.8,
+    "evPercentage": 35,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Consistencia sobresaliente: 9/10 L10 (90%), 13/15 L15 (87%), 26/40 L40 (65%) y 7/8 titularidades (87.5%) desde su llegada a Al-Ettifaq vs 55.6% implícito."
+  },
+  {
+    "id": "pick_20261203_al_ettifaq_cards_1_5",
+    "seleccion": "Al-Ettifaq (Equipo)",
+    "partido": "Al-Shabab vs Al-Ettifaq",
+    "mercado": "Tarjetas de equipo",
+    "linea": "Más de 1.5",
+    "cuota": 1.57,
+    "evPercentage": 22.5,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Doble convergencia perfecta: Al-Ettifaq vio 2+ tarjetas en 100% L5 y 80% L10, mientras Al-Shabab provocó 2+ tarjetas rivales en 100% L5 y 80% L10."
+  },
+  {
+    "id": "pick_20261203_lauriente_shots_2_5",
+    "seleccion": "Armand Laurienté (Juventus vs Sassuolo)",
+    "partido": "Juventus vs Sassuolo",
+    "mercado": "Remates totales",
+    "linea": "Más de 2.5",
+    "cuota": 2.1,
+    "evPercentage": 28.1,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Volumen sostenido en todas las ventanas: 80% L5, 70% L10, 73% L15 y 52.5% L40 (21/40) frente a 47.6% implícito en @2.10. Confirmar XI T-60 en Coppa."
+  },
+  {
+    "id": "pick_20261203_sander_berge_shots_0_5",
+    "seleccion": "Sander Berge (Tottenham vs Fulham)",
+    "partido": "Tottenham Hotspur vs Fulham",
+    "mercado": "Remates totales",
+    "linea": "Más de 0.5",
+    "cuota": 2.2,
+    "evPercentage": 23.2,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Outlier de cuota en bet365 (@2.20 vs @1.67 en BetMGM/BoyleSports y @1.91 en Ladbrokes/Paddy): 5/5 titularidades, 80% L5 all-comps, 70% L10 y 50% L40 Super Sub vs 45.5% implícito."
+  },
+  {
+    "id": "pick_20261203_gonzalo_garcia_shots_1_5",
+    "seleccion": "Gonzalo García (Tottenham vs Fulham)",
+    "partido": "Tottenham Hotspur vs Fulham",
+    "mercado": "Remates totales",
+    "linea": "Más de 1.5",
+    "cuota": 1.62,
+    "evPercentage": 13.4,
+    "fecha": "2026-12-03",
+    "timestamp": "2026-12-03T02:43:45.550Z",
+    "rationale": "Piso sólido con Super Sub bet365: 7/10 L10 (70%), 26/40 L40 (65%) y 8/11 titularidades en Fulham (72.7%) frente a 61.7% implícito en @1.62."
   }
 ]
