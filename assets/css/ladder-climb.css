@@ -352,6 +352,15 @@
   transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.climb-bar-tick {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(240, 242, 237, 0.22);
+  pointer-events: none;
+}
+
 .climb-bar-markers {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

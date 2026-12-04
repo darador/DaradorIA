@@ -388,11 +388,31 @@
   function computeRealProgressPct(l) {
     const cap = Number(l.currentCapital ?? OFFICIAL.initialCapital);
     const target = Number(l.targetCapital ?? OFFICIAL.targetCapital);
-    if (l.progressPct !== undefined && l.progressPct !== null && Number.isFinite(Number(l.progressPct))) {
-      return Math.min(100, Math.max(0, Number(l.progressPct)));
-    }
     if (!target || target <= 0) return 0;
     return Math.min(100, Math.max(0, (cap / target) * 100));
+  }
+
+  // Escala visual alineada exactamente con los hitos de la barra ($50K -> $1M -> $5M -> $10M)
+  function computeMilestoneBarWidthPct(cap, initialCap, target) {
+    const c = Number(cap || 0);
+    const base = Number(initialCap || 50000);
+    const top = Number(target || 10000000);
+    if (c <= base) return 1.5;
+    if (c >= top) return 100;
+
+    // Los 4 marcadores en grid de 4 columnas ubican sus puntos en: 0%, 25.5% ($1M), 50.5% ($5M), 100% ($10M)
+    const m1 = 1000000;
+    const m2 = 5000000;
+    if (c <= m1) {
+      const ratio = (c - base) / Math.max(1, m1 - base);
+      return Math.max(1.5, ratio * 25.5);
+    }
+    if (c <= m2) {
+      const ratio = (c - m1) / Math.max(1, m2 - m1);
+      return 25.5 + ratio * (50.5 - 25.5);
+    }
+    const ratio = (c - m2) / Math.max(1, top - m2);
+    return 50.5 + ratio * (100 - 50.5);
   }
 
   // ================= FASE 1: HERO DE PROGRESO + BANDA EJECUTIVA =================
@@ -405,6 +425,10 @@
     const initialCap = Number(l.initialCapital ?? OFFICIAL.initialCapital);
     const target = Number(l.targetCapital ?? OFFICIAL.targetCapital);
     const progress = computeRealProgressPct(l);
+    const barWidthPct = computeMilestoneBarWidthPct(cap, initialCap, target);
+    const compoundPct = (cap > initialCap && target > initialCap)
+      ? Math.min(100, Math.max(0, (Math.log(cap / initialCap) / Math.log(target / initialCap)) * 100))
+      : 0;
     const isCompleted = l.objectiveStatus === 'OBJECTIVE_REACHED' || cap >= target;
 
     const confirmedLocal = !l.openBet && selectedProposal && selectedProposal.status === 'CONFIRMED';
@@ -461,11 +485,13 @@
                 <span class="climb-capital-now">${formatArs(cap)}</span>
                 <span class="climb-capital-goal">de <strong>${formatArs(target)}</strong></span>
               </div>
-              <span class="climb-progress-pct-pill">${progress.toFixed(2)}% hacia la cima</span>
+              <span class="climb-progress-pct-pill" title="Progreso compuesto por escalones: ${compoundPct.toFixed(1)}%">${progress.toFixed(2)}% hacia la cima</span>
             </div>
 
             <div class="climb-bar-track" role="progressbar" aria-valuenow="${progress.toFixed(2)}" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso hacia los 10 millones ARS">
-              <div class="climb-bar-fill" style="width:${Math.max(progress, 1.5)}%;"></div>
+              <div class="climb-bar-fill" style="width:${barWidthPct.toFixed(2)}%;"></div>
+              <span class="climb-bar-tick" style="left:25.5%;" aria-hidden="true"></span>
+              <span class="climb-bar-tick" style="left:50.5%;" aria-hidden="true"></span>
             </div>
 
             <div class="climb-bar-markers">
@@ -1462,7 +1488,6 @@
               </button>
             `).join('')}
           </div>
-          <span style="font-family:var(--ds-font-mono); font-size:11px; color:var(--ds-muted); padding:0 8px;">${l.mode || 'SIMULACIÓN — DINERO VIRTUAL'}</span>
         </div>
         ${bodyHtml}
       </div>
