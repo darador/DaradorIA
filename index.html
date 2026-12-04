@@ -3634,7 +3634,7 @@
     }
   </style>
   <link rel="stylesheet" href="assets/css/institutional-ds.css?v=2.9">
-  <link rel="stylesheet" href="assets/css/ladder-climb.css?v=2.1">
+  <link rel="stylesheet" href="assets/css/ladder-climb.css?v=2.2">
 </head>
 <body class="ds-institutional">
 
@@ -6557,6 +6557,14 @@
             const teamBadgeHtml = renderPlayerTeamBadge(playerTeam, false);
             const edgeNum = pick.edge_pct != null ? parseFloat(pick.edge_pct) : 0;
             const edgeDisplay = (edgeNum >= 0 ? '+' : '') + edgeNum.toFixed(1) + '%';
+            const probBase = Number(pick.real_prob || (pick.odds ? Math.round((1 / Number(pick.odds)) * 100) : 65));
+            const sampleBonus = Number(pick.sample_size || 0) >= 40 ? 4 : (Number(pick.sample_size || 0) >= 15 ? 2 : 0);
+            const pickScore = Number.isFinite(Number(pick.safety_score)) ? Math.round(Number(pick.safety_score)) : Math.max(45, Math.min(98, Math.round(probBase + sampleBonus)));
+            const scoreBadgeStyle = pickScore >= 80
+              ? 'background:rgba(56,185,135,0.16); color:#4ADE80; border:1px solid rgba(56,185,135,0.45);'
+              : (pickScore >= 70
+                ? 'background:rgba(213,166,75,0.15); color:#F3D48B; border:1px solid rgba(213,166,75,0.45);'
+                : 'background:rgba(56,189,248,0.14); color:#7DD3FC; border:1px solid rgba(56,189,248,0.42);');
 
             return `
               <div class="${isVoid ? 'pick-leg-void' : ''}" onclick="openAuditModal('${pick.id || pick.player}')" style="display:flex; gap:0.85rem; cursor:pointer; padding:${isVoid ? '0.6rem 0.65rem' : '0.5rem 0.35rem'}; border-radius:8px; transition:background 0.15s;${isVoid ? ' margin:0.15rem 0;' : ''}" ${isVoid ? '' : `onmouseover="this.style.background='rgba(41,50,43,0.55)'" onmouseout="this.style.background='transparent'"`}>
@@ -6578,6 +6586,7 @@
                       </div>
                     </div>
                     <div style="display:flex; align-items:center; gap:0.45rem; flex-wrap:wrap;">
+                      <span title="Score de probabilidad (0-100): cuanto más alto, mayor probabilidad de acierto" style="font-family:var(--font-mono); font-size:0.71rem; font-weight:800; padding:0.15rem 0.48rem; border-radius:999px; ${scoreBadgeStyle}${isVoid ? ' opacity:0.45;' : ''}">★ ${pickScore}</span>
                       <span class="board-odds" style="font-size:0.82rem;${isVoid ? ' opacity:0.52; text-decoration:line-through;' : ''}">${(typeof pick.odds === 'number' ? pick.odds.toFixed(2) : Number(pick.odds || 1.75).toFixed(2))}</span>
                       <span class="board-edge-badge" style="font-size:0.72rem;${isVoid ? ' opacity:0.45; text-decoration:line-through;' : ''}">${edgeDisplay}</span>
                       ${isVoid ? sportsRes.badgeHtml : elenaDec.badgeHtml}
@@ -6712,6 +6721,14 @@
             const teamBadgeHtml = renderPlayerTeamBadge(playerTeam, true);
             const edgeNum = pick.edge_pct != null ? parseFloat(pick.edge_pct) : 0;
             const edgeDisplay = (edgeNum >= 0 ? '+' : '') + edgeNum.toFixed(1) + '%';
+            const mobProbBase = Number(pick.real_prob || (pick.odds ? Math.round((1 / Number(pick.odds)) * 100) : 65));
+            const mobSampleBonus = Number(pick.sample_size || 0) >= 40 ? 4 : (Number(pick.sample_size || 0) >= 15 ? 2 : 0);
+            const mobScore = Number.isFinite(Number(pick.safety_score)) ? Math.round(Number(pick.safety_score)) : Math.max(45, Math.min(98, Math.round(mobProbBase + mobSampleBonus)));
+            const mobScoreStyle = mobScore >= 80
+              ? 'background:rgba(56,185,135,0.16); color:#4ADE80; border:1px solid rgba(56,185,135,0.45);'
+              : (mobScore >= 70
+                ? 'background:rgba(213,166,75,0.15); color:#F3D48B; border:1px solid rgba(213,166,75,0.45);'
+                : 'background:rgba(56,189,248,0.14); color:#7DD3FC; border:1px solid rgba(56,189,248,0.42);');
 
             return `
               <div class="${isVoid ? 'pick-leg-void' : ''}" onclick="openAuditModal('${pick.id || pick.player}')" style="display:flex; gap:0.65rem; cursor:pointer; padding:${isVoid ? '0.55rem 0.5rem' : '0.45rem 0.15rem'};${isVoid ? ' margin:0.15rem 0;' : ''}">
@@ -6733,6 +6750,7 @@
                     ${(isWon || isLost || isVoid) ? sportsRes.badgeHtml : ''}
                   </div>
                   <div style="display:flex; align-items:center; gap:0.35rem; flex-wrap:wrap; margin-top:0.35rem;">
+                    <span title="Score de probabilidad (0-100)" style="font-family:var(--font-mono); font-size:0.68rem; font-weight:800; padding:0.12rem 0.42rem; border-radius:999px; ${mobScoreStyle}${isVoid ? ' opacity:0.45;' : ''}">★ ${mobScore}</span>
                     <span class="board-odds" style="font-size:0.76rem;${isVoid ? ' opacity:0.52; text-decoration:line-through;' : ''}">${(typeof pick.odds === 'number' ? pick.odds.toFixed(2) : Number(pick.odds || 1.75).toFixed(2))}</span>
                     <span class="board-edge-badge" style="font-size:0.68rem;${isVoid ? ' opacity:0.45; text-decoration:line-through;' : ''}">${edgeDisplay}</span>
                     ${isVoid ? '' : elenaDec.badgeHtml}
@@ -8463,7 +8481,7 @@
     </button>
   </nav>
 
-  <script src="assets/js/ladderModule.js?v=2.2"></script>
+  <script src="assets/js/ladderModule.js?v=2.3"></script>
 
 </body>
 </html>

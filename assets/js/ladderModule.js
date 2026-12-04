@@ -991,20 +991,30 @@
     const allRows = [
       ...eligible.map(e => ({ ...e, isPendingLineup: false })),
       ...pendingLineup.map(p => ({ ...p, isPendingLineup: true }))
-    ];
+    ].sort((a, b) => {
+      if (a.isPendingLineup !== b.isPendingLineup) return a.isPendingLineup ? 1 : -1;
+      const sa = Number(a.safetyScore ?? (a.modelProbability ? Math.round(Number(a.modelProbability) * 100) : 0));
+      const sb = Number(b.safetyScore ?? (b.modelProbability ? Math.round(Number(b.modelProbability) * 100) : 0));
+      return sb - sa;
+    });
 
     const listHtml = `
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px; font-size:12px; color:var(--ds-muted);">
-        <span><strong style="color:#38B987; font-family:var(--ds-font-mono);">${eligible.length}</strong> aprobadas · <strong style="color:#D5A64B; font-family:var(--ds-font-mono);">${pendingLineup.length}</strong> pendientes T-60 · <strong style="font-family:var(--ds-font-mono);">${discardedCount}</strong> descartadas por filtro</span>
+        <span><strong style="color:#38B987; font-family:var(--ds-font-mono);">${eligible.length}</strong> aprobadas (ordenadas por mayor Score) · <strong style="color:#D5A64B; font-family:var(--ds-font-mono);">${pendingLineup.length}</strong> pendientes T-60 · <strong style="font-family:var(--ds-font-mono);">${discardedCount}</strong> descartadas</span>
         <span>Capital del Escalón ${l.currentStep || 1}: <strong style="color:var(--ds-fg); font-family:var(--ds-font-mono);">${formatArs(currentCap)}</strong></span>
       </div>
       <div class="climb-opps-list">
-        ${allRows.map(e => {
+        ${allRows.map((e, idx) => {
           const isPending = e.isPendingLineup;
           const isUsed = Boolean((l.openBet && l.openBet.snapshotId === e.snapshotId) || (selectedProposal && selectedProposal.snapshotId === e.snapshotId));
           const oddsNum = Number(e.odds);
           const potReturn = Number((currentCap * oddsNum).toFixed(2));
           const cardClass = isUsed ? 'is-selected' : (isPending ? 'is-pending' : (e.isTopRecommended ? 'is-top' : ''));
+          const scoreVal = Number.isFinite(Number(e.safetyScore))
+            ? Math.round(Number(e.safetyScore))
+            : (e.modelProbability ? Math.min(99, Math.round(Number(e.modelProbability) * 100)) : 80);
+          const scoreTierClass = scoreVal >= 93 ? '' : (scoreVal >= 88 ? 'is-gold' : 'is-blue');
+          const probPct = e.modelProbability ? (Number(e.modelProbability) * 100).toFixed(1) + '%' : (scoreVal + '%');
 
           const stateBadge = isUsed
             ? '<span class="climb-rank-pill">★ En uso / Seleccionada</span>'
@@ -1012,7 +1022,9 @@
               ? '<span class="climb-rank-pill">Pendiente formación T-60</span>'
               : (e.isTopRecommended
                 ? '<span class="climb-cycle-pill">★ #1 Recomendada</span>'
-                : `<span class="climb-cycle-pill">Aprobada #${e.rank || '-'}</span>`));
+                : `<span class="climb-cycle-pill">Aprobada #${e.rank || (idx + 1)}</span>`));
+
+          const scoreBadge = `<span class="climb-score-pill ${scoreTierClass}" title="Score de probabilidad y solidez estadística (0-100): a mayor score, mayor probabilidad de acierto">SCORE ${scoreVal}/100</span>`;
 
           const actionBtn = isPending
             ? '<button type="button" class="climb-btn climb-btn-sm" disabled title="Alineación oficial T-60 pendiente">Gated T-60</button>'
@@ -1025,6 +1037,7 @@
               <div class="climb-opp-main">
                 <div class="climb-opp-badges">
                   ${stateBadge}
+                  ${scoreBadge}
                   <span style="font-size:11px; color:var(--ds-muted);">${e.competition || ''}</span>
                   <span style="font-family:var(--ds-font-mono); font-size:11px; color:var(--ds-muted);">· ${formatKickoffArt(e.kickoffUtc)}</span>
                 </div>
@@ -1032,6 +1045,11 @@
                 <div class="climb-opp-pick">
                   <strong>${e.selection || '-'}</strong> · ${e.market || ''}${e.line ? ' (' + e.line + ')' : ''}
                 </div>
+                <div class="climb-score-meter">
+                  <div class="climb-score-track" aria-hidden="true"><div class="climb-score-fill ${scoreTierClass}" style="width:${Math.max(10, Math.min(100, scoreVal))}%;"></div></div>
+                  <span style="font-family:var(--ds-font-mono); font-size:10.5px; color:var(--ds-muted);">Prob. estimada <strong style="color:var(--ds-fg);">${probPct}</strong></span>
+                </div>
+                ${e.rationale ? `<div class="climb-opp-rationale">${e.rationale}</div>` : ''}
               </div>
 
               <div class="climb-opp-metrics">
