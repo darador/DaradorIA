@@ -1,7 +1,574 @@
 {
-  "last_updated": "2026-12-03T22:07:13.355Z",
+  "last_updated": "2026-12-04T01:32:45.450Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261204_santiago_castaneda_shots_0_5",
+      "matchId": "fc-bayern-munchen-v-sc-paderborn-07.0tjq22y",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "FC Bayern München vs SC Paderborn 07",
+      "time": "16:30 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "16:30 hs (ART)",
+      "team": "SC Paderborn 07",
+      "opponent": "FC Bayern München",
+      "player": "Santiago Castañeda (FC Bayern München vs SC Paderborn 07)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 2,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.6,
+      "real_prob": 67,
+      "implied_prob": 50,
+      "edge_pct": 17,
+      "ev_pct": "+34.0%",
+      "fair_odds": 1.49,
+      "confidence": "90%",
+      "rationale": "Piso estructural muy superior a @2.00 (50.0% implícita): 90% L10 (9/10), 80% L20 (16/20), 67.5% L40 (27/40) y 84.6% en Bundesliga (11/13). Titular en 5/5 recientes y proyectado en el XI.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T19:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el breakeven (50%) en L10 (90%), L20 (80%), L40 (67.5%), club (58.8%) y liga (84.6%). Validar XI T-60."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Santiago Castañeda cumplió 1+ remate en 9/10 L10 (1.60/p), 16/20 L20 y 27/40 L40 (67.5%), con 5/5 titularidades seguidas.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En SC Paderborn suma 11/13 titularidades en Bundesliga (84.6%) con al menos 1 disparo, llegando desde media distancia.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Bundesliga (16:30 ART). Visita al Allianz Arena donde Bayern adelanta bloque y concede transiciones de media distancia.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 2.00 (Paddy Power; Bet365 @1.73, Coral @1.80). Probabilidad conservadora 67.0% vs 50.0% implícita → Cuota justa 1.49 · Edge +17.0% · EV +34.0%.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en el XI predicho (5/5 titularidades recientes); confirmar planilla oficial a las 15:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261204_bologna_sot_3_5",
+      "matchId": "bologna-v-roma.147yxsg",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Bologna vs Roma",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Bologna",
+      "opponent": "Roma",
+      "player": "Bologna (Equipo)",
+      "market": "Remates al arco de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.8,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "73% (11/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 4.8,
+      "real_prob": 70,
+      "implied_prob": 55.6,
+      "edge_pct": 14.4,
+      "ev_pct": "+26.0%",
+      "fair_odds": 1.43,
+      "confidence": "89%",
+      "rationale": "Fuerte convergencia en Serie A: Bologna registró 4+ remates al arco en 100% L5 (5/5), 80% L10 (8/10) y 73% L15 tanto en Serie A como en todas las competiciones; Roma concedió 4+ en 60% L5/L10 y 67% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T19:45:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5 y 80% L10 propio en Serie A frente a Roma (67% L15 concesión) a cuota @1.80 en bet365."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de equipo en el Renato Dall'Ara: múltiples vías de remate a puerta entre puntas y segunda línea.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bologna superó 3.5 remates al arco en 5/5 L5, 8/10 L10 y 11/15 L15 en Serie A; Roma permite 5.33 al arco como visitante.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Viernes nocturno de Serie A (16:45 ART) en Bolonia: localía intensa y duelo directo de zona europea.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Más de 3.5 @ 1.80 (bet365). Probabilidad 70.0% vs 55.6% implícita → Cuota justa 1.43 · Edge +14.4% · EV +26.0%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado sin riesgo de rotación individual; confirmar frente ofensivo titular de Bologna T-60.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261204_al_faisaly_goals_0_5",
+      "matchId": "al-ahli-v-al-faisaly.0s4kdtj",
+      "league": "Saudi Pro League",
+      "league_badge": "🇸🇦 Saudi Pro League",
+      "match": "Al-Ahli vs Al-Faisaly",
+      "time": "12:15 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "12:15 hs (ART)",
+      "team": "Al-Faisaly",
+      "opponent": "Al-Ahli",
+      "player": "Al-Faisaly (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.67,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.5,
+      "real_prob": 74,
+      "implied_prob": 59.9,
+      "edge_pct": 14.1,
+      "ev_pct": "+23.6%",
+      "fair_odds": 1.35,
+      "confidence": "89%",
+      "rationale": "Doble simetría 80%+ en liga: Al-Faisaly anotó en 100% L5 (5/5), 80% L10 y 80% L15, mientras Al-Ahli recibió gol en 80% L5, 80% L10 y 80% L15 en Saudi Pro League.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T15:15:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Cruce exacto 100% L5 / 80% L10-L15 propio vs 80% L5-L10-L15 concesión de Al-Ahli a @1.67."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de gol visitante: independiente de un único ejecutante.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Al-Faisaly encadena 5 partidos seguidos anotando (12/15 L15) y Al-Ahli encajó en 12 de sus últimos 15 duelos.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Saudi Pro League (12:15 ART): ritmo abierto con transiciones frecuentes ante defensas adelantadas.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.67 (bet365). Probabilidad 74.0% vs 59.9% implícita → Cuota justa 1.35 · Edge +14.1% · EV +23.6%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Validar bajas de última hora en el ataque de Al-Faisaly a las 11:15 ART.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261204_casper_tengstedt_sot_0_5",
+      "matchId": "toulouse-v-paris-saint-germain.1658xr5",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "Toulouse vs Paris Saint-Germain",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Toulouse",
+      "opponent": "Paris Saint-Germain",
+      "player": "Casper Tengstedt (Toulouse vs Paris Saint-Germain)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "73% (11/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 76,
+      "implied_prob": 65.2,
+      "edge_pct": 10.8,
+      "ev_pct": "+16.3%",
+      "fair_odds": 1.32,
+      "confidence": "89%",
+      "rationale": "Rendimiento explosivo desde su llegada a Toulouse: 7/8 titularidades (87.5%, 1.38 SOT/p), 9/10 L10 (90%), 17/20 L20 con Super Sub (85%) y 18/21 como LST (85.7%). Super Sub activo en Bet365.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 80,
+      "sample_size": 20,
+      "model_applied": "StatsHub-SuperSub-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "90% L10, 87.5% en Toulouse y protección Bet365 Super Sub. Titular en 5/5 recientes y en XI predicho."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Casper Tengstedt acertó 1+ tiro al arco en 9/10 L10 (1.40/p) y 7/8 titularidades en Toulouse (87.5%).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Toulouse registra 90% L10 superando 3.5 tiros al arco de equipo y Tengstedt concentra la finalización como LST (85.7% hit rate).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 (16:45 ART) en Toulouse ante PSG; con Super Sub activo en Bet365 se elimina el riesgo de cambio temprano.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.53 (bet365 Super Sub). Probabilidad 76.0% vs 65.2% implícita → Cuota justa 1.32 · Edge +10.8% · EV +16.3%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Titular en los últimos 5 juegos y proyectado en el XI inicial; confirmar planilla oficial a las 15:45 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261204_harrison_burrows_shots_0_5",
+      "matchId": "sheffield-united-v-west-ham-united.10ap0ze",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Sheffield United vs West Ham United",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Sheffield United",
+      "opponent": "West Ham United",
+      "player": "Harrison Burrows (Sheffield United vs West Ham United)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.38,
+      "real_prob": 76,
+      "implied_prob": 65.4,
+      "edge_pct": 10.6,
+      "ev_pct": "+16.3%",
+      "fair_odds": 1.32,
+      "confidence": "90%",
+      "rationale": "Muestra masiva e irrefutable de 100 titularidades: 70.0% carrera (70/100), 70.0% L40 (28/40), 80.0% L20 (16/20), 80.0% L10 y 77.4% de local en Bramall Lane (41/53, media 1.38 remates/p).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 100,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el breakeven (65.4%) en TODAS las muestras: 80% L10/L20, 70% L40/L100 y 77.4% de local. Titular fijo (5/5)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Harrison Burrows suma 8/10 L10, 16/20 L20, 28/40 L40 y 41/53 como local (77.4%), ejecutando pelota parada y subidas por izquierda.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En Sheffield United cumplió en 59/84 titularidades (70.2%) y disputa los 90 minutos de forma regular.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Viernes de Championship en Bramall Lane (17:00 ART): duelo de alto volumen ofensivo ante West Ham.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.53 (BetVictor; Bet365 @1.50). Probabilidad 76.0% vs 65.4% implícita → Cuota justa 1.32 · Edge +10.6% · EV +16.3%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 5/5 titularidades consecutivas y en el XI predicho; confirmar planilla oficial T-60.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261204_laurin_curda_shots_0_5",
+      "matchId": "fc-bayern-munchen-v-sc-paderborn-07.0tjq22y",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "FC Bayern München vs SC Paderborn 07",
+      "time": "16:30 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "16:30 hs (ART)",
+      "team": "SC Paderborn 07",
+      "opponent": "FC Bayern München",
+      "player": "Laurin Curda (FC Bayern München vs SC Paderborn 07)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.62,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "73% (11/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.65,
+      "real_prob": 72,
+      "implied_prob": 61.9,
+      "edge_pct": 10.1,
+      "ev_pct": "+16.6%",
+      "fair_odds": 1.39,
+      "confidence": "88%",
+      "rationale": "Carrilero derecho con volumen sostenido y protección Bet365 Super Sub: 80% L10 (8/10), 72.5% L40 (29/40, 1.65 remates/p), 76.9% en Bundesliga (10/13) y 74.5% como RWB (38/51) vs 61.9% implícita.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T19:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-SuperSub-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera breakeven (61.9%) en L10 (80%), L40 (72.5%), liga (76.9%) y posición RWB (74.5%) con Super Sub Bet365."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Laurin Curda cumplió en 8/10 L10, 29/40 L40 (72.5%) y 38/51 como carrilero derecho (74.5%).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En Bundesliga acumula 10/13 titularidades con remate (76.9%), llegando al segundo palo y balón parado.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Bundesliga (16:30 ART). Super Sub activo en Bet365 protege la jugada ante cualquier relevo táctico.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.62 (bet365 Super Sub). Probabilidad 72.0% vs 61.9% implícita → Cuota justa 1.39 · Edge +10.1% · EV +16.6%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Titular en 5/5 partidos recientes y proyectado en el XI inicial; confirmar alineación oficial a las 15:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261204_morato_fouls_0_5",
+      "matchId": "sheffield-united-v-west-ham-united.10ap0ze",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Sheffield United vs West Ham United",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-04",
+      "eventDateLocal": "2026-12-04",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "West Ham United",
+      "opponent": "Sheffield United",
+      "player": "Morato (Sheffield United vs West Ham United)",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.1,
+      "real_prob": 75,
+      "implied_prob": 65.2,
+      "edge_pct": 9.8,
+      "ev_pct": "+14.8%",
+      "fair_odds": 1.33,
+      "confidence": "88%",
+      "rationale": "Convergencia de perfil físico y matchup: Morato cometió falta en 100% L5 (5/5), 80% L10 (8/10), 80% L20 (16/20) y 72.7% en West Ham (8/11), frente a un Sheffield United que provoca 14.44 faltas/p de local (vs 11.33 media liga).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-04T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 85,
+      "sample_size": 20,
+      "model_applied": "StatsHub-Matchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 80% L10/L20, 72.7% en West Ham y matchup top en faltas recibidas por Sheffield (14.44/p). Validar XI T-60."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Morato registra 5/5 L5, 8/10 L10 (1.10/p) y 16/20 L20 cometiendo al menos 1 falta.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Desde su llegada a West Ham jugó como lateral/central izquierdo cumpliendo en 8/11 titularidades (72.7%).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Sheffield United provoca 14.44 faltas/p en Bramall Lane (+27% sobre la media de Championship de 11.33), escenario ideal para duelos físicos.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 0.5 @ 1.53 (bet365; el resto paga @1.20-@1.36). Probabilidad 75.0% vs 65.2% implícita → Cuota justa 1.33 · Edge +9.8% · EV +14.8%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Proyectado en el XI titular y apto físicamente; confirmar planilla oficial a las 16:00 ART.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
     {
       "id": "pick_20261203_den_bosch_corners_2_5",
       "matchId": "afc-ajax-v-fc-den-bosch.03jgw2a",
@@ -32,16 +599,16 @@
       "rationale": "Doble convergencia extrema: FC Den Bosch superó 2.5 córners en 100% L5, 90% L10 y 93% L15, mientras Ajax concedió 3+ córners en 80% L5 y 90% L10.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-03T20:00:00Z",
-      "lineup_status": "PENDIENTE_ACTA",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -81,7 +648,10 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 córner total (1 PT · 0 ST · Ajax 5-2 Den Bosch)",
+      "profit_units": -1,
+      "settled_at": "2026-12-04T01:32:45.450Z"
     },
     {
       "id": "pick_20261203_clayton_diandy_shots_1_5",
@@ -26016,34 +26586,82 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-03T22:07:13.355Z",
+  "last_settled_at": "2026-12-04T01:32:45.450Z",
   "parlays": [
+    {
+      "id": "parlay-safe-20261204",
+      "name": "Combinada Conservadora (04-12)",
+      "type": "Conservadora",
+      "confidence": "Confianza Máxima · 04/12/2026",
+      "target_odds": 2.3,
+      "suggested_stake": "0.5% - 1%",
+      "legs": [
+        {
+          "match": "Pisa vs Sampdoria (Serie B · 16:30 ART)",
+          "selection": "Sampdoria — Más de 0.5 Goles (100% L5 · 90% L10 vs Pisa 80% concesión)",
+          "odds": 1.5
+        },
+        {
+          "match": "Sheffield United vs West Ham (Championship · 17:00 ART)",
+          "selection": "Harrison Burrows — Más de 0.5 Remates (80% L10/L20 · 77.4% local)",
+          "odds": 1.53
+        }
+      ],
+      "rationale": "Dos selecciones independientes de altísimo piso estadístico: Sampdoria anotó en 9/10 L10 (5/5 L5) frente a un Pisa que encajó en 8/10 L10 y 12/15 L15, y Harrison Burrows suma 77.4% de local (41/53) y 80% L10/L20 en Bramall Lane."
+    },
+    {
+      "id": "parlay-value-20261204",
+      "name": "Combinada de Valor (+EV) (04-12)",
+      "type": "Valor",
+      "confidence": "Alto Valor Esperado · 04/12/2026",
+      "target_odds": 5.51,
+      "suggested_stake": "0.5%",
+      "legs": [
+        {
+          "match": "FC Bayern München vs SC Paderborn 07 (Bundesliga · 16:30 ART)",
+          "selection": "Santiago Castañeda — Más de 0.5 Remates (90% L10 · 84.6% Bundesliga)",
+          "odds": 2
+        },
+        {
+          "match": "Bologna vs Roma (Serie A · 16:45 ART)",
+          "selection": "Bologna — Más de 3.5 Remates al Arco (100% L5 · 80% L10)",
+          "odds": 1.8
+        },
+        {
+          "match": "Toulouse vs Paris Saint-Germain (Ligue 1 · 16:45 ART)",
+          "selection": "Casper Tengstedt — Más de 0.5 Remates al Arco (90% L10 · Super Sub)",
+          "odds": 1.53
+        }
+      ],
+      "rationale": "Trío independiente de mañana 04-12 con edges estructurales verificados: Castañeda (@2.00 con 90% L10 y 67.5% L40), Bologna (5/5 L5 y 8/10 L10 en remates a puerta) y Tengstedt (87.5% en Toulouse con protección Bet365 Super Sub)."
+    },
     {
       "id": "parlay-safe-20261203",
       "name": "Combinada Conservadora (03-12)",
       "type": "Conservadora",
-      "confidence": "Confianza Máxima · 03/12/2026",
+      "confidence": "❌ FALLADA (-1.00 U) · 1/2 Acertadas",
       "target_odds": 2.16,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "Bruk-Bet Termalica vs Jagiellonia (Puchar Polski · 13:00 ART)",
-          "selection": "Bruk-Bet Termalica — Más de 0.5 Goles (15/15 L15)",
+          "selection": "❌ Bruk-Bet Termalica — 0 goles (0-3 FT)",
           "odds": 1.44
         },
         {
           "match": "Tottenham Hotspur vs Fulham (Premier League · 17:00 ART)",
-          "selection": "Fulham — Más de 1.5 Tarjetas (Ref P. Tierney: 2.80 al visitante)",
+          "selection": "✅ Fulham — 2 tarjetas amarillas (32' Affengruber, 90+3' Leno)",
           "odds": 1.5
         }
       ],
-      "rationale": "Dos cruces independientes de máxima consistencia: Bruk-Bet Termalica anotó en 15 de sus últimos 15 partidos (100%) y Fulham visita a Tottenham (provoca 90% L10) bajo Paul Tierney (2.80 tarjetas/p al visitante en L10)."
+      "rationale": "Dos cruces independientes de máxima consistencia: Bruk-Bet Termalica anotó en 15 de sus últimos 15 partidos (100%) y Fulham visita a Tottenham (provoca 90% L10) bajo Paul Tierney (2.80 tarjetas/p al visitante en L10).",
+      "status": "PERDIDA"
     },
     {
       "id": "parlay-value-20261203",
       "name": "Combinada de Valor (+EV) (03-12)",
       "type": "Valor",
-      "confidence": "⏳ EN CURSO · 1 Acertada · 1 Anulada · 1 Pendiente",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Acertada · 1 Anulada · 1 Fallada",
       "target_odds": 6.41,
       "suggested_stake": "0.5%",
       "legs": [
@@ -26054,16 +26672,17 @@
         },
         {
           "match": "AFC Ajax vs FC Den Bosch (KNVB Beker · 17:00 ART)",
-          "selection": "FC Den Bosch — Más de 2.5 Córners",
+          "selection": "❌ FC Den Bosch — 1 córner (faltaron 2 · Ajax 5-2 Den Bosch)",
           "odds": 2.2
         },
         {
           "match": "Tottenham Hotspur vs Fulham (Premier League · 17:00 ART)",
-          "selection": "🚫 Gonzalo García — No titular (anulada)",
+          "selection": "🚫 Gonzalo García — Anulada (No titular)",
           "odds": 1.62
         }
       ],
-      "rationale": "Trío independiente de mañana 03-12 con edges estructurales verificados en L10/L15/L40: Kante (90% L10, 87.5% club), Den Bosch (90% L10 vs Ajax 90% concesión) y Gonzalo García (72.7% en Fulham, Super Sub)."
+      "rationale": "Trío independiente de mañana 03-12 con edges estructurales verificados en L10/L15/L40: Kante (90% L10, 87.5% club), Den Bosch (90% L10 vs Ajax 90% concesión) y Gonzalo García (72.7% en Fulham, Super Sub).",
+      "status": "PERDIDA"
     },
     {
       "id": "parlay-safe-20261202",
@@ -26115,6 +26734,6 @@
       "status": "PERDIDA"
     }
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "bookmaker": "bet365"
 }
