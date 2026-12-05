@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T01:49:52.546Z",
+  "last_updated": "2026-12-05T02:14:29.430Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -167,6 +167,88 @@
       }
     },
     {
+      "id": "pick_20261205_le_havre_corners_2_5",
+      "matchId": "rc-lens-v-le-havre.1dk73we",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "RC Lens vs Le Havre",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Le Havre",
+      "opponent": "RC Lens",
+      "player": "Le Havre (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.53,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 4.5,
+      "real_prob": 81,
+      "implied_prob": 65.4,
+      "edge_pct": 15.6,
+      "ev_pct": "+23.9%",
+      "fair_odds": 1.23,
+      "safety_score": 85,
+      "confidence": "91%",
+      "rationale": "Convergencia sólida de doble lado en Ligue 1: Le Havre generó 3+ córners en 80% L5, 90% L10 y 87% L15, frente a un RC Lens que concedió 3+ córners en 100% L5 (5/5), 80% L10 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T19:45:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "90% L10 / 87% L15 propio vs 100% L5 / 80% L10 concesión de Lens en línea corta de 2.5 córners (@1.53)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado de equipo independiente de titularidades; Le Havre supera 2.5 córners con regularidad incluso de visitante.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "RC Lens presiona alto con carrileros y deja bandas abiertas a contragolpes: concedió 3+ córners en sus últimos 5 partidos (100%).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 (16:45 ART): partido de ritmo alto en Bollaert-Delelis que favorece llegadas por banda y despejes.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 2.5 @ 1.53 (BetMGM UK). Probabilidad 81.0% vs 65.4% implícita → Cuota justa 1.23 · Edge +15.6% · EV +23.9%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Pick de máximo score en la segunda barrida (★ 85) con muestra L15 limpia en ambos lados.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
       "id": "pick_20261205_lecce_corners_2_5",
       "matchId": "napoli-v-lecce.0cv1mrh",
       "league": "Serie A",
@@ -244,6 +326,88 @@
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Segundo ancla de la Combinada Conservadora 05-12 por su regularidad perfecta en liga.",
           "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_willem_ii_goals_0_5",
+      "matchId": "willem-ii-tilburg-v-feyenoord.0phpvrq",
+      "league": "Eredivisie",
+      "league_badge": "🇳🇱 Eredivisie",
+      "match": "Willem II Tilburg vs Feyenoord",
+      "time": "12:30 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "12:30 hs (ART)",
+      "team": "Willem II Tilburg",
+      "opponent": "Feyenoord",
+      "player": "Willem II Tilburg (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.73,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.5,
+      "real_prob": 75,
+      "implied_prob": 57.8,
+      "edge_pct": 17.2,
+      "ev_pct": "+29.7%",
+      "fair_odds": 1.33,
+      "safety_score": 84,
+      "confidence": "90%",
+      "rationale": "Feyenoord encajó al menos 1 gol en el 100% L5 (5/5), 100% L10 (10/10) y 80% L15, mientras Willem II Tilburg anotó en el 80% L5, 80% L10 y 80% L15 jugando ahora como local en la liga más goleadora de Europa.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T15:30:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.15,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble 80%+ en L15 con Feyenoord encajando en 10 de sus últimos 10 partidos (100% L10) a cuota @1.73 (BE 57.8%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de gol; basta una anotación local en 90 minutos en Eredivisie.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Willem II marca en 12/15 partidos recientes y Feyenoord acumula 10 partidos seguidos sin arco en cero.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Eredivisie (12:30 ART): Feyenoord sale a buscar el partido de visitante y concede espacios constantes atrás.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.73 (bet365). Probabilidad 75.0% vs 57.8% implícita → Cuota justa 1.33 · Edge +17.2% · EV +29.7%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Uno de los mayores desfasajes de cuota del sábado (+17.2% Edge · +29.8% EV en bet365).",
+          "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
       }
@@ -577,6 +741,88 @@
       }
     },
     {
+      "id": "pick_20261205_derby_county_corners_2_5",
+      "matchId": "middlesbrough-v-derby-county.0d0fznb",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Middlesbrough vs Derby County",
+      "time": "09:30 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "09:30 hs (ART)",
+      "team": "Derby County",
+      "opponent": "Middlesbrough",
+      "player": "Derby County (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.5,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 4.3,
+      "real_prob": 77,
+      "implied_prob": 66.7,
+      "edge_pct": 10.3,
+      "ev_pct": "+15.5%",
+      "fair_odds": 1.3,
+      "safety_score": 82,
+      "confidence": "89%",
+      "rationale": "Simetría perfecta en Championship: Derby County registró 3+ córners en 80% L5, 80% L10 y 80% L15 (idéntico en liga y todas las comps), mientras Middlesbrough concedió 3+ córners en 80% L5, 80% L10 (80% Championship) y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T12:30:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble 80% constante en Championship tanto a favor de Derby como en concesión de Middlesbrough (@1.50)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Sin riesgo de rotaciones individuales; línea corta de 2.5 córners para equipo vertical de Championship.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Derby sostiene 80% en todas las ventanas (L5/L10/L15) y Middlesbrough concede 3+ en 8/10 en liga.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship turno matutino (09:30 ART): duelo inglés directo con juego aéreo y centros laterales.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 2.5 @ 1.50 (BetMGM UK). Probabilidad 77.0% vs 66.7% implícita → Cuota justa 1.3 · Edge +10.3% · EV +15.5%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Ancla sólida de Championship (★ 82) para el Daily y la Combinada Ascenso + Europa.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
       "id": "pick_20261205_wolverhampton_cards_1_5",
       "matchId": "wolverhampton-v-southampton.1sskbvy",
       "league": "Championship",
@@ -741,6 +987,252 @@
       }
     },
     {
+      "id": "pick_20261205_gladbach_corners_2_5",
+      "matchId": "bayer-04-leverkusen-v-borussia-m-gladbac.0bzh1l5",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "Bayer 04 Leverkusen vs Borussia M'gladbach",
+      "time": "11:30 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "11:30 hs (ART)",
+      "team": "Borussia M'gladbach",
+      "opponent": "Bayer 04 Leverkusen",
+      "player": "Borussia M'gladbach (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.73,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 4.9,
+      "real_prob": 73.5,
+      "implied_prob": 57.8,
+      "edge_pct": 15.7,
+      "ev_pct": "+27.2%",
+      "fair_odds": 1.36,
+      "safety_score": 81,
+      "confidence": "89%",
+      "rationale": "Borussia M'gladbach superó 2.5 córners en 100% L5 (5/5), 90% L10 y 80% L15, mientras Bayer Leverkusen concedió 3+ córners en 70% L10 y 73% L15 por su bloque ofensivo alto.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T14:30:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5 / 90% L10 / 80% L15 propio vs 73% L15 concesión de Leverkusen a excelente cuota @1.73 en bet365."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo limpio de riesgo de sustitución; línea de apenas 3 córners.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Gladbach llega en racha de 5/5 (9/10 L10) y Leverkusen concede transiciones rápidas por bandas.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Derbi renano en Bundesliga (11:30 ART): partido abierto de ida y vuelta en el BayArena.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 2.5 @ 1.73 (bet365). Probabilidad 73.5% vs 57.8% implícita → Cuota justa 1.36 · Edge +15.7% · EV +27.2%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Cuota @1.73 bet365 (BE 57.8%) con respaldo muy superior en todas las ventanas.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_terry_devlin_shots_0_5",
+      "matchId": "portsmouth-v-west-bromwich-albion.0z5uz7b",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Portsmouth vs West Bromwich Albion",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Portsmouth",
+      "opponent": "West Bromwich Albion",
+      "player": "Terry Devlin (Portsmouth vs West Brom)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.65,
+      "bookmaker": "Coral",
+      "hit_rate_l15": "93% (14/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.24,
+      "real_prob": 71,
+      "implied_prob": 60.6,
+      "edge_pct": 10.4,
+      "ev_pct": "+17.1%",
+      "fair_odds": 1.41,
+      "safety_score": 80,
+      "confidence": "88%",
+      "rationale": "Lateral con enorme llegada en Fratton Park: 90% L10 (9/10), 72.7% como local en 33 titularidades (24/33 · 1.24 rem/p) y 67.5% en L40 (27/40), muy por encima del 60.6% implícito. Titular 5/5 recientes y sin alertas.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T15:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 88,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "checkBet limpio (5/5 titular, XI predicho): supera BE 60.6% en L10 (90%), local (72.7%) y L40 (67.5%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Terry Devlin remató al menos una vez en 9/10 últimos starts, 24/33 en casa (72.7%) y 27/40 L40 (67.5%).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Portsmouth de local impulsa a sus laterales al ataque y pelota parada; media 1.24 remates/p en casa.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship en Fratton Park (12:00 ART): localía intensa donde Portsmouth empuja al rival.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.65 (Coral). Probabilidad 71.0% vs 60.6% implícita → Cuota justa 1.41 · Edge +10.4% · EV +17.1%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular indiscutido (5/5) y proyectado en el XI; disponible también @1.61 BetVictor / @1.53 bet365.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_lamine_camara_foulswon_1_5",
+      "matchId": "as-monaco-v-angers.1k3tglw",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "AS Monaco vs Angers",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "AS Monaco",
+      "opponent": "Angers",
+      "player": "Lamine Camara (AS Monaco vs Angers)",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.7,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.3,
+      "real_prob": 71,
+      "implied_prob": 58.8,
+      "edge_pct": 12.2,
+      "ev_pct": "+20.7%",
+      "fair_odds": 1.41,
+      "safety_score": 80,
+      "confidence": "88%",
+      "rationale": "Motor del mediocampo de Mónaco con imán de faltas: recibió 2+ faltas en 90% L10 (9/10), 75% L20 (15/20), 67.5% L40 (27/40) y 61.3% en 80 titularidades en AS Monaco, superando el 58.8% implícito en todas las muestras largas.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "checkBet limpio (XI predicho): supera BE 58.8% en L10 (90%), L20 (75%), L40 (67.5%) y 80 starts en Mónaco (61.3%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Lamine Camara supera 1.5 faltas recibidas en 27/40 L40 (67.5%) y 15/20 L20 (75%).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "AS Monaco dominará posesión en casa ante bloque bajo y friccionado de Angers, aumentando faltas tácticas sobre el mediocentro.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 en Stade Louis II (16:45 ART): duelo asimétrico donde Angers corta avances con falta.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 1.5 @ 1.70 (BetMGM UK). Probabilidad 71.0% vs 58.8% implícita → Cuota justa 1.41 · Edge +12.2% · EV +20.7%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Auditado sin warnings; confirmar titularidad a las 15:45 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
       "id": "pick_20261205_sc_freiburg_cards_1_5",
       "matchId": "sc-freiburg-v-tsg-hoffenheim.1ohouxk",
       "league": "Bundesliga",
@@ -823,6 +1315,498 @@
       }
     },
     {
+      "id": "pick_20261205_hertha_bsc_corners_4_5",
+      "matchId": "hannover-96-v-hertha-bsc.1fdle8v",
+      "league": "2. Bundesliga",
+      "league_badge": "🇩🇪 2. Bundesliga",
+      "match": "Hannover 96 vs Hertha BSC",
+      "time": "16:30 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "16:30 hs (ART)",
+      "team": "Hertha BSC",
+      "opponent": "Hannover 96",
+      "player": "Hertha BSC (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 4.5",
+      "odds": 1.68,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10 liga)",
+      "hit_rate_l5": "60% (3/5)",
+      "avg_per_game": 6.1,
+      "real_prob": 73,
+      "implied_prob": 59.5,
+      "edge_pct": 13.5,
+      "ev_pct": "+22.6%",
+      "fair_odds": 1.37,
+      "safety_score": 79,
+      "confidence": "87%",
+      "rationale": "Doble 80% específico de 2. Bundesliga: Hertha BSC alcanzó 5+ córners en 80% L10 en liga (80% L15 en todas las comps) frente a un Hannover 96 que concedió 5+ córners en 80% L10 de 2. Bundesliga (70% L10 todas).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T19:30:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble 80% en 2. Bundesliga (propio y rival) y 80% L15 de Hertha frente a BE 59.5% (@1.68)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de 2. Bundesliga sin exposición a rotaciones individuales.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hertha sostiene alto volumen exterior (80% L15) y Hannover cede 5+ córners en 8 de sus últimos 10 partidos de liga.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Partido estelar nocturno de 2. Bundesliga (16:30 ART): choque ofensivo entre dos históricos.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 4.5 @ 1.68 (BetMGM UK). Probabilidad 73.0% vs 59.5% implícita → Cuota justa 1.37 · Edge +13.5% · EV +22.6%.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mejor oportunidad auditada en 2. Bundesliga (★ 79 · Edge +13.5% · EV +22.6%).",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_auxerre_goals_0_5",
+      "matchId": "lille-v-auxerre.0521ir1",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "Lille vs Auxerre",
+      "time": "13:15 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "13:15 hs (ART)",
+      "team": "Auxerre",
+      "opponent": "Lille",
+      "player": "Auxerre (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.8,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "60% (3/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 71,
+      "implied_prob": 55.6,
+      "edge_pct": 15.4,
+      "ev_pct": "+27.8%",
+      "fair_odds": 1.41,
+      "safety_score": 78,
+      "confidence": "87%",
+      "rationale": "Cuota sobrevalorada por localía de Lille: Auxerre marcó en 87% L15 (13/15) y 80% L10 (además de 100% L15 en 2+ remates al arco), mientras Lille encajó gol en 80% L5 y 80% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T16:15:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Auxerre 87% L15 / 80% L10 anotando vs Lille 80% L5/L10 encajando gol a @1.80 en bet365 (BE 55.6%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado de gol de equipo respaldado por el 100% L15 de Auxerre rematando al arco.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lille deja espacios tras pérdida y recibió gol en 8 de sus últimos 10 encuentros.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 (13:15 ART): Auxerre contragolpea muy bien ante equipos de posesión alta.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.80 (bet365). Probabilidad 71.0% vs 55.6% implícita → Cuota justa 1.41 · Edge +15.4% · EV +27.8%.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Gran valor matemático (+15.4% Edge · +27.8% EV) en el techo de nuestro Sweet Spot (@1.80).",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_pietro_beruatto_shots_0_5",
+      "matchId": "juve-stabia-v-benevento.0u8kd82",
+      "league": "Serie B",
+      "league_badge": "🇮🇹 Serie B",
+      "match": "Juve Stabia vs Benevento",
+      "time": "15:30 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "15:30 hs (ART)",
+      "team": "Benevento",
+      "opponent": "Juve Stabia",
+      "player": "Pietro Beruatto (Juve Stabia vs Benevento)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.5,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.45,
+      "real_prob": 74,
+      "implied_prob": 66.7,
+      "edge_pct": 7.3,
+      "ev_pct": "+11.0%",
+      "fair_odds": 1.35,
+      "safety_score": 78,
+      "confidence": "85%",
+      "rationale": "Único prop de jugador limpio de Serie B tras descartar 4 lesionados/suplentes en checkBet: desde su llegada a Benevento remató en 10 de 11 titularidades (90.9%) y 90% L10 (9/10). Nota: el valor existe a @1.50 (en bet365 cotiza @1.22).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T18:30:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.2,
+      "minutes_expected": 82,
+      "sample_size": 20,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "90.9% en Benevento (10/11) y 90% L10 sin warnings de lesión/rol; validar XI oficial T-60 en Serie B y tomar solo >= @1.45."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Pietro Beruatto transformó su volumen ofensivo en Benevento (10/11 starts, 90.9%) frente al 66.7% implícito en Paddy Power.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Benevento utiliza su carril izquierdo con mucha proyección y remate exterior en Serie B.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Derbi de Campania en Serie B (15:30 ART): partido intenso arbitrado por Federico La Penna.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.50 (Paddy Power). Probabilidad 74.0% vs 66.7% implícita → Cuota justa 1.35 · Edge +7.3% · EV +11.0%.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Sin alineación predicha aún en Serie B; imprescindible confirmar titularidad a las 14:30 ART y no pagar menos de @1.45.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_carrarese_sot_3_5",
+      "matchId": "cesena-v-carrarese.1i0w6sb",
+      "league": "Serie B",
+      "league_badge": "🇮🇹 Serie B",
+      "match": "Cesena vs Carrarese",
+      "time": "11:00 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "11:00 hs (ART)",
+      "team": "Carrarese",
+      "opponent": "Cesena",
+      "player": "Carrarese (Equipo)",
+      "market": "Remates al arco de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.69,
+      "bookmaker": "All British Casino",
+      "hit_rate_l15": "60% (9/15)",
+      "hit_rate_l10": "70% (7/10)",
+      "hit_rate_l5": "60% (3/5)",
+      "avg_per_game": 4.3,
+      "real_prob": 70.5,
+      "implied_prob": 59.2,
+      "edge_pct": 11.3,
+      "ev_pct": "+19.1%",
+      "fair_odds": 1.42,
+      "safety_score": 77,
+      "confidence": "85%",
+      "rationale": "Matchup favorable por debilidad defensiva de Cesena en Serie B: Cesena concedió 4+ remates al arco en el 80% L5, 80% L10 y 80% L15 (idéntico en Serie B y todas las comps), mientras Carrarese registró 4+ en 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T14:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.2,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Cesena concede 4+ SOT en 80% constante (L5/L10/L15) ante un Carrarese de 70% L10 a cuota @1.69 (BE 59.2%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de remates al arco sin exposición a las rotaciones de Serie B.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Cesena permite tiros francos en 12 de sus últimos 15 partidos (80% L15).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie B (11:00 ART): Carrarese es agresivo en transición ante defensas que conceden volumen.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Más de 3.5 @ 1.69 (All British Casino). Probabilidad 70.5% vs 59.2% implícita → Cuota justa 1.42 · Edge +11.3% · EV +19.1%.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mejor mercado colectivo auditado en Serie B (+11.3% Edge · +19.1% EV).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_west_brom_corners_4_5",
+      "matchId": "portsmouth-v-west-bromwich-albion.0z5uz7b",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Portsmouth vs West Bromwich Albion",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "West Bromwich Albion",
+      "opponent": "Portsmouth",
+      "player": "West Bromwich Albion (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 4.5",
+      "odds": 1.73,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "60% (3/5)",
+      "avg_per_game": 5.9,
+      "real_prob": 71,
+      "implied_prob": 57.8,
+      "edge_pct": 13.2,
+      "ev_pct": "+22.8%",
+      "fair_odds": 1.41,
+      "safety_score": 77,
+      "confidence": "86%",
+      "rationale": "West Bromwich Albion generó 5+ córners en el 80% L10 (8/10) y 80% L15 (12/15) en Championship, enfrentando a un Portsmouth que concedió 5+ córners en el 70% L10 y 67% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T15:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.19,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "80% L10 y L15 de West Brom vs 70% L10 concesión de Portsmouth a cuota @1.73 bet365 (BE 57.8%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de córners con fuerte volumen histórico de West Brom en Championship.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "WBA ataca por extremos con centros constantes (12/15 partidos con 5+ córners).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (12:00 ART): choque físico en Fratton Park con múltiples despejes a saque de esquina.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 4.5 @ 1.73 (bet365). Probabilidad 71.0% vs 57.8% implícita → Cuota justa 1.41 · Edge +13.2% · EV +22.8%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Valor sólido en bet365 (+13.2% Edge · +22.8% EV).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_josh_maja_sot_0_5",
+      "matchId": "rc-lens-v-le-havre.1dk73we",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "RC Lens vs Le Havre",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Le Havre",
+      "opponent": "RC Lens",
+      "player": "Josh Maja (RC Lens vs Le Havre)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.91,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "73% (11/15)",
+      "hit_rate_l10": "90% (9/10 SS)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.15,
+      "real_prob": 67,
+      "implied_prob": 52.4,
+      "edge_pct": 14.6,
+      "ev_pct": "+28.0%",
+      "fair_odds": 1.49,
+      "safety_score": 77,
+      "confidence": "86%",
+      "rationale": "Excelente precio @1.91 con protección Bet365 Super Sub (BE 52.4%): Josh Maja cumplió en 9/10 L10 Super Sub (90%), 8/9 titularidades en Le Havre Super Sub (88.9%), 75% L20 SS y 60% L40 SS (+7.6% sobre breakeven incluso en muestra de 40 partidos).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.19,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-SuperSub-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "checkBet limpio (4/5 starts, XI predicho) + Bet365 Super Sub activo: 90% L10 SS, 88.9% en Le Havre SS y 60% L40 SS vs 52.4% BE."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Josh Maja lidera el ataque de Le Havre con 88.9% Super Sub desde su llegada y 100% en sus últimos 5.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Le Havre busca transiciones directas a su #9 frente a la línea adelantada de RC Lens.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 (16:45 ART): con Super Sub, si Maja sale reemplazado su sustituto mantiene viva la apuesta.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.91 (bet365). Probabilidad 67.0% vs 52.4% implícita → Cuota justa 1.49 · Edge +14.6% · EV +28.0%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Gran relación riesgo/beneficio a @1.91 (+14.6% Edge · +27.9% EV) con protección Super Sub.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
       "id": "pick_20261205_patrizio_masini_fouls_1_5",
       "matchId": "frosinone-v-inter.0cd398w",
       "league": "Serie A",
@@ -900,6 +1884,170 @@
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Apto físicamente y en el XI predicho; confirmar planilla oficial a las 13:00 ART.",
           "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_martial_godo_foulswon_1_5",
+      "matchId": "rc-strasbourg-v-lorient.1ubv7t6",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "RC Strasbourg vs Lorient",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "RC Strasbourg",
+      "opponent": "Lorient",
+      "player": "Martial Godo (Strasbourg vs Lorient)",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.85,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "73% (11/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.1,
+      "real_prob": 64.5,
+      "implied_prob": 54.1,
+      "edge_pct": 10.4,
+      "ev_pct": "+19.3%",
+      "fair_odds": 1.55,
+      "safety_score": 76,
+      "confidence": "84%",
+      "rationale": "Extremo desequilibrante en 1 vs 1 con alta cuota @1.85 (BE 54.1%): recibió 2+ faltas en 90% L10 (9/10), 60% L20, 60% L40 (24/40) y 59.5% en 37 titularidades con Strasbourg. Titular 4/5 recientes y sin alertas.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.21,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "checkBet limpio (4/5 titular, XI predicho): supera BE 54.1% en L10 (90%), L20 (60%), L40 (60%) y club (59.5%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Martial Godo supera 1.5 faltas recibidas en 9/10 últimos starts y en 24/40 L40 (60%).",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Strasbourg de local carga juego sobre sus extremos rápidos frente al bloque defensivo de Lorient.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 en Stade de la Meinau (16:45 ART): duelo favorable para desequilibrio individual.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 1.5 @ 1.85 (BetMGM UK). Probabilidad 64.5% vs 54.1% implícita → Cuota justa 1.55 · Edge +10.4% · EV +19.3%.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en el XI predicho; confirmar alineación T-60 a las 15:45 ART.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261205_greuther_furth_corners_4_5",
+      "matchId": "1-fc-kaiserslautern-v-spvgg-greuther-fur.0gje7qd",
+      "league": "2. Bundesliga",
+      "league_badge": "🇩🇪 2. Bundesliga",
+      "match": "1. FC Kaiserslautern vs SpVgg Greuther Fürth",
+      "time": "09:00 hs (ART)",
+      "date": "2026-12-05",
+      "eventDateLocal": "2026-12-05",
+      "kickoffTimeLocal": "09:00 hs (ART)",
+      "team": "SpVgg Greuther Fürth",
+      "opponent": "1. FC Kaiserslautern",
+      "player": "SpVgg Greuther Fürth (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 4.5",
+      "odds": 1.86,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 6.4,
+      "real_prob": 66,
+      "implied_prob": 53.8,
+      "edge_pct": 12.2,
+      "ev_pct": "+22.8%",
+      "fair_odds": 1.52,
+      "safety_score": 75,
+      "confidence": "84%",
+      "rationale": "Volumen imparable de córners en 2. Bundesliga: Greuther Fürth alcanzó 5+ córners en 100% L5 (5/5), 90% L10 (90% en 2. Bundesliga) y 87% L15 (13/15), mientras Kaiserslautern concedió 5+ en 60% L10 (y 4+ en 90% L10 / 87% L15).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-05T12:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.21,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5 / 90% L10 / 87% L15 propio en línea +4.5 @1.86 (BE 53.8%); alternativa ultra segura: +3.5 córners @1.45 (doble 90% L10)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de córners en 2. Bundesliga con 13/15 aciertos recientes.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Greuther Fürth promedia altísimo volumen por banda y Kaiserslautern cede tiros (90% L10 concediendo 12+ remates).",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Primer turno alemán del sábado (09:00 ART): partido vertiginoso en el Betzenberg.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 4.5 @ 1.86 (BetMGM UK). Probabilidad 66.0% vs 53.8% implícita → Cuota justa 1.52 · Edge +12.2% · EV +22.8%.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Segunda mejor oportunidad de 2. Bundesliga (+12.2% Edge · +22.8% EV).",
+          "confidenceScore": 0.84,
           "recommendation": "FAVORABLE"
         }
       }
@@ -19344,7 +20492,7 @@
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-03T22:07:13.355Z",
+  "updated_at": "2026-12-05T02:14:29.430Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -28337,6 +29485,32 @@
         }
       ],
       "rationale": "Trío 100% Bundesliga con protección Bet365 Super Sub en las 3 selecciones y tres partidos independientes de alto ritmo ofensivo."
+    },
+    {
+      "id": "parlay-ascenso-europa-20261205",
+      "name": "Combinada Ascenso + Europa (05-12)",
+      "type": "Valor",
+      "confidence": "Segunda Barrida +EV · 05/12/2026",
+      "target_odds": 4.36,
+      "suggested_stake": "0.5%",
+      "legs": [
+        {
+          "match": "Middlesbrough vs Derby County (Championship · 09:30 ART)",
+          "selection": "Derby County — Más de 2.5 Córners (doble 80% Championship · ★ 82)",
+          "odds": 1.5
+        },
+        {
+          "match": "Willem II Tilburg vs Feyenoord (Eredivisie · 12:30 ART)",
+          "selection": "Willem II Tilburg — Más de 0.5 Goles (Feyenoord 100% L10 encajando · ★ 84)",
+          "odds": 1.73
+        },
+        {
+          "match": "Hannover 96 vs Hertha BSC (2. Bundesliga · 16:30 ART)",
+          "selection": "Hertha BSC — Más de 4.5 Córners (doble 80% 2. Bundesliga · ★ 79)",
+          "odds": 1.68
+        }
+      ],
+      "rationale": "Trío independiente de la segunda barrida combinando Championship, Eredivisie y 2. Bundesliga con convergencias 80%+ en las tres ligas y sin solapamiento con las otras combinadas."
     },
     {
       "id": "parlay-europe-20261204",
