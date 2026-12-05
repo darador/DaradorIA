@@ -1,0 +1,6095 @@
+{
+  "subphase": "C2_EMPIRICAL_BAYES_TEAM_PROPS",
+  "generatedAtUtc": "2026-12-05T11:35:58.398Z",
+  "isolationGuarantee": "EXPERIMENTAL_SHADOW_ONLY — sin cambios en PredictionEngine V1, RiskManager, aprobaciones ni ledger histórico.",
+  "dataAudit": {
+    "coreTeamPropsCount": 78,
+    "coreDistinctMatches": 67,
+    "coreCorrelatedMatches": 9,
+    "maxPicksSameMatch": 4,
+    "meanPicksPerMatch": 1.164,
+    "effectiveSampleSizeConservative": 72.1,
+    "dobleOportunidadExcludedFromCore": 7,
+    "exactDuplicatesRemoved": 0,
+    "closingOddsAvailable": 0,
+    "oppositeOddsAvailable": 0,
+    "dateMin": "2026-11-19",
+    "dateMax": "2026-12-04",
+    "distinctDates": 13,
+    "distinctLeagues": 25,
+    "sumClusterSizesSq": 106
+  },
+  "chronologicalSplit": {
+    "trainWarmup": {
+      "dates": "2026-11-19 -> 2026-11-23",
+      "n": 31,
+      "nMatches": 26
+    },
+    "validation": {
+      "dates": "2026-11-24 -> 2026-11-26",
+      "n": 29,
+      "nMatches": 26
+    },
+    "testHoldout": {
+      "dates": "2026-11-29 -> 2026-12-04",
+      "n": 18,
+      "nMatches": 15
+    },
+    "expandingOosTotal": {
+      "dates": "2026-11-24 -> 2026-12-04",
+      "n": 47,
+      "nMatches": 41
+    }
+  },
+  "validationRegularizationSelection": {
+    "selectedL2Lambda": 4,
+    "sweep": {
+      "l2_4": {
+        "validationN": 29,
+        "brierEbMktShin": 0.23804,
+        "logLossEbMktShin": 0.66954,
+        "brierEbMktProp": 0.23785,
+        "logLossEbMktProp": 0.6691
+      },
+      "l2_8": {
+        "validationN": 29,
+        "brierEbMktShin": 0.23844,
+        "logLossEbMktShin": 0.67034,
+        "brierEbMktProp": 0.23835,
+        "logLossEbMktProp": 0.67009
+      },
+      "l2_16": {
+        "validationN": 29,
+        "brierEbMktShin": 0.23886,
+        "logLossEbMktShin": 0.67118,
+        "brierEbMktProp": 0.23885,
+        "logLossEbMktProp": 0.67111
+      },
+      "l2_32": {
+        "validationN": 29,
+        "brierEbMktShin": 0.23925,
+        "logLossEbMktShin": 0.67196,
+        "brierEbMktProp": 0.23932,
+        "logLossEbMktProp": 0.67205
+      }
+    }
+  },
+  "outOfSampleExpandingTotal": {
+    "M0_Current_Model": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 73.92,
+      "overconfidenceGapPp": 10.09,
+      "brier": 0.23308,
+      "logLoss": 0.65902,
+      "ece": 0.1009,
+      "extremeLossPenalties": 6,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 15.21,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 47,
+          "wins": 30,
+          "winRatePct": 63.8,
+          "profitU": 1.69,
+          "roiPct": 3.6
+        },
+        "evGe5Pct": {
+          "bets": 45,
+          "wins": 28,
+          "winRatePct": 62.2,
+          "profitU": 1.25,
+          "roiPct": 2.8
+        },
+        "evGe7Pct": {
+          "bets": 45,
+          "wins": 28,
+          "winRatePct": 62.2,
+          "profitU": 1.25,
+          "roiPct": 2.8
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "60-69%",
+          "n": 8,
+          "meanPredPct": 67.7,
+          "observedWinPct": 50,
+          "gapPct": 17.7,
+          "wilson95Pct": [
+            21.5,
+            78.5
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 34,
+          "meanPredPct": 74,
+          "observedWinPct": 64.7,
+          "gapPct": 9.3,
+          "wilson95Pct": [
+            47.9,
+            78.5
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 5,
+          "meanPredPct": 83.6,
+          "observedWinPct": 80,
+          "gapPct": 3.6,
+          "wilson95Pct": [
+            37.6,
+            96.4
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": null,
+        "logLossDiff": null
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00356,
+          "ci95Low": -0.04209,
+          "ci95High": 0.04881,
+          "pValueTwoSided": 0.9,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00886,
+          "ci95Low": -0.09409,
+          "ci95High": 0.11015,
+          "pValueTwoSided": 0.892,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    },
+    "M1_No_Shrinkage": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 84.82,
+      "overconfidenceGapPp": 20.99,
+      "brier": 0.28095,
+      "logLoss": 1.29253,
+      "ece": 0.2213,
+      "extremeLossPenalties": 12,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 26.11,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 45,
+          "wins": 28,
+          "winRatePct": 62.2,
+          "profitU": 0.9,
+          "roiPct": 2
+        },
+        "evGe5Pct": {
+          "bets": 43,
+          "wins": 27,
+          "winRatePct": 62.8,
+          "profitU": 1.61,
+          "roiPct": 3.7
+        },
+        "evGe7Pct": {
+          "bets": 41,
+          "wins": 26,
+          "winRatePct": 63.4,
+          "profitU": 2.39,
+          "roiPct": 5.8
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "60-69%",
+          "n": 3,
+          "meanPredPct": 64.4,
+          "observedWinPct": 33.3,
+          "gapPct": 31.1,
+          "wilson95Pct": [
+            6.1,
+            79.2
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 7,
+          "meanPredPct": 72.4,
+          "observedWinPct": 57.1,
+          "gapPct": 15.2,
+          "wilson95Pct": [
+            25,
+            84.2
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 12,
+          "meanPredPct": 81.1,
+          "observedWinPct": 83.3,
+          "gapPct": -2.2,
+          "wilson95Pct": [
+            55.2,
+            95.3
+          ]
+        },
+        {
+          "bucket": ">=90%",
+          "n": 25,
+          "meanPredPct": 92.5,
+          "observedWinPct": 60,
+          "gapPct": 32.5,
+          "wilson95Pct": [
+            40.7,
+            76.6
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.04787,
+          "ci95Low": 0.00447,
+          "ci95High": 0.09537,
+          "pValueTwoSided": 0.028,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.63351,
+          "ci95Low": 0.0288,
+          "ci95High": 1.44728,
+          "pValueTwoSided": 0.02,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.05143,
+          "ci95Low": -0.03285,
+          "ci95High": 0.13705,
+          "pValueTwoSided": 0.26,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.64238,
+          "ci95Low": -0.02953,
+          "ci95High": 1.48356,
+          "pValueTwoSided": 0.067,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    },
+    "M2_Fixed_BetaBinomial": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 71.35,
+      "overconfidenceGapPp": 7.52,
+      "brier": 0.24015,
+      "logLoss": 0.67786,
+      "ece": 0.0937,
+      "extremeLossPenalties": 3,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 12.63,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 41,
+          "wins": 26,
+          "winRatePct": 63.4,
+          "profitU": 2.39,
+          "roiPct": 5.8
+        },
+        "evGe5Pct": {
+          "bets": 35,
+          "wins": 21,
+          "winRatePct": 60,
+          "profitU": 0.73,
+          "roiPct": 2.1
+        },
+        "evGe7Pct": {
+          "bets": 34,
+          "wins": 21,
+          "winRatePct": 61.8,
+          "profitU": 1.73,
+          "roiPct": 5.1
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 1,
+          "meanPredPct": 56.5,
+          "observedWinPct": 100,
+          "gapPct": -43.5,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 18,
+          "meanPredPct": 67.5,
+          "observedWinPct": 61.1,
+          "gapPct": 6.4,
+          "wilson95Pct": [
+            38.6,
+            79.7
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 27,
+          "meanPredPct": 74,
+          "observedWinPct": 66.7,
+          "gapPct": 7.4,
+          "wilson95Pct": [
+            47.8,
+            81.4
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 1,
+          "meanPredPct": 82.6,
+          "observedWinPct": 0,
+          "gapPct": 82.6,
+          "wilson95Pct": [
+            0,
+            79.3
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.00707,
+          "ci95Low": -0.01143,
+          "ci95High": 0.02384,
+          "pValueTwoSided": 0.404,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.01885,
+          "ci95Low": -0.03078,
+          "ci95High": 0.06308,
+          "pValueTwoSided": 0.398,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.01063,
+          "ci95Low": -0.03453,
+          "ci95High": 0.05612,
+          "pValueTwoSided": 0.668,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.02771,
+          "ci95Low": -0.0728,
+          "ci95High": 0.13118,
+          "pValueTwoSided": 0.612,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    },
+    "M3a_Market_Prop": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 58.24,
+      "overconfidenceGapPp": -5.59,
+      "brier": 0.22987,
+      "logLoss": 0.65102,
+      "ece": 0.0587,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": -0.47,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 30,
+          "meanPredPct": 54.4,
+          "observedWinPct": 63.3,
+          "gapPct": -9,
+          "wilson95Pct": [
+            45.5,
+            78.1
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 13,
+          "meanPredPct": 61.9,
+          "observedWinPct": 61.5,
+          "gapPct": 0.4,
+          "wilson95Pct": [
+            35.5,
+            82.3
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 4,
+          "meanPredPct": 75.4,
+          "observedWinPct": 75,
+          "gapPct": 0.4,
+          "wilson95Pct": [
+            30.1,
+            95.4
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.00321,
+          "ci95Low": -0.04861,
+          "ci95High": 0.04368,
+          "pValueTwoSided": 0.918,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": -0.00799,
+          "ci95Low": -0.11005,
+          "ci95High": 0.09726,
+          "pValueTwoSided": 0.911,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00036,
+          "ci95Low": -0.00143,
+          "ci95High": 0.002,
+          "pValueTwoSided": 0.639,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00087,
+          "ci95Low": -0.00322,
+          "ci95High": 0.00451,
+          "pValueTwoSided": 0.601,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    },
+    "M3b_Market_Shin": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 58.71,
+      "overconfidenceGapPp": -5.12,
+      "brier": 0.22951,
+      "logLoss": 0.65016,
+      "ece": 0.1029,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 0,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 27,
+          "meanPredPct": 54,
+          "observedWinPct": 66.7,
+          "gapPct": -12.7,
+          "wilson95Pct": [
+            47.8,
+            81.4
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 16,
+          "meanPredPct": 62.2,
+          "observedWinPct": 56.3,
+          "gapPct": 6,
+          "wilson95Pct": [
+            33.2,
+            76.9
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 3,
+          "meanPredPct": 75.3,
+          "observedWinPct": 66.7,
+          "gapPct": 8.7,
+          "wilson95Pct": [
+            20.8,
+            93.9
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 1,
+          "meanPredPct": 80.6,
+          "observedWinPct": 100,
+          "gapPct": -19.4,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.00356,
+          "ci95Low": -0.04806,
+          "ci95High": 0.04213,
+          "pValueTwoSided": 0.9,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": -0.00886,
+          "ci95Low": -0.10953,
+          "ci95High": 0.09413,
+          "pValueTwoSided": 0.892,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": null,
+        "logLossDiff": null
+      }
+    },
+    "M4_EB_Hierarchical_StatsOnly": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 62.05,
+      "overconfidenceGapPp": -1.77,
+      "brier": 0.2371,
+      "logLoss": 0.66758,
+      "ece": 0.0405,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 3.34,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 21,
+          "wins": 13,
+          "winRatePct": 61.9,
+          "profitU": 2.1,
+          "roiPct": 10
+        },
+        "evGe5Pct": {
+          "bets": 17,
+          "wins": 11,
+          "winRatePct": 64.7,
+          "profitU": 2.75,
+          "roiPct": 16.2
+        },
+        "evGe7Pct": {
+          "bets": 12,
+          "wins": 7,
+          "winRatePct": 58.3,
+          "profitU": 0.74,
+          "roiPct": 6.2
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 8,
+          "meanPredPct": 57.9,
+          "observedWinPct": 75,
+          "gapPct": -17.1,
+          "wilson95Pct": [
+            40.9,
+            92.9
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 39,
+          "meanPredPct": 62.9,
+          "observedWinPct": 61.5,
+          "gapPct": 1.4,
+          "wilson95Pct": [
+            45.9,
+            75.1
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.00402,
+          "ci95Low": -0.03046,
+          "ci95High": 0.03717,
+          "pValueTwoSided": 0.776,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00856,
+          "ci95Low": -0.07474,
+          "ci95High": 0.08692,
+          "pValueTwoSided": 0.796,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00758,
+          "ci95Low": -0.01476,
+          "ci95High": 0.03017,
+          "pValueTwoSided": 0.521,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.01742,
+          "ci95Low": -0.02975,
+          "ci95High": 0.06534,
+          "pValueTwoSided": 0.475,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    },
+    "M5a_EB_Market_Anchored_Prop": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 60.7,
+      "overconfidenceGapPp": -3.13,
+      "brier": 0.23211,
+      "logLoss": 0.65572,
+      "ece": 0.1198,
+      "extremeLossPenalties": 1,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 1.99,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 5,
+          "wins": 2,
+          "winRatePct": 40,
+          "profitU": -1.75,
+          "roiPct": -35
+        },
+        "evGe5Pct": {
+          "bets": 2,
+          "wins": 0,
+          "winRatePct": 0,
+          "profitU": -2,
+          "roiPct": -100
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 23,
+          "meanPredPct": 54.9,
+          "observedWinPct": 69.6,
+          "gapPct": -14.7,
+          "wilson95Pct": [
+            49.1,
+            84.4
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 19,
+          "meanPredPct": 63.4,
+          "observedWinPct": 52.6,
+          "gapPct": 10.7,
+          "wilson95Pct": [
+            31.7,
+            72.7
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 4,
+          "meanPredPct": 76,
+          "observedWinPct": 75,
+          "gapPct": 1,
+          "wilson95Pct": [
+            30.1,
+            95.4
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 1,
+          "meanPredPct": 82.4,
+          "observedWinPct": 100,
+          "gapPct": -17.6,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.00096,
+          "ci95Low": -0.04176,
+          "ci95High": 0.03909,
+          "pValueTwoSided": 0.987,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": -0.0033,
+          "ci95Low": -0.09393,
+          "ci95High": 0.0891,
+          "pValueTwoSided": 0.969,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.0026,
+          "ci95Low": -0.00573,
+          "ci95High": 0.01109,
+          "pValueTwoSided": 0.57,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00557,
+          "ci95Low": -0.01234,
+          "ci95High": 0.02431,
+          "pValueTwoSided": 0.582,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    },
+    "M5b_EB_Market_Anchored_Shin": {
+      "n": 47,
+      "nMatches": 41,
+      "wins": 30,
+      "observedWinRatePct": 63.83,
+      "meanPredProbPct": 60.89,
+      "overconfidenceGapPp": -2.94,
+      "brier": 0.2321,
+      "logLoss": 0.65565,
+      "ece": 0.1302,
+      "extremeLossPenalties": 1,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 2.18,
+      "flatRoiAllPicks": {
+        "profitU": 1.69,
+        "roiPct": 3.6
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 4,
+          "wins": 2,
+          "winRatePct": 50,
+          "profitU": -0.75,
+          "roiPct": -18.7
+        },
+        "evGe5Pct": {
+          "bets": 2,
+          "wins": 0,
+          "winRatePct": 0,
+          "profitU": -2,
+          "roiPct": -100
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 23,
+          "meanPredPct": 54.8,
+          "observedWinPct": 69.6,
+          "gapPct": -14.7,
+          "wilson95Pct": [
+            49.1,
+            84.4
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 19,
+          "meanPredPct": 63.7,
+          "observedWinPct": 52.6,
+          "gapPct": 11.1,
+          "wilson95Pct": [
+            31.7,
+            72.7
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 3,
+          "meanPredPct": 75.6,
+          "observedWinPct": 66.7,
+          "gapPct": 8.9,
+          "wilson95Pct": [
+            20.8,
+            93.9
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 2,
+          "meanPredPct": 82.1,
+          "observedWinPct": 100,
+          "gapPct": -17.9,
+          "wilson95Pct": [
+            34.2,
+            100
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.00097,
+          "ci95Low": -0.04167,
+          "ci95High": 0.03923,
+          "pValueTwoSided": 0.987,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": -0.00337,
+          "ci95Low": -0.0942,
+          "ci95High": 0.08691,
+          "pValueTwoSided": 0.963,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00259,
+          "ci95Low": -0.00612,
+          "ci95High": 0.01173,
+          "pValueTwoSided": 0.604,
+          "nPicks": 47,
+          "nClusters": 41
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00549,
+          "ci95Low": -0.01351,
+          "ci95High": 0.02595,
+          "pValueTwoSided": 0.625,
+          "nPicks": 47,
+          "nClusters": 41
+        }
+      }
+    }
+  },
+  "outOfSampleValidationFold": {
+    "M0_Current_Model": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 72.42,
+      "overconfidenceGapPp": 6.9,
+      "brier": 0.2273,
+      "logLoss": 0.64772,
+      "ece": 0.069,
+      "extremeLossPenalties": 3,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 16.35,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        },
+        "evGe5Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        },
+        "evGe7Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "60-69%",
+          "n": 6,
+          "meanPredPct": 67.5,
+          "observedWinPct": 66.7,
+          "gapPct": 0.9,
+          "wilson95Pct": [
+            30,
+            90.3
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 23,
+          "meanPredPct": 73.7,
+          "observedWinPct": 65.2,
+          "gapPct": 8.5,
+          "wilson95Pct": [
+            44.9,
+            81.2
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": null,
+        "logLossDiff": null
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": -0.01173,
+          "ci95Low": -0.07132,
+          "ci95High": 0.04812,
+          "pValueTwoSided": 0.676,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": -0.02358,
+          "ci95Low": -0.15344,
+          "ci95High": 0.10642,
+          "pValueTwoSided": 0.703,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    },
+    "M1_No_Shrinkage": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 89.66,
+      "overconfidenceGapPp": 24.14,
+      "brier": 0.29241,
+      "logLoss": 1.62545,
+      "ece": 0.2828,
+      "extremeLossPenalties": 9,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 33.58,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        },
+        "evGe5Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        },
+        "evGe7Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "70-79%",
+          "n": 2,
+          "meanPredPct": 70,
+          "observedWinPct": 50,
+          "gapPct": 20,
+          "wilson95Pct": [
+            9.5,
+            90.5
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 3,
+          "meanPredPct": 80,
+          "observedWinPct": 100,
+          "gapPct": -20,
+          "wilson95Pct": [
+            43.9,
+            100
+          ]
+        },
+        {
+          "bucket": ">=90%",
+          "n": 24,
+          "meanPredPct": 92.5,
+          "observedWinPct": 62.5,
+          "gapPct": 30,
+          "wilson95Pct": [
+            42.7,
+            78.8
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.06511,
+          "ci95Low": -0.00328,
+          "ci95High": 0.13855,
+          "pValueTwoSided": 0.064,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.97773,
+          "ci95Low": 0.02497,
+          "ci95High": 2.27359,
+          "pValueTwoSided": 0.038,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.05338,
+          "ci95Low": -0.07286,
+          "ci95High": 0.18149,
+          "pValueTwoSided": 0.419,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.95415,
+          "ci95Low": -0.07676,
+          "ci95High": 2.34489,
+          "pValueTwoSided": 0.102,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    },
+    "M2_Fixed_BetaBinomial": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 72.73,
+      "overconfidenceGapPp": 7.22,
+      "brier": 0.23426,
+      "logLoss": 0.66429,
+      "ece": 0.1392,
+      "extremeLossPenalties": 2,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 16.66,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 29,
+          "wins": 19,
+          "winRatePct": 65.5,
+          "profitU": 3.37,
+          "roiPct": 11.6
+        },
+        "evGe5Pct": {
+          "bets": 27,
+          "wins": 17,
+          "winRatePct": 63,
+          "profitU": 2.13,
+          "roiPct": 7.9
+        },
+        "evGe7Pct": {
+          "bets": 27,
+          "wins": 17,
+          "winRatePct": 63,
+          "profitU": 2.13,
+          "roiPct": 7.9
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "60-69%",
+          "n": 6,
+          "meanPredPct": 67.1,
+          "observedWinPct": 83.3,
+          "gapPct": -16.2,
+          "wilson95Pct": [
+            43.6,
+            97
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 23,
+          "meanPredPct": 74.2,
+          "observedWinPct": 60.9,
+          "gapPct": 13.3,
+          "wilson95Pct": [
+            40.8,
+            77.8
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.00696,
+          "ci95Low": -0.0074,
+          "ci95High": 0.02086,
+          "pValueTwoSided": 0.323,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.01657,
+          "ci95Low": -0.02016,
+          "ci95High": 0.05211,
+          "pValueTwoSided": 0.355,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": -0.00477,
+          "ci95Low": -0.06693,
+          "ci95High": 0.05798,
+          "pValueTwoSided": 0.859,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": -0.00702,
+          "ci95Low": -0.14404,
+          "ci95High": 0.13507,
+          "pValueTwoSided": 0.897,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    },
+    "M3a_Market_Prop": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 55.72,
+      "overconfidenceGapPp": -9.8,
+      "brier": 0.23932,
+      "logLoss": 0.67186,
+      "ece": 0.1429,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": -0.35,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 23,
+          "meanPredPct": 54.4,
+          "observedWinPct": 69.6,
+          "gapPct": -15.2,
+          "wilson95Pct": [
+            49.1,
+            84.4
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 6,
+          "meanPredPct": 60.9,
+          "observedWinPct": 50,
+          "gapPct": 10.9,
+          "wilson95Pct": [
+            18.8,
+            81.2
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.01202,
+          "ci95Low": -0.04861,
+          "ci95High": 0.07283,
+          "pValueTwoSided": 0.676,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.02414,
+          "ci95Low": -0.108,
+          "ci95High": 0.15714,
+          "pValueTwoSided": 0.703,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00029,
+          "ci95Low": -0.00143,
+          "ci95High": 0.00191,
+          "pValueTwoSided": 0.701,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00056,
+          "ci95Low": -0.00305,
+          "ci95High": 0.00395,
+          "pValueTwoSided": 0.729,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    },
+    "M3b_Market_Shin": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 56.07,
+      "overconfidenceGapPp": -9.45,
+      "brier": 0.23903,
+      "logLoss": 0.67131,
+      "ece": 0.1565,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 0,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 21,
+          "meanPredPct": 54.1,
+          "observedWinPct": 71.4,
+          "gapPct": -17.3,
+          "wilson95Pct": [
+            50,
+            86.2
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 8,
+          "meanPredPct": 61.2,
+          "observedWinPct": 50,
+          "gapPct": 11.2,
+          "wilson95Pct": [
+            21.5,
+            78.5
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.01173,
+          "ci95Low": -0.04803,
+          "ci95High": 0.0716,
+          "pValueTwoSided": 0.676,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.02358,
+          "ci95Low": -0.1064,
+          "ci95High": 0.15532,
+          "pValueTwoSided": 0.703,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": null,
+        "logLossDiff": null
+      }
+    },
+    "M4_EB_Hierarchical_StatsOnly": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 61.37,
+      "overconfidenceGapPp": -4.15,
+      "brier": 0.23212,
+      "logLoss": 0.65713,
+      "ece": 0.0415,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 5.3,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 15,
+          "wins": 11,
+          "winRatePct": 73.3,
+          "profitU": 4.63,
+          "roiPct": 30.9
+        },
+        "evGe5Pct": {
+          "bets": 14,
+          "wins": 10,
+          "winRatePct": 71.4,
+          "profitU": 3.95,
+          "roiPct": 28.2
+        },
+        "evGe7Pct": {
+          "bets": 10,
+          "wins": 7,
+          "winRatePct": 70,
+          "profitU": 2.74,
+          "roiPct": 27.4
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 7,
+          "meanPredPct": 57.7,
+          "observedWinPct": 71.4,
+          "gapPct": -13.7,
+          "wilson95Pct": [
+            35.9,
+            91.8
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 22,
+          "meanPredPct": 62.5,
+          "observedWinPct": 63.6,
+          "gapPct": -1.1,
+          "wilson95Pct": [
+            43,
+            80.3
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.00482,
+          "ci95Low": -0.03763,
+          "ci95High": 0.04548,
+          "pValueTwoSided": 0.81,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00941,
+          "ci95Low": -0.08906,
+          "ci95High": 0.10329,
+          "pValueTwoSided": 0.83,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": -0.00691,
+          "ci95Low": -0.03332,
+          "ci95High": 0.02164,
+          "pValueTwoSided": 0.614,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": -0.01418,
+          "ci95Low": -0.06823,
+          "ci95High": 0.0441,
+          "pValueTwoSided": 0.611,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    },
+    "M5a_EB_Market_Anchored_Prop": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 57.61,
+      "overconfidenceGapPp": -7.91,
+      "brier": 0.23785,
+      "logLoss": 0.6691,
+      "ece": 0.1623,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 1.54,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 1,
+          "wins": 1,
+          "winRatePct": 100,
+          "profitU": 0.83,
+          "roiPct": 83
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 19,
+          "meanPredPct": 55.3,
+          "observedWinPct": 73.7,
+          "gapPct": -18.4,
+          "wilson95Pct": [
+            51.2,
+            88.2
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 10,
+          "meanPredPct": 62.1,
+          "observedWinPct": 50,
+          "gapPct": 12.1,
+          "wilson95Pct": [
+            23.7,
+            76.3
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.01055,
+          "ci95Low": -0.04407,
+          "ci95High": 0.06564,
+          "pValueTwoSided": 0.697,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.02138,
+          "ci95Low": -0.09953,
+          "ci95High": 0.1441,
+          "pValueTwoSided": 0.72,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": -0.00118,
+          "ci95Low": -0.00954,
+          "ci95High": 0.00701,
+          "pValueTwoSided": 0.769,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": -0.0022,
+          "ci95Low": -0.01941,
+          "ci95High": 0.01456,
+          "pValueTwoSided": 0.785,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    },
+    "M5b_EB_Market_Anchored_Shin": {
+      "n": 29,
+      "nMatches": 26,
+      "wins": 19,
+      "observedWinRatePct": 65.52,
+      "meanPredProbPct": 57.72,
+      "overconfidenceGapPp": -7.8,
+      "brier": 0.23804,
+      "logLoss": 0.66954,
+      "ece": 0.1638,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 1.65,
+      "flatRoiAllPicks": {
+        "profitU": 3.37,
+        "roiPct": 11.62
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 1,
+          "wins": 1,
+          "winRatePct": 100,
+          "profitU": 0.83,
+          "roiPct": 83
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 19,
+          "meanPredPct": 55.2,
+          "observedWinPct": 73.7,
+          "gapPct": -18.5,
+          "wilson95Pct": [
+            51.2,
+            88.2
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 10,
+          "meanPredPct": 62.4,
+          "observedWinPct": 50,
+          "gapPct": 12.4,
+          "wilson95Pct": [
+            23.7,
+            76.3
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.01074,
+          "ci95Low": -0.04393,
+          "ci95High": 0.06584,
+          "pValueTwoSided": 0.692,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": 0.02182,
+          "ci95Low": -0.09867,
+          "ci95High": 0.14482,
+          "pValueTwoSided": 0.709,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": -0.00099,
+          "ci95Low": -0.00945,
+          "ci95High": 0.00711,
+          "pValueTwoSided": 0.804,
+          "nPicks": 29,
+          "nClusters": 26
+        },
+        "logLossDiff": {
+          "meanDiff": -0.00177,
+          "ci95Low": -0.01925,
+          "ci95High": 0.01496,
+          "pValueTwoSided": 0.831,
+          "nPicks": 29,
+          "nClusters": 26
+        }
+      }
+    }
+  },
+  "outOfSampleTestHoldoutFold": {
+    "M0_Current_Model": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 76.33,
+      "overconfidenceGapPp": 15.22,
+      "brier": 0.24238,
+      "logLoss": 0.67722,
+      "ece": 0.1522,
+      "extremeLossPenalties": 3,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 13.37,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 18,
+          "wins": 11,
+          "winRatePct": 61.1,
+          "profitU": -1.68,
+          "roiPct": -9.3
+        },
+        "evGe5Pct": {
+          "bets": 16,
+          "wins": 9,
+          "winRatePct": 56.3,
+          "profitU": -2.12,
+          "roiPct": -13.2
+        },
+        "evGe7Pct": {
+          "bets": 16,
+          "wins": 9,
+          "winRatePct": 56.3,
+          "profitU": -2.12,
+          "roiPct": -13.2
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "60-69%",
+          "n": 2,
+          "meanPredPct": 68,
+          "observedWinPct": 0,
+          "gapPct": 68,
+          "wilson95Pct": [
+            0,
+            65.8
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 11,
+          "meanPredPct": 74.5,
+          "observedWinPct": 63.6,
+          "gapPct": 10.9,
+          "wilson95Pct": [
+            35.4,
+            84.8
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 5,
+          "meanPredPct": 83.6,
+          "observedWinPct": 80,
+          "gapPct": 3.6,
+          "wilson95Pct": [
+            37.6,
+            96.4
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": null,
+        "logLossDiff": null
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.02819,
+          "ci95Low": -0.03902,
+          "ci95High": 0.10244,
+          "pValueTwoSided": 0.446,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.06114,
+          "ci95Low": -0.09729,
+          "ci95High": 0.23723,
+          "pValueTwoSided": 0.471,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    },
+    "M1_No_Shrinkage": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 77.04,
+      "overconfidenceGapPp": 15.93,
+      "brier": 0.26247,
+      "logLoss": 0.75616,
+      "ece": 0.1593,
+      "extremeLossPenalties": 3,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 14.07,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 16,
+          "wins": 9,
+          "winRatePct": 56.3,
+          "profitU": -2.47,
+          "roiPct": -15.4
+        },
+        "evGe5Pct": {
+          "bets": 14,
+          "wins": 8,
+          "winRatePct": 57.1,
+          "profitU": -1.76,
+          "roiPct": -12.6
+        },
+        "evGe7Pct": {
+          "bets": 12,
+          "wins": 7,
+          "winRatePct": 58.3,
+          "profitU": -0.98,
+          "roiPct": -8.2
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "60-69%",
+          "n": 3,
+          "meanPredPct": 64.4,
+          "observedWinPct": 33.3,
+          "gapPct": 31.1,
+          "wilson95Pct": [
+            6.1,
+            79.2
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 5,
+          "meanPredPct": 73.3,
+          "observedWinPct": 60,
+          "gapPct": 13.3,
+          "wilson95Pct": [
+            23.1,
+            88.2
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 9,
+          "meanPredPct": 81.5,
+          "observedWinPct": 77.8,
+          "gapPct": 3.7,
+          "wilson95Pct": [
+            45.3,
+            93.7
+          ]
+        },
+        {
+          "bucket": ">=90%",
+          "n": 1,
+          "meanPredPct": 93.3,
+          "observedWinPct": 0,
+          "gapPct": 93.3,
+          "wilson95Pct": [
+            0,
+            79.3
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.02009,
+          "ci95Low": -0.00769,
+          "ci95High": 0.06133,
+          "pValueTwoSided": 0.243,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.07894,
+          "ci95Low": -0.02176,
+          "ci95High": 0.24777,
+          "pValueTwoSided": 0.278,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.04829,
+          "ci95Low": -0.03572,
+          "ci95High": 0.15369,
+          "pValueTwoSided": 0.302,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.14008,
+          "ci95Low": -0.08909,
+          "ci95High": 0.44244,
+          "pValueTwoSided": 0.284,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    },
+    "M2_Fixed_BetaBinomial": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 69.11,
+      "overconfidenceGapPp": 8,
+      "brier": 0.24963,
+      "logLoss": 0.69974,
+      "ece": 0.2477,
+      "extremeLossPenalties": 1,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 6.15,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 12,
+          "wins": 7,
+          "winRatePct": 58.3,
+          "profitU": -0.98,
+          "roiPct": -8.2
+        },
+        "evGe5Pct": {
+          "bets": 8,
+          "wins": 4,
+          "winRatePct": 50,
+          "profitU": -1.4,
+          "roiPct": -17.5
+        },
+        "evGe7Pct": {
+          "bets": 7,
+          "wins": 4,
+          "winRatePct": 57.1,
+          "profitU": -0.4,
+          "roiPct": -5.7
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 1,
+          "meanPredPct": 56.5,
+          "observedWinPct": 100,
+          "gapPct": -43.5,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 12,
+          "meanPredPct": 67.7,
+          "observedWinPct": 50,
+          "gapPct": 17.7,
+          "wilson95Pct": [
+            25.4,
+            74.6
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 4,
+          "meanPredPct": 73.1,
+          "observedWinPct": 100,
+          "gapPct": -26.9,
+          "wilson95Pct": [
+            51,
+            100
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 1,
+          "meanPredPct": 82.6,
+          "observedWinPct": 0,
+          "gapPct": 82.6,
+          "wilson95Pct": [
+            0,
+            79.3
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.00725,
+          "ci95Low": -0.03281,
+          "ci95High": 0.04524,
+          "pValueTwoSided": 0.661,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.02252,
+          "ci95Low": -0.08629,
+          "ci95High": 0.12155,
+          "pValueTwoSided": 0.619,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.03545,
+          "ci95Low": -0.01534,
+          "ci95High": 0.10477,
+          "pValueTwoSided": 0.23,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.08366,
+          "ci95Low": -0.03263,
+          "ci95High": 0.24739,
+          "pValueTwoSided": 0.221,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    },
+    "M3a_Market_Prop": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 62.3,
+      "overconfidenceGapPp": 1.19,
+      "brier": 0.21464,
+      "logLoss": 0.61745,
+      "ece": 0.0786,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": -0.66,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 7,
+          "meanPredPct": 54.3,
+          "observedWinPct": 42.9,
+          "gapPct": 11.4,
+          "wilson95Pct": [
+            15.8,
+            75
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 7,
+          "meanPredPct": 62.9,
+          "observedWinPct": 71.4,
+          "gapPct": -8.6,
+          "wilson95Pct": [
+            35.9,
+            91.8
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 4,
+          "meanPredPct": 75.4,
+          "observedWinPct": 75,
+          "gapPct": 0.4,
+          "wilson95Pct": [
+            30.1,
+            95.4
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.02774,
+          "ci95Low": -0.10383,
+          "ci95High": 0.04179,
+          "pValueTwoSided": 0.465,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": -0.05977,
+          "ci95Low": -0.239,
+          "ci95High": 0.10499,
+          "pValueTwoSided": 0.499,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00046,
+          "ci95Low": -0.00326,
+          "ci95High": 0.00363,
+          "pValueTwoSided": 0.732,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00137,
+          "ci95Low": -0.00744,
+          "ci95High": 0.0088,
+          "pValueTwoSided": 0.685,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    },
+    "M3b_Market_Shin": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 62.97,
+      "overconfidenceGapPp": 1.85,
+      "brier": 0.21418,
+      "logLoss": 0.61608,
+      "ece": 0.0401,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 0,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe5Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 6,
+          "meanPredPct": 53.5,
+          "observedWinPct": 50,
+          "gapPct": 3.5,
+          "wilson95Pct": [
+            18.8,
+            81.2
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 8,
+          "meanPredPct": 63.2,
+          "observedWinPct": 62.5,
+          "gapPct": 0.7,
+          "wilson95Pct": [
+            30.6,
+            86.3
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 3,
+          "meanPredPct": 75.3,
+          "observedWinPct": 66.7,
+          "gapPct": 8.7,
+          "wilson95Pct": [
+            20.8,
+            93.9
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 1,
+          "meanPredPct": 80.6,
+          "observedWinPct": 100,
+          "gapPct": -19.4,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.02819,
+          "ci95Low": -0.10241,
+          "ci95High": 0.03954,
+          "pValueTwoSided": 0.446,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": -0.06114,
+          "ci95Low": -0.23608,
+          "ci95High": 0.09784,
+          "pValueTwoSided": 0.471,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": null,
+        "logLossDiff": null
+      }
+    },
+    "M4_EB_Hierarchical_StatsOnly": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 63.16,
+      "overconfidenceGapPp": 2.04,
+      "brier": 0.24511,
+      "logLoss": 0.68441,
+      "ece": 0.0658,
+      "extremeLossPenalties": 0,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 0.19,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 6,
+          "wins": 2,
+          "winRatePct": 33.3,
+          "profitU": -2.53,
+          "roiPct": -42.2
+        },
+        "evGe5Pct": {
+          "bets": 3,
+          "wins": 1,
+          "winRatePct": 33.3,
+          "profitU": -1.2,
+          "roiPct": -40
+        },
+        "evGe7Pct": {
+          "bets": 2,
+          "wins": 0,
+          "winRatePct": 0,
+          "profitU": -2,
+          "roiPct": -100
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 1,
+          "meanPredPct": 59.1,
+          "observedWinPct": 100,
+          "gapPct": -40.9,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 17,
+          "meanPredPct": 63.4,
+          "observedWinPct": 58.8,
+          "gapPct": 4.6,
+          "wilson95Pct": [
+            36,
+            78.4
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": 0.00274,
+          "ci95Low": -0.06008,
+          "ci95High": 0.059,
+          "pValueTwoSided": 0.855,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.00719,
+          "ci95Low": -0.14899,
+          "ci95High": 0.14534,
+          "pValueTwoSided": 0.851,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.03093,
+          "ci95Low": -0.00196,
+          "ci95High": 0.06947,
+          "pValueTwoSided": 0.071,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.06833,
+          "ci95Low": -0.00337,
+          "ci95High": 0.15072,
+          "pValueTwoSided": 0.063,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    },
+    "M5a_EB_Market_Anchored_Prop": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 65.69,
+      "overconfidenceGapPp": 4.58,
+      "brier": 0.22286,
+      "logLoss": 0.63417,
+      "ece": 0.0653,
+      "extremeLossPenalties": 1,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 2.72,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 4,
+          "wins": 1,
+          "winRatePct": 25,
+          "profitU": -2.58,
+          "roiPct": -64.5
+        },
+        "evGe5Pct": {
+          "bets": 2,
+          "wins": 0,
+          "winRatePct": 0,
+          "profitU": -2,
+          "roiPct": -100
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 4,
+          "meanPredPct": 53.2,
+          "observedWinPct": 50,
+          "gapPct": 3.2,
+          "wilson95Pct": [
+            15,
+            85
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 9,
+          "meanPredPct": 64.8,
+          "observedWinPct": 55.6,
+          "gapPct": 9.2,
+          "wilson95Pct": [
+            26.7,
+            81.1
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 4,
+          "meanPredPct": 76,
+          "observedWinPct": 75,
+          "gapPct": 1,
+          "wilson95Pct": [
+            30.1,
+            95.4
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 1,
+          "meanPredPct": 82.4,
+          "observedWinPct": 100,
+          "gapPct": -17.6,
+          "wilson95Pct": [
+            20.7,
+            100
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.01951,
+          "ci95Low": -0.08416,
+          "ci95High": 0.03711,
+          "pValueTwoSided": 0.563,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": -0.04306,
+          "ci95Low": -0.19158,
+          "ci95High": 0.08856,
+          "pValueTwoSided": 0.584,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00868,
+          "ci95Low": -0.00704,
+          "ci95High": 0.02446,
+          "pValueTwoSided": 0.346,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.01808,
+          "ci95Low": -0.01644,
+          "ci95High": 0.05427,
+          "pValueTwoSided": 0.389,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    },
+    "M5b_EB_Market_Anchored_Shin": {
+      "n": 18,
+      "nMatches": 15,
+      "wins": 11,
+      "observedWinRatePct": 61.11,
+      "meanPredProbPct": 65.99,
+      "overconfidenceGapPp": 4.88,
+      "brier": 0.22254,
+      "logLoss": 0.63327,
+      "ece": 0.0886,
+      "extremeLossPenalties": 1,
+      "clvStatus": "N/D (closingOdds = 0 en histórico)",
+      "meanEdgeVsMarketShinPp": 3.03,
+      "flatRoiAllPicks": {
+        "profitU": -1.68,
+        "roiPct": -9.33
+      },
+      "selectiveBettingRoi": {
+        "evGe2Pct": {
+          "bets": 3,
+          "wins": 1,
+          "winRatePct": 33.3,
+          "profitU": -1.58,
+          "roiPct": -52.7
+        },
+        "evGe5Pct": {
+          "bets": 2,
+          "wins": 0,
+          "winRatePct": 0,
+          "profitU": -2,
+          "roiPct": -100
+        },
+        "evGe7Pct": {
+          "bets": 0,
+          "wins": 0,
+          "winRatePct": null,
+          "profitU": 0,
+          "roiPct": null
+        }
+      },
+      "reliabilityDiagram": [
+        {
+          "bucket": "<60%",
+          "n": 4,
+          "meanPredPct": 52.8,
+          "observedWinPct": 50,
+          "gapPct": 2.8,
+          "wilson95Pct": [
+            15,
+            85
+          ]
+        },
+        {
+          "bucket": "60-69%",
+          "n": 9,
+          "meanPredPct": 65.1,
+          "observedWinPct": 55.6,
+          "gapPct": 9.5,
+          "wilson95Pct": [
+            26.7,
+            81.1
+          ]
+        },
+        {
+          "bucket": "70-79%",
+          "n": 3,
+          "meanPredPct": 75.6,
+          "observedWinPct": 66.7,
+          "gapPct": 8.9,
+          "wilson95Pct": [
+            20.8,
+            93.9
+          ]
+        },
+        {
+          "bucket": "80-89%",
+          "n": 2,
+          "meanPredPct": 82.1,
+          "observedWinPct": 100,
+          "gapPct": -17.9,
+          "wilson95Pct": [
+            34.2,
+            100
+          ]
+        }
+      ],
+      "pairedClusteredVsCurrentModel": {
+        "brierDiff": {
+          "meanDiff": -0.01984,
+          "ci95Low": -0.08471,
+          "ci95High": 0.03633,
+          "pValueTwoSided": 0.56,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": -0.04395,
+          "ci95Low": -0.19047,
+          "ci95High": 0.08538,
+          "pValueTwoSided": 0.57,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      },
+      "pairedClusteredVsMarketShin": {
+        "brierDiff": {
+          "meanDiff": 0.00836,
+          "ci95Low": -0.00854,
+          "ci95High": 0.0261,
+          "pValueTwoSided": 0.413,
+          "nPicks": 18,
+          "nClusters": 15
+        },
+        "logLossDiff": {
+          "meanDiff": 0.01719,
+          "ci95Low": -0.02061,
+          "ci95High": 0.05835,
+          "pValueTwoSided": 0.463,
+          "nPicks": 18,
+          "nClusters": 15
+        }
+      }
+    }
+  },
+  "outOfSampleByMarket": {
+    "Córners de equipo": {
+      "n": 16,
+      "nMatches": 16,
+      "observedWinRatePct": 56.3,
+      "M0_Current": {
+        "n": 16,
+        "nMatches": 16,
+        "wins": 9,
+        "observedWinRatePct": 56.25,
+        "meanPredProbPct": 71.88,
+        "overconfidenceGapPp": 15.63,
+        "brier": 0.25621,
+        "logLoss": 0.70694,
+        "ece": 0.1801,
+        "extremeLossPenalties": 2,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 13.91,
+        "flatRoiAllPicks": {
+          "profitU": -1.26,
+          "roiPct": -7.87
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 16,
+            "wins": 9,
+            "winRatePct": 56.3,
+            "profitU": -1.26,
+            "roiPct": -7.9
+          },
+          "evGe5Pct": {
+            "bets": 16,
+            "wins": 9,
+            "winRatePct": 56.3,
+            "profitU": -1.26,
+            "roiPct": -7.9
+          },
+          "evGe7Pct": {
+            "bets": 16,
+            "wins": 9,
+            "winRatePct": 56.3,
+            "profitU": -1.26,
+            "roiPct": -7.9
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 5,
+            "meanPredPct": 67.4,
+            "observedWinPct": 40,
+            "gapPct": 27.4,
+            "wilson95Pct": [
+              11.8,
+              76.9
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 10,
+            "meanPredPct": 73.2,
+            "observedWinPct": 60,
+            "gapPct": 13.2,
+            "wilson95Pct": [
+              31.3,
+              83.2
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 1,
+            "meanPredPct": 81,
+            "observedWinPct": 100,
+            "gapPct": -19,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          }
+        ]
+      },
+      "M2_FixedBeta": {
+        "n": 16,
+        "nMatches": 16,
+        "wins": 9,
+        "observedWinRatePct": 56.25,
+        "meanPredProbPct": 73.1,
+        "overconfidenceGapPp": 16.85,
+        "brier": 0.26845,
+        "logLoss": 0.7433,
+        "ece": 0.192,
+        "extremeLossPenalties": 3,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 15.13,
+        "flatRoiAllPicks": {
+          "profitU": -1.26,
+          "roiPct": -7.87
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 15,
+            "wins": 9,
+            "winRatePct": 60,
+            "profitU": -0.26,
+            "roiPct": -1.7
+          },
+          "evGe5Pct": {
+            "bets": 12,
+            "wins": 6,
+            "winRatePct": 50,
+            "profitU": -1.68,
+            "roiPct": -14
+          },
+          "evGe7Pct": {
+            "bets": 11,
+            "wins": 6,
+            "winRatePct": 54.5,
+            "profitU": -0.68,
+            "roiPct": -6.2
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 6,
+            "meanPredPct": 67.6,
+            "observedWinPct": 33.3,
+            "gapPct": 34.3,
+            "wilson95Pct": [
+              9.7,
+              70
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 9,
+            "meanPredPct": 75.7,
+            "observedWinPct": 77.8,
+            "gapPct": -2.1,
+            "wilson95Pct": [
+              45.3,
+              93.7
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 1,
+            "meanPredPct": 82.6,
+            "observedWinPct": 0,
+            "gapPct": 82.6,
+            "wilson95Pct": [
+              0,
+              79.3
+            ]
+          }
+        ]
+      },
+      "M3b_MarketShin": {
+        "n": 16,
+        "nMatches": 16,
+        "wins": 9,
+        "observedWinRatePct": 56.25,
+        "meanPredProbPct": 57.97,
+        "overconfidenceGapPp": 1.72,
+        "brier": 0.24405,
+        "logLoss": 0.68095,
+        "ece": 0.1598,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0,
+        "flatRoiAllPicks": {
+          "profitU": -1.26,
+          "roiPct": -7.87
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 9,
+            "meanPredPct": 54,
+            "observedWinPct": 66.7,
+            "gapPct": -12.7,
+            "wilson95Pct": [
+              35.4,
+              87.9
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 7,
+            "meanPredPct": 63.1,
+            "observedWinPct": 42.9,
+            "gapPct": 20.2,
+            "wilson95Pct": [
+              15.8,
+              75
+            ]
+          }
+        ]
+      },
+      "M4_EB_StatsOnly": {
+        "n": 16,
+        "nMatches": 16,
+        "wins": 9,
+        "observedWinRatePct": 56.25,
+        "meanPredProbPct": 63.9,
+        "overconfidenceGapPp": 7.65,
+        "brier": 0.25597,
+        "logLoss": 0.70658,
+        "ece": 0.0765,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 5.94,
+        "flatRoiAllPicks": {
+          "profitU": -1.26,
+          "roiPct": -7.87
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 8,
+            "wins": 4,
+            "winRatePct": 50,
+            "profitU": -0.92,
+            "roiPct": -11.5
+          },
+          "evGe5Pct": {
+            "bets": 6,
+            "wins": 4,
+            "winRatePct": 66.7,
+            "profitU": 1.08,
+            "roiPct": 18
+          },
+          "evGe7Pct": {
+            "bets": 6,
+            "wins": 4,
+            "winRatePct": 66.7,
+            "profitU": 1.08,
+            "roiPct": 18
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 16,
+            "meanPredPct": 63.9,
+            "observedWinPct": 56.3,
+            "gapPct": 7.7,
+            "wilson95Pct": [
+              33.2,
+              76.9
+            ]
+          }
+        ]
+      },
+      "M5a_EB_MktProp": {
+        "n": 16,
+        "nMatches": 16,
+        "wins": 9,
+        "observedWinRatePct": 56.25,
+        "meanPredProbPct": 61.55,
+        "overconfidenceGapPp": 5.3,
+        "brier": 0.25065,
+        "logLoss": 0.69518,
+        "ece": 0.124,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 3.58,
+        "flatRoiAllPicks": {
+          "profitU": -1.26,
+          "roiPct": -7.87
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 5,
+            "wins": 2,
+            "winRatePct": 40,
+            "profitU": -1.75,
+            "roiPct": -35
+          },
+          "evGe5Pct": {
+            "bets": 2,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -2,
+            "roiPct": -100
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 5,
+            "meanPredPct": 54.3,
+            "observedWinPct": 60,
+            "gapPct": -5.7,
+            "wilson95Pct": [
+              23.1,
+              88.2
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 10,
+            "meanPredPct": 64.2,
+            "observedWinPct": 50,
+            "gapPct": 14.2,
+            "wilson95Pct": [
+              23.7,
+              76.3
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 1,
+            "meanPredPct": 71.9,
+            "observedWinPct": 100,
+            "gapPct": -28.1,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          }
+        ]
+      },
+      "M5b_EB_MktShin": {
+        "n": 16,
+        "nMatches": 16,
+        "wins": 9,
+        "observedWinRatePct": 56.25,
+        "meanPredProbPct": 61.69,
+        "overconfidenceGapPp": 5.44,
+        "brier": 0.25085,
+        "logLoss": 0.69564,
+        "ece": 0.1262,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 3.73,
+        "flatRoiAllPicks": {
+          "profitU": -1.26,
+          "roiPct": -7.87
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.75,
+            "roiPct": -18.7
+          },
+          "evGe5Pct": {
+            "bets": 2,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -2,
+            "roiPct": -100
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 5,
+            "meanPredPct": 54,
+            "observedWinPct": 60,
+            "gapPct": -6,
+            "wilson95Pct": [
+              23.1,
+              88.2
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 10,
+            "meanPredPct": 64.4,
+            "observedWinPct": 50,
+            "gapPct": 14.4,
+            "wilson95Pct": [
+              23.7,
+              76.3
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 1,
+            "meanPredPct": 72.5,
+            "observedWinPct": 100,
+            "gapPct": -27.5,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          }
+        ]
+      }
+    },
+    "Goles de equipo": {
+      "n": 15,
+      "nMatches": 15,
+      "observedWinRatePct": 60,
+      "M0_Current": {
+        "n": 15,
+        "nMatches": 15,
+        "wins": 9,
+        "observedWinRatePct": 60,
+        "meanPredProbPct": 77.44,
+        "overconfidenceGapPp": 17.44,
+        "brier": 0.25343,
+        "logLoss": 0.70299,
+        "ece": 0.1744,
+        "extremeLossPenalties": 3,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 15.59,
+        "flatRoiAllPicks": {
+          "profitU": -1.43,
+          "roiPct": -9.53
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 15,
+            "wins": 9,
+            "winRatePct": 60,
+            "profitU": -1.43,
+            "roiPct": -9.5
+          },
+          "evGe5Pct": {
+            "bets": 13,
+            "wins": 7,
+            "winRatePct": 53.8,
+            "profitU": -1.87,
+            "roiPct": -14.4
+          },
+          "evGe7Pct": {
+            "bets": 13,
+            "wins": 7,
+            "winRatePct": 53.8,
+            "profitU": -1.87,
+            "roiPct": -14.4
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "70-79%",
+            "n": 11,
+            "meanPredPct": 75,
+            "observedWinPct": 54.5,
+            "gapPct": 20.4,
+            "wilson95Pct": [
+              28,
+              78.7
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 4,
+            "meanPredPct": 84.2,
+            "observedWinPct": 75,
+            "gapPct": 9.2,
+            "wilson95Pct": [
+              30.1,
+              95.4
+            ]
+          }
+        ]
+      },
+      "M2_FixedBeta": {
+        "n": 15,
+        "nMatches": 15,
+        "wins": 9,
+        "observedWinRatePct": 60,
+        "meanPredProbPct": 71.18,
+        "overconfidenceGapPp": 11.18,
+        "brier": 0.24616,
+        "logLoss": 0.68563,
+        "ece": 0.1118,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 9.33,
+        "flatRoiAllPicks": {
+          "profitU": -1.43,
+          "roiPct": -9.53
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 11,
+            "wins": 6,
+            "winRatePct": 54.5,
+            "profitU": -1.16,
+            "roiPct": -10.5
+          },
+          "evGe5Pct": {
+            "bets": 10,
+            "wins": 6,
+            "winRatePct": 60,
+            "profitU": -0.16,
+            "roiPct": -1.6
+          },
+          "evGe7Pct": {
+            "bets": 10,
+            "wins": 6,
+            "winRatePct": 60,
+            "profitU": -0.16,
+            "roiPct": -1.6
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 5,
+            "meanPredPct": 68.7,
+            "observedWinPct": 60,
+            "gapPct": 8.7,
+            "wilson95Pct": [
+              23.1,
+              88.2
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 10,
+            "meanPredPct": 72.4,
+            "observedWinPct": 60,
+            "gapPct": 12.4,
+            "wilson95Pct": [
+              31.3,
+              83.2
+            ]
+          }
+        ]
+      },
+      "M3b_MarketShin": {
+        "n": 15,
+        "nMatches": 15,
+        "wins": 9,
+        "observedWinRatePct": 60,
+        "meanPredProbPct": 61.85,
+        "overconfidenceGapPp": 1.85,
+        "brier": 0.21674,
+        "logLoss": 0.62138,
+        "ece": 0.0798,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0,
+        "flatRoiAllPicks": {
+          "profitU": -1.43,
+          "roiPct": -9.53
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 7,
+            "meanPredPct": 53.4,
+            "observedWinPct": 57.1,
+            "gapPct": -3.8,
+            "wilson95Pct": [
+              25,
+              84.2
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 4,
+            "meanPredPct": 61.9,
+            "observedWinPct": 50,
+            "gapPct": 11.9,
+            "wilson95Pct": [
+              15,
+              85
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 3,
+            "meanPredPct": 75.3,
+            "observedWinPct": 66.7,
+            "gapPct": 8.7,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 1,
+            "meanPredPct": 80.6,
+            "observedWinPct": 100,
+            "gapPct": -19.4,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          }
+        ]
+      },
+      "M4_EB_StatsOnly": {
+        "n": 15,
+        "nMatches": 15,
+        "wins": 9,
+        "observedWinRatePct": 60,
+        "meanPredProbPct": 62.19,
+        "overconfidenceGapPp": 2.19,
+        "brier": 0.23558,
+        "logLoss": 0.66372,
+        "ece": 0.0805,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0.33,
+        "flatRoiAllPicks": {
+          "profitU": -1.43,
+          "roiPct": -9.53
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 6,
+            "wins": 4,
+            "winRatePct": 66.7,
+            "profitU": 0.75,
+            "roiPct": 12.5
+          },
+          "evGe5Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.6,
+            "roiPct": -15
+          },
+          "evGe7Pct": {
+            "bets": 3,
+            "wins": 1,
+            "winRatePct": 33.3,
+            "profitU": -1.27,
+            "roiPct": -42.3
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 3,
+            "meanPredPct": 58.9,
+            "observedWinPct": 33.3,
+            "gapPct": 25.6,
+            "wilson95Pct": [
+              6.1,
+              79.2
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 12,
+            "meanPredPct": 63,
+            "observedWinPct": 66.7,
+            "gapPct": -3.7,
+            "wilson95Pct": [
+              39.1,
+              86.2
+            ]
+          }
+        ]
+      },
+      "M5a_EB_MktProp": {
+        "n": 15,
+        "nMatches": 15,
+        "wins": 9,
+        "observedWinRatePct": 60,
+        "meanPredProbPct": 63.39,
+        "overconfidenceGapPp": 3.39,
+        "brier": 0.2176,
+        "logLoss": 0.62326,
+        "ece": 0.076,
+        "extremeLossPenalties": 1,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.54,
+        "flatRoiAllPicks": {
+          "profitU": -1.43,
+          "roiPct": -9.53
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 7,
+            "meanPredPct": 55.2,
+            "observedWinPct": 57.1,
+            "gapPct": -2,
+            "wilson95Pct": [
+              25,
+              84.2
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 4,
+            "meanPredPct": 62.6,
+            "observedWinPct": 50,
+            "gapPct": 12.6,
+            "wilson95Pct": [
+              15,
+              85
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 3,
+            "meanPredPct": 77.4,
+            "observedWinPct": 66.7,
+            "gapPct": 10.7,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 1,
+            "meanPredPct": 82.4,
+            "observedWinPct": 100,
+            "gapPct": -17.6,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          }
+        ]
+      },
+      "M5b_EB_MktShin": {
+        "n": 15,
+        "nMatches": 15,
+        "wins": 9,
+        "observedWinRatePct": 60,
+        "meanPredProbPct": 63.7,
+        "overconfidenceGapPp": 3.7,
+        "brier": 0.21729,
+        "logLoss": 0.62245,
+        "ece": 0.1043,
+        "extremeLossPenalties": 1,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.85,
+        "flatRoiAllPicks": {
+          "profitU": -1.43,
+          "roiPct": -9.53
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 7,
+            "meanPredPct": 55.1,
+            "observedWinPct": 57.1,
+            "gapPct": -2.1,
+            "wilson95Pct": [
+              25,
+              84.2
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 4,
+            "meanPredPct": 63,
+            "observedWinPct": 50,
+            "gapPct": 13,
+            "wilson95Pct": [
+              15,
+              85
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 2,
+            "meanPredPct": 77.1,
+            "observedWinPct": 50,
+            "gapPct": 27.1,
+            "wilson95Pct": [
+              9.5,
+              90.5
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 2,
+            "meanPredPct": 82.1,
+            "observedWinPct": 100,
+            "gapPct": -17.9,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ]
+      }
+    },
+    "Remates al arco de equipo": {
+      "n": 8,
+      "nMatches": 7,
+      "observedWinRatePct": 75,
+      "M0_Current": {
+        "n": 8,
+        "nMatches": 7,
+        "wins": 6,
+        "observedWinRatePct": 75,
+        "meanPredProbPct": 71.81,
+        "overconfidenceGapPp": -3.19,
+        "brier": 0.18493,
+        "logLoss": 0.55409,
+        "ece": 0.0429,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 15.63,
+        "flatRoiAllPicks": {
+          "profitU": 2.41,
+          "roiPct": 30.13
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 8,
+            "wins": 6,
+            "winRatePct": 75,
+            "profitU": 2.41,
+            "roiPct": 30.1
+          },
+          "evGe5Pct": {
+            "bets": 8,
+            "wins": 6,
+            "winRatePct": 75,
+            "profitU": 2.41,
+            "roiPct": 30.1
+          },
+          "evGe7Pct": {
+            "bets": 8,
+            "wins": 6,
+            "winRatePct": 75,
+            "profitU": 2.41,
+            "roiPct": 30.1
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 3,
+            "meanPredPct": 68.1,
+            "observedWinPct": 66.7,
+            "gapPct": 1.5,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 5,
+            "meanPredPct": 74,
+            "observedWinPct": 80,
+            "gapPct": -6,
+            "wilson95Pct": [
+              37.6,
+              96.4
+            ]
+          }
+        ]
+      },
+      "M2_FixedBeta": {
+        "n": 8,
+        "nMatches": 7,
+        "wins": 6,
+        "observedWinRatePct": 75,
+        "meanPredProbPct": 70.95,
+        "overconfidenceGapPp": -4.05,
+        "brier": 0.2094,
+        "logLoss": 0.61568,
+        "ece": 0.2802,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 14.77,
+        "flatRoiAllPicks": {
+          "profitU": 2.41,
+          "roiPct": 30.13
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 8,
+            "wins": 6,
+            "winRatePct": 75,
+            "profitU": 2.41,
+            "roiPct": 30.1
+          },
+          "evGe5Pct": {
+            "bets": 8,
+            "wins": 6,
+            "winRatePct": 75,
+            "profitU": 2.41,
+            "roiPct": 30.1
+          },
+          "evGe7Pct": {
+            "bets": 8,
+            "wins": 6,
+            "winRatePct": 75,
+            "profitU": 2.41,
+            "roiPct": 30.1
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 4,
+            "meanPredPct": 67.9,
+            "observedWinPct": 100,
+            "gapPct": -32.1,
+            "wilson95Pct": [
+              51,
+              100
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 4,
+            "meanPredPct": 74,
+            "observedWinPct": 50,
+            "gapPct": 24,
+            "wilson95Pct": [
+              15,
+              85
+            ]
+          }
+        ]
+      },
+      "M3b_MarketShin": {
+        "n": 8,
+        "nMatches": 7,
+        "wins": 6,
+        "observedWinRatePct": 75,
+        "meanPredProbPct": 56.18,
+        "overconfidenceGapPp": -18.82,
+        "brier": 0.2389,
+        "logLoss": 0.67023,
+        "ece": 0.1882,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0,
+        "flatRoiAllPicks": {
+          "profitU": 2.41,
+          "roiPct": 30.13
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 5,
+            "meanPredPct": 52.9,
+            "observedWinPct": 80,
+            "gapPct": -27.1,
+            "wilson95Pct": [
+              37.6,
+              96.4
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 3,
+            "meanPredPct": 61.7,
+            "observedWinPct": 66.7,
+            "gapPct": -5,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          }
+        ]
+      },
+      "M4_EB_StatsOnly": {
+        "n": 8,
+        "nMatches": 7,
+        "wins": 6,
+        "observedWinRatePct": 75,
+        "meanPredProbPct": 59.77,
+        "overconfidenceGapPp": -15.23,
+        "brier": 0.22497,
+        "logLoss": 0.64325,
+        "ece": 0.1719,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 3.58,
+        "flatRoiAllPicks": {
+          "profitU": 2.41,
+          "roiPct": 30.13
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 4,
+            "wins": 3,
+            "winRatePct": 75,
+            "profitU": 1.73,
+            "roiPct": 43.3
+          },
+          "evGe5Pct": {
+            "bets": 4,
+            "wins": 3,
+            "winRatePct": 75,
+            "profitU": 1.73,
+            "roiPct": 43.3
+          },
+          "evGe7Pct": {
+            "bets": 2,
+            "wins": 2,
+            "winRatePct": 100,
+            "profitU": 1.93,
+            "roiPct": 96.5
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 3,
+            "meanPredPct": 56.8,
+            "observedWinPct": 100,
+            "gapPct": -43.2,
+            "wilson95Pct": [
+              43.9,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 5,
+            "meanPredPct": 61.6,
+            "observedWinPct": 60,
+            "gapPct": 1.6,
+            "wilson95Pct": [
+              23.1,
+              88.2
+            ]
+          }
+        ]
+      },
+      "M5a_EB_MktProp": {
+        "n": 8,
+        "nMatches": 7,
+        "wins": 6,
+        "observedWinRatePct": 75,
+        "meanPredProbPct": 56.31,
+        "overconfidenceGapPp": -18.69,
+        "brier": 0.24141,
+        "logLoss": 0.67545,
+        "ece": 0.2499,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0.12,
+        "flatRoiAllPicks": {
+          "profitU": 2.41,
+          "roiPct": 30.13
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 6,
+            "meanPredPct": 54.2,
+            "observedWinPct": 83.3,
+            "gapPct": -29.1,
+            "wilson95Pct": [
+              43.6,
+              97
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 2,
+            "meanPredPct": 62.6,
+            "observedWinPct": 50,
+            "gapPct": 12.6,
+            "wilson95Pct": [
+              9.5,
+              90.5
+            ]
+          }
+        ]
+      },
+      "M5b_EB_MktShin": {
+        "n": 8,
+        "nMatches": 7,
+        "wins": 6,
+        "observedWinRatePct": 75,
+        "meanPredProbPct": 56.38,
+        "overconfidenceGapPp": -18.62,
+        "brier": 0.24238,
+        "logLoss": 0.67736,
+        "ece": 0.251,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0.19,
+        "flatRoiAllPicks": {
+          "profitU": 2.41,
+          "roiPct": 30.13
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 6,
+            "meanPredPct": 54.2,
+            "observedWinPct": 83.3,
+            "gapPct": -29.2,
+            "wilson95Pct": [
+              43.6,
+              97
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 2,
+            "meanPredPct": 63,
+            "observedWinPct": 50,
+            "gapPct": 13,
+            "wilson95Pct": [
+              9.5,
+              90.5
+            ]
+          }
+        ]
+      }
+    },
+    "Remates de equipo": {
+      "n": 4,
+      "nMatches": 3,
+      "observedWinRatePct": 50,
+      "M0_Current": {
+        "n": 4,
+        "nMatches": 3,
+        "wins": 2,
+        "observedWinRatePct": 50,
+        "meanPredProbPct": 74.08,
+        "overconfidenceGapPp": 24.08,
+        "brier": 0.31928,
+        "logLoss": 0.85442,
+        "ece": 0.2408,
+        "extremeLossPenalties": 1,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 19.58,
+        "flatRoiAllPicks": {
+          "profitU": -0.46,
+          "roiPct": -11.5
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.46,
+            "roiPct": -11.5
+          },
+          "evGe5Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.46,
+            "roiPct": -11.5
+          },
+          "evGe7Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.46,
+            "roiPct": -11.5
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "70-79%",
+            "n": 4,
+            "meanPredPct": 74.1,
+            "observedWinPct": 50,
+            "gapPct": 24.1,
+            "wilson95Pct": [
+              15,
+              85
+            ]
+          }
+        ]
+      },
+      "M2_FixedBeta": {
+        "n": 4,
+        "nMatches": 3,
+        "wins": 2,
+        "observedWinRatePct": 50,
+        "meanPredProbPct": 72.98,
+        "overconfidenceGapPp": 22.98,
+        "brier": 0.27388,
+        "logLoss": 0.74077,
+        "ece": 0.2298,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 18.49,
+        "flatRoiAllPicks": {
+          "profitU": -0.46,
+          "roiPct": -11.5
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.46,
+            "roiPct": -11.5
+          },
+          "evGe5Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.46,
+            "roiPct": -11.5
+          },
+          "evGe7Pct": {
+            "bets": 4,
+            "wins": 2,
+            "winRatePct": 50,
+            "profitU": -0.46,
+            "roiPct": -11.5
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 1,
+            "meanPredPct": 66.4,
+            "observedWinPct": 0,
+            "gapPct": 66.4,
+            "wilson95Pct": [
+              0,
+              79.3
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 3,
+            "meanPredPct": 75.2,
+            "observedWinPct": 66.7,
+            "gapPct": 8.5,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          }
+        ]
+      },
+      "M3b_MarketShin": {
+        "n": 4,
+        "nMatches": 3,
+        "wins": 2,
+        "observedWinRatePct": 50,
+        "meanPredProbPct": 54.49,
+        "overconfidenceGapPp": 4.49,
+        "brier": 0.2633,
+        "logLoss": 0.72029,
+        "ece": 0.0449,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0,
+        "flatRoiAllPicks": {
+          "profitU": -0.46,
+          "roiPct": -11.5
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 4,
+            "meanPredPct": 54.5,
+            "observedWinPct": 50,
+            "gapPct": 4.5,
+            "wilson95Pct": [
+              15,
+              85
+            ]
+          }
+        ]
+      },
+      "M4_EB_StatsOnly": {
+        "n": 4,
+        "nMatches": 3,
+        "wins": 2,
+        "observedWinRatePct": 50,
+        "meanPredProbPct": 60.63,
+        "overconfidenceGapPp": 10.63,
+        "brier": 0.2699,
+        "logLoss": 0.73417,
+        "ece": 0.317,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 6.14,
+        "flatRoiAllPicks": {
+          "profitU": -0.46,
+          "roiPct": -11.5
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 3,
+            "wins": 2,
+            "winRatePct": 66.7,
+            "profitU": 0.54,
+            "roiPct": 18
+          },
+          "evGe5Pct": {
+            "bets": 3,
+            "wins": 2,
+            "winRatePct": 66.7,
+            "profitU": 0.54,
+            "roiPct": 18
+          },
+          "evGe7Pct": {
+            "bets": 1,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -1,
+            "roiPct": -100
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 1,
+            "meanPredPct": 57.9,
+            "observedWinPct": 100,
+            "gapPct": -42.1,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 3,
+            "meanPredPct": 61.6,
+            "observedWinPct": 33.3,
+            "gapPct": 28.2,
+            "wilson95Pct": [
+              6.1,
+              79.2
+            ]
+          }
+        ]
+      },
+      "M5a_EB_MktProp": {
+        "n": 4,
+        "nMatches": 3,
+        "wins": 2,
+        "observedWinRatePct": 50,
+        "meanPredProbPct": 55.98,
+        "overconfidenceGapPp": 5.98,
+        "brier": 0.27149,
+        "logLoss": 0.73707,
+        "ece": 0.2466,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.49,
+        "flatRoiAllPicks": {
+          "profitU": -0.46,
+          "roiPct": -11.5
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 3,
+            "meanPredPct": 54.2,
+            "observedWinPct": 66.7,
+            "gapPct": -12.5,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 1,
+            "meanPredPct": 61.3,
+            "observedWinPct": 0,
+            "gapPct": 61.3,
+            "wilson95Pct": [
+              0,
+              79.3
+            ]
+          }
+        ]
+      },
+      "M5b_EB_MktShin": {
+        "n": 4,
+        "nMatches": 3,
+        "wins": 2,
+        "observedWinRatePct": 50,
+        "meanPredProbPct": 55.99,
+        "overconfidenceGapPp": 5.99,
+        "brier": 0.27186,
+        "logLoss": 0.7379,
+        "ece": 0.2481,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.5,
+        "flatRoiAllPicks": {
+          "profitU": -0.46,
+          "roiPct": -11.5
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 3,
+            "meanPredPct": 54.1,
+            "observedWinPct": 66.7,
+            "gapPct": -12.5,
+            "wilson95Pct": [
+              20.8,
+              93.9
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 1,
+            "meanPredPct": 61.6,
+            "observedWinPct": 0,
+            "gapPct": 61.6,
+            "wilson95Pct": [
+              0,
+              79.3
+            ]
+          }
+        ]
+      }
+    },
+    "Tarjetas de equipo": {
+      "n": 4,
+      "nMatches": 4,
+      "observedWinRatePct": 100,
+      "M0_Current": {
+        "n": 4,
+        "nMatches": 4,
+        "wins": 4,
+        "observedWinRatePct": 100,
+        "meanPredProbPct": 72.9,
+        "overconfidenceGapPp": -27.1,
+        "brier": 0.07432,
+        "logLoss": 0.31689,
+        "ece": 0.271,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 13.7,
+        "flatRoiAllPicks": {
+          "profitU": 2.43,
+          "roiPct": 60.75
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 4,
+            "wins": 4,
+            "winRatePct": 100,
+            "profitU": 2.43,
+            "roiPct": 60.8
+          },
+          "evGe5Pct": {
+            "bets": 4,
+            "wins": 4,
+            "winRatePct": 100,
+            "profitU": 2.43,
+            "roiPct": 60.8
+          },
+          "evGe7Pct": {
+            "bets": 4,
+            "wins": 4,
+            "winRatePct": 100,
+            "profitU": 2.43,
+            "roiPct": 60.8
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "70-79%",
+            "n": 4,
+            "meanPredPct": 72.9,
+            "observedWinPct": 100,
+            "gapPct": -27.1,
+            "wilson95Pct": [
+              51,
+              100
+            ]
+          }
+        ]
+      },
+      "M2_FixedBeta": {
+        "n": 4,
+        "nMatches": 4,
+        "wins": 4,
+        "observedWinRatePct": 100,
+        "meanPredProbPct": 64.13,
+        "overconfidenceGapPp": -35.87,
+        "brier": 0.13214,
+        "logLoss": 0.44848,
+        "ece": 0.3587,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 4.93,
+        "flatRoiAllPicks": {
+          "profitU": 2.43,
+          "roiPct": 60.75
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 3,
+            "wins": 3,
+            "winRatePct": 100,
+            "profitU": 1.86,
+            "roiPct": 62
+          },
+          "evGe5Pct": {
+            "bets": 1,
+            "wins": 1,
+            "winRatePct": 100,
+            "profitU": 0.62,
+            "roiPct": 62
+          },
+          "evGe7Pct": {
+            "bets": 1,
+            "wins": 1,
+            "winRatePct": 100,
+            "profitU": 0.62,
+            "roiPct": 62
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 1,
+            "meanPredPct": 56.5,
+            "observedWinPct": 100,
+            "gapPct": -43.5,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 2,
+            "meanPredPct": 63.9,
+            "observedWinPct": 100,
+            "gapPct": -36.1,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 1,
+            "meanPredPct": 72.2,
+            "observedWinPct": 100,
+            "gapPct": -27.8,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          }
+        ]
+      },
+      "M3b_MarketShin": {
+        "n": 4,
+        "nMatches": 4,
+        "wins": 4,
+        "observedWinRatePct": 100,
+        "meanPredProbPct": 59.2,
+        "overconfidenceGapPp": -40.8,
+        "brier": 0.16669,
+        "logLoss": 0.52458,
+        "ece": 0.408,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0,
+        "flatRoiAllPicks": {
+          "profitU": 2.43,
+          "roiPct": 60.75
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 2,
+            "meanPredPct": 57.9,
+            "observedWinPct": 100,
+            "gapPct": -42.1,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 2,
+            "meanPredPct": 60.5,
+            "observedWinPct": 100,
+            "gapPct": -39.5,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ]
+      },
+      "M4_EB_StatsOnly": {
+        "n": 4,
+        "nMatches": 4,
+        "wins": 4,
+        "observedWinRatePct": 100,
+        "meanPredProbPct": 60.18,
+        "overconfidenceGapPp": -39.82,
+        "brier": 0.15873,
+        "logLoss": 0.50807,
+        "ece": 0.3982,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0.98,
+        "flatRoiAllPicks": {
+          "profitU": 2.43,
+          "roiPct": 60.75
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 1,
+            "meanPredPct": 58.2,
+            "observedWinPct": 100,
+            "gapPct": -41.8,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 3,
+            "meanPredPct": 60.9,
+            "observedWinPct": 100,
+            "gapPct": -39.1,
+            "wilson95Pct": [
+              43.9,
+              100
+            ]
+          }
+        ]
+      },
+      "M5a_EB_MktProp": {
+        "n": 4,
+        "nMatches": 4,
+        "wins": 4,
+        "observedWinRatePct": 100,
+        "meanPredProbPct": 60.76,
+        "overconfidenceGapPp": -39.24,
+        "brier": 0.15442,
+        "logLoss": 0.49882,
+        "ece": 0.3924,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.56,
+        "flatRoiAllPicks": {
+          "profitU": 2.43,
+          "roiPct": 60.75
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 2,
+            "meanPredPct": 58.7,
+            "observedWinPct": 100,
+            "gapPct": -41.3,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 2,
+            "meanPredPct": 62.8,
+            "observedWinPct": 100,
+            "gapPct": -37.2,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ]
+      },
+      "M5b_EB_MktShin": {
+        "n": 4,
+        "nMatches": 4,
+        "wins": 4,
+        "observedWinRatePct": 100,
+        "meanPredProbPct": 61.03,
+        "overconfidenceGapPp": -38.97,
+        "brier": 0.15236,
+        "logLoss": 0.49448,
+        "ece": 0.3897,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.83,
+        "flatRoiAllPicks": {
+          "profitU": 2.43,
+          "roiPct": 60.75
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 2,
+            "meanPredPct": 58.9,
+            "observedWinPct": 100,
+            "gapPct": -41.1,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 2,
+            "meanPredPct": 63.1,
+            "observedWinPct": 100,
+            "gapPct": -36.9,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sensitivityCohortWithDobleOportunidad": {
+    "nOos": 54,
+    "models": {
+      "M0_Current_Model": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 75.76,
+        "overconfidenceGapPp": 7.24,
+        "brier": 0.20507,
+        "logLoss": 0.5902,
+        "ece": 0.0965,
+        "extremeLossPenalties": 6,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 13.83,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 52,
+            "wins": 35,
+            "winRatePct": 67.3,
+            "profitU": 2.81,
+            "roiPct": 5.4
+          },
+          "evGe5Pct": {
+            "bets": 45,
+            "wins": 28,
+            "winRatePct": 62.2,
+            "profitU": 1.25,
+            "roiPct": 2.8
+          },
+          "evGe7Pct": {
+            "bets": 45,
+            "wins": 28,
+            "winRatePct": 62.2,
+            "profitU": 1.25,
+            "roiPct": 2.8
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 8,
+            "meanPredPct": 67.7,
+            "observedWinPct": 50,
+            "gapPct": 17.7,
+            "wilson95Pct": [
+              21.5,
+              78.5
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 34,
+            "meanPredPct": 74,
+            "observedWinPct": 64.7,
+            "gapPct": 9.3,
+            "wilson95Pct": [
+              47.9,
+              78.5
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 10,
+            "meanPredPct": 84.3,
+            "observedWinPct": 90,
+            "gapPct": -5.7,
+            "wilson95Pct": [
+              59.6,
+              98.2
+            ]
+          },
+          {
+            "bucket": ">=90%",
+            "n": 2,
+            "meanPredPct": 96,
+            "observedWinPct": 100,
+            "gapPct": -4,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": null,
+          "logLossDiff": null
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.0012,
+            "ci95Low": -0.03831,
+            "ci95High": 0.03947,
+            "pValueTwoSided": 0.981,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.0006,
+            "ci95Low": -0.08873,
+            "ci95High": 0.0864,
+            "pValueTwoSided": 0.986,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      },
+      "M1_No_Shrinkage": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 84.94,
+        "overconfidenceGapPp": 16.42,
+        "brier": 0.24757,
+        "logLoss": 1.14523,
+        "ece": 0.2062,
+        "extremeLossPenalties": 12,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 23.01,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 47,
+            "wins": 30,
+            "winRatePct": 63.8,
+            "profitU": 1.38,
+            "roiPct": 2.9
+          },
+          "evGe5Pct": {
+            "bets": 44,
+            "wins": 28,
+            "winRatePct": 63.6,
+            "profitU": 1.9,
+            "roiPct": 4.3
+          },
+          "evGe7Pct": {
+            "bets": 42,
+            "wins": 27,
+            "winRatePct": 64.3,
+            "profitU": 2.68,
+            "roiPct": 6.4
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "60-69%",
+            "n": 3,
+            "meanPredPct": 64.4,
+            "observedWinPct": 33.3,
+            "gapPct": 31.1,
+            "wilson95Pct": [
+              6.1,
+              79.2
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 7,
+            "meanPredPct": 72.4,
+            "observedWinPct": 57.1,
+            "gapPct": 15.2,
+            "wilson95Pct": [
+              25,
+              84.2
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 17,
+            "meanPredPct": 81.6,
+            "observedWinPct": 88.2,
+            "gapPct": -6.7,
+            "wilson95Pct": [
+              65.7,
+              96.7
+            ]
+          },
+          {
+            "bucket": ">=90%",
+            "n": 27,
+            "meanPredPct": 92.6,
+            "observedWinPct": 63,
+            "gapPct": 29.6,
+            "wilson95Pct": [
+              44.2,
+              78.5
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": 0.0425,
+            "ci95Low": 0.00349,
+            "ci95High": 0.08549,
+            "pValueTwoSided": 0.033,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.55504,
+            "ci95Low": 0.01969,
+            "ci95High": 1.27615,
+            "pValueTwoSided": 0.026,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.0437,
+            "ci95Low": -0.03071,
+            "ci95High": 0.11973,
+            "pValueTwoSided": 0.273,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.55564,
+            "ci95Low": -0.04086,
+            "ci95High": 1.32926,
+            "pValueTwoSided": 0.092,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      },
+      "M2_Fixed_BetaBinomial": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 71.6,
+        "overconfidenceGapPp": 3.08,
+        "brier": 0.21843,
+        "logLoss": 0.63043,
+        "ece": 0.0469,
+        "extremeLossPenalties": 3,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 9.67,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 41,
+            "wins": 26,
+            "winRatePct": 63.4,
+            "profitU": 2.39,
+            "roiPct": 5.8
+          },
+          "evGe5Pct": {
+            "bets": 35,
+            "wins": 21,
+            "winRatePct": 60,
+            "profitU": 0.73,
+            "roiPct": 2.1
+          },
+          "evGe7Pct": {
+            "bets": 34,
+            "wins": 21,
+            "winRatePct": 61.8,
+            "profitU": 1.73,
+            "roiPct": 5.1
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 1,
+            "meanPredPct": 56.5,
+            "observedWinPct": 100,
+            "gapPct": -43.5,
+            "wilson95Pct": [
+              20.7,
+              100
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 21,
+            "meanPredPct": 67.8,
+            "observedWinPct": 66.7,
+            "gapPct": 1.1,
+            "wilson95Pct": [
+              45.4,
+              82.8
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 31,
+            "meanPredPct": 74.3,
+            "observedWinPct": 71,
+            "gapPct": 3.3,
+            "wilson95Pct": [
+              53.4,
+              83.9
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 1,
+            "meanPredPct": 82.6,
+            "observedWinPct": 0,
+            "gapPct": 82.6,
+            "wilson95Pct": [
+              0,
+              79.3
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": 0.01336,
+            "ci95Low": -0.00299,
+            "ci95High": 0.02911,
+            "pValueTwoSided": 0.098,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.04023,
+            "ci95Low": -0.00444,
+            "ci95High": 0.08386,
+            "pValueTwoSided": 0.073,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.01456,
+            "ci95Low": -0.02482,
+            "ci95High": 0.05494,
+            "pValueTwoSided": 0.495,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.04083,
+            "ci95Low": -0.04862,
+            "ci95High": 0.13417,
+            "pValueTwoSided": 0.381,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      },
+      "M3a_Market_Prop": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 61.35,
+        "overconfidenceGapPp": -7.17,
+        "brier": 0.20475,
+        "logLoss": 0.59239,
+        "ece": 0.0736,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": -0.58,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 30,
+            "meanPredPct": 54.4,
+            "observedWinPct": 63.3,
+            "gapPct": -9,
+            "wilson95Pct": [
+              45.5,
+              78.1
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 13,
+            "meanPredPct": 61.9,
+            "observedWinPct": 61.5,
+            "gapPct": 0.4,
+            "wilson95Pct": [
+              35.5,
+              82.3
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 7,
+            "meanPredPct": 75.7,
+            "observedWinPct": 85.7,
+            "gapPct": -10,
+            "wilson95Pct": [
+              48.7,
+              97.4
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 2,
+            "meanPredPct": 81.2,
+            "observedWinPct": 100,
+            "gapPct": -18.8,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          },
+          {
+            "bucket": ">=90%",
+            "n": 2,
+            "meanPredPct": 92.5,
+            "observedWinPct": 100,
+            "gapPct": -7.5,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": -0.00032,
+            "ci95Low": -0.03916,
+            "ci95High": 0.04035,
+            "pValueTwoSided": 0.993,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.00219,
+            "ci95Low": -0.08479,
+            "ci95High": 0.09386,
+            "pValueTwoSided": 0.945,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.00088,
+            "ci95Low": -0.00073,
+            "ci95High": 0.00238,
+            "pValueTwoSided": 0.249,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.00279,
+            "ci95Low": -0.00107,
+            "ci95High": 0.00638,
+            "pValueTwoSided": 0.146,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      },
+      "M3b_Market_Shin": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 61.93,
+        "overconfidenceGapPp": -6.59,
+        "brier": 0.20387,
+        "logLoss": 0.58959,
+        "ece": 0.1012,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 0,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe5Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          },
+          "evGe7Pct": {
+            "bets": 0,
+            "wins": 0,
+            "winRatePct": null,
+            "profitU": 0,
+            "roiPct": null
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 27,
+            "meanPredPct": 54,
+            "observedWinPct": 66.7,
+            "gapPct": -12.7,
+            "wilson95Pct": [
+              47.8,
+              81.4
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 16,
+            "meanPredPct": 62.2,
+            "observedWinPct": 56.3,
+            "gapPct": 6,
+            "wilson95Pct": [
+              33.2,
+              76.9
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 6,
+            "meanPredPct": 76.4,
+            "observedWinPct": 83.3,
+            "gapPct": -7,
+            "wilson95Pct": [
+              43.6,
+              97
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 3,
+            "meanPredPct": 81.9,
+            "observedWinPct": 100,
+            "gapPct": -18.1,
+            "wilson95Pct": [
+              43.9,
+              100
+            ]
+          },
+          {
+            "bucket": ">=90%",
+            "n": 2,
+            "meanPredPct": 93.7,
+            "observedWinPct": 100,
+            "gapPct": -6.3,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": -0.0012,
+            "ci95Low": -0.03931,
+            "ci95High": 0.03844,
+            "pValueTwoSided": 0.981,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": -0.0006,
+            "ci95Low": -0.08587,
+            "ci95High": 0.08879,
+            "pValueTwoSided": 0.986,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": null,
+          "logLossDiff": null
+        }
+      },
+      "M4_EB_Hierarchical_StatsOnly": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 63.67,
+        "overconfidenceGapPp": -4.85,
+        "brier": 0.22284,
+        "logLoss": 0.63843,
+        "ece": 0.075,
+        "extremeLossPenalties": 0,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 1.74,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 22,
+            "wins": 14,
+            "winRatePct": 63.6,
+            "profitU": 2.73,
+            "roiPct": 12.4
+          },
+          "evGe5Pct": {
+            "bets": 21,
+            "wins": 13,
+            "winRatePct": 61.9,
+            "profitU": 2.05,
+            "roiPct": 9.8
+          },
+          "evGe7Pct": {
+            "bets": 17,
+            "wins": 10,
+            "winRatePct": 58.8,
+            "profitU": 0.84,
+            "roiPct": 4.9
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 7,
+            "meanPredPct": 57.7,
+            "observedWinPct": 71.4,
+            "gapPct": -13.7,
+            "wilson95Pct": [
+              35.9,
+              91.8
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 46,
+            "meanPredPct": 64.4,
+            "observedWinPct": 69.6,
+            "gapPct": -5.2,
+            "wilson95Pct": [
+              55.2,
+              80.9
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 1,
+            "meanPredPct": 71.7,
+            "observedWinPct": 0,
+            "gapPct": 71.7,
+            "wilson95Pct": [
+              0,
+              79.3
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": 0.01777,
+            "ci95Low": -0.01133,
+            "ci95High": 0.04675,
+            "pValueTwoSided": 0.217,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.04824,
+            "ci95Low": -0.02286,
+            "ci95High": 0.12071,
+            "pValueTwoSided": 0.18,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.01897,
+            "ci95Low": -0.00349,
+            "ci95High": 0.04377,
+            "pValueTwoSided": 0.1,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.04884,
+            "ci95Low": -0.00024,
+            "ci95High": 0.10395,
+            "pValueTwoSided": 0.053,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      },
+      "M5a_EB_Market_Anchored_Prop": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 64.33,
+        "overconfidenceGapPp": -4.18,
+        "brier": 0.20623,
+        "logLoss": 0.59409,
+        "ece": 0.1082,
+        "extremeLossPenalties": 1,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 2.4,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 10,
+            "wins": 5,
+            "winRatePct": 50,
+            "profitU": -2.18,
+            "roiPct": -21.8
+          },
+          "evGe5Pct": {
+            "bets": 3,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -3,
+            "roiPct": -100
+          },
+          "evGe7Pct": {
+            "bets": 2,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -2,
+            "roiPct": -100
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 22,
+            "meanPredPct": 55,
+            "observedWinPct": 68.2,
+            "gapPct": -13.2,
+            "wilson95Pct": [
+              47.3,
+              83.6
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 20,
+            "meanPredPct": 64,
+            "observedWinPct": 55,
+            "gapPct": 9,
+            "wilson95Pct": [
+              34.2,
+              74.2
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 5,
+            "meanPredPct": 77.2,
+            "observedWinPct": 80,
+            "gapPct": -2.8,
+            "wilson95Pct": [
+              37.6,
+              96.4
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 5,
+            "meanPredPct": 82.5,
+            "observedWinPct": 100,
+            "gapPct": -17.5,
+            "wilson95Pct": [
+              56.6,
+              100
+            ]
+          },
+          {
+            "bucket": ">=90%",
+            "n": 2,
+            "meanPredPct": 93.5,
+            "observedWinPct": 100,
+            "gapPct": -6.5,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": 0.00116,
+            "ci95Low": -0.0337,
+            "ci95High": 0.03482,
+            "pValueTwoSided": 0.933,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.00389,
+            "ci95Low": -0.07334,
+            "ci95High": 0.08009,
+            "pValueTwoSided": 0.902,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.00236,
+            "ci95Low": -0.00679,
+            "ci95High": 0.01148,
+            "pValueTwoSided": 0.66,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.00449,
+            "ci95Low": -0.01566,
+            "ci95High": 0.02455,
+            "pValueTwoSided": 0.715,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      },
+      "M5b_EB_Market_Anchored_Shin": {
+        "n": 54,
+        "nMatches": 47,
+        "wins": 37,
+        "observedWinRatePct": 68.52,
+        "meanPredProbPct": 64.59,
+        "overconfidenceGapPp": -3.93,
+        "brier": 0.20584,
+        "logLoss": 0.59251,
+        "ece": 0.1108,
+        "extremeLossPenalties": 1,
+        "clvStatus": "N/D (closingOdds = 0 en histórico)",
+        "meanEdgeVsMarketShinPp": 2.66,
+        "flatRoiAllPicks": {
+          "profitU": 2.91,
+          "roiPct": 5.39
+        },
+        "selectiveBettingRoi": {
+          "evGe2Pct": {
+            "bets": 11,
+            "wins": 6,
+            "winRatePct": 54.5,
+            "profitU": -1.89,
+            "roiPct": -17.2
+          },
+          "evGe5Pct": {
+            "bets": 2,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -2,
+            "roiPct": -100
+          },
+          "evGe7Pct": {
+            "bets": 2,
+            "wins": 0,
+            "winRatePct": 0,
+            "profitU": -2,
+            "roiPct": -100
+          }
+        },
+        "reliabilityDiagram": [
+          {
+            "bucket": "<60%",
+            "n": 22,
+            "meanPredPct": 54.9,
+            "observedWinPct": 68.2,
+            "gapPct": -13.3,
+            "wilson95Pct": [
+              47.3,
+              83.6
+            ]
+          },
+          {
+            "bucket": "60-69%",
+            "n": 20,
+            "meanPredPct": 64.2,
+            "observedWinPct": 55,
+            "gapPct": 9.2,
+            "wilson95Pct": [
+              34.2,
+              74.2
+            ]
+          },
+          {
+            "bucket": "70-79%",
+            "n": 4,
+            "meanPredPct": 77.2,
+            "observedWinPct": 75,
+            "gapPct": 2.2,
+            "wilson95Pct": [
+              30.1,
+              95.4
+            ]
+          },
+          {
+            "bucket": "80-89%",
+            "n": 6,
+            "meanPredPct": 83.1,
+            "observedWinPct": 100,
+            "gapPct": -16.9,
+            "wilson95Pct": [
+              61,
+              100
+            ]
+          },
+          {
+            "bucket": ">=90%",
+            "n": 2,
+            "meanPredPct": 94.6,
+            "observedWinPct": 100,
+            "gapPct": -5.4,
+            "wilson95Pct": [
+              34.2,
+              100
+            ]
+          }
+        ],
+        "pairedClusteredVsCurrentModel": {
+          "brierDiff": {
+            "meanDiff": 0.00077,
+            "ci95Low": -0.03411,
+            "ci95High": 0.03467,
+            "pValueTwoSided": 0.947,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.00231,
+            "ci95Low": -0.0749,
+            "ci95High": 0.07797,
+            "pValueTwoSided": 0.934,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        },
+        "pairedClusteredVsMarketShin": {
+          "brierDiff": {
+            "meanDiff": 0.00197,
+            "ci95Low": -0.00747,
+            "ci95High": 0.01152,
+            "pValueTwoSided": 0.738,
+            "nPicks": 54,
+            "nClusters": 47
+          },
+          "logLossDiff": {
+            "meanDiff": 0.00291,
+            "ci95Low": -0.01814,
+            "ci95High": 0.02479,
+            "pValueTwoSided": 0.864,
+            "nPicks": 54,
+            "nClusters": 47
+          }
+        }
+      }
+    }
+  },
+  "walkForwardHyperparameterTrajectory": [
+    {
+      "testDate": "2026-11-24",
+      "trainSize": 31,
+      "testSize": 10,
+      "mu0Market": 0.547189,
+      "kappaMarket": 37.4009,
+      "kappaLeague": 48.3599,
+      "effectiveM": 86.5187,
+      "delta0Prop": 0.006166,
+      "gammaResidProp": 0,
+      "delta0Shin": -0.001923,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-11-25",
+      "trainSize": 41,
+      "testSize": 8,
+      "mu0Market": 0.583441,
+      "kappaMarket": 60,
+      "kappaLeague": 42.9401,
+      "effectiveM": 59.8279,
+      "delta0Prop": 0.094257,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.084663,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-11-26",
+      "trainSize": 49,
+      "testSize": 11,
+      "mu0Market": 0.590841,
+      "kappaMarket": 60,
+      "kappaLeague": 67.8459,
+      "effectiveM": 81.3596,
+      "delta0Prop": 0.115321,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.104739,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-11-29",
+      "trainSize": 60,
+      "testSize": 1,
+      "mu0Market": 0.599751,
+      "kappaMarket": 60,
+      "kappaLeague": 80,
+      "effectiveM": 92.0049,
+      "delta0Prop": 0.161023,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.15025,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-11-30",
+      "trainSize": 61,
+      "testSize": 2,
+      "mu0Market": 0.606202,
+      "kappaMarket": 60,
+      "kappaLeague": 80,
+      "effectiveM": 86.5187,
+      "delta0Prop": 0.177974,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.166341,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-12-01",
+      "trainSize": 63,
+      "testSize": 4,
+      "mu0Market": 0.617946,
+      "kappaMarket": 60,
+      "kappaLeague": 80,
+      "effectiveM": 71.9461,
+      "delta0Prop": 0.211123,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.198959,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-12-02",
+      "trainSize": 67,
+      "testSize": 4,
+      "mu0Market": 0.596153,
+      "kappaMarket": 60,
+      "kappaLeague": 80,
+      "effectiveM": 63.6217,
+      "delta0Prop": 0.110175,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.095318,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-12-03",
+      "trainSize": 71,
+      "testSize": 2,
+      "mu0Market": 0.589348,
+      "kappaMarket": 60,
+      "kappaLeague": 80,
+      "effectiveM": 59.8279,
+      "delta0Prop": 0.089425,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.074062,
+      "gammaResidShin": 0
+    },
+    {
+      "testDate": "2026-12-04",
+      "trainSize": 73,
+      "testSize": 5,
+      "mu0Market": 0.588077,
+      "kappaMarket": 60,
+      "kappaLeague": 80,
+      "effectiveM": 97.839,
+      "delta0Prop": 0.095136,
+      "gammaResidProp": 0,
+      "delta0Shin": 0.079343,
+      "gammaResidShin": 0
+    }
+  ],
+  "fullSampleDiagnosticHyperparams": {
+    "trainSize": 78,
+    "marketHyper": {
+      "mu": 0.601242,
+      "kappa": 60,
+      "alpha": 36.0745,
+      "beta": 23.9255,
+      "marginalLogLik": -9.2302,
+      "totalN": 78,
+      "groupCount": 5
+    },
+    "leagueHyper": {
+      "mu": 0.602735,
+      "kappa": 80,
+      "alpha": 48.2188,
+      "beta": 31.7812,
+      "marginalLogLik": -25.3339,
+      "totalN": 78,
+      "groupCount": 25
+    },
+    "marketPosteriors": {
+      "Remates al arco de equipo": {
+        "n": 18,
+        "s": 10,
+        "rawRate": 0.5556,
+        "shrunkMu": 0.590699
+      },
+      "Córners de equipo": {
+        "n": 25,
+        "s": 16,
+        "rawRate": 0.64,
+        "shrunkMu": 0.612641
+      },
+      "Tarjetas de equipo": {
+        "n": 6,
+        "s": 5,
+        "rawRate": 0.8333,
+        "shrunkMu": 0.622341
+      },
+      "Remates de equipo": {
+        "n": 9,
+        "s": 4,
+        "rawRate": 0.4444,
+        "shrunkMu": 0.58079
+      },
+      "Goles de equipo": {
+        "n": 20,
+        "s": 12,
+        "rawRate": 0.6,
+        "shrunkMu": 0.600931
+      }
+    },
+    "leagueShiftsLogit": {
+      "UEFA Women's Champions League": {
+        "n": 4,
+        "s": 2,
+        "shrunkMu": 0.597843,
+        "logitShift": -0.000971
+      },
+      "Uruguayan Primera División": {
+        "n": 2,
+        "s": 2,
+        "shrunkMu": 0.612424,
+        "logitShift": 0.000991
+      },
+      "Brasileirão Série A": {
+        "n": 11,
+        "s": 5,
+        "shrunkMu": 0.584822,
+        "logitShift": -0.008978
+      },
+      "Algerian Ligue 1": {
+        "n": 1,
+        "s": 0,
+        "shrunkMu": 0.595294,
+        "logitShift": -0.000382
+      },
+      "Danish 1st Division": {
+        "n": 1,
+        "s": 1,
+        "shrunkMu": 0.60764,
+        "logitShift": 0.000253
+      },
+      "Premier League": {
+        "n": 5,
+        "s": 3,
+        "shrunkMu": 0.602574,
+        "logitShift": -0.00004
+      },
+      "Eredivisie": {
+        "n": 1,
+        "s": 0,
+        "shrunkMu": 0.595294,
+        "logitShift": -0.000382
+      },
+      "LaLiga 2": {
+        "n": 1,
+        "s": 0,
+        "shrunkMu": 0.595294,
+        "logitShift": -0.000382
+      },
+      "Serie B": {
+        "n": 7,
+        "s": 4,
+        "shrunkMu": 0.600216,
+        "logitShift": -0.000846
+      },
+      "Bundesliga": {
+        "n": 1,
+        "s": 1,
+        "shrunkMu": 0.60764,
+        "logitShift": 0.000253
+      },
+      "Serie A": {
+        "n": 4,
+        "s": 3,
+        "shrunkMu": 0.609748,
+        "logitShift": 0.001399
+      },
+      "MLS": {
+        "n": 1,
+        "s": 1,
+        "shrunkMu": 0.60764,
+        "logitShift": 0.000253
+      },
+      "Liga Profesional de Fútbol": {
+        "n": 1,
+        "s": 1,
+        "shrunkMu": 0.60764,
+        "logitShift": 0.000253
+      },
+      "LaLiga": {
+        "n": 3,
+        "s": 3,
+        "shrunkMu": 0.617094,
+        "logitShift": 0.002182
+      },
+      "UEFA Champions League": {
+        "n": 12,
+        "s": 8,
+        "shrunkMu": 0.611074,
+        "logitShift": 0.004559
+      },
+      "Championship": {
+        "n": 2,
+        "s": 1,
+        "shrunkMu": 0.600229,
+        "logitShift": -0.000255
+      },
+      "UEFA Conference League": {
+        "n": 4,
+        "s": 2,
+        "shrunkMu": 0.597843,
+        "logitShift": -0.000971
+      },
+      "UEFA Europa League": {
+        "n": 6,
+        "s": 4,
+        "shrunkMu": 0.607195,
+        "logitShift": 0.001302
+      },
+      "Liga Portugal": {
+        "n": 2,
+        "s": 2,
+        "shrunkMu": 0.612424,
+        "logitShift": 0.000991
+      },
+      "DFB Pokal": {
+        "n": 2,
+        "s": 1,
+        "shrunkMu": 0.600229,
+        "logitShift": -0.000255
+      },
+      "Coppa Italia": {
+        "n": 2,
+        "s": 0,
+        "shrunkMu": 0.588034,
+        "logitShift": -0.001489
+      },
+      "Scottish Premiership": {
+        "n": 1,
+        "s": 0,
+        "shrunkMu": 0.595294,
+        "logitShift": -0.000382
+      },
+      "Saudi Pro League": {
+        "n": 2,
+        "s": 2,
+        "shrunkMu": 0.612424,
+        "logitShift": 0.000991
+      },
+      "KNVB Beker": {
+        "n": 1,
+        "s": 0,
+        "shrunkMu": 0.595294,
+        "logitShift": -0.000382
+      },
+      "Eerste Divisie": {
+        "n": 1,
+        "s": 1,
+        "shrunkMu": 0.60764,
+        "logitShift": 0.000253
+      }
+    },
+    "effectivePriorStrengthM": 81.3596,
+    "marketAnchoredProp": {
+      "delta0": 0.141293,
+      "gammaResid": 0,
+      "kappaRes": 20,
+      "marketResidualShifts": {
+        "Remates al arco de equipo": -0.026053,
+        "Córners de equipo": 0.034835,
+        "Tarjetas de equipo": 0.062491,
+        "Remates de equipo": -0.044728,
+        "Goles de equipo": -0.02407
+      }
+    },
+    "marketAnchoredShin": {
+      "delta0": 0.125069,
+      "gammaResid": 0,
+      "kappaRes": 20,
+      "marketResidualShifts": {
+        "Remates al arco de equipo": -0.02561,
+        "Córners de equipo": 0.034648,
+        "Tarjetas de equipo": 0.062308,
+        "Remates de equipo": -0.043604,
+        "Goles de equipo": -0.025217
+      }
+    }
+  }
+}
