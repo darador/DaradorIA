@@ -142,9 +142,37 @@ const server = http.createServer((req, res) => {
           return;
         }
 
+        // Sincronizar pasos manuales previos faltantes si el cliente viene adelantado desde localStorage
+        if (Array.isArray(payload.stepHistory) && reqStep > Number(state.currentStep || 1)) {
+          const missingPrior = payload.stepHistory
+            .filter(h => Number(h.step) >= Number(state.currentStep || 1) && Number(h.step) < reqStep && String(h.status || '').toUpperCase() === 'WON')
+            .sort((a, b) => Number(a.step) - Number(b.step));
+          for (const prev of missingPrior) {
+            const openedPrev = engine.openManualBet({
+              match: prev.match || `Escalón ${prev.step} (Manual)`,
+              competition: prev.competition || 'Manual',
+              market: prev.market || 'Otro / En Vivo',
+              selection: prev.selection || 'Ganada (Manual)',
+              line: prev.line || '',
+              odds: Number(prev.odds),
+              notes: prev.rationale || prev.manualNotes || 'Sincronizado desde navegador.'
+            });
+            engine.settleOpenBet(openedPrev.bet.betId, {
+              confirmed: true,
+              outcome: 'WON',
+              settledAtUtc: prev.settledAtUtc || new Date().toISOString(),
+              source: prev.source || 'Registro Manual de Usuario',
+              settlementType: 'MANUAL',
+              settledBy: prev.settledBy || 'Usuario (Manual)',
+              manualNotes: prev.rationale || prev.manualNotes || 'Sincronizado desde navegador.'
+            });
+          }
+        }
+
         // 1. Si no hay apuesta abierta activa, abrirla con los datos enviados
-        let betId = state.openBet && state.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES'
-          ? state.openBet.betId
+        const latestState = engine.getState();
+        let betId = latestState.openBet && latestState.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES'
+          ? latestState.openBet.betId
           : null;
 
         if (!betId) {

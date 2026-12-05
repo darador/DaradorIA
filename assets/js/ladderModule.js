@@ -115,23 +115,49 @@
     const ov = loadLocalOverride();
     if (!ov) return l;
 
-    if (l.currentStep > ov.currentStep || (l.currentStep === ov.currentStep && l.stepHistory && l.stepHistory.length >= (ov.stepHistory || []).length && (!ov.openBet || l.openBet))) {
+    const srvStep = Number(l.currentStep || 1);
+    const ovStep = Number(ov.currentStep || 0);
+    const srvHist = Array.isArray(l.stepHistory) ? l.stepHistory : [];
+    const ovHist = Array.isArray(ov.stepHistory) ? ov.stepHistory : [];
+
+    // Solo limpiar el override local cuando el servidor ya alcanzó o superó el paso y el historial local
+    if (ovStep > 0 && (
+      srvStep > ovStep ||
+      (srvStep === ovStep && srvHist.length >= ovHist.length && (!ov.openBet || l.openBet))
+    )) {
       saveLocalOverride(null);
       return l;
     }
 
+    // Fusión segura del historial por número de escalón (preserva tanto lo del servidor como lo local)
+    const byStep = new Map();
+    for (const h of srvHist) {
+      if (h && h.step != null) byStep.set(Number(h.step), h);
+    }
+    for (const h of ovHist) {
+      if (h && h.step != null && !byStep.has(Number(h.step))) {
+        byStep.set(Number(h.step), h);
+      }
+    }
+    const mergedHistory = Array.from(byStep.values()).sort((a, b) => Number(a.step) - Number(b.step));
+
     const merged = { ...l, ...ov };
+    if (ovStep <= 0) {
+      merged.currentStep = srvStep;
+      merged.currentCapital = l.currentCapital;
+      merged.cumulativeProfit = l.cumulativeProfit;
+    }
 
     if (ov.openBet) {
       merged.openBet = ov.openBet;
-      merged.committedStake = ov.openBet.stake || ov.committedStake || l.currentCapital;
+      merged.committedStake = ov.openBet.stake || ov.committedStake || merged.currentCapital;
     } else {
       merged.openBet = null;
       merged.committedStake = 0;
     }
 
-    if (ov.stepHistory && ov.stepHistory.length > 0) {
-      merged.stepHistory = [...ov.stepHistory];
+    if (mergedHistory.length > 0) {
+      merged.stepHistory = mergedHistory;
     }
 
     return merged;
@@ -1545,39 +1571,63 @@
     };
 
     const prevHistory = (l && l.stepHistory) ? l.stepHistory.slice() : [];
+    const nextHistory = [...prevHistory.filter(h => Number(h.step) !== Number(stepNum)), wonItem]
+      .sort((a, b) => Number(a.step) - Number(b.step));
     const newStep = stepNum + 1;
     const newCap = returnCap;
     const newCumulative = Number(((l ? l.cumulativeProfit : 0) + profit).toFixed(2));
+    const newTarget = (l && l.targetCapital) ? l.targetCapital : OFFICIAL.targetCapital;
+    const newObjectiveStatus = newCap >= newTarget ? 'OBJECTIVE_REACHED' : 'IN_PROGRESS';
 
     saveLocalOverride({
+      currentCycle: cycleNum,
       currentStep: newStep,
       currentCapital: newCap,
       cumulativeProfit: newCumulative,
       committedStake: 0,
       openBet: null,
+      objectiveStatus: newObjectiveStatus,
       lastSettlement: wonItem,
-      stepHistory: [...prevHistory, wonItem]
+      stepHistory: nextHistory
     });
 
+    let persistedOnServer = false;
     try {
       const resp = await fetch('/api/ladder/settle-direct', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(wonItem)
+        body: JSON.stringify({
+          ...wonItem,
+          stepHistory: nextHistory,
+          currentStep: newStep,
+          currentCapital: newCap,
+          cumulativeProfit: newCumulative
+        })
       });
       if (resp && resp.ok) {
-        // Persistido en servidor: limpiar override local para leer estado canónico
-        saveLocalOverride(null);
+        const ct = resp.headers.get('content-type') || '';
+        if (ct.includes('application/json')) {
+          const json = await resp.json().catch(() => null);
+          const srvStep = Number(json?.result?.state?.currentStep ?? json?.state?.currentStep ?? 0);
+          if (json && json.status === 'ok' && srvStep >= newStep) {
+            persistedOnServer = true;
+            // Solo limpiar override local cuando el servidor confirmó en disco el nuevo escalón
+            saveLocalOverride(null);
+          }
+        }
       }
     } catch (e) {}
 
     showManualBetModal = false;
+    manualBetForm = { match: '', competition: '', market: 'Córners de equipo', selection: '', line: '', odds: '', notes: '' };
     lastWonStepAnim = stepNum;
     activeDetailStep = newStep;
     stairsWindowOffset = 0;
     uiNotice = {
       type: 'ok',
-      text: `✓ Escalón ${stepNum} conquistado. Capital actualizado: ${formatArs(newCap)} (+${formatArs(profit)}). Avanzando al Escalón ${newStep}.`
+      text: persistedOnServer
+        ? `✓ Escalón ${stepNum} conquistado y guardado en servidor. Capital: ${formatArs(newCap)} (+${formatArs(profit)}). Avanzando al Escalón ${newStep}.`
+        : `✓ Escalón ${stepNum} guardado en este navegador (sin backend activo). Capital: ${formatArs(newCap)} (+${formatArs(profit)}). Avanzando al Escalón ${newStep}.`
     };
 
     await fetchLiveState();
@@ -1687,6 +1737,13 @@
         };
 
         const ov = loadLocalOverride() || {};
+        ov.currentCycle = ov.currentCycle || (l ? l.currentCycle : 1);
+        ov.currentStep = ov.currentStep || (l ? l.currentStep : 1);
+        ov.currentCapital = ov.currentCapital || cap;
+        ov.cumulativeProfit = ov.cumulativeProfit ?? (l ? (l.cumulativeProfit || 0) : 0);
+        ov.stepHistory = (ov.stepHistory && ov.stepHistory.length > 0)
+          ? ov.stepHistory
+          : ((l && Array.isArray(l.stepHistory)) ? [...l.stepHistory] : []);
         ov.openBet = manualBet;
         ov.committedStake = cap;
         saveLocalOverride(ov);
