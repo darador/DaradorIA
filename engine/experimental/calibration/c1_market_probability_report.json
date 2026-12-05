@@ -1,0 +1,3020 @@
+{
+  "subphase": "C1_MARKET_PROBABILITY_ENGINE",
+  "generatedAtUtc": "2026-12-05T03:59:45.235Z",
+  "isolationGuarantee": "EXPERIMENTAL_SHADOW_ONLY — sin cambios en PredictionEngine V1, RiskManager ni ledger histórico.",
+  "benchmarkA_exactFullBook": {
+    "snapshotSource": "StatsHub MCP getMatchOdds (snapshot congelado reproducible para Subfase C1)",
+    "capturedAtUtc": "2026-12-05T03:57:10.000Z",
+    "totalCompleteBookQuotes": 189,
+    "byMarket": {
+      "To Win": {
+        "nQuotes": 24,
+        "avgOverroundPct": 5.801,
+        "avgShinZ": 0.02979,
+        "avgMaxAbsDiffPp": 1.393,
+        "peakMaxAbsDiffPp": 2.405
+      },
+      "Draw No Bet": {
+        "nQuotes": 24,
+        "avgOverroundPct": 6.643,
+        "avgShinZ": 0.07135,
+        "avgMaxAbsDiffPp": 1.857,
+        "peakMaxAbsDiffPp": 3.373
+      },
+      "Asian Handicap": {
+        "nQuotes": 13,
+        "avgOverroundPct": 6.607,
+        "avgShinZ": 0.06612,
+        "avgMaxAbsDiffPp": 0.285,
+        "peakMaxAbsDiffPp": 0.545
+      },
+      "Both Teams To Score": {
+        "nQuotes": 24,
+        "avgOverroundPct": 6.791,
+        "avgShinZ": 0.06806,
+        "avgMaxAbsDiffPp": 0.426,
+        "peakMaxAbsDiffPp": 1.267
+      },
+      "Total Goals": {
+        "nQuotes": 18,
+        "avgOverroundPct": 7.008,
+        "avgShinZ": 0.07019,
+        "avgMaxAbsDiffPp": 0.464,
+        "peakMaxAbsDiffPp": 0.962
+      },
+      "Home Team Goals": {
+        "nQuotes": 18,
+        "avgOverroundPct": 7.8,
+        "avgShinZ": 0.07817,
+        "avgMaxAbsDiffPp": 0.58,
+        "peakMaxAbsDiffPp": 0.802
+      },
+      "Away Team Goals": {
+        "nQuotes": 23,
+        "avgOverroundPct": 6.968,
+        "avgShinZ": 0.06991,
+        "avgMaxAbsDiffPp": 0.565,
+        "peakMaxAbsDiffPp": 1.442
+      },
+      "Total Corners": {
+        "nQuotes": 23,
+        "avgOverroundPct": 8.444,
+        "avgShinZ": 0.08449,
+        "avgMaxAbsDiffPp": 0.272,
+        "peakMaxAbsDiffPp": 0.643
+      },
+      "Total Cards": {
+        "nQuotes": 22,
+        "avgOverroundPct": 8.781,
+        "avgShinZ": 0.08795,
+        "avgMaxAbsDiffPp": 0.49,
+        "peakMaxAbsDiffPp": 0.962
+      }
+    },
+    "byBookmaker": {
+      "Bet365": {
+        "nQuotes": 52,
+        "avgOverroundPct": 6.834,
+        "avgShinZ": 0.06535,
+        "avgMaxAbsDiffPp": 0.664,
+        "peakMaxAbsDiffPp": 2.328
+      },
+      "Paddy Power": {
+        "nQuotes": 46,
+        "avgOverroundPct": 8.054,
+        "avgShinZ": 0.07723,
+        "avgMaxAbsDiffPp": 0.924,
+        "peakMaxAbsDiffPp": 3.369
+      },
+      "Pinnacle": {
+        "nQuotes": 23,
+        "avgOverroundPct": 3.831,
+        "avgShinZ": 0.03413,
+        "avgMaxAbsDiffPp": 0.669,
+        "peakMaxAbsDiffPp": 1.515
+      },
+      "BetMGM UK": {
+        "nQuotes": 53,
+        "avgOverroundPct": 8.027,
+        "avgShinZ": 0.07766,
+        "avgMaxAbsDiffPp": 0.807,
+        "peakMaxAbsDiffPp": 3.373
+      },
+      "Betway": {
+        "nQuotes": 7,
+        "avgOverroundPct": 8.394,
+        "avgShinZ": 0.08403,
+        "avgMaxAbsDiffPp": 0.314,
+        "peakMaxAbsDiffPp": 0.888
+      },
+      "Coral": {
+        "nQuotes": 8,
+        "avgOverroundPct": 7.949,
+        "avgShinZ": 0.07961,
+        "avgMaxAbsDiffPp": 0.414,
+        "peakMaxAbsDiffPp": 0.962
+      }
+    },
+    "sharpBenchmarkPinnacle": {
+      "overall": {
+        "nPairs": 69,
+        "vsPinnacleShin": {
+          "propMeanMae": 0.01754,
+          "shinMeanMae": 0.012978,
+          "propMeanKl": 0.001664,
+          "shinMeanKl": 0.000924,
+          "shinWinRateMaePct": 60.9,
+          "maeDiffCI95": {
+            "mean": -0.004562,
+            "ci95Low": -0.006933,
+            "ci95High": -0.0023,
+            "pValueTwoSided": 0
+          },
+          "klDiffCI95": {
+            "mean": -0.000739,
+            "ci95Low": -0.001206,
+            "ci95High": -0.00032,
+            "pValueTwoSided": 0
+          }
+        },
+        "vsPinnacleProp": {
+          "propMeanMae": 0.01347,
+          "shinMeanMae": 0.014269,
+          "propMeanKl": 0.000981,
+          "shinMeanKl": 0.001181,
+          "shinWinRateMaePct": 46.4,
+          "maeDiffCI95": {
+            "mean": 0.000799,
+            "ci95Low": -0.001794,
+            "ci95High": 0.003296,
+            "pValueTwoSided": 0.533
+          },
+          "klDiffCI95": {
+            "mean": 0.000201,
+            "ci95Low": -0.00029,
+            "ci95High": 0.000686,
+            "pValueTwoSided": 0.44
+          }
+        }
+      },
+      "asymmetricMarketsRatioGe2_5": {
+        "nPairs": 24,
+        "vsPinnacleShin": {
+          "propMeanMae": 0.022029,
+          "shinMeanMae": 0.012025,
+          "propMeanKl": 0.003247,
+          "shinMeanKl": 0.001543,
+          "shinWinRateMaePct": 79.2,
+          "maeDiffCI95": {
+            "mean": -0.010004,
+            "ci95Low": -0.014452,
+            "ci95High": -0.005313,
+            "pValueTwoSided": 0
+          },
+          "klDiffCI95": {
+            "mean": -0.001703,
+            "ci95Low": -0.002916,
+            "ci95High": -0.00058,
+            "pValueTwoSided": 0.002
+          }
+        },
+        "vsPinnacleProp": {
+          "propMeanMae": 0.013414,
+          "shinMeanMae": 0.016258,
+          "propMeanKl": 0.001641,
+          "shinMeanKl": 0.002356,
+          "shinWinRateMaePct": 45.8,
+          "maeDiffCI95": {
+            "mean": 0.002844,
+            "ci95Low": -0.003154,
+            "ci95High": 0.009141,
+            "pValueTwoSided": 0.354
+          },
+          "klDiffCI95": {
+            "mean": 0.000714,
+            "ci95Low": -0.000707,
+            "ci95High": 0.002159,
+            "pValueTwoSided": 0.321
+          }
+        }
+      },
+      "balancedMarketsRatioLt2_5": {
+        "nPairs": 45,
+        "vsPinnacleShin": {
+          "propMeanMae": 0.015146,
+          "shinMeanMae": 0.013486,
+          "propMeanKl": 0.00082,
+          "shinMeanKl": 0.000594,
+          "shinWinRateMaePct": 51.1,
+          "maeDiffCI95": {
+            "mean": -0.00166,
+            "ci95Low": -0.003664,
+            "ci95High": 0.000316,
+            "pValueTwoSided": 0.108
+          },
+          "klDiffCI95": {
+            "mean": -0.000225,
+            "ci95Low": -0.000409,
+            "ci95High": -0.000052,
+            "pValueTwoSided": 0.006
+          }
+        },
+        "vsPinnacleProp": {
+          "propMeanMae": 0.013499,
+          "shinMeanMae": 0.013208,
+          "propMeanKl": 0.000628,
+          "shinMeanKl": 0.000555,
+          "shinWinRateMaePct": 46.7,
+          "maeDiffCI95": {
+            "mean": -0.000291,
+            "ci95Low": -0.00242,
+            "ci95High": 0.001818,
+            "pValueTwoSided": 0.784
+          },
+          "klDiffCI95": {
+            "mean": -0.000074,
+            "ci95Low": -0.000233,
+            "ci95High": 0.000083,
+            "pValueTwoSided": 0.359
+          }
+        }
+      }
+    },
+    "topDivergenceExamples": [
+      {
+        "match": "Napoli vs Lecce",
+        "market": "Draw No Bet",
+        "bookmaker": "BetMGM UK",
+        "overroundPct": 9.834,
+        "shinZ": 0.109906,
+        "asymmetryRatio": 5.37,
+        "maxAbsDiffPp": 3.373,
+        "outcomes": [
+          {
+            "label": "Napoli",
+            "odds": 1.08,
+            "rawImplied": 0.925926,
+            "pProportional": 0.843023,
+            "pShin": 0.876756,
+            "deltaProb": 0.033733,
+            "deltaPp": 3.373
+          },
+          {
+            "label": "Lecce",
+            "odds": 5.8,
+            "rawImplied": 0.172414,
+            "pProportional": 0.156977,
+            "pShin": 0.123244,
+            "deltaProb": -0.033733,
+            "deltaPp": -3.373
+          }
+        ]
+      },
+      {
+        "match": "Barcelona vs Celta Vigo",
+        "market": "Draw No Bet",
+        "bookmaker": "Paddy Power",
+        "overroundPct": 8.101,
+        "shinZ": 0.106645,
+        "asymmetryRatio": 10.891,
+        "maxAbsDiffPp": 3.369,
+        "outcomes": [
+          {
+            "label": "Barcelona",
+            "odds": 1.01,
+            "rawImplied": 0.990099,
+            "pProportional": 0.915903,
+            "pShin": 0.949595,
+            "deltaProb": 0.033692,
+            "deltaPp": 3.369
+          },
+          {
+            "label": "Celta Vigo",
+            "odds": 11,
+            "rawImplied": 0.090909,
+            "pProportional": 0.084097,
+            "pShin": 0.050405,
+            "deltaProb": -0.033692,
+            "deltaPp": -3.369
+          }
+        ]
+      },
+      {
+        "match": "Bayer 04 Leverkusen vs Borussia M'gladbach",
+        "market": "Draw No Bet",
+        "bookmaker": "BetMGM UK",
+        "overroundPct": 8.843,
+        "shinZ": 0.09964,
+        "asymmetryRatio": 6.075,
+        "maxAbsDiffPp": 3.171,
+        "outcomes": [
+          {
+            "label": "Bayer 04 Leverkusen",
+            "odds": 1.07,
+            "rawImplied": 0.934579,
+            "pProportional": 0.858653,
+            "pShin": 0.890367,
+            "deltaProb": 0.031714,
+            "deltaPp": 3.171
+          },
+          {
+            "label": "Borussia M'gladbach",
+            "odds": 6.5,
+            "rawImplied": 0.153846,
+            "pProportional": 0.141347,
+            "pShin": 0.109633,
+            "deltaProb": -0.031714,
+            "deltaPp": -3.171
+          }
+        ]
+      },
+      {
+        "match": "Barcelona vs Celta Vigo",
+        "market": "Draw No Bet",
+        "bookmaker": "BetMGM UK",
+        "overroundPct": 7.265,
+        "shinZ": 0.085507,
+        "asymmetryRatio": 8.654,
+        "maxAbsDiffPp": 2.88,
+        "outcomes": [
+          {
+            "label": "Barcelona",
+            "odds": 1.04,
+            "rawImplied": 0.961538,
+            "pProportional": 0.896414,
+            "pShin": 0.925214,
+            "deltaProb": 0.028799,
+            "deltaPp": 2.88
+          },
+          {
+            "label": "Celta Vigo",
+            "odds": 9,
+            "rawImplied": 0.111111,
+            "pProportional": 0.103586,
+            "pShin": 0.074786,
+            "deltaProb": -0.028799,
+            "deltaPp": -2.88
+          }
+        ]
+      },
+      {
+        "match": "Bayer 04 Leverkusen vs Borussia M'gladbach",
+        "market": "Draw No Bet",
+        "bookmaker": "Paddy Power",
+        "overroundPct": 7.744,
+        "shinZ": 0.086785,
+        "asymmetryRatio": 6.542,
+        "maxAbsDiffPp": 2.845,
+        "outcomes": [
+          {
+            "label": "Bayer 04 Leverkusen",
+            "odds": 1.07,
+            "rawImplied": 0.934579,
+            "pProportional": 0.86741,
+            "pShin": 0.895861,
+            "deltaProb": 0.028451,
+            "deltaPp": 2.845
+          },
+          {
+            "label": "Borussia M'gladbach",
+            "odds": 7,
+            "rawImplied": 0.142857,
+            "pProportional": 0.13259,
+            "pShin": 0.104139,
+            "deltaProb": -0.028451,
+            "deltaPp": -2.845
+          }
+        ]
+      },
+      {
+        "match": "Napoli vs Lecce",
+        "market": "Draw No Bet",
+        "bookmaker": "Paddy Power",
+        "overroundPct": 7.744,
+        "shinZ": 0.086785,
+        "asymmetryRatio": 6.542,
+        "maxAbsDiffPp": 2.845,
+        "outcomes": [
+          {
+            "label": "Napoli",
+            "odds": 1.07,
+            "rawImplied": 0.934579,
+            "pProportional": 0.86741,
+            "pShin": 0.895861,
+            "deltaProb": 0.028451,
+            "deltaPp": 2.845
+          },
+          {
+            "label": "Lecce",
+            "odds": 7,
+            "rawImplied": 0.142857,
+            "pProportional": 0.13259,
+            "pShin": 0.104139,
+            "deltaProb": -0.028451,
+            "deltaPp": -2.845
+          }
+        ]
+      },
+      {
+        "match": "Lille vs Auxerre",
+        "market": "Draw No Bet",
+        "bookmaker": "Paddy Power",
+        "overroundPct": 8.272,
+        "shinZ": 0.089486,
+        "asymmetryRatio": 4.955,
+        "maxAbsDiffPp": 2.747,
+        "outcomes": [
+          {
+            "label": "Lille",
+            "odds": 1.11,
+            "rawImplied": 0.900901,
+            "pProportional": 0.832073,
+            "pShin": 0.859541,
+            "deltaProb": 0.027469,
+            "deltaPp": 2.747
+          },
+          {
+            "label": "Auxerre",
+            "odds": 5.5,
+            "rawImplied": 0.181818,
+            "pProportional": 0.167927,
+            "pShin": 0.140459,
+            "deltaProb": -0.027469,
+            "deltaPp": -2.747
+          }
+        ]
+      },
+      {
+        "match": "Lille vs Auxerre",
+        "market": "Draw No Bet",
+        "bookmaker": "BetMGM UK",
+        "overroundPct": 9.28,
+        "shinZ": 0.09763,
+        "asymmetryRatio": 3.59,
+        "maxAbsDiffPp": 2.618,
+        "outcomes": [
+          {
+            "label": "Lille",
+            "odds": 1.17,
+            "rawImplied": 0.854701,
+            "pProportional": 0.782123,
+            "pShin": 0.808303,
+            "deltaProb": 0.02618,
+            "deltaPp": 2.618
+          },
+          {
+            "label": "Auxerre",
+            "odds": 4.2,
+            "rawImplied": 0.238095,
+            "pProportional": 0.217877,
+            "pShin": 0.191697,
+            "deltaProb": -0.02618,
+            "deltaPp": -2.618
+          }
+        ]
+      }
+    ]
+  },
+  "benchmarkB_historicalSingleSidedSensitivity": {
+    "methodologicalWarning": "historial_picks.json almacena únicamente la cuota apostada (single-sided, 0 patas opuestas registradas). Los resultados de este bloque evalúan reconstrucción de sensibilidad 2-way; NO equivalen a cuotas opuestas observadas.",
+    "sampleSize": 161,
+    "dateRange": {
+      "minDate": "2026-11-19",
+      "maxDate": "2026-12-04"
+    },
+    "scenarios": {
+      "bookmakerEstimatedMargin": {
+        "scenario": "bookmaker_estimated_margin",
+        "overall": {
+          "n": 161,
+          "observedWinRatePct": 65.84,
+          "meanRawPct": 62.01,
+          "meanPropPct": 58.59,
+          "meanShinPct": 59.06,
+          "meanDeltaPp": 0.472,
+          "brierRaw": 0.21904,
+          "brierProp": 0.22238,
+          "brierShin": 0.22192,
+          "brierDeltaShinMinusProp": {
+            "mean": -0.000451,
+            "ci95Low": -0.001302,
+            "ci95High": 0.000453,
+            "pValueTwoSided": 0.305
+          },
+          "logLossRaw": 0.62538,
+          "logLossProp": 0.63307,
+          "logLossShin": 0.63173,
+          "logLossDeltaShinMinusProp": {
+            "mean": -0.001332,
+            "ci95Low": -0.003271,
+            "ci95High": 0.000776,
+            "pValueTwoSided": 0.195
+          }
+        },
+        "byOddsBucket": {
+          ">=2.00": {
+            "n": 20,
+            "observedWinRatePct": 50,
+            "meanRawPct": 47.74,
+            "meanPropPct": 45.04,
+            "meanShinPct": 44.75,
+            "meanDeltaPp": -0.295,
+            "brierRaw": 0.24792,
+            "brierProp": 0.25015,
+            "brierShin": 0.25035,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000202,
+              "ci95Low": -0.001263,
+              "ci95High": 0.001584,
+              "pValueTwoSided": 0.787
+            },
+            "logLossRaw": 0.68893,
+            "logLossProp": 0.69337,
+            "logLossShin": 0.69377,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000396,
+              "ci95Low": -0.002602,
+              "ci95High": 0.003212,
+              "pValueTwoSided": 0.803
+            }
+          },
+          "1.80-1.99": {
+            "n": 22,
+            "observedWinRatePct": 59.09,
+            "meanRawPct": 54.49,
+            "meanPropPct": 51.42,
+            "meanShinPct": 51.5,
+            "meanDeltaPp": 0.085,
+            "brierRaw": 0.24238,
+            "brierProp": 0.24637,
+            "brierShin": 0.24618,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000192,
+              "ci95Low": -0.000636,
+              "ci95High": 0.000298,
+              "pValueTwoSided": 0.422
+            },
+            "logLossRaw": 0.67785,
+            "logLossProp": 0.68588,
+            "logLossShin": 0.6855,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000386,
+              "ci95Low": -0.001275,
+              "ci95High": 0.000597,
+              "pValueTwoSided": 0.422
+            }
+          },
+          "1.60-1.79": {
+            "n": 55,
+            "observedWinRatePct": 74.55,
+            "meanRawPct": 59.99,
+            "meanPropPct": 56.58,
+            "meanShinPct": 56.98,
+            "meanDeltaPp": 0.395,
+            "brierRaw": 0.21237,
+            "brierProp": 0.22329,
+            "brierShin": 0.22198,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001307,
+              "ci95Low": -0.002195,
+              "ci95High": -0.000278,
+              "pValueTwoSided": 0.011
+            },
+            "logLossRaw": 0.61706,
+            "logLossProp": 0.63945,
+            "logLossShin": 0.63679,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.002659,
+              "ci95Low": -0.004478,
+              "ci95High": -0.000557,
+              "pValueTwoSided": 0.012
+            }
+          },
+          "1.40-1.59": {
+            "n": 43,
+            "observedWinRatePct": 55.81,
+            "meanRawPct": 65.64,
+            "meanPropPct": 61.85,
+            "meanShinPct": 62.57,
+            "meanDeltaPp": 0.726,
+            "brierRaw": 0.25416,
+            "brierProp": 0.24801,
+            "brierShin": 0.24887,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.00086,
+              "ci95Low": -0.001324,
+              "ci95High": 0.003072,
+              "pValueTwoSided": 0.445
+            },
+            "logLossRaw": 0.70235,
+            "logLossProp": 0.68918,
+            "logLossShin": 0.69098,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001799,
+              "ci95Low": -0.002875,
+              "ci95High": 0.006545,
+              "pValueTwoSided": 0.462
+            }
+          },
+          "<1.40": {
+            "n": 21,
+            "observedWinRatePct": 85.71,
+            "meanRawPct": 81.36,
+            "meanPropPct": 77.61,
+            "meanShinPct": 78.9,
+            "meanDeltaPp": 1.289,
+            "brierRaw": 0.11264,
+            "brierProp": 0.11591,
+            "brierShin": 0.11413,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001785,
+              "ci95Low": -0.005209,
+              "ci95High": 0.002547,
+              "pValueTwoSided": 0.388
+            },
+            "logLossRaw": 0.37409,
+            "logLossProp": 0.38869,
+            "logLossShin": 0.38179,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.006903,
+              "ci95Low": -0.015909,
+              "ci95High": 0.004876,
+              "pValueTwoSided": 0.207
+            }
+          }
+        },
+        "byMarketGe5": {
+          "Remates totales": {
+            "n": 32,
+            "observedWinRatePct": 75,
+            "meanRawPct": 60.72,
+            "meanPropPct": 57.26,
+            "meanShinPct": 57.7,
+            "meanDeltaPp": 0.439,
+            "brierRaw": 0.21979,
+            "brierProp": 0.22958,
+            "brierShin": 0.22924,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000344,
+              "ci95Low": -0.002284,
+              "ci95High": 0.001876,
+              "pValueTwoSided": 0.738
+            },
+            "logLossRaw": 0.63057,
+            "logLossProp": 0.65057,
+            "logLossShin": 0.64969,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000887,
+              "ci95Low": -0.005193,
+              "ci95High": 0.004125,
+              "pValueTwoSided": 0.709
+            }
+          },
+          "Remates al arco de equipo": {
+            "n": 18,
+            "observedWinRatePct": 55.56,
+            "meanRawPct": 58.99,
+            "meanPropPct": 55.65,
+            "meanShinPct": 55.99,
+            "meanDeltaPp": 0.339,
+            "brierRaw": 0.24332,
+            "brierProp": 0.24212,
+            "brierShin": 0.24203,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000093,
+              "ci95Low": -0.002006,
+              "ci95High": 0.001974,
+              "pValueTwoSided": 0.926
+            },
+            "logLossRaw": 0.67922,
+            "logLossProp": 0.677,
+            "logLossShin": 0.67676,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.00024,
+              "ci95Low": -0.004248,
+              "ci95High": 0.004064,
+              "pValueTwoSided": 0.908
+            }
+          },
+          "Goles de equipo": {
+            "n": 20,
+            "observedWinRatePct": 60,
+            "meanRawPct": 63.17,
+            "meanPropPct": 59.72,
+            "meanShinPct": 60.25,
+            "meanDeltaPp": 0.528,
+            "brierRaw": 0.23564,
+            "brierProp": 0.23403,
+            "brierShin": 0.23439,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.00036,
+              "ci95Low": -0.002364,
+              "ci95High": 0.003564,
+              "pValueTwoSided": 0.833
+            },
+            "logLossRaw": 0.66113,
+            "logLossProp": 0.65789,
+            "logLossShin": 0.6584,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.00051,
+              "ci95Low": -0.005859,
+              "ci95High": 0.008158,
+              "pValueTwoSided": 0.902
+            }
+          },
+          "Córners de equipo": {
+            "n": 25,
+            "observedWinRatePct": 64,
+            "meanRawPct": 60.43,
+            "meanPropPct": 57.01,
+            "meanShinPct": 57.43,
+            "meanDeltaPp": 0.418,
+            "brierRaw": 0.22329,
+            "brierProp": 0.22723,
+            "brierShin": 0.22639,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000837,
+              "ci95Low": -0.002642,
+              "ci95High": 0.001057,
+              "pValueTwoSided": 0.378
+            },
+            "logLossRaw": 0.63864,
+            "logLossProp": 0.6469,
+            "logLossShin": 0.64513,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001776,
+              "ci95Low": -0.0056,
+              "ci95High": 0.002224,
+              "pValueTwoSided": 0.373
+            }
+          },
+          "Remates al arco": {
+            "n": 10,
+            "observedWinRatePct": 70,
+            "meanRawPct": 63.49,
+            "meanPropPct": 60.45,
+            "meanShinPct": 60.85,
+            "meanDeltaPp": 0.402,
+            "brierRaw": 0.15112,
+            "brierProp": 0.158,
+            "brierShin": 0.15499,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.003014,
+              "ci95Low": -0.004011,
+              "ci95High": -0.001735,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.47525,
+            "logLossProp": 0.49306,
+            "logLossShin": 0.4857,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.00736,
+              "ci95Low": -0.009741,
+              "ci95High": -0.004293,
+              "pValueTwoSided": 0
+            }
+          },
+          "Faltas ganadas": {
+            "n": 7,
+            "observedWinRatePct": 71.43,
+            "meanRawPct": 60.22,
+            "meanPropPct": 56.74,
+            "meanShinPct": 57.18,
+            "meanDeltaPp": 0.437,
+            "brierRaw": 0.20567,
+            "brierProp": 0.2149,
+            "brierShin": 0.21366,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001241,
+              "ci95Low": -0.004908,
+              "ci95High": 0.00254,
+              "pValueTwoSided": 0.475
+            },
+            "logLossRaw": 0.59411,
+            "logLossProp": 0.6167,
+            "logLossShin": 0.61307,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.003632,
+              "ci95Low": -0.012572,
+              "ci95High": 0.00491,
+              "pValueTwoSided": 0.384
+            }
+          },
+          "Entradas (Tackles)": {
+            "n": 9,
+            "observedWinRatePct": 88.89,
+            "meanRawPct": 63.54,
+            "meanPropPct": 59.95,
+            "meanShinPct": 60.54,
+            "meanDeltaPp": 0.592,
+            "brierRaw": 0.16485,
+            "brierProp": 0.18399,
+            "brierShin": 0.18101,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.002975,
+              "ci95Low": -0.005381,
+              "ci95High": 0.000096,
+              "pValueTwoSided": 0.053
+            },
+            "logLossRaw": 0.51404,
+            "logLossProp": 0.55612,
+            "logLossShin": 0.54932,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.006805,
+              "ci95Low": -0.01227,
+              "ci95High": -0.000085,
+              "pValueTwoSided": 0.045
+            }
+          },
+          "Faltas cometidas": {
+            "n": 14,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.1,
+            "meanPropPct": 59.39,
+            "meanShinPct": 59.98,
+            "meanDeltaPp": 0.594,
+            "brierRaw": 0.30901,
+            "brierProp": 0.29693,
+            "brierShin": 0.30087,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.003931,
+              "ci95Low": -0.000225,
+              "ci95High": 0.008433,
+              "pValueTwoSided": 0.062
+            },
+            "logLossRaw": 0.82413,
+            "logLossProp": 0.79323,
+            "logLossShin": 0.80268,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.009449,
+              "ci95Low": -0.000283,
+              "ci95High": 0.020726,
+              "pValueTwoSided": 0.059
+            }
+          },
+          "Tarjetas de equipo": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 61.78,
+            "meanPropPct": 58.23,
+            "meanShinPct": 58.74,
+            "meanDeltaPp": 0.503,
+            "brierRaw": 0.18592,
+            "brierProp": 0.20064,
+            "brierShin": 0.19806,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.002584,
+              "ci95Low": -0.00479,
+              "ci95High": 0.000893,
+              "pValueTwoSided": 0.098
+            },
+            "logLossRaw": 0.56214,
+            "logLossProp": 0.59328,
+            "logLossShin": 0.5879,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.005382,
+              "ci95Low": -0.009975,
+              "ci95High": 0.001748,
+              "pValueTwoSided": 0.098
+            }
+          },
+          "Remates de equipo": {
+            "n": 9,
+            "observedWinRatePct": 44.44,
+            "meanRawPct": 55.15,
+            "meanPropPct": 51.99,
+            "meanShinPct": 52.12,
+            "meanDeltaPp": 0.125,
+            "brierRaw": 0.25931,
+            "brierProp": 0.25349,
+            "brierShin": 0.25383,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000348,
+              "ci95Low": -0.00135,
+              "ci95High": 0.002319,
+              "pValueTwoSided": 0.752
+            },
+            "logLossRaw": 0.71228,
+            "logLossProp": 0.70027,
+            "logLossShin": 0.701,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000731,
+              "ci95Low": -0.002731,
+              "ci95High": 0.004799,
+              "pValueTwoSided": 0.749
+            }
+          },
+          "Doble Oportunidad": {
+            "n": 7,
+            "observedWinRatePct": 100,
+            "meanRawPct": 85.64,
+            "meanPropPct": 82.25,
+            "meanShinPct": 83.55,
+            "meanDeltaPp": 1.296,
+            "brierRaw": 0.02487,
+            "brierProp": 0.03612,
+            "brierShin": 0.03171,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.004411,
+              "ci95Low": -0.006107,
+              "ci95High": -0.002911,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.1579,
+            "logLossProp": 0.19868,
+            "logLossShin": 0.18296,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.015712,
+              "ci95Low": -0.018971,
+              "ci95High": -0.012409,
+              "pValueTwoSided": 0
+            }
+          }
+        },
+        "byBookmakerGe5": {
+          "Paddy Power": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 59.62,
+            "meanPropPct": 55.83,
+            "meanShinPct": 56.22,
+            "meanDeltaPp": 0.396,
+            "brierRaw": 0.22194,
+            "brierProp": 0.23731,
+            "brierShin": 0.23696,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000354,
+              "ci95Low": -0.004693,
+              "ci95High": 0.004552,
+              "pValueTwoSided": 0.811
+            },
+            "logLossRaw": 0.63561,
+            "logLossProp": 0.66707,
+            "logLossShin": 0.66623,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000837,
+              "ci95Low": -0.009914,
+              "ci95High": 0.009495,
+              "pValueTwoSided": 0.796
+            }
+          },
+          "bet365": {
+            "n": 22,
+            "observedWinRatePct": 54.55,
+            "meanRawPct": 54.26,
+            "meanPropPct": 51.28,
+            "meanShinPct": 51.36,
+            "meanDeltaPp": 0.074,
+            "brierRaw": 0.23508,
+            "brierProp": 0.23655,
+            "brierShin": 0.23609,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000461,
+              "ci95Low": -0.002056,
+              "ci95High": 0.001375,
+              "pValueTwoSided": 0.559
+            },
+            "logLossRaw": 0.66347,
+            "logLossProp": 0.6663,
+            "logLossShin": 0.66541,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000897,
+              "ci95Low": -0.004217,
+              "ci95High": 0.002985,
+              "pValueTwoSided": 0.586
+            }
+          },
+          "BetMGM UK": {
+            "n": 12,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.53,
+            "meanPropPct": 59.71,
+            "meanShinPct": 60.33,
+            "meanDeltaPp": 0.621,
+            "brierRaw": 0.26331,
+            "brierProp": 0.25424,
+            "brierShin": 0.25568,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001445,
+              "ci95Low": -0.003029,
+              "ci95High": 0.006958,
+              "pValueTwoSided": 0.598
+            },
+            "logLossRaw": 0.7266,
+            "logLossProp": 0.70427,
+            "logLossShin": 0.70811,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.003841,
+              "ci95Low": -0.007303,
+              "ci95High": 0.018092,
+              "pValueTwoSided": 0.59
+            }
+          },
+          "Coral": {
+            "n": 5,
+            "observedWinRatePct": 40,
+            "meanRawPct": 64.8,
+            "meanPropPct": 60.67,
+            "meanShinPct": 61.4,
+            "meanDeltaPp": 0.726,
+            "brierRaw": 0.31963,
+            "brierProp": 0.29968,
+            "brierShin": 0.30393,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.004251,
+              "ci95Low": -0.002382,
+              "ci95High": 0.010565,
+              "pValueTwoSided": 0.201
+            },
+            "logLossRaw": 0.83976,
+            "logLossProp": 0.79529,
+            "logLossShin": 0.80447,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.009187,
+              "ci95Low": -0.00492,
+              "ci95High": 0.022647,
+              "pValueTwoSided": 0.201
+            }
+          },
+          "Bet365": {
+            "n": 15,
+            "observedWinRatePct": 73.33,
+            "meanRawPct": 65.79,
+            "meanPropPct": 62.19,
+            "meanShinPct": 62.89,
+            "meanDeltaPp": 0.707,
+            "brierRaw": 0.20137,
+            "brierProp": 0.20775,
+            "brierShin": 0.20658,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.00117,
+              "ci95Low": -0.004112,
+              "ci95High": 0.002662,
+              "pValueTwoSided": 0.469
+            },
+            "logLossRaw": 0.5901,
+            "logLossProp": 0.60457,
+            "logLossShin": 0.60169,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.002885,
+              "ci95Low": -0.009872,
+              "ci95High": 0.006347,
+              "pValueTwoSided": 0.456
+            }
+          },
+          "Unknown": {
+            "n": 71,
+            "observedWinRatePct": 67.61,
+            "meanRawPct": 58.27,
+            "meanPropPct": 54.97,
+            "meanShinPct": 55.27,
+            "meanDeltaPp": 0.298,
+            "brierRaw": 0.22816,
+            "brierProp": 0.23525,
+            "brierShin": 0.23466,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000583,
+              "ci95Low": -0.001443,
+              "ci95High": 0.00039,
+              "pValueTwoSided": 0.207
+            },
+            "logLossRaw": 0.64897,
+            "logLossProp": 0.66343,
+            "logLossShin": 0.66224,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001195,
+              "ci95Low": -0.002993,
+              "ci95High": 0.00082,
+              "pValueTwoSided": 0.208
+            }
+          },
+          "BetMGM UK / Bet365": {
+            "n": 7,
+            "observedWinRatePct": 42.86,
+            "meanRawPct": 72.4,
+            "meanPropPct": 68.43,
+            "meanShinPct": 69.5,
+            "meanDeltaPp": 1.069,
+            "brierRaw": 0.25406,
+            "brierProp": 0.23604,
+            "brierShin": 0.23776,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001726,
+              "ci95Low": -0.003169,
+              "ci95High": 0.007147,
+              "pValueTwoSided": 0.595
+            },
+            "logLossRaw": 0.68193,
+            "logLossProp": 0.65055,
+            "logLossShin": 0.65171,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001158,
+              "ci95Low": -0.011259,
+              "ci95High": 0.01477,
+              "pValueTwoSided": 0.822
+            }
+          }
+        }
+      },
+      "fixedOverround104": {
+        "scenario": "fixed_overround_1.04",
+        "overall": {
+          "n": 161,
+          "observedWinRatePct": 65.84,
+          "meanRawPct": 62.01,
+          "meanPropPct": 59.63,
+          "meanShinPct": 60.01,
+          "meanDeltaPp": 0.385,
+          "brierRaw": 0.21904,
+          "brierProp": 0.22136,
+          "brierShin": 0.22097,
+          "brierDeltaShinMinusProp": {
+            "mean": -0.000395,
+            "ci95Low": -0.001007,
+            "ci95High": 0.00026,
+            "pValueTwoSided": 0.213
+          },
+          "logLossRaw": 0.62538,
+          "logLossProp": 0.63116,
+          "logLossShin": 0.62992,
+          "logLossDeltaShinMinusProp": {
+            "mean": -0.001249,
+            "ci95Low": -0.002699,
+            "ci95High": 0.000311,
+            "pValueTwoSided": 0.128
+          }
+        },
+        "byOddsBucket": {
+          ">=2.00": {
+            "n": 20,
+            "observedWinRatePct": 50,
+            "meanRawPct": 47.74,
+            "meanPropPct": 45.9,
+            "meanShinPct": 45.74,
+            "meanDeltaPp": -0.164,
+            "brierRaw": 0.24792,
+            "brierProp": 0.24917,
+            "brierShin": 0.24922,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000059,
+              "ci95Low": -0.00078,
+              "ci95High": 0.000876,
+              "pValueTwoSided": 0.912
+            },
+            "logLossRaw": 0.68893,
+            "logLossProp": 0.69141,
+            "logLossShin": 0.69152,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000112,
+              "ci95Low": -0.001599,
+              "ci95High": 0.001779,
+              "pValueTwoSided": 0.918
+            }
+          },
+          "1.80-1.99": {
+            "n": 22,
+            "observedWinRatePct": 59.09,
+            "meanRawPct": 54.49,
+            "meanPropPct": 52.39,
+            "meanShinPct": 52.49,
+            "meanDeltaPp": 0.096,
+            "brierRaw": 0.24238,
+            "brierProp": 0.2448,
+            "brierShin": 0.24462,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000178,
+              "ci95Low": -0.000603,
+              "ci95High": 0.00032,
+              "pValueTwoSided": 0.451
+            },
+            "logLossRaw": 0.67785,
+            "logLossProp": 0.68273,
+            "logLossShin": 0.68237,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000358,
+              "ci95Low": -0.00121,
+              "ci95High": 0.000643,
+              "pValueTwoSided": 0.451
+            }
+          },
+          "1.60-1.79": {
+            "n": 55,
+            "observedWinRatePct": 74.55,
+            "meanRawPct": 59.99,
+            "meanPropPct": 57.68,
+            "meanShinPct": 57.99,
+            "meanDeltaPp": 0.307,
+            "brierRaw": 0.21237,
+            "brierProp": 0.21955,
+            "brierShin": 0.21859,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000962,
+              "ci95Low": -0.00164,
+              "ci95High": -0.00017,
+              "pValueTwoSided": 0.014
+            },
+            "logLossRaw": 0.61706,
+            "logLossProp": 0.63184,
+            "logLossShin": 0.62988,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001967,
+              "ci95Low": -0.003372,
+              "ci95High": -0.000338,
+              "pValueTwoSided": 0.015
+            }
+          },
+          "1.40-1.59": {
+            "n": 43,
+            "observedWinRatePct": 55.81,
+            "meanRawPct": 65.64,
+            "meanPropPct": 63.12,
+            "meanShinPct": 63.64,
+            "meanDeltaPp": 0.525,
+            "brierRaw": 0.25416,
+            "brierProp": 0.2499,
+            "brierShin": 0.25063,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000727,
+              "ci95Low": -0.000837,
+              "ci95High": 0.002307,
+              "pValueTwoSided": 0.377
+            },
+            "logLossRaw": 0.70235,
+            "logLossProp": 0.69316,
+            "logLossShin": 0.6947,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001544,
+              "ci95Low": -0.001852,
+              "ci95High": 0.004977,
+              "pValueTwoSided": 0.385
+            }
+          },
+          "<1.40": {
+            "n": 21,
+            "observedWinRatePct": 85.71,
+            "meanRawPct": 81.36,
+            "meanPropPct": 78.23,
+            "meanShinPct": 79.36,
+            "meanDeltaPp": 1.129,
+            "brierRaw": 0.11264,
+            "brierProp": 0.11665,
+            "brierShin": 0.11479,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001867,
+              "ci95Low": -0.004355,
+              "ci95High": 0.001147,
+              "pValueTwoSided": 0.205
+            },
+            "logLossRaw": 0.37409,
+            "logLossProp": 0.39105,
+            "logLossShin": 0.38373,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.007317,
+              "ci95Low": -0.014203,
+              "ci95High": 0.00131,
+              "pValueTwoSided": 0.098
+            }
+          }
+        },
+        "byMarketGe5": {
+          "Remates totales": {
+            "n": 32,
+            "observedWinRatePct": 75,
+            "meanRawPct": 60.72,
+            "meanPropPct": 58.39,
+            "meanShinPct": 58.72,
+            "meanDeltaPp": 0.335,
+            "brierRaw": 0.21979,
+            "brierProp": 0.22623,
+            "brierShin": 0.2259,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.00033,
+              "ci95Low": -0.001689,
+              "ci95High": 0.00123,
+              "pValueTwoSided": 0.663
+            },
+            "logLossRaw": 0.63057,
+            "logLossProp": 0.64378,
+            "logLossShin": 0.64297,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000801,
+              "ci95Low": -0.003885,
+              "ci95High": 0.002788,
+              "pValueTwoSided": 0.647
+            }
+          },
+          "Remates al arco de equipo": {
+            "n": 18,
+            "observedWinRatePct": 55.56,
+            "meanRawPct": 58.99,
+            "meanPropPct": 56.72,
+            "meanShinPct": 56.99,
+            "meanDeltaPp": 0.269,
+            "brierRaw": 0.24332,
+            "brierProp": 0.24236,
+            "brierShin": 0.24235,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000019,
+              "ci95Low": -0.001459,
+              "ci95High": 0.001503,
+              "pValueTwoSided": 0.969
+            },
+            "logLossRaw": 0.67922,
+            "logLossProp": 0.67744,
+            "logLossShin": 0.67736,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.00008,
+              "ci95Low": -0.003089,
+              "ci95High": 0.003128,
+              "pValueTwoSided": 0.951
+            }
+          },
+          "Goles de equipo": {
+            "n": 20,
+            "observedWinRatePct": 60,
+            "meanRawPct": 63.17,
+            "meanPropPct": 60.74,
+            "meanShinPct": 61.17,
+            "meanDeltaPp": 0.43,
+            "brierRaw": 0.23564,
+            "brierProp": 0.23453,
+            "brierShin": 0.23477,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000238,
+              "ci95Low": -0.001772,
+              "ci95High": 0.002646,
+              "pValueTwoSided": 0.851
+            },
+            "logLossRaw": 0.66113,
+            "logLossProp": 0.65917,
+            "logLossShin": 0.65942,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000246,
+              "ci95Low": -0.004551,
+              "ci95High": 0.006111,
+              "pValueTwoSided": 0.93
+            }
+          },
+          "Córners de equipo": {
+            "n": 25,
+            "observedWinRatePct": 64,
+            "meanRawPct": 60.43,
+            "meanPropPct": 58.11,
+            "meanShinPct": 58.43,
+            "meanDeltaPp": 0.324,
+            "brierRaw": 0.22329,
+            "brierProp": 0.22568,
+            "brierShin": 0.22511,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000567,
+              "ci95Low": -0.00191,
+              "ci95High": 0.000836,
+              "pValueTwoSided": 0.418
+            },
+            "logLossRaw": 0.63864,
+            "logLossProp": 0.64371,
+            "logLossShin": 0.6425,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001208,
+              "ci95Low": -0.004079,
+              "ci95High": 0.001804,
+              "pValueTwoSided": 0.423
+            }
+          },
+          "Remates al arco": {
+            "n": 10,
+            "observedWinRatePct": 70,
+            "meanRawPct": 63.49,
+            "meanPropPct": 61.05,
+            "meanShinPct": 61.49,
+            "meanDeltaPp": 0.442,
+            "brierRaw": 0.15112,
+            "brierProp": 0.15666,
+            "brierShin": 0.15412,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.002539,
+              "ci95Low": -0.003451,
+              "ci95High": -0.001342,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.47525,
+            "logLossProp": 0.4912,
+            "logLossShin": 0.48442,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.006774,
+              "ci95Low": -0.010134,
+              "ci95High": -0.003266,
+              "pValueTwoSided": 0
+            }
+          },
+          "Faltas ganadas": {
+            "n": 7,
+            "observedWinRatePct": 71.43,
+            "meanRawPct": 60.22,
+            "meanPropPct": 57.9,
+            "meanShinPct": 58.22,
+            "meanDeltaPp": 0.316,
+            "brierRaw": 0.20567,
+            "brierProp": 0.21131,
+            "brierShin": 0.21056,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000753,
+              "ci95Low": -0.003198,
+              "ci95High": 0.001766,
+              "pValueTwoSided": 0.504
+            },
+            "logLossRaw": 0.59411,
+            "logLossProp": 0.60814,
+            "logLossShin": 0.60579,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.002354,
+              "ci95Low": -0.008212,
+              "ci95High": 0.003437,
+              "pValueTwoSided": 0.401
+            }
+          },
+          "Entradas (Tackles)": {
+            "n": 9,
+            "observedWinRatePct": 88.89,
+            "meanRawPct": 63.54,
+            "meanPropPct": 61.1,
+            "meanShinPct": 61.54,
+            "meanDeltaPp": 0.444,
+            "brierRaw": 0.16485,
+            "brierProp": 0.17755,
+            "brierShin": 0.17539,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.002159,
+              "ci95Low": -0.003846,
+              "ci95High": -0.000054,
+              "pValueTwoSided": 0.046
+            },
+            "logLossRaw": 0.51404,
+            "logLossProp": 0.54221,
+            "logLossShin": 0.5372,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.005009,
+              "ci95Low": -0.008895,
+              "ci95High": -0.000248,
+              "pValueTwoSided": 0.039
+            }
+          },
+          "Faltas cometidas": {
+            "n": 14,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.1,
+            "meanPropPct": 60.67,
+            "meanShinPct": 61.1,
+            "meanDeltaPp": 0.427,
+            "brierRaw": 0.30901,
+            "brierProp": 0.30147,
+            "brierShin": 0.30417,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.002704,
+              "ci95Low": -0.000198,
+              "ci95High": 0.005759,
+              "pValueTwoSided": 0.07
+            },
+            "logLossRaw": 0.82413,
+            "logLossProp": 0.80428,
+            "logLossShin": 0.81098,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.006698,
+              "ci95Low": -0.000299,
+              "ci95High": 0.014726,
+              "pValueTwoSided": 0.063
+            }
+          },
+          "Tarjetas de equipo": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 61.78,
+            "meanPropPct": 59.4,
+            "meanShinPct": 59.78,
+            "meanDeltaPp": 0.376,
+            "brierRaw": 0.18592,
+            "brierProp": 0.19542,
+            "brierShin": 0.19361,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001805,
+              "ci95Low": -0.003379,
+              "ci95High": 0.0008,
+              "pValueTwoSided": 0.098
+            },
+            "logLossRaw": 0.56214,
+            "logLossProp": 0.58235,
+            "logLossShin": 0.57855,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.0038,
+              "ci95Low": -0.007111,
+              "ci95High": 0.00158,
+              "pValueTwoSided": 0.098
+            }
+          },
+          "Remates de equipo": {
+            "n": 9,
+            "observedWinRatePct": 44.44,
+            "meanRawPct": 55.15,
+            "meanPropPct": 53.03,
+            "meanShinPct": 53.15,
+            "meanDeltaPp": 0.121,
+            "brierRaw": 0.25931,
+            "brierProp": 0.25512,
+            "brierShin": 0.25543,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000307,
+              "ci95Low": -0.000949,
+              "ci95High": 0.001782,
+              "pValueTwoSided": 0.693
+            },
+            "logLossRaw": 0.71228,
+            "logLossProp": 0.70364,
+            "logLossShin": 0.70429,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000649,
+              "ci95Low": -0.001921,
+              "ci95High": 0.003703,
+              "pValueTwoSided": 0.675
+            }
+          },
+          "Doble Oportunidad": {
+            "n": 7,
+            "observedWinRatePct": 100,
+            "meanRawPct": 85.64,
+            "meanPropPct": 82.34,
+            "meanShinPct": 83.64,
+            "meanDeltaPp": 1.294,
+            "brierRaw": 0.02487,
+            "brierProp": 0.0351,
+            "brierShin": 0.03102,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.004082,
+              "ci95Low": -0.00475,
+              "ci95High": -0.003391,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.1579,
+            "logLossProp": 0.19712,
+            "logLossShin": 0.18167,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.015453,
+              "ci95Low": -0.01674,
+              "ci95High": -0.014195,
+              "pValueTwoSided": 0
+            }
+          }
+        },
+        "byBookmakerGe5": {
+          "Paddy Power": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 59.62,
+            "meanPropPct": 57.33,
+            "meanShinPct": 57.62,
+            "meanDeltaPp": 0.293,
+            "brierRaw": 0.22194,
+            "brierProp": 0.23088,
+            "brierShin": 0.2305,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000383,
+              "ci95Low": -0.003145,
+              "ci95High": 0.003015,
+              "pValueTwoSided": 0.748
+            },
+            "logLossRaw": 0.63561,
+            "logLossProp": 0.65393,
+            "logLossShin": 0.65307,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000865,
+              "ci95Low": -0.006735,
+              "ci95High": 0.006397,
+              "pValueTwoSided": 0.727
+            }
+          },
+          "bet365": {
+            "n": 22,
+            "observedWinRatePct": 54.55,
+            "meanRawPct": 54.26,
+            "meanPropPct": 52.17,
+            "meanShinPct": 52.26,
+            "meanDeltaPp": 0.087,
+            "brierRaw": 0.23508,
+            "brierProp": 0.23592,
+            "brierShin": 0.2356,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000327,
+              "ci95Low": -0.00147,
+              "ci95High": 0.001035,
+              "pValueTwoSided": 0.564
+            },
+            "logLossRaw": 0.66347,
+            "logLossProp": 0.66508,
+            "logLossShin": 0.66445,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.00063,
+              "ci95Low": -0.003068,
+              "ci95High": 0.002295,
+              "pValueTwoSided": 0.605
+            }
+          },
+          "BetMGM UK": {
+            "n": 12,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.53,
+            "meanPropPct": 61.08,
+            "meanShinPct": 61.53,
+            "meanDeltaPp": 0.444,
+            "brierRaw": 0.26331,
+            "brierProp": 0.25717,
+            "brierShin": 0.2583,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001138,
+              "ci95Low": -0.001926,
+              "ci95High": 0.004893,
+              "pValueTwoSided": 0.526
+            },
+            "logLossRaw": 0.7266,
+            "logLossProp": 0.7113,
+            "logLossShin": 0.71439,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.00309,
+              "ci95Low": -0.00478,
+              "ci95High": 0.013214,
+              "pValueTwoSided": 0.525
+            }
+          },
+          "Coral": {
+            "n": 5,
+            "observedWinRatePct": 40,
+            "meanRawPct": 64.8,
+            "meanPropPct": 62.31,
+            "meanShinPct": 62.8,
+            "meanDeltaPp": 0.492,
+            "brierRaw": 0.31963,
+            "brierProp": 0.30717,
+            "brierShin": 0.31012,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.002945,
+              "ci95Low": -0.00147,
+              "ci95High": 0.007231,
+              "pValueTwoSided": 0.187
+            },
+            "logLossRaw": 0.83976,
+            "logLossProp": 0.81169,
+            "logLossShin": 0.81818,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.00649,
+              "ci95Low": -0.003066,
+              "ci95High": 0.015784,
+              "pValueTwoSided": 0.187
+            }
+          },
+          "Bet365": {
+            "n": 15,
+            "observedWinRatePct": 73.33,
+            "meanRawPct": 65.79,
+            "meanPropPct": 63.26,
+            "meanShinPct": 63.79,
+            "meanDeltaPp": 0.531,
+            "brierRaw": 0.20137,
+            "brierProp": 0.20557,
+            "brierShin": 0.20479,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000786,
+              "ci95Low": -0.002985,
+              "ci95High": 0.002016,
+              "pValueTwoSided": 0.493
+            },
+            "logLossRaw": 0.5901,
+            "logLossProp": 0.5997,
+            "logLossShin": 0.59773,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001973,
+              "ci95Low": -0.007172,
+              "ci95High": 0.004965,
+              "pValueTwoSided": 0.494
+            }
+          },
+          "Unknown": {
+            "n": 71,
+            "observedWinRatePct": 67.61,
+            "meanRawPct": 58.27,
+            "meanPropPct": 56.03,
+            "meanShinPct": 56.27,
+            "meanDeltaPp": 0.241,
+            "brierRaw": 0.22816,
+            "brierProp": 0.23274,
+            "brierShin": 0.2323,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000441,
+              "ci95Low": -0.001084,
+              "ci95High": 0.000277,
+              "pValueTwoSided": 0.195
+            },
+            "logLossRaw": 0.64897,
+            "logLossProp": 0.65833,
+            "logLossShin": 0.65742,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000907,
+              "ci95Low": -0.00224,
+              "ci95High": 0.00059,
+              "pValueTwoSided": 0.203
+            }
+          },
+          "BetMGM UK / Bet365": {
+            "n": 7,
+            "observedWinRatePct": 42.86,
+            "meanRawPct": 72.4,
+            "meanPropPct": 69.61,
+            "meanShinPct": 70.4,
+            "meanDeltaPp": 0.784,
+            "brierRaw": 0.25406,
+            "brierProp": 0.24108,
+            "brierShin": 0.24264,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001561,
+              "ci95Low": -0.002015,
+              "ci95High": 0.005507,
+              "pValueTwoSided": 0.46
+            },
+            "logLossRaw": 0.68193,
+            "logLossProp": 0.65921,
+            "logLossShin": 0.66064,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001436,
+              "ci95Low": -0.007742,
+              "ci95High": 0.011529,
+              "pValueTwoSided": 0.728
+            }
+          }
+        }
+      },
+      "fixedOverround106": {
+        "scenario": "fixed_overround_1.06",
+        "overall": {
+          "n": 161,
+          "observedWinRatePct": 65.84,
+          "meanRawPct": 62.01,
+          "meanPropPct": 58.5,
+          "meanShinPct": 59.01,
+          "meanDeltaPp": 0.51,
+          "brierRaw": 0.21904,
+          "brierProp": 0.22287,
+          "brierShin": 0.22223,
+          "brierDeltaShinMinusProp": {
+            "mean": -0.000631,
+            "ci95Low": -0.001467,
+            "ci95High": 0.000271,
+            "pValueTwoSided": 0.166
+          },
+          "logLossRaw": 0.62538,
+          "logLossProp": 0.63469,
+          "logLossShin": 0.63279,
+          "logLossDeltaShinMinusProp": {
+            "mean": -0.001901,
+            "ci95Low": -0.003888,
+            "ci95High": 0.000253,
+            "pValueTwoSided": 0.079
+          }
+        },
+        "byOddsBucket": {
+          ">=2.00": {
+            "n": 20,
+            "observedWinRatePct": 50,
+            "meanRawPct": 47.74,
+            "meanPropPct": 45.03,
+            "meanShinPct": 44.74,
+            "meanDeltaPp": -0.298,
+            "brierRaw": 0.24792,
+            "brierProp": 0.24999,
+            "brierShin": 0.25018,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000189,
+              "ci95Low": -0.001302,
+              "ci95High": 0.001588,
+              "pValueTwoSided": 0.815
+            },
+            "logLossRaw": 0.68893,
+            "logLossProp": 0.69305,
+            "logLossShin": 0.69342,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.00037,
+              "ci95Low": -0.002683,
+              "ci95High": 0.003233,
+              "pValueTwoSided": 0.821
+            }
+          },
+          "1.80-1.99": {
+            "n": 22,
+            "observedWinRatePct": 59.09,
+            "meanRawPct": 54.49,
+            "meanPropPct": 51.4,
+            "meanShinPct": 51.49,
+            "meanDeltaPp": 0.084,
+            "brierRaw": 0.24238,
+            "brierProp": 0.24624,
+            "brierShin": 0.24604,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000204,
+              "ci95Low": -0.000648,
+              "ci95High": 0.000284,
+              "pValueTwoSided": 0.389
+            },
+            "logLossRaw": 0.67785,
+            "logLossProp": 0.68563,
+            "logLossShin": 0.68522,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000408,
+              "ci95Low": -0.001298,
+              "ci95High": 0.000568,
+              "pValueTwoSided": 0.389
+            }
+          },
+          "1.60-1.79": {
+            "n": 55,
+            "observedWinRatePct": 74.55,
+            "meanRawPct": 59.99,
+            "meanPropPct": 56.59,
+            "meanShinPct": 56.99,
+            "meanDeltaPp": 0.395,
+            "brierRaw": 0.21237,
+            "brierProp": 0.22331,
+            "brierShin": 0.222,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001309,
+              "ci95Low": -0.002191,
+              "ci95High": -0.000286,
+              "pValueTwoSided": 0.011
+            },
+            "logLossRaw": 0.61706,
+            "logLossProp": 0.6395,
+            "logLossShin": 0.63684,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.002663,
+              "ci95Low": -0.004469,
+              "ci95High": -0.000563,
+              "pValueTwoSided": 0.012
+            }
+          },
+          "1.40-1.59": {
+            "n": 43,
+            "observedWinRatePct": 55.81,
+            "meanRawPct": 65.64,
+            "meanPropPct": 61.93,
+            "meanShinPct": 62.64,
+            "meanDeltaPp": 0.716,
+            "brierRaw": 0.25416,
+            "brierProp": 0.24833,
+            "brierShin": 0.24916,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000826,
+              "ci95Low": -0.0013,
+              "ci95High": 0.003005,
+              "pValueTwoSided": 0.462
+            },
+            "logLossRaw": 0.70235,
+            "logLossProp": 0.68986,
+            "logLossShin": 0.69159,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001732,
+              "ci95Low": -0.002848,
+              "ci95High": 0.006395,
+              "pValueTwoSided": 0.474
+            }
+          },
+          "<1.40": {
+            "n": 21,
+            "observedWinRatePct": 85.71,
+            "meanRawPct": 81.36,
+            "meanPropPct": 76.75,
+            "meanShinPct": 78.36,
+            "meanDeltaPp": 1.605,
+            "brierRaw": 0.11264,
+            "brierProp": 0.11923,
+            "brierShin": 0.11616,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.003071,
+              "ci95Low": -0.006623,
+              "ci95High": 0.001217,
+              "pValueTwoSided": 0.15
+            },
+            "logLossRaw": 0.37409,
+            "logLossProp": 0.40016,
+            "logLossShin": 0.38909,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.011067,
+              "ci95Low": -0.020502,
+              "ci95High": 0.000704,
+              "pValueTwoSided": 0.066
+            }
+          }
+        },
+        "byMarketGe5": {
+          "Remates totales": {
+            "n": 32,
+            "observedWinRatePct": 75,
+            "meanRawPct": 60.72,
+            "meanPropPct": 57.28,
+            "meanShinPct": 57.72,
+            "meanDeltaPp": 0.437,
+            "brierRaw": 0.21979,
+            "brierProp": 0.22966,
+            "brierShin": 0.22926,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.0004,
+              "ci95Low": -0.002321,
+              "ci95High": 0.001757,
+              "pValueTwoSided": 0.698
+            },
+            "logLossRaw": 0.63057,
+            "logLossProp": 0.6508,
+            "logLossShin": 0.64979,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001011,
+              "ci95Low": -0.005341,
+              "ci95High": 0.003867,
+              "pValueTwoSided": 0.664
+            }
+          },
+          "Remates al arco de equipo": {
+            "n": 18,
+            "observedWinRatePct": 55.56,
+            "meanRawPct": 58.99,
+            "meanPropPct": 55.65,
+            "meanShinPct": 55.99,
+            "meanDeltaPp": 0.339,
+            "brierRaw": 0.24332,
+            "brierProp": 0.24227,
+            "brierShin": 0.24216,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000116,
+              "ci95Low": -0.002032,
+              "ci95High": 0.001931,
+              "pValueTwoSided": 0.907
+            },
+            "logLossRaw": 0.67922,
+            "logLossProp": 0.67733,
+            "logLossShin": 0.67705,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000287,
+              "ci95Low": -0.004318,
+              "ci95High": 0.003986,
+              "pValueTwoSided": 0.887
+            }
+          },
+          "Goles de equipo": {
+            "n": 20,
+            "observedWinRatePct": 60,
+            "meanRawPct": 63.17,
+            "meanPropPct": 59.6,
+            "meanShinPct": 60.17,
+            "meanDeltaPp": 0.576,
+            "brierRaw": 0.23564,
+            "brierProp": 0.23443,
+            "brierShin": 0.23464,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000206,
+              "ci95Low": -0.00257,
+              "ci95High": 0.003572,
+              "pValueTwoSided": 0.906
+            },
+            "logLossRaw": 0.66113,
+            "logLossProp": 0.65918,
+            "logLossShin": 0.65923,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000053,
+              "ci95Low": -0.006557,
+              "ci95High": 0.008017,
+              "pValueTwoSided": 0.997
+            }
+          },
+          "Córners de equipo": {
+            "n": 25,
+            "observedWinRatePct": 64,
+            "meanRawPct": 60.43,
+            "meanPropPct": 57.01,
+            "meanShinPct": 57.43,
+            "meanDeltaPp": 0.421,
+            "brierRaw": 0.22329,
+            "brierProp": 0.22719,
+            "brierShin": 0.22633,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000861,
+              "ci95Low": -0.002684,
+              "ci95High": 0.001031,
+              "pValueTwoSided": 0.36
+            },
+            "logLossRaw": 0.63864,
+            "logLossProp": 0.64684,
+            "logLossShin": 0.64501,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001825,
+              "ci95Low": -0.00568,
+              "ci95High": 0.002162,
+              "pValueTwoSided": 0.357
+            }
+          },
+          "Remates al arco": {
+            "n": 10,
+            "observedWinRatePct": 70,
+            "meanRawPct": 63.49,
+            "meanPropPct": 59.9,
+            "meanShinPct": 60.49,
+            "meanDeltaPp": 0.594,
+            "brierRaw": 0.15112,
+            "brierProp": 0.15971,
+            "brierShin": 0.15592,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.003784,
+              "ci95Low": -0.005085,
+              "ci95High": -0.002184,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.47525,
+            "logLossProp": 0.49926,
+            "logLossShin": 0.48943,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.009827,
+              "ci95Low": -0.01465,
+              "ci95High": -0.005028,
+              "pValueTwoSided": 0
+            }
+          },
+          "Faltas ganadas": {
+            "n": 7,
+            "observedWinRatePct": 71.43,
+            "meanRawPct": 60.22,
+            "meanPropPct": 56.81,
+            "meanShinPct": 57.22,
+            "meanDeltaPp": 0.409,
+            "brierRaw": 0.20567,
+            "brierProp": 0.21436,
+            "brierShin": 0.2133,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001056,
+              "ci95Low": -0.004643,
+              "ci95High": 0.002613,
+              "pValueTwoSided": 0.529
+            },
+            "logLossRaw": 0.59411,
+            "logLossProp": 0.61539,
+            "logLossShin": 0.61218,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.003214,
+              "ci95Low": -0.011835,
+              "ci95High": 0.005184,
+              "pValueTwoSided": 0.429
+            }
+          },
+          "Entradas (Tackles)": {
+            "n": 9,
+            "observedWinRatePct": 88.89,
+            "meanRawPct": 63.54,
+            "meanPropPct": 59.95,
+            "meanShinPct": 60.54,
+            "meanDeltaPp": 0.597,
+            "brierRaw": 0.16485,
+            "brierProp": 0.18396,
+            "brierShin": 0.18096,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.003,
+              "ci95Low": -0.005474,
+              "ci95High": 0.000048,
+              "pValueTwoSided": 0.053
+            },
+            "logLossRaw": 0.51404,
+            "logLossProp": 0.55613,
+            "logLossShin": 0.54926,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.006868,
+              "ci95Low": -0.012425,
+              "ci95High": -0.000151,
+              "pValueTwoSided": 0.042
+            }
+          },
+          "Faltas cometidas": {
+            "n": 14,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.1,
+            "meanPropPct": 59.53,
+            "meanShinPct": 60.1,
+            "meanDeltaPp": 0.572,
+            "brierRaw": 0.30901,
+            "brierProp": 0.29832,
+            "brierShin": 0.30205,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.003729,
+              "ci95Low": -0.000216,
+              "ci95High": 0.007991,
+              "pValueTwoSided": 0.065
+            },
+            "logLossRaw": 0.82413,
+            "logLossProp": 0.79632,
+            "logLossShin": 0.80534,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.009014,
+              "ci95Low": -0.00036,
+              "ci95High": 0.019744,
+              "pValueTwoSided": 0.063
+            }
+          },
+          "Tarjetas de equipo": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 61.78,
+            "meanPropPct": 58.28,
+            "meanShinPct": 58.78,
+            "meanDeltaPp": 0.496,
+            "brierRaw": 0.18592,
+            "brierProp": 0.20029,
+            "brierShin": 0.19776,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.002531,
+              "ci95Low": -0.004657,
+              "ci95High": 0.000869,
+              "pValueTwoSided": 0.098
+            },
+            "logLossRaw": 0.56214,
+            "logLossProp": 0.59254,
+            "logLossShin": 0.58726,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.005276,
+              "ci95Low": -0.00971,
+              "ci95High": 0.001699,
+              "pValueTwoSided": 0.098
+            }
+          },
+          "Remates de equipo": {
+            "n": 9,
+            "observedWinRatePct": 44.44,
+            "meanRawPct": 55.15,
+            "meanPropPct": 52.03,
+            "meanShinPct": 52.15,
+            "meanDeltaPp": 0.122,
+            "brierRaw": 0.25931,
+            "brierProp": 0.25346,
+            "brierShin": 0.25379,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000328,
+              "ci95Low": -0.001335,
+              "ci95High": 0.002238,
+              "pValueTwoSided": 0.758
+            },
+            "logLossRaw": 0.71228,
+            "logLossProp": 0.70023,
+            "logLossShin": 0.70092,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000691,
+              "ci95Low": -0.002703,
+              "ci95High": 0.004619,
+              "pValueTwoSided": 0.755
+            }
+          },
+          "Doble Oportunidad": {
+            "n": 7,
+            "observedWinRatePct": 100,
+            "meanRawPct": 85.64,
+            "meanPropPct": 80.79,
+            "meanShinPct": 82.64,
+            "meanDeltaPp": 1.847,
+            "brierRaw": 0.02487,
+            "brierProp": 0.04068,
+            "brierShin": 0.03439,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.006291,
+              "ci95Low": -0.007139,
+              "ci95High": -0.005415,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.1579,
+            "logLossProp": 0.21617,
+            "logLossShin": 0.19377,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.022401,
+              "ci95Low": -0.024355,
+              "ci95High": -0.020492,
+              "pValueTwoSided": 0
+            }
+          }
+        },
+        "byBookmakerGe5": {
+          "Paddy Power": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 59.62,
+            "meanPropPct": 56.25,
+            "meanShinPct": 56.62,
+            "meanDeltaPp": 0.375,
+            "brierRaw": 0.22194,
+            "brierProp": 0.23546,
+            "brierShin": 0.23507,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000391,
+              "ci95Low": -0.004308,
+              "ci95High": 0.004153,
+              "pValueTwoSided": 0.788
+            },
+            "logLossRaw": 0.63561,
+            "logLossProp": 0.66329,
+            "logLossShin": 0.66239,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000906,
+              "ci95Low": -0.009134,
+              "ci95High": 0.008703,
+              "pValueTwoSided": 0.776
+            }
+          },
+          "bet365": {
+            "n": 22,
+            "observedWinRatePct": 54.55,
+            "meanRawPct": 54.26,
+            "meanPropPct": 51.18,
+            "meanShinPct": 51.26,
+            "meanDeltaPp": 0.071,
+            "brierRaw": 0.23508,
+            "brierProp": 0.23663,
+            "brierShin": 0.23615,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000475,
+              "ci95Low": -0.002115,
+              "ci95High": 0.001409,
+              "pValueTwoSided": 0.563
+            },
+            "logLossRaw": 0.66347,
+            "logLossProp": 0.66646,
+            "logLossShin": 0.66553,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000924,
+              "ci95Low": -0.004357,
+              "ci95High": 0.003075,
+              "pValueTwoSided": 0.583
+            }
+          },
+          "BetMGM UK": {
+            "n": 12,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.53,
+            "meanPropPct": 59.93,
+            "meanShinPct": 60.53,
+            "meanDeltaPp": 0.596,
+            "brierRaw": 0.26331,
+            "brierProp": 0.25469,
+            "brierShin": 0.2561,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.00141,
+              "ci95Low": -0.00284,
+              "ci95High": 0.00667,
+              "pValueTwoSided": 0.583
+            },
+            "logLossRaw": 0.7266,
+            "logLossProp": 0.70534,
+            "logLossShin": 0.7091,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.00376,
+              "ci95Low": -0.006925,
+              "ci95High": 0.017397,
+              "pValueTwoSided": 0.577
+            }
+          },
+          "Coral": {
+            "n": 5,
+            "observedWinRatePct": 40,
+            "meanRawPct": 64.8,
+            "meanPropPct": 61.13,
+            "meanShinPct": 61.8,
+            "meanDeltaPp": 0.668,
+            "brierRaw": 0.31963,
+            "brierProp": 0.30172,
+            "brierShin": 0.30566,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.003932,
+              "ci95Low": -0.002136,
+              "ci95High": 0.009744,
+              "pValueTwoSided": 0.187
+            },
+            "logLossRaw": 0.83976,
+            "logLossProp": 0.79973,
+            "logLossShin": 0.80828,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.008543,
+              "ci95Low": -0.004425,
+              "ci95High": 0.020989,
+              "pValueTwoSided": 0.201
+            }
+          },
+          "Bet365": {
+            "n": 15,
+            "observedWinRatePct": 73.33,
+            "meanRawPct": 65.79,
+            "meanPropPct": 62.07,
+            "meanShinPct": 62.79,
+            "meanDeltaPp": 0.724,
+            "brierRaw": 0.20137,
+            "brierProp": 0.20801,
+            "brierShin": 0.20679,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001212,
+              "ci95Low": -0.00423,
+              "ci95High": 0.002726,
+              "pValueTwoSided": 0.466
+            },
+            "logLossRaw": 0.5901,
+            "logLossProp": 0.60513,
+            "logLossShin": 0.60215,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.002983,
+              "ci95Low": -0.010135,
+              "ci95High": 0.00647,
+              "pValueTwoSided": 0.453
+            }
+          },
+          "Unknown": {
+            "n": 71,
+            "observedWinRatePct": 67.61,
+            "meanRawPct": 58.27,
+            "meanPropPct": 54.97,
+            "meanShinPct": 55.27,
+            "meanDeltaPp": 0.298,
+            "brierRaw": 0.22816,
+            "brierProp": 0.23525,
+            "brierShin": 0.23466,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000583,
+              "ci95Low": -0.001443,
+              "ci95High": 0.00039,
+              "pValueTwoSided": 0.207
+            },
+            "logLossRaw": 0.64897,
+            "logLossProp": 0.66343,
+            "logLossShin": 0.66224,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001195,
+              "ci95Low": -0.002993,
+              "ci95High": 0.00082,
+              "pValueTwoSided": 0.208
+            }
+          },
+          "BetMGM UK / Bet365": {
+            "n": 7,
+            "observedWinRatePct": 42.86,
+            "meanRawPct": 72.4,
+            "meanPropPct": 68.3,
+            "meanShinPct": 69.4,
+            "meanDeltaPp": 1.098,
+            "brierRaw": 0.25406,
+            "brierProp": 0.2355,
+            "brierShin": 0.23723,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001727,
+              "ci95Low": -0.003306,
+              "ci95High": 0.007301,
+              "pValueTwoSided": 0.604
+            },
+            "logLossRaw": 0.68193,
+            "logLossProp": 0.64964,
+            "logLossShin": 0.65074,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001098,
+              "ci95Low": -0.011649,
+              "ci95High": 0.015067,
+              "pValueTwoSided": 0.829
+            }
+          }
+        }
+      },
+      "fixedOverround108": {
+        "scenario": "fixed_overround_1.08",
+        "overall": {
+          "n": 161,
+          "observedWinRatePct": 65.84,
+          "meanRawPct": 62.01,
+          "meanPropPct": 57.42,
+          "meanShinPct": 58.01,
+          "meanDeltaPp": 0.593,
+          "brierRaw": 0.21904,
+          "brierProp": 0.22456,
+          "brierShin": 0.2237,
+          "brierDeltaShinMinusProp": {
+            "mean": -0.000857,
+            "ci95Low": -0.001887,
+            "ci95High": 0.000254,
+            "pValueTwoSided": 0.124
+          },
+          "logLossRaw": 0.62538,
+          "logLossProp": 0.63855,
+          "logLossShin": 0.63606,
+          "logLossDeltaShinMinusProp": {
+            "mean": -0.002495,
+            "ci95Low": -0.004916,
+            "ci95High": 0.000145,
+            "pValueTwoSided": 0.06
+          }
+        },
+        "byOddsBucket": {
+          ">=2.00": {
+            "n": 20,
+            "observedWinRatePct": 50,
+            "meanRawPct": 47.74,
+            "meanPropPct": 44.2,
+            "meanShinPct": 43.74,
+            "meanDeltaPp": -0.464,
+            "brierRaw": 0.24792,
+            "brierProp": 0.25092,
+            "brierShin": 0.25133,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000408,
+              "ci95Low": -0.001839,
+              "ci95High": 0.00256,
+              "pValueTwoSided": 0.724
+            },
+            "logLossRaw": 0.68893,
+            "logLossProp": 0.69493,
+            "logLossShin": 0.69574,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000808,
+              "ci95Low": -0.003804,
+              "ci95High": 0.00522,
+              "pValueTwoSided": 0.731
+            }
+          },
+          "1.80-1.99": {
+            "n": 22,
+            "observedWinRatePct": 59.09,
+            "meanRawPct": 54.49,
+            "meanPropPct": 50.45,
+            "meanShinPct": 50.49,
+            "meanDeltaPp": 0.036,
+            "brierRaw": 0.24238,
+            "brierProp": 0.24782,
+            "brierShin": 0.24766,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.00016,
+              "ci95Low": -0.000568,
+              "ci95High": 0.000258,
+              "pValueTwoSided": 0.464
+            },
+            "logLossRaw": 0.67785,
+            "logLossProp": 0.68879,
+            "logLossShin": 0.68847,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000321,
+              "ci95Low": -0.001137,
+              "ci95High": 0.000516,
+              "pValueTwoSided": 0.465
+            }
+          },
+          "1.60-1.79": {
+            "n": 55,
+            "observedWinRatePct": 74.55,
+            "meanRawPct": 59.99,
+            "meanPropPct": 55.54,
+            "meanShinPct": 55.99,
+            "meanDeltaPp": 0.443,
+            "brierRaw": 0.21237,
+            "brierProp": 0.22716,
+            "brierShin": 0.22561,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001541,
+              "ci95Low": -0.002544,
+              "ci95High": -0.000378,
+              "pValueTwoSided": 0.009
+            },
+            "logLossRaw": 0.61706,
+            "logLossProp": 0.64729,
+            "logLossShin": 0.64417,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.003121,
+              "ci95Low": -0.00516,
+              "ci95High": -0.000751,
+              "pValueTwoSided": 0.009
+            }
+          },
+          "1.40-1.59": {
+            "n": 43,
+            "observedWinRatePct": 55.81,
+            "meanRawPct": 65.64,
+            "meanPropPct": 60.78,
+            "meanShinPct": 61.64,
+            "meanDeltaPp": 0.862,
+            "brierRaw": 0.25416,
+            "brierProp": 0.24709,
+            "brierShin": 0.24789,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.0008,
+              "ci95Low": -0.001775,
+              "ci95High": 0.003413,
+              "pValueTwoSided": 0.564
+            },
+            "logLossRaw": 0.70235,
+            "logLossProp": 0.68729,
+            "logLossShin": 0.68894,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.001654,
+              "ci95Low": -0.003821,
+              "ci95High": 0.00722,
+              "pValueTwoSided": 0.58
+            }
+          },
+          "<1.40": {
+            "n": 21,
+            "observedWinRatePct": 85.71,
+            "meanRawPct": 81.36,
+            "meanPropPct": 75.33,
+            "meanShinPct": 77.36,
+            "meanDeltaPp": 2.027,
+            "brierRaw": 0.11264,
+            "brierProp": 0.12212,
+            "brierShin": 0.11773,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.004394,
+              "ci95Low": -0.008888,
+              "ci95High": 0.000971,
+              "pValueTwoSided": 0.116
+            },
+            "logLossRaw": 0.37409,
+            "logLossProp": 0.40957,
+            "logLossShin": 0.3948,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.014774,
+              "ci95Low": -0.02628,
+              "ci95High": -0.000311,
+              "pValueTwoSided": 0.041
+            }
+          }
+        },
+        "byMarketGe5": {
+          "Remates totales": {
+            "n": 32,
+            "observedWinRatePct": 75,
+            "meanRawPct": 60.72,
+            "meanPropPct": 56.22,
+            "meanShinPct": 56.72,
+            "meanDeltaPp": 0.498,
+            "brierRaw": 0.21979,
+            "brierProp": 0.23319,
+            "brierShin": 0.23281,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000378,
+              "ci95Low": -0.002794,
+              "ci95High": 0.002255,
+              "pValueTwoSided": 0.77
+            },
+            "logLossRaw": 0.63057,
+            "logLossProp": 0.65805,
+            "logLossShin": 0.65702,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001027,
+              "ci95Low": -0.006357,
+              "ci95High": 0.004921,
+              "pValueTwoSided": 0.721
+            }
+          },
+          "Remates al arco de equipo": {
+            "n": 18,
+            "observedWinRatePct": 55.56,
+            "meanRawPct": 58.99,
+            "meanPropPct": 54.62,
+            "meanShinPct": 54.99,
+            "meanDeltaPp": 0.369,
+            "brierRaw": 0.24332,
+            "brierProp": 0.24241,
+            "brierShin": 0.24217,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000234,
+              "ci95Low": -0.002523,
+              "ci95High": 0.002224,
+              "pValueTwoSided": 0.848
+            },
+            "logLossRaw": 0.67922,
+            "logLossProp": 0.67767,
+            "logLossShin": 0.67714,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.00053,
+              "ci95Low": -0.005223,
+              "ci95High": 0.004537,
+              "pValueTwoSided": 0.838
+            }
+          },
+          "Goles de equipo": {
+            "n": 20,
+            "observedWinRatePct": 60,
+            "meanRawPct": 63.17,
+            "meanPropPct": 58.49,
+            "meanShinPct": 59.17,
+            "meanDeltaPp": 0.679,
+            "brierRaw": 0.23564,
+            "brierProp": 0.23459,
+            "brierShin": 0.2347,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000115,
+              "ci95Low": -0.003339,
+              "ci95High": 0.004328,
+              "pValueTwoSided": 0.968
+            },
+            "logLossRaw": 0.66113,
+            "logLossProp": 0.65972,
+            "logLossShin": 0.65948,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000246,
+              "ci95Low": -0.008299,
+              "ci95High": 0.009476,
+              "pValueTwoSided": 0.952
+            }
+          },
+          "Córners de equipo": {
+            "n": 25,
+            "observedWinRatePct": 64,
+            "meanRawPct": 60.43,
+            "meanPropPct": 55.96,
+            "meanShinPct": 56.43,
+            "meanDeltaPp": 0.476,
+            "brierRaw": 0.22329,
+            "brierProp": 0.22887,
+            "brierShin": 0.22774,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001129,
+              "ci95Low": -0.003285,
+              "ci95High": 0.001164,
+              "pValueTwoSided": 0.316
+            },
+            "logLossRaw": 0.63864,
+            "logLossProp": 0.6503,
+            "logLossShin": 0.64792,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.002384,
+              "ci95Low": -0.006928,
+              "ci95High": 0.002435,
+              "pValueTwoSided": 0.308
+            }
+          },
+          "Remates al arco": {
+            "n": 10,
+            "observedWinRatePct": 70,
+            "meanRawPct": 63.49,
+            "meanPropPct": 58.79,
+            "meanShinPct": 59.49,
+            "meanDeltaPp": 0.703,
+            "brierRaw": 0.15112,
+            "brierProp": 0.1629,
+            "brierShin": 0.15793,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.004978,
+              "ci95Low": -0.006704,
+              "ci95High": -0.003024,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.47525,
+            "logLossProp": 0.50736,
+            "logLossShin": 0.49473,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.012634,
+              "ci95Low": -0.018779,
+              "ci95High": -0.006838,
+              "pValueTwoSided": 0
+            }
+          },
+          "Faltas ganadas": {
+            "n": 7,
+            "observedWinRatePct": 71.43,
+            "meanRawPct": 60.22,
+            "meanPropPct": 55.76,
+            "meanShinPct": 56.22,
+            "meanDeltaPp": 0.461,
+            "brierRaw": 0.20567,
+            "brierProp": 0.21752,
+            "brierShin": 0.21624,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001281,
+              "ci95Low": -0.005998,
+              "ci95High": 0.003486,
+              "pValueTwoSided": 0.553
+            },
+            "logLossRaw": 0.59411,
+            "logLossProp": 0.62276,
+            "logLossShin": 0.61894,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.003817,
+              "ci95Low": -0.014999,
+              "ci95High": 0.007144,
+              "pValueTwoSided": 0.461
+            }
+          },
+          "Entradas (Tackles)": {
+            "n": 9,
+            "observedWinRatePct": 88.89,
+            "meanRawPct": 63.54,
+            "meanPropPct": 58.84,
+            "meanShinPct": 59.54,
+            "meanDeltaPp": 0.707,
+            "brierRaw": 0.16485,
+            "brierProp": 0.19039,
+            "brierShin": 0.18673,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.003658,
+              "ci95Low": -0.006855,
+              "ci95High": 0.000176,
+              "pValueTwoSided": 0.054
+            },
+            "logLossRaw": 0.51404,
+            "logLossProp": 0.56991,
+            "logLossShin": 0.56163,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.008277,
+              "ci95Low": -0.015424,
+              "ci95High": -0.000101,
+              "pValueTwoSided": 0.049
+            }
+          },
+          "Faltas cometidas": {
+            "n": 14,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.1,
+            "meanPropPct": 58.42,
+            "meanShinPct": 59.1,
+            "meanDeltaPp": 0.674,
+            "brierRaw": 0.30901,
+            "brierProp": 0.29554,
+            "brierShin": 0.30013,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.004587,
+              "ci95Low": -0.000147,
+              "ci95High": 0.00978,
+              "pValueTwoSided": 0.062
+            },
+            "logLossRaw": 0.82413,
+            "logLossProp": 0.78944,
+            "logLossShin": 0.80028,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.010843,
+              "ci95Low": -0.000189,
+              "ci95High": 0.023741,
+              "pValueTwoSided": 0.058
+            }
+          },
+          "Tarjetas de equipo": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 61.78,
+            "meanPropPct": 57.2,
+            "meanShinPct": 57.78,
+            "meanDeltaPp": 0.576,
+            "brierRaw": 0.18592,
+            "brierProp": 0.20522,
+            "brierShin": 0.2021,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.003113,
+              "ci95Low": -0.005647,
+              "ci95High": 0.000766,
+              "pValueTwoSided": 0.098
+            },
+            "logLossRaw": 0.56214,
+            "logLossProp": 0.60274,
+            "logLossShin": 0.5963,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.006435,
+              "ci95Low": -0.011675,
+              "ci95High": 0.00148,
+              "pValueTwoSided": 0.098
+            }
+          },
+          "Remates de equipo": {
+            "n": 9,
+            "observedWinRatePct": 44.44,
+            "meanRawPct": 55.15,
+            "meanPropPct": 51.06,
+            "meanShinPct": 51.15,
+            "meanDeltaPp": 0.085,
+            "brierRaw": 0.25931,
+            "brierProp": 0.25205,
+            "brierShin": 0.25234,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.000297,
+              "ci95Low": -0.001672,
+              "ci95High": 0.002493,
+              "pValueTwoSided": 0.832
+            },
+            "logLossRaw": 0.71228,
+            "logLossProp": 0.69735,
+            "logLossShin": 0.69797,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000623,
+              "ci95Low": -0.003379,
+              "ci95High": 0.00513,
+              "pValueTwoSided": 0.824
+            }
+          },
+          "Doble Oportunidad": {
+            "n": 7,
+            "observedWinRatePct": 100,
+            "meanRawPct": 85.64,
+            "meanPropPct": 79.29,
+            "meanShinPct": 81.64,
+            "meanDeltaPp": 2.343,
+            "brierRaw": 0.02487,
+            "brierProp": 0.04652,
+            "brierShin": 0.03796,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.008552,
+              "ci95Low": -0.009499,
+              "ci95High": -0.007583,
+              "pValueTwoSided": 0
+            },
+            "logLossRaw": 0.1579,
+            "logLossProp": 0.23486,
+            "logLossShin": 0.20602,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.028844,
+              "ci95Low": -0.031481,
+              "ci95High": -0.026268,
+              "pValueTwoSided": 0
+            }
+          }
+        },
+        "byBookmakerGe5": {
+          "Paddy Power": {
+            "n": 5,
+            "observedWinRatePct": 80,
+            "meanRawPct": 59.62,
+            "meanPropPct": 55.21,
+            "meanShinPct": 55.62,
+            "meanDeltaPp": 0.416,
+            "brierRaw": 0.22194,
+            "brierProp": 0.2401,
+            "brierShin": 0.23985,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000252,
+              "ci95Low": -0.005182,
+              "ci95High": 0.005097,
+              "pValueTwoSided": 0.844
+            },
+            "logLossRaw": 0.63561,
+            "logLossProp": 0.67275,
+            "logLossShin": 0.67211,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.000638,
+              "ci95Low": -0.010891,
+              "ci95High": 0.010564,
+              "pValueTwoSided": 0.844
+            }
+          },
+          "bet365": {
+            "n": 22,
+            "observedWinRatePct": 54.55,
+            "meanRawPct": 54.26,
+            "meanPropPct": 50.24,
+            "meanShinPct": 50.26,
+            "meanDeltaPp": 0.019,
+            "brierRaw": 0.23508,
+            "brierProp": 0.2375,
+            "brierShin": 0.23691,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000583,
+              "ci95Low": -0.002672,
+              "ci95High": 0.00184,
+              "pValueTwoSided": 0.578
+            },
+            "logLossRaw": 0.66347,
+            "logLossProp": 0.66816,
+            "logLossShin": 0.66702,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001143,
+              "ci95Low": -0.005512,
+              "ci95High": 0.003937,
+              "pValueTwoSided": 0.597
+            }
+          },
+          "BetMGM UK": {
+            "n": 12,
+            "observedWinRatePct": 50,
+            "meanRawPct": 63.53,
+            "meanPropPct": 58.82,
+            "meanShinPct": 59.53,
+            "meanDeltaPp": 0.706,
+            "brierRaw": 0.26331,
+            "brierProp": 0.25256,
+            "brierShin": 0.25409,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001533,
+              "ci95Low": -0.003689,
+              "ci95High": 0.007982,
+              "pValueTwoSided": 0.646
+            },
+            "logLossRaw": 0.7266,
+            "logLossProp": 0.70032,
+            "logLossShin": 0.70434,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.004024,
+              "ci95Low": -0.008817,
+              "ci95High": 0.020541,
+              "pValueTwoSided": 0.641
+            }
+          },
+          "Coral": {
+            "n": 5,
+            "observedWinRatePct": 40,
+            "meanRawPct": 64.8,
+            "meanPropPct": 60,
+            "meanShinPct": 60.8,
+            "meanDeltaPp": 0.8,
+            "brierRaw": 0.31963,
+            "brierProp": 0.29674,
+            "brierShin": 0.3014,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.004656,
+              "ci95Low": -0.002724,
+              "ci95High": 0.011613,
+              "pValueTwoSided": 0.201
+            },
+            "logLossRaw": 0.83976,
+            "logLossProp": 0.78894,
+            "logLossShin": 0.79893,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.009987,
+              "ci95Low": -0.005605,
+              "ci95High": 0.024721,
+              "pValueTwoSided": 0.201
+            }
+          },
+          "Bet365": {
+            "n": 15,
+            "observedWinRatePct": 73.33,
+            "meanRawPct": 65.79,
+            "meanPropPct": 60.92,
+            "meanShinPct": 61.79,
+            "meanDeltaPp": 0.874,
+            "brierRaw": 0.20137,
+            "brierProp": 0.21062,
+            "brierShin": 0.209,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.001621,
+              "ci95Low": -0.005355,
+              "ci95High": 0.003275,
+              "pValueTwoSided": 0.439
+            },
+            "logLossRaw": 0.5901,
+            "logLossProp": 0.61089,
+            "logLossShin": 0.60696,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.003926,
+              "ci95Low": -0.012528,
+              "ci95High": 0.00745,
+              "pValueTwoSided": 0.415
+            }
+          },
+          "Unknown": {
+            "n": 71,
+            "observedWinRatePct": 67.61,
+            "meanRawPct": 58.27,
+            "meanPropPct": 53.95,
+            "meanShinPct": 54.27,
+            "meanDeltaPp": 0.316,
+            "brierRaw": 0.22816,
+            "brierProp": 0.23788,
+            "brierShin": 0.23723,
+            "brierDeltaShinMinusProp": {
+              "mean": -0.000645,
+              "ci95Low": -0.00168,
+              "ci95High": 0.000533,
+              "pValueTwoSided": 0.244
+            },
+            "logLossRaw": 0.64897,
+            "logLossProp": 0.66876,
+            "logLossShin": 0.66745,
+            "logLossDeltaShinMinusProp": {
+              "mean": -0.001316,
+              "ci95Low": -0.003452,
+              "ci95High": 0.001108,
+              "pValueTwoSided": 0.25
+            }
+          },
+          "BetMGM UK / Bet365": {
+            "n": 7,
+            "observedWinRatePct": 42.86,
+            "meanRawPct": 72.4,
+            "meanPropPct": 67.03,
+            "meanShinPct": 68.4,
+            "meanDeltaPp": 1.363,
+            "brierRaw": 0.25406,
+            "brierProp": 0.23047,
+            "brierShin": 0.23202,
+            "brierDeltaShinMinusProp": {
+              "mean": 0.001556,
+              "ci95Low": -0.004757,
+              "ci95High": 0.008539,
+              "pValueTwoSided": 0.635
+            },
+            "logLossRaw": 0.68193,
+            "logLossProp": 0.6411,
+            "logLossShin": 0.64131,
+            "logLossDeltaShinMinusProp": {
+              "mean": 0.000212,
+              "ci95Low": -0.015526,
+              "ci95High": 0.017392,
+              "pValueTwoSided": 0.935
+            }
+          }
+        }
+      }
+    }
+  }
+}

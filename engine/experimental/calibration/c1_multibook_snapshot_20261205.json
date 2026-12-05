@@ -1,0 +1,1365 @@
+{
+  "schemaVersion": "1.0.0",
+  "capturedAtUtc": "2026-12-05T03:57:10.000Z",
+  "source": "StatsHub MCP getMatchOdds (snapshot congelado reproducible para Subfase C1)",
+  "matches": [
+    {
+      "matchId": "chelsea-v-liverpool.0ve1isv",
+      "match": "Chelsea vs Liverpool",
+      "league": "Premier League",
+      "markets": [
+        {
+          "market": "To Win",
+          "labels": [
+            "Chelsea",
+            "Draw",
+            "Liverpool"
+          ],
+          "outcomeCount": 3,
+          "byBookmaker": {
+            "Bet365": [
+              3.4,
+              3.75,
+              2
+            ],
+            "Paddy Power": [
+              3.3,
+              3.75,
+              2
+            ],
+            "Pinnacle": [
+              3.46,
+              3.82,
+              2.08
+            ],
+            "BetMGM UK": [
+              3.45,
+              3.9,
+              1.98
+            ]
+          }
+        },
+        {
+          "market": "Draw No Bet",
+          "labels": [
+            "Chelsea",
+            "Liverpool"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.25,
+              1.57
+            ],
+            "Paddy Power": [
+              2.25,
+              1.57
+            ],
+            "Pinnacle": [
+              2.57,
+              1.54
+            ],
+            "BetMGM UK": [
+              2.2,
+              1.57
+            ]
+          }
+        },
+        {
+          "market": "Asian Handicap",
+          "labels": [
+            "Chelsea (+0.5)",
+            "Liverpool (-0.5)"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.83,
+              2.03
+            ],
+            "BetMGM UK": [
+              1.83,
+              1.92
+            ]
+          }
+        },
+        {
+          "market": "Both Teams To Score",
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.44,
+              2.63
+            ],
+            "Paddy Power": [
+              1.4,
+              2.75
+            ],
+            "Pinnacle": [
+              1.47,
+              2.78
+            ],
+            "BetMGM UK": [
+              1.42,
+              2.7
+            ]
+          }
+        },
+        {
+          "market": "Total Goals",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              2.25,
+              1.57
+            ],
+            "Bet365": [
+              2.25,
+              1.63
+            ],
+            "BetMGM UK": [
+              2.25,
+              1.6
+            ]
+          }
+        },
+        {
+          "market": "Home Team Goals",
+          "labels": [
+            "Over 1.5",
+            "Under 1.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.25,
+              1.57
+            ],
+            "Paddy Power": [
+              2.2,
+              1.57
+            ],
+            "BetMGM UK": [
+              2.25,
+              1.58
+            ]
+          }
+        },
+        {
+          "market": "Away Team Goals",
+          "labels": [
+            "Over 1.5",
+            "Under 1.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.67,
+              2.1
+            ],
+            "Paddy Power": [
+              1.67,
+              2
+            ],
+            "BetMGM UK": [
+              1.66,
+              2.1
+            ]
+          }
+        },
+        {
+          "market": "Total Corners",
+          "labels": [
+            "Over 10.5",
+            "Under 10.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.1,
+              1.67
+            ],
+            "Paddy Power": [
+              2.1,
+              1.65
+            ],
+            "BetMGM UK": [
+              2.02,
+              1.67
+            ]
+          }
+        },
+        {
+          "market": "Total Cards",
+          "labels": [
+            "Over 4.5",
+            "Under 4.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.7,
+              2
+            ],
+            "BetMGM UK": [
+              1.55,
+              2.2
+            ],
+            "Betway": [
+              1.65,
+              2.1
+            ],
+            "Coral": [
+              1.7,
+              2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchId": "barcelona-v-celta-vigo.04eo64q",
+      "match": "Barcelona vs Celta Vigo",
+      "league": "LaLiga",
+      "markets": [
+        {
+          "market": "To Win",
+          "labels": [
+            "Barcelona",
+            "Draw",
+            "Celta Vigo"
+          ],
+          "outcomeCount": 3,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.14,
+              9,
+              14
+            ],
+            "Bet365": [
+              1.13,
+              9,
+              15
+            ],
+            "Pinnacle": [
+              1.16,
+              9.53,
+              13.5
+            ],
+            "BetMGM UK": [
+              1.17,
+              8,
+              13
+            ]
+          }
+        },
+        {
+          "market": "Draw No Bet",
+          "labels": [
+            "Barcelona",
+            "Celta Vigo"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.01,
+              11
+            ],
+            "Bet365": [
+              1.05,
+              11
+            ],
+            "Pinnacle": [
+              1.06,
+              11.43
+            ],
+            "BetMGM UK": [
+              1.04,
+              9
+            ]
+          }
+        },
+        {
+          "market": "Both Teams To Score",
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.8,
+              1.91
+            ],
+            "Bet365": [
+              1.7,
+              2.05
+            ],
+            "Pinnacle": [
+              1.79,
+              2.06
+            ],
+            "BetMGM UK": [
+              1.68,
+              2.08
+            ]
+          }
+        },
+        {
+          "market": "Total Goals",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.6,
+              2.2
+            ],
+            "Bet365": [
+              1.65,
+              2.2
+            ],
+            "BetMGM UK": [
+              1.64,
+              2.18
+            ]
+          }
+        },
+        {
+          "market": "Home Team Goals",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.25,
+              1.57
+            ],
+            "Paddy Power": [
+              2.25,
+              1.57
+            ],
+            "BetMGM UK": [
+              2.3,
+              1.57
+            ]
+          }
+        },
+        {
+          "market": "Away Team Goals",
+          "labels": [
+            "Over 0.5",
+            "Under 0.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.67,
+              2.1
+            ],
+            "Paddy Power": [
+              1.67,
+              2.1
+            ],
+            "Pinnacle": [
+              1.74,
+              2.14
+            ],
+            "BetMGM UK": [
+              1.68,
+              2.1
+            ]
+          }
+        },
+        {
+          "market": "Total Corners",
+          "labels": [
+            "Over 9.5",
+            "Under 9.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.8,
+              1.91
+            ],
+            "Bet365": [
+              1.73,
+              2
+            ],
+            "BetMGM UK": [
+              1.73,
+              1.92
+            ],
+            "Betway": [
+              1.8,
+              1.91
+            ]
+          }
+        },
+        {
+          "market": "Total Cards",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.83,
+              1.83
+            ],
+            "BetMGM UK": [
+              1.88,
+              1.77
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchId": "bayer-04-leverkusen-v-borussia-m-gladbac.0bzh1l5",
+      "match": "Bayer 04 Leverkusen vs Borussia M'gladbach",
+      "league": "Bundesliga",
+      "markets": [
+        {
+          "market": "To Win",
+          "labels": [
+            "Bayer 04 Leverkusen",
+            "Draw",
+            "Borussia M'gladbach"
+          ],
+          "outcomeCount": 3,
+          "byBookmaker": {
+            "Bet365": [
+              1.3,
+              6.5,
+              7.5
+            ],
+            "Paddy Power": [
+              1.29,
+              6,
+              8
+            ],
+            "Pinnacle": [
+              1.3,
+              6.51,
+              8.51
+            ],
+            "BetMGM UK": [
+              1.26,
+              6,
+              9.5
+            ]
+          }
+        },
+        {
+          "market": "Draw No Bet",
+          "labels": [
+            "Bayer 04 Leverkusen",
+            "Borussia M'gladbach"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.1,
+              7
+            ],
+            "Paddy Power": [
+              1.07,
+              7
+            ],
+            "Pinnacle": [
+              1.11,
+              7.16
+            ],
+            "BetMGM UK": [
+              1.07,
+              6.5
+            ]
+          }
+        },
+        {
+          "market": "Asian Handicap",
+          "labels": [
+            "Bayer 04 Leverkusen (-1.5)",
+            "Borussia M'gladbach (+1.5)"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.75,
+              2.05
+            ],
+            "Paddy Power": [
+              1.67,
+              2.1
+            ],
+            "BetMGM UK": [
+              1.64,
+              2.08
+            ]
+          }
+        },
+        {
+          "market": "Both Teams To Score",
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.57,
+              2.25
+            ],
+            "Paddy Power": [
+              1.57,
+              2.25
+            ],
+            "Pinnacle": [
+              1.56,
+              2.47
+            ],
+            "BetMGM UK": [
+              1.6,
+              2.23
+            ]
+          }
+        },
+        {
+          "market": "Total Goals",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.65,
+              2.1
+            ],
+            "Bet365": [
+              1.75,
+              2.05
+            ],
+            "BetMGM UK": [
+              1.73,
+              2.05
+            ]
+          }
+        },
+        {
+          "market": "Home Team Goals",
+          "labels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.73,
+              2
+            ],
+            "Paddy Power": [
+              1.67,
+              2.1
+            ],
+            "BetMGM UK": [
+              1.73,
+              2.02
+            ]
+          }
+        },
+        {
+          "market": "Away Team Goals",
+          "labels": [
+            "Over 0.5",
+            "Under 0.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.44,
+              2.63
+            ],
+            "Paddy Power": [
+              1.4,
+              2.75
+            ],
+            "Pinnacle": [
+              1.48,
+              2.72
+            ],
+            "BetMGM UK": [
+              1.45,
+              2.6
+            ]
+          }
+        },
+        {
+          "market": "Total Corners",
+          "labels": [
+            "Over 10.5",
+            "Under 10.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.1,
+              1.67
+            ],
+            "BetMGM UK": [
+              1.92,
+              1.73
+            ]
+          }
+        },
+        {
+          "market": "Total Cards",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.73,
+              2
+            ],
+            "BetMGM UK": [
+              1.68,
+              1.98
+            ],
+            "Coral": [
+              1.57,
+              2.25
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchId": "napoli-v-lecce.0cv1mrh",
+      "match": "Napoli vs Lecce",
+      "league": "Serie A",
+      "markets": [
+        {
+          "market": "To Win",
+          "labels": [
+            "Napoli",
+            "Draw",
+            "Lecce"
+          ],
+          "outcomeCount": 3,
+          "byBookmaker": {
+            "Bet365": [
+              1.33,
+              5.25,
+              8.5
+            ],
+            "Paddy Power": [
+              1.3,
+              5,
+              8.5
+            ],
+            "Pinnacle": [
+              1.35,
+              5.62,
+              8.64
+            ],
+            "BetMGM UK": [
+              1.32,
+              5.1,
+              9
+            ]
+          }
+        },
+        {
+          "market": "Draw No Bet",
+          "labels": [
+            "Napoli",
+            "Lecce"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.13,
+              6
+            ],
+            "Paddy Power": [
+              1.07,
+              7
+            ],
+            "Pinnacle": [
+              1.12,
+              7.05
+            ],
+            "BetMGM UK": [
+              1.08,
+              5.8
+            ]
+          }
+        },
+        {
+          "market": "Asian Handicap",
+          "labels": [
+            "Napoli (-1.5)",
+            "Lecce (+1.5)"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.98,
+              1.88
+            ],
+            "Paddy Power": [
+              2,
+              1.73
+            ],
+            "BetMGM UK": [
+              1.89,
+              1.86
+            ]
+          }
+        },
+        {
+          "market": "Both Teams To Score",
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.95,
+              1.8
+            ],
+            "Paddy Power": [
+              1.85,
+              1.85
+            ],
+            "Pinnacle": [
+              1.91,
+              1.94
+            ],
+            "BetMGM UK": [
+              1.87,
+              1.84
+            ]
+          }
+        },
+        {
+          "market": "Total Goals",
+          "labels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.57,
+              2.35
+            ],
+            "Paddy Power": [
+              1.5,
+              2.4
+            ],
+            "BetMGM UK": [
+              1.55,
+              2.38
+            ]
+          }
+        },
+        {
+          "market": "Home Team Goals",
+          "labels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.2,
+              1.62
+            ],
+            "Paddy Power": [
+              2.25,
+              1.57
+            ],
+            "BetMGM UK": [
+              2.2,
+              1.62
+            ]
+          }
+        },
+        {
+          "market": "Away Team Goals",
+          "labels": [
+            "Over 0.5",
+            "Under 0.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.73,
+              2
+            ],
+            "Paddy Power": [
+              1.67,
+              2.1
+            ],
+            "Pinnacle": [
+              1.78,
+              2.09
+            ],
+            "BetMGM UK": [
+              1.7,
+              2.05
+            ]
+          }
+        },
+        {
+          "market": "Total Corners",
+          "labels": [
+            "Over 9.5",
+            "Under 9.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.73,
+              2
+            ],
+            "Paddy Power": [
+              1.73,
+              2
+            ],
+            "BetMGM UK": [
+              1.67,
+              2
+            ],
+            "Betway": [
+              1.61,
+              2.1
+            ],
+            "Coral": [
+              1.65,
+              2.15
+            ]
+          }
+        },
+        {
+          "market": "Total Cards",
+          "labels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.1,
+              1.67
+            ],
+            "Paddy Power": [
+              1.95,
+              1.73
+            ],
+            "BetMGM UK": [
+              1.64,
+              2
+            ],
+            "Betway": [
+              1.83,
+              1.88
+            ],
+            "Coral": [
+              1.8,
+              1.91
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchId": "lille-v-auxerre.0521ir1",
+      "match": "Lille vs Auxerre",
+      "league": "Ligue 1",
+      "markets": [
+        {
+          "market": "To Win",
+          "labels": [
+            "Lille",
+            "Draw",
+            "Auxerre"
+          ],
+          "outcomeCount": 3,
+          "byBookmaker": {
+            "Bet365": [
+              1.4,
+              4.5,
+              8.5
+            ],
+            "Paddy Power": [
+              1.4,
+              4.5,
+              7
+            ],
+            "Pinnacle": [
+              1.42,
+              4.91,
+              7.89
+            ],
+            "BetMGM UK": [
+              1.44,
+              4.4,
+              6.75
+            ]
+          }
+        },
+        {
+          "market": "Draw No Bet",
+          "labels": [
+            "Lille",
+            "Auxerre"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.18,
+              4.5
+            ],
+            "Paddy Power": [
+              1.11,
+              5.5
+            ],
+            "Pinnacle": [
+              1.14,
+              6.27
+            ],
+            "BetMGM UK": [
+              1.17,
+              4.2
+            ]
+          }
+        },
+        {
+          "market": "Asian Handicap",
+          "labels": [
+            "Lille (-1.5)",
+            "Auxerre (+1.5)"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              2.15,
+              1.68
+            ],
+            "Paddy Power": [
+              2.2,
+              1.62
+            ],
+            "BetMGM UK": [
+              2.23,
+              1.62
+            ]
+          }
+        },
+        {
+          "market": "Both Teams To Score",
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.95,
+              1.8
+            ],
+            "Paddy Power": [
+              1.85,
+              1.85
+            ],
+            "Pinnacle": [
+              2.03,
+              1.83
+            ],
+            "BetMGM UK": [
+              1.89,
+              1.83
+            ]
+          }
+        },
+        {
+          "market": "Total Goals",
+          "labels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.8,
+              2
+            ],
+            "Paddy Power": [
+              1.75,
+              1.95
+            ],
+            "BetMGM UK": [
+              1.77,
+              1.98
+            ]
+          }
+        },
+        {
+          "market": "Home Team Goals",
+          "labels": [
+            "Over 1.5",
+            "Under 1.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.53,
+              2.38
+            ],
+            "Paddy Power": [
+              1.53,
+              2.38
+            ],
+            "BetMGM UK": [
+              1.55,
+              2.35
+            ]
+          }
+        },
+        {
+          "market": "Away Team Goals",
+          "labels": [
+            "Over 0.5",
+            "Under 0.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.8,
+              1.91
+            ],
+            "Paddy Power": [
+              1.73,
+              2
+            ],
+            "Pinnacle": [
+              1.84,
+              2.02
+            ],
+            "BetMGM UK": [
+              1.77,
+              1.95
+            ]
+          }
+        },
+        {
+          "market": "Total Corners",
+          "labels": [
+            "Over 9.5",
+            "Under 9.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.8,
+              1.91
+            ],
+            "BetMGM UK": [
+              1.75,
+              1.88
+            ],
+            "Betway": [
+              1.85,
+              1.85
+            ],
+            "Coral": [
+              1.83,
+              1.91
+            ]
+          }
+        },
+        {
+          "market": "Total Cards",
+          "labels": [
+            "Over 3.5",
+            "Under 3.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "BetMGM UK": [
+              1.55,
+              2.18
+            ],
+            "Coral": [
+              1.61,
+              2.2
+            ],
+            "Bet365": [
+              1.62,
+              2.2
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "matchId": "wolverhampton-v-southampton.1sskbvy",
+      "match": "Wolverhampton vs Southampton",
+      "league": "Championship",
+      "markets": [
+        {
+          "market": "To Win",
+          "labels": [
+            "Wolverhampton",
+            "Draw",
+            "Southampton"
+          ],
+          "outcomeCount": 3,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.75,
+              3.8,
+              4.2
+            ],
+            "Bet365": [
+              1.73,
+              4,
+              4.2
+            ],
+            "Pinnacle": [
+              1.79,
+              4.12,
+              4.34
+            ],
+            "BetMGM UK": [
+              1.77,
+              3.85,
+              4
+            ]
+          }
+        },
+        {
+          "market": "Draw No Bet",
+          "labels": [
+            "Wolverhampton",
+            "Southampton"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.36,
+              2.88
+            ],
+            "Bet365": [
+              1.33,
+              3.25
+            ],
+            "Pinnacle": [
+              1.36,
+              3.3
+            ],
+            "BetMGM UK": [
+              1.33,
+              2.95
+            ]
+          }
+        },
+        {
+          "market": "Asian Handicap",
+          "labels": [
+            "Wolverhampton (-0.5)",
+            "Southampton (+0.5)"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.75,
+              2.05
+            ],
+            "BetMGM UK": [
+              1.72,
+              1.97
+            ]
+          }
+        },
+        {
+          "market": "Both Teams To Score",
+          "labels": [
+            "Yes",
+            "No"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.6,
+              2.2
+            ],
+            "Bet365": [
+              1.67,
+              2.1
+            ],
+            "Pinnacle": [
+              1.7,
+              2.22
+            ],
+            "BetMGM UK": [
+              1.58,
+              2.23
+            ]
+          }
+        },
+        {
+          "market": "Total Goals",
+          "labels": [
+            "Over 2.5",
+            "Under 2.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.7,
+              2.1
+            ],
+            "Paddy Power": [
+              1.65,
+              2.1
+            ],
+            "BetMGM UK": [
+              1.7,
+              2.08
+            ]
+          }
+        },
+        {
+          "market": "Home Team Goals",
+          "labels": [
+            "Over 1.5",
+            "Under 1.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              1.67,
+              2
+            ],
+            "Bet365": [
+              1.73,
+              2
+            ],
+            "BetMGM UK": [
+              1.73,
+              2.02
+            ]
+          }
+        },
+        {
+          "market": "Away Team Goals",
+          "labels": [
+            "Over 0.5",
+            "Under 0.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Bet365": [
+              1.44,
+              2.63
+            ],
+            "Paddy Power": [
+              1.4,
+              2.63
+            ],
+            "Pinnacle": [
+              1.44,
+              2.92
+            ],
+            "BetMGM UK": [
+              1.42,
+              2.75
+            ]
+          }
+        },
+        {
+          "market": "Total Corners",
+          "labels": [
+            "Over 10.5",
+            "Under 10.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              2,
+              1.73
+            ],
+            "Bet365": [
+              2,
+              1.73
+            ],
+            "Betway": [
+              1.85,
+              1.85
+            ],
+            "Coral": [
+              1.83,
+              1.85
+            ],
+            "BetMGM UK": [
+              1.95,
+              1.7
+            ]
+          }
+        },
+        {
+          "market": "Total Cards",
+          "labels": [
+            "Over 4.5",
+            "Under 4.5"
+          ],
+          "outcomeCount": 2,
+          "byBookmaker": {
+            "Paddy Power": [
+              2.2,
+              1.57
+            ],
+            "Bet365": [
+              2.1,
+              1.67
+            ],
+            "BetMGM UK": [
+              2.1,
+              1.6
+            ],
+            "Betway": [
+              2.3,
+              1.53
+            ],
+            "Coral": [
+              2.4,
+              1.5
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
