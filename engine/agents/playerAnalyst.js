@@ -9,6 +9,10 @@
 
 const fs = require('fs');
 const path = require('path');
+const {
+  resolveCanonicalStatType,
+  getMarketContract
+} = require('../data/metricContracts');
 
 const DEFAULT_CACHE_TTL_MS = 15 * 60 * 1000;
 const DEFAULT_HISTORY_PATH = path.join(__dirname, '..', 'storage_data', 'sofia_player_history.json');
@@ -16,15 +20,13 @@ const DEFAULT_HISTORY_PATH = path.join(__dirname, '..', 'storage_data', 'sofia_p
 const VALID_SEVERITIES = new Set(['NONE', 'LOW', 'MEDIUM', 'HIGH']);
 const VALID_RECOMMENDATIONS = new Set(['FAVORABLE', 'NEUTRAL', 'PRECAUCION', 'DESFAVORABLE']);
 
-function mapMarketToStatType(market) {
-  const m = String(market || '').toLowerCase();
-  if (m.includes('on_target') || m.includes('puerta') || m.includes('arco')) return 'shotsOnTarget';
-  if (m.includes('shot') || m.includes('remate') || m.includes('tiro')) return 'shots';
-  if (m.includes('foul_won') || m.includes('faltas ganadas')) return 'foulsWon';
-  if (m.includes('foul') || m.includes('falta')) return 'fouls';
-  if (m.includes('tackle') || m.includes('entrada')) return 'tackles';
-  if (m.includes('card') || m.includes('tarjet')) return 'yellowCards';
-  return 'shots';
+/**
+ * Resuelve el mercado a la clave canónica de StatsHub usando engine/data/metric_contracts.json.
+ * Corrige fallbacks silenciosos previos (ej. "Faltas recibidas" -> fouls, "Gol o Asistencia" -> shots,
+ * "shotsOnTarget" -> shots, "Goles"/"Asistencias"/"Intercepciones"/"Pases" -> shots).
+ */
+function mapMarketToStatType(market, rawStatType = null) {
+  return resolveCanonicalStatType(market, rawStatType);
 }
 
 class PlayerAnalyst {
@@ -163,7 +165,25 @@ class PlayerAnalyst {
     let hitRateLast10 = null;
     let mirageTrendDetected = false;
 
-    const statType = mapMarketToStatType(market);
+    const marketResolution = getMarketContract(market, candidate.rawStatType || null);
+    const statType = marketResolution.resolvedStatType;
+    const metricContractSummary = marketResolution.contract
+      ? {
+          canonicalStatType: marketResolution.contract.canonicalStatType,
+          displayNameEs: marketResolution.contract.displayNameEs,
+          footballDocsReference: marketResolution.contract.footballDocsReference,
+          settlementCaveats: marketResolution.contract.settlementCaveats,
+          matched: marketResolution.matched,
+          matchMethod: marketResolution.matchMethod
+        }
+      : {
+          canonicalStatType: statType,
+          displayNameEs: null,
+          footballDocsReference: null,
+          settlementCaveats: [],
+          matched: false,
+          matchMethod: marketResolution.matchMethod
+        };
     const rawLine = Number.isFinite(Number(candidate.rawLine)) ? Number(candidate.rawLine) : (Number.isFinite(Number(candidate.line)) ? Number(candidate.line) : 1.5);
 
     // 1. Consulta real a StatsHub: getPlayerStats
@@ -320,6 +340,8 @@ class PlayerAnalyst {
       missingData: missing,
       confidenceScore: Number(confidence.toFixed(2)),
       recommendation,
+      resolvedStatType: statType,
+      metricContract: metricContractSummary,
       structuredSignals
     };
 
@@ -340,3 +362,4 @@ class PlayerAnalyst {
 
 module.exports = new PlayerAnalyst();
 module.exports.PlayerAnalyst = PlayerAnalyst;
+module.exports.mapMarketToStatType = mapMarketToStatType;

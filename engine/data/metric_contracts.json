@@ -1,0 +1,830 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAtUtc": "2026-12-05T03:45:00.000Z",
+  "governancePolicy": {
+    "sourceMcp": "nutmeg-football-docs",
+    "sourceMcpVersion": "0.17.12",
+    "sourceRepository": "https://github.com/withqwerty/football-docs",
+    "sourceDocsUrl": "https://docs.football/",
+    "liveDataDisclaimer": "football-docs provee únicamente documentación verificada, contratos de métricas y literatura científica; NO proporciona datos deportivos en vivo ni acceso a APIs privadas de terceros.",
+    "statshubIndexingStatus": "NOT_INDEXED_IN_FOOTBALL_DOCS",
+    "hotPathPolicy": "OFFLINE_ONLY: los agentes leen este contrato local en O(1) sin invocar football-docs en tiempo real por partido."
+  },
+  "crossProviderRules": [
+    {
+      "id": "rule_variant_id_required",
+      "severity": "CRITICAL",
+      "rule": "Nunca comparar valores numéricos de una métrica avanzada (xG, npxG, xA, xAG, PPDA, Field Tilt, Progressive Passes/Carries, xT, VAEP) entre dos proveedores distintos sin declarar explícitamente el variant_id."
+    },
+    {
+      "id": "rule_xa_vs_xg_assisted",
+      "severity": "CRITICAL",
+      "rule": "No confundir xA (modelo a nivel de pase de Opta/FBref que valora todo pase completado) con xG assisted / xAG (suma del xG del remate tras pase clave en Understat/Wyscout/StatsBomb)."
+    },
+    {
+      "id": "rule_xg_vs_npxg",
+      "severity": "HIGH",
+      "rule": "Separar xG total de npxG al modelar fuerza repetible de equipos o jugadores. Hudl StatsBomb etiqueta como 'xG' lo que en realidad es NP xG (sin penales); FBref, Opta, Wyscout y Understat incluyen penales (0.76 a 0.79 por penal)."
+    },
+    {
+      "id": "rule_opta_sot_blocked_woodwork",
+      "severity": "HIGH",
+      "rule": "En el estándar Opta F24, evaluar qualifier 82 (blocked shot) antes de tratar typeId 15 como remate al arco atajado; typeId 14 (poste/travesaño) NO cuenta como remate al arco salvo desvío previo del arquero."
+    },
+    {
+      "id": "rule_own_goal_exclusion",
+      "severity": "MEDIUM",
+      "rule": "En Opta F24 (typeId 16 con qualifier 28), los goles en contra no computan para mercados individuales de 'Goles' ni 'Gol o Asistencia'."
+    },
+    {
+      "id": "rule_tackle_provider_divergence",
+      "severity": "HIGH",
+      "rule": "Opta cuenta Tackles (typeId 7, 0=fail / 1=wins ball) como entrada legal a ras de suelo; Wyscout descompone la acción en duelos defensivos ganados y sliding tackles. No mezclar series históricas entre ambos."
+    }
+  ],
+  "daradorMarkets": {
+    "shots": {
+      "canonicalStatType": "shots",
+      "displayNameEs": "Remates totales",
+      "entityScope": "both",
+      "aliases": [
+        "shots",
+        "player_shots",
+        "team_shots",
+        "remates",
+        "remates totales",
+        "remates de equipo",
+        "tiros",
+        "tiros totales",
+        "total shots",
+        "shots total"
+      ],
+      "definition": "Total de intentos de remate registrados por un jugador o equipo (incluye goles, atajados, desviados, al poste y bloqueados; excluye goles en contra).",
+      "providerEquivalence": {
+        "opta": "F24 typeId 13 (Miss) + 14 (Post) + 15 (Attempt saved, incluye bloqueados con qualifier 82) + 16 (Goal sin qualifier 28 own goal).",
+        "statsbomb": "Eventos tipo Shot (excluyendo own goals y tandas de penales).",
+        "wyscout": "Eventos Shot; algunos centros desviados hacia arco pueden reclasificarse distinto respecto a Opta."
+      },
+      "settlementCaveats": [
+        "Los goles en contra (Opta qualifier 28) no cuentan como remate del atacante.",
+        "Los remates bloqueados por un defensor (Opta qualifier 82) sí suman en Remates totales, pero NO en Remates al arco.",
+        "En Bet365 y casas con Super Sub, las sustituciones transfieren la apuesta al reemplazante si el mercado está cubierto."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 Appendix 8) & opta:charting-shot-placement",
+      "usedByAgents": ["Sofía", "Valentina", "Elena"]
+    },
+    "shotsOnTarget": {
+      "canonicalStatType": "shotsOnTarget",
+      "displayNameEs": "Remates al arco",
+      "entityScope": "both",
+      "aliases": [
+        "shotsontarget",
+        "shots_on_target",
+        "player_shots_on_target",
+        "team_shots_on_target",
+        "shotontarget",
+        "remates al arco",
+        "remates al arco de equipo",
+        "remates a puerta",
+        "tiros a puerta",
+        "tiros al arco",
+        "sot"
+      ],
+      "definition": "Intentos deliberados de gol que terminan en gol o habrían entrado de no ser detenidos por el arquero o por un jugador de campo en última línea (según reglas del proveedor de liquidación).",
+      "providerEquivalence": {
+        "opta": "F24 typeId 16 (Goal sin qualifier 28) + typeId 15 (Attempt saved) EXCLUYENDO bloqueados (qualifier 82). typeId 14 (Post) NO cuenta.",
+        "statsbomb": "Shot con outcome 'Goal' o 'Saved' (incluyendo 'Saved to Post'); excluye 'Blocked', 'Wayward', 'Off T' y 'Post'.",
+        "wyscout": "Shot con flag isTarget=true (equivalente a gol o atajado por arquero)."
+      },
+      "settlementCaveats": [
+        "Remates al poste o travesaño (Opta typeId 14) que no entran NO cuentan como remate al arco.",
+        "Remates bloqueados por defensores fuera de última línea (Opta qualifier 82) NO cuentan como SOT.",
+        "Manejar qualifier 82 antes de clasificar typeId 15 como atajado para evitar falsos positivos."
+      ],
+      "footballDocsReference": "opta:charting-shot-placement & opta:event-type-reference",
+      "usedByAgents": ["Sofía", "Valentina", "Elena"]
+    },
+    "fouls": {
+      "canonicalStatType": "fouls",
+      "displayNameEs": "Faltas cometidas",
+      "entityScope": "both",
+      "aliases": [
+        "fouls",
+        "foul",
+        "player_fouls",
+        "fouls_committed",
+        "player_fouls_committed",
+        "team_fouls",
+        "faltas",
+        "faltas cometidas",
+        "faltas de equipo"
+      ],
+      "definition": "Infracciones sancionadas por el árbitro cometidas por el jugador o equipo durante el tiempo reglamentario.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 4 (Foul) con outcome = 0 (committed). Los eventos llegan en pares (uno por equipo).",
+        "statsbomb": "Evento 'Foul Committed' (excluye fueras de juego; incluye faltas con ley de ventaja si el proveedor las registra como infracción).",
+        "wyscout": "Evento Foul (incluye manos y obstrucciones sancionadas)."
+      },
+      "settlementCaveats": [
+        "Las acciones donde el árbitro aplica ley de ventaja pueden registrarse de forma dispar entre Opta y las casas de apuestas si no se detiene el juego.",
+        "Altamente sensible al perfil del árbitro (Camila debe contrastar getReferee) y a la intensidad de presión (PPDA)."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 4)",
+      "usedByAgents": ["Sofía", "Valentina", "Camila", "Elena"]
+    },
+    "foulsWon": {
+      "canonicalStatType": "foulsWon",
+      "displayNameEs": "Faltas recibidas",
+      "entityScope": "player",
+      "aliases": [
+        "foulswon",
+        "foulwon",
+        "foul_won",
+        "fouls_won",
+        "player_fouls_won",
+        "faltas ganadas",
+        "faltas recibidas",
+        "faltas sufridas"
+      ],
+      "definition": "Infracciones sancionadas por el árbitro sufridas directamente por un jugador.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 4 (Foul) con outcome = 1 (fouled).",
+        "statsbomb": "Evento 'Foul Won' emparejado con 'Foul Committed'.",
+        "wyscout": "Jugador receptor del evento Foul."
+      },
+      "settlementCaveats": [
+        "Una mano sancionada al rival no genera 'foul won' para ningún jugador atacante.",
+        "Provocar un penal cuenta como falta recibida pero NO genera xG assisted (xAG).",
+        "Mercado muy sensible al emparejamiento de banda y al estilo permisivo/estricto del árbitro."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 4) & metric-card:xg_assisted",
+      "usedByAgents": ["Sofía", "Camila", "Elena"]
+    },
+    "tackles": {
+      "canonicalStatType": "tackles",
+      "displayNameEs": "Entradas (tackles)",
+      "entityScope": "player",
+      "aliases": [
+        "tackles",
+        "tackle",
+        "player_tackles",
+        "entradas",
+        "entradas (tackles)",
+        "entradas totales"
+      ],
+      "definition": "Desafíos defensivos legales a ras de suelo intentando quitar el balón a un adversario en posesión.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 7 (Tackle): outcome 0=fail (tackle intentado/perdido), 1=wins ball (tackle ganado). Las casas UK liquidan normalmente sobre Opta Total Tackles.",
+        "statsbomb": "Subtipo 'Tackle' dentro de evento 'Duel' (outcome Won / Lost In Play / Lost Out / Success In Play).",
+        "wyscout": "No existe un único evento equivalente 1:1 a Opta Tackle; utiliza 'defensive duels won' y 'sliding tackles'."
+      },
+      "settlementCaveats": [
+        "Nunca comparar conteos de tackles de Opta directamente contra Wyscout.",
+        "Verificar si el mercado del bookmaker exige 'Tackles totales' (intentados con contacto al balón) o solo 'Tackles ganados'."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 7) & metric-card:ppda",
+      "usedByAgents": ["Sofía", "Camila", "Elena"]
+    },
+    "yellowCards": {
+      "canonicalStatType": "yellowCards",
+      "displayNameEs": "Tarjetas",
+      "entityScope": "both",
+      "aliases": [
+        "yellowcards",
+        "yellow_cards",
+        "cards",
+        "player_cards",
+        "team_cards",
+        "total_cards",
+        "tarjetas",
+        "tarjetas amarillas",
+        "tarjetas de equipo",
+        "amonestaciones",
+        "to be carded"
+      ],
+      "definition": "Amonestaciones (tarjetas amarillas o rojas según mercado) mostradas por el árbitro durante el partido.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 17 (Card) con qualifiers de amarilla (31), segunda amarilla (32) y roja directa (33).",
+        "statsbomb": "Card dentro de 'Foul Committed' o evento 'Bad Behaviour'.",
+        "wyscout": "Tag de tarjeta amarilla/roja en evento o disciplina."
+      },
+      "settlementCaveats": [
+        "Las tarjetas mostradas a suplentes no ingresados, jugadores ya sustituidos, técnicos o tras el pitazo final suelen excluirse en la mayoría de casas de apuestas.",
+        "Una segunda amarilla puede contar como 1 tarjeta adicional o 2 puntos disciplinarios según la regla de cada bookmaker."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 17)",
+      "usedByAgents": ["Sofía", "Valentina", "Camila", "Elena"]
+    },
+    "corners": {
+      "canonicalStatType": "corners",
+      "displayNameEs": "Córners de equipo",
+      "entityScope": "team",
+      "aliases": [
+        "corners",
+        "corner",
+        "team_corners",
+        "córners",
+        "corners de equipo",
+        "córners de equipo",
+        "saques de esquina"
+      ],
+      "definition": "Saques de esquina concedidos y ejecutados a favor de un equipo en los 90 minutos reglamentarios.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 6 (Corner awarded: 0=conceded, 1=won) y Pass con qualifier 6 (corner taken).",
+        "statsbomb": "Pass con pass.type.name = 'Corner'.",
+        "wyscout": "Evento Set piece -> Corner."
+      },
+      "settlementCaveats": [
+        "Un córner señalado al final del tiempo añadido que nunca llega a ejecutarse antes del pitazo final NO suele contar en la liquidación (se liquida por córners ejecutados, Opta qualifier 6).",
+        "Un córner repetido por infracción cuenta como uno solo."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 6 & qualifier 6)",
+      "usedByAgents": ["Valentina", "Elena"]
+    },
+    "goals": {
+      "canonicalStatType": "goals",
+      "displayNameEs": "Goles",
+      "entityScope": "both",
+      "aliases": [
+        "goals",
+        "goal",
+        "player_goals",
+        "team_goals",
+        "goles",
+        "goles de equipo",
+        "goles totales",
+        "anota en cualquier momento",
+        "anytime goalscorer"
+      ],
+      "definition": "Goles válidos en los 90 minutos reglamentarios (excluye prórrogas y tandas de penales salvo mercado explícito).",
+      "providerEquivalence": {
+        "opta": "F24 typeId 16 (Goal); own goals marcados con qualifier 28.",
+        "statsbomb": "Shot con outcome 'Goal' (y evento 'Own Goal For' para goles de equipo).",
+        "wyscout": "Shot con isGoal=true (y own goal separado a nivel equipo)."
+      },
+      "settlementCaveats": [
+        "Los goles en contra cuentan para 'Goles de equipo' y '1X2', pero NO cuentan para 'Goles de jugador' ni 'Gol o Asistencia'.",
+        "Evaluar siempre contra npxG para detectar sobre-rendimiento insostenible de definición o rachas de penales."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 16) & metric-card:xg & metric-card:npxg",
+      "usedByAgents": ["Sofía", "Valentina", "Elena"]
+    },
+    "assists": {
+      "canonicalStatType": "assists",
+      "displayNameEs": "Asistencias",
+      "entityScope": "player",
+      "aliases": [
+        "assists",
+        "assist",
+        "player_assists",
+        "asistencia",
+        "asistencias"
+      ],
+      "definition": "Último pase o toque intencionado que habilita directamente un gol del compañero.",
+      "providerEquivalence": {
+        "opta": "Pass con qualifier de goal assist (excluye penales provocados, rebotes y goles en contra en estadística oficial Opta).",
+        "statsbomb": "Pass con pass.goal_assist = true.",
+        "wyscout": "Pass marcado como assist; algunas plataformas fantasy incluyen 'fantasy assists' (penal provocado o rebote), lo cual difiere de Opta."
+      },
+      "settlementCaveats": [
+        "Las asistencias oficiales (Opta) excluyen penales provocados y tiros al palo rebotados; no confundir con asistencias de Fantasy Premier League.",
+        "Muestra de alta varianza: contrastar siempre contra keyPasses, bigChancesCreated y xA / xAG."
+      ],
+      "footballDocsReference": "metric-card:xa & metric-card:xg_assisted",
+      "usedByAgents": ["Sofía", "Elena"]
+    },
+    "scoredOrAssisted": {
+      "canonicalStatType": "scoredOrAssisted",
+      "displayNameEs": "Gol o Asistencia",
+      "entityScope": "player",
+      "aliases": [
+        "scoredorassisted",
+        "scored_or_assisted",
+        "goalorassist",
+        "goal_or_assist",
+        "gol o asistencia",
+        "marca o asiste",
+        "xgxa"
+      ],
+      "definition": "Mercado combinado que se cumple si el jugador anota al menos un gol oficial o entrega al menos una asistencia oficial durante el partido.",
+      "providerEquivalence": {
+        "opta": "Unión de Goal (typeId 16 sin qualifier 28) OR Goal Assist oficial Opta.",
+        "statsbomb": "Shot outcome Goal OR Pass goal_assist = true.",
+        "wyscout": "Goal OR oficial Assist."
+      },
+      "settlementCaveats": [
+        "Un gol en contra del rival tras centro/remate del jugador NO cuenta como gol ni como asistencia oficial Opta.",
+        "Altamente sensible a si el jugador patea penales o pelotas paradas; separar npxG + xAG para evaluar sostenibilidad."
+      ],
+      "footballDocsReference": "opta:event-type-reference & metric-card:xg & metric-card:xg_assisted",
+      "usedByAgents": ["Sofía", "Elena"]
+    },
+    "passes": {
+      "canonicalStatType": "passes",
+      "displayNameEs": "Pases",
+      "entityScope": "both",
+      "aliases": [
+        "passes",
+        "pass",
+        "player_passes",
+        "pases",
+        "pases totales",
+        "pases intentados",
+        "passescompleted",
+        "pases completados"
+      ],
+      "definition": "Pases intentados o completados según especificación de línea del mercado.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 1 (Pass: 0=miss, 1=success), incluye juego abierto, saques de arco, córners y tiros libres jugados como pase.",
+        "statsbomb": "Eventos Pass; outcomes fallidos incluyen Incomplete, Out, Pass Offside y Unknown.",
+        "wyscout": "Pass exitoso cuando el siguiente toque es de un compañero; excluye saques de arco, córners, tiros libres laterales y saques de banda en algunas fórmulas de efectividad."
+      },
+      "settlementCaveats": [
+        "Distinguir estrictamente 'Pases intentados (passes)' vs 'Pases completados (passesCompleted)'.",
+        "Las definiciones de qué acciones cuentan como pase varían entre Opta, StatsBomb y Wyscout."
+      ],
+      "footballDocsReference": "metric-card:pass_completion & opta:event-type-reference (F24 typeId 1)",
+      "usedByAgents": ["Sofía", "Valentina"]
+    },
+    "interceptions": {
+      "canonicalStatType": "interceptions",
+      "displayNameEs": "Intercepciones",
+      "entityScope": "player",
+      "aliases": [
+        "interceptions",
+        "interception",
+        "player_interceptions",
+        "intercepcion",
+        "intercepción",
+        "intercepciones"
+      ],
+      "definition": "Acción defensiva en la que un jugador lee y corta intencionadamente un pase rival.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 8 (Interception, outcome always 1).",
+        "statsbomb": "Evento Interception (también incluye pases marcados como pass.type = Interception en PPDA).",
+        "wyscout": "Evento Interception."
+      },
+      "settlementCaveats": [
+        "No confundir intercepciones con recuperaciones de balón suelto (ball recoveries) ni despejes (clearances, typeId 12)."
+      ],
+      "footballDocsReference": "opta:event-type-reference (F24 typeId 8) & metric-card:ppda",
+      "usedByAgents": ["Sofía"]
+    },
+    "aerialsWon": {
+      "canonicalStatType": "aerialsWon",
+      "displayNameEs": "Duelos aéreos ganados",
+      "entityScope": "player",
+      "aliases": [
+        "aerialswon",
+        "aerials_won",
+        "aerial_duels_won",
+        "duelos aereos",
+        "duelos aéreos",
+        "duelos aéreos ganados"
+      ],
+      "definition": "Disputas aéreas entre dos jugadores ganadas por el jugador evaluado.",
+      "providerEquivalence": {
+        "opta": "F24 typeId 44 (Aerial, outcome = 1 won).",
+        "statsbomb": "Duel tipo Aerial Won.",
+        "wyscout": "Aerial duel ganado."
+      },
+      "settlementCaveats": [
+        "Un cabezazo sin oposición directa no se contabiliza como duelo aéreo ganado."
+      ],
+      "footballDocsReference": "opta:event-type-reference",
+      "usedByAgents": ["Sofía"]
+    },
+    "duelsWon": {
+      "canonicalStatType": "duelsWon",
+      "displayNameEs": "Duelos ganados",
+      "entityScope": "player",
+      "aliases": [
+        "duelswon",
+        "duels_won",
+        "duelos",
+        "duelos ganados"
+      ],
+      "definition": "Total de duelos individuales ganados (aéreos + terrestres) en disputa directa por la posesión.",
+      "providerEquivalence": {
+        "opta": "Suma de duelos terrestres ganados (tackles won, take-ons won, fouls won) + aéreos ganados.",
+        "statsbomb": "Eventos Duel con resultado ganado.",
+        "wyscout": "Suma de duelos ofensivos, defensivos y aéreos ganados."
+      },
+      "settlementCaveats": [
+        "La inclusión de 'fouls won' dentro de duelos ganados difiere entre proveedores."
+      ],
+      "footballDocsReference": "opta:event-type-reference & wyscout:glossary-metrics-concepts",
+      "usedByAgents": ["Sofía"]
+    },
+    "crosses": {
+      "canonicalStatType": "crosses",
+      "displayNameEs": "Centros",
+      "entityScope": "both",
+      "aliases": [
+        "crosses",
+        "crossescompleted",
+        "centros",
+        "centros completados"
+      ],
+      "definition": "Pases enviados desde zonas exteriores hacia el área penal rival.",
+      "providerEquivalence": {
+        "opta": "Pass con qualifier 2 (cross).",
+        "statsbomb": "Pass con pass.cross = true.",
+        "wyscout": "Pass subtipo Cross."
+      },
+      "settlementCaveats": [
+        "Covariable útil para córners de equipo; distinguir centros intentados vs completados."
+      ],
+      "footballDocsReference": "opta:charting-shot-placement (qualifier 2)",
+      "usedByAgents": ["Sofía", "Valentina"]
+    },
+    "keyPasses": {
+      "canonicalStatType": "keyPasses",
+      "displayNameEs": "Pases clave",
+      "entityScope": "player",
+      "aliases": [
+        "keypasses",
+        "key_passes",
+        "pases clave",
+        "chances created"
+      ],
+      "definition": "Pase completado que conduce directamente a un remate de un compañero (shot assist).",
+      "providerEquivalence": {
+        "opta": "Pass con qualifier de shot assist (incluye o excluye asistencias de gol según plataforma: Opta 'Chances Created' = key passes + assists).",
+        "statsbomb": "Pass con pass.shot_assist = true (separado de pass.goal_assist).",
+        "wyscout": "Key pass (pase que genera tiro sin ser gol o incluyendo gol según filtro)."
+      },
+      "settlementCaveats": [
+        "Verificar siempre si el conteo incluye las asistencias de gol o solo pases que terminan en remate sin gol."
+      ],
+      "footballDocsReference": "metric-card:xg_assisted",
+      "usedByAgents": ["Sofía"]
+    },
+    "bigChancesCreated": {
+      "canonicalStatType": "bigChancesCreated",
+      "displayNameEs": "Grandes ocasiones creadas",
+      "entityScope": "player",
+      "aliases": [
+        "bigchancescreated",
+        "big_chances_created",
+        "grandes ocasiones creadas"
+      ],
+      "definition": "Pases que dejan a un compañero en situación clara donde razonablemente se espera marcar gol (definición subjetiva de analistas del proveedor).",
+      "providerEquivalence": {
+        "opta": "Etiqueta cualitativa asignada por analistas Opta (Big Chance).",
+        "statsbomb": "No usa etiqueta binaria equivalente oficial; se aproxima por umbrales de xG.",
+        "wyscout": "No publica etiqueta binaria 1:1 con Opta Big Chance."
+      },
+      "settlementCaveats": [
+        "Métrica dependiente del criterio subjetivo del proveedor (Opta); usar como covariable de contexto y no como regla universal cross-provider."
+      ],
+      "footballDocsReference": "opta:qualifiers",
+      "usedByAgents": ["Sofía"]
+    }
+  },
+  "advancedMetricCards": {
+    "xg": {
+      "cardId": "xg",
+      "name": "xG (Expected Goals)",
+      "availableInStatsHub": true,
+      "daradorStatus": "EXPERIMENTAL_SHADOW",
+      "defaultVariant": "xg.opta",
+      "nonComparableWith": ["npxg"],
+      "variants": [
+        {
+          "id": "xg.statsbomb-hudl",
+          "formula": "sum of shot.statsbomb_xg over the team's Shot events (Hudl: Count of shot_xg)"
+        },
+        {
+          "id": "xg.statsbomb-cumulative",
+          "formula": "sum over possessions of [1 - product over the possession's shots of (1 - shot_xg)]"
+        },
+        {
+          "id": "xg.fbref",
+          "formula": "sum over possessions of [1 - product over the possession's shots of (1 - Opta xG)]"
+        },
+        {
+          "id": "xg.opta",
+          "formula": "Opta shot-level xG model (penalties valued at 0.79)"
+        },
+        {
+          "id": "xg.wyscout",
+          "formula": "sum of Wyscout shot xG (penalties valued at 0.76)"
+        },
+        {
+          "id": "xg.understat",
+          "formula": "sum of Understat shot xG"
+        }
+      ],
+      "caveats": [
+        "Los valores por remate provienen del modelo cerrado de cada proveedor y NO son comparables entre proveedores.",
+        "El valor fijo asignado a un penal varía entre 0.76 (Wyscout), 0.7835 (StatsBomb) y 0.79 (Opta).",
+        "La suma simple puede asignar >1.0 xG a una sola posesión con rebotes; el método acumulativo (FBref / StatsBomb cumulative) acota cada posesión a 1."
+      ]
+    },
+    "npxg": {
+      "cardId": "npxg",
+      "name": "npxG (Non-Penalty Expected Goals)",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_RECOMMENDED_COVARIATE",
+      "defaultVariant": "npxg.fbref",
+      "nonComparableWith": ["xg"],
+      "variants": [
+        {
+          "id": "npxg.statsbomb-hudl",
+          "formula": "sum of shot.statsbomb_xg over Shot events with shot.type.name != 'Penalty'"
+        },
+        {
+          "id": "npxg.fbref",
+          "formula": "xg.fbref total excluding penalty kicks and shots from a rebound after a penalty kick"
+        },
+        {
+          "id": "npxg.understat",
+          "formula": "sum of Understat shot xG over shots whose situation != 'Penalty'"
+        }
+      ],
+      "caveats": [
+        "Hudl StatsBomb etiqueta su columna NP xG simplemente como 'xG'; FBref y Understat incluyen penales en 'xG'.",
+        "FBref excluye también rebotes tras penal; un filtro simple por tipo de tiro los mantiene.",
+        "Preferible a xG total para modelar fuerza ofensiva repetible en Poisson / Dixon-Coles."
+      ]
+    },
+    "xa": {
+      "cardId": "xa",
+      "name": "xA (Expected Assists, pass-level model)",
+      "availableInStatsHub": true,
+      "daradorStatus": "AVAILABLE_COVARIATE_VERIFY_VARIANT",
+      "defaultVariant": "xa.opta",
+      "nonComparableWith": ["xg_assisted"],
+      "variants": [
+        {
+          "id": "xa.opta",
+          "formula": "xA(pass) = P(completed pass becomes a goal assist | type, pattern, start/end location, distance); xA(player) = sum over completed passes"
+        },
+        {
+          "id": "xa.fbref",
+          "formula": "as xa.opta (FBref displays Opta pass-level xA)"
+        }
+      ],
+      "caveats": [
+        "NO confundir con xg_assisted (xAG): aquí todo pase completado recibe xA aunque el receptor no remate.",
+        "El modelo de Opta es cerrado; solo se publican sus entradas, no sus pesos.",
+        "Solo los pases completados obtienen xA."
+      ]
+    },
+    "xg_assisted": {
+      "cardId": "xg_assisted",
+      "name": "xG Assisted (xGAs / xAG, shot-linked xA)",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_RECOMMENDED_COVARIATE",
+      "defaultVariant": "xg_assisted.fbref",
+      "nonComparableWith": ["xa"],
+      "variants": [
+        {
+          "id": "xg_assisted.statsbomb-hudl",
+          "formula": "sum of shot_xG for shots that the player assisted"
+        },
+        {
+          "id": "xg_assisted.fbref",
+          "formula": "sum of Opta xG over shots directly following the player's completed passes"
+        },
+        {
+          "id": "xg_assisted.understat",
+          "formula": "sum of Understat xG over shots from the player's key passes"
+        },
+        {
+          "id": "xg_assisted.wyscout",
+          "formula": "sum of Wyscout xG over shots assisted by the player"
+        },
+        {
+          "id": "xg_assisted.asa",
+          "formula": "American Soccer Analysis shot-linked xA"
+        }
+      ],
+      "caveats": [
+        "Understat, Wyscout y ASA etiquetan esta métrica como 'xA', pero corresponde a xg_assisted, NO a la card xa.",
+        "Depende del modelo de xG del rematador y de si el receptor efectivamente remata.",
+        "Provocar un penal o tiro libre directo no otorga xG assisted."
+      ]
+    },
+    "field_tilt": {
+      "cardId": "field_tilt",
+      "name": "Field Tilt",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_ONLY_NO_LIVE_FEED",
+      "defaultVariant": "field_tilt.opta-analyst",
+      "nonComparableWith": [],
+      "variants": [
+        {
+          "id": "field_tilt.stats-perform-2016",
+          "formula": "team final-third passes / (team final-third passes + opponent final-third passes)"
+        },
+        {
+          "id": "field_tilt.opta-analyst",
+          "formula": "team passes in opposition final third / (team passes in opposition final third + opponent passes in team defensive third)"
+        },
+        {
+          "id": "field_tilt.touches",
+          "formula": "team final-third touches / (team final-third touches + opponent final-third touches)"
+        },
+        {
+          "id": "field_tilt.driblab",
+          "formula": "passes and touches in the last 35 m"
+        }
+      ],
+      "caveats": [
+        "Las definiciones por pases vs toques no son comparables entre sí; citar siempre variant_id.",
+        "Es una razón porcentual e ignora el volumen absoluto de acciones en el último tercio."
+      ]
+    },
+    "ppda": {
+      "cardId": "ppda",
+      "name": "PPDA (Passes Allowed Per Defensive Action)",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_ONLY_NO_LIVE_FEED",
+      "defaultVariant": "ppda.statsbomb-hudl",
+      "nonComparableWith": [],
+      "variants": [
+        {
+          "id": "ppda.trainor-2014",
+          "formula": "opponent passes (x > 40 of 100) / (tackles + interceptions + challenges + fouls at x > 40)"
+        },
+        {
+          "id": "ppda.statsbomb-hudl",
+          "formula": "opposition completed passes with start x < 72 / pressing team (tackle + interception + dribbled past + foul) with x >= 48 on 120x80 pitch"
+        },
+        {
+          "id": "ppda.wyscout",
+          "formula": "opponent passes started in final 60% / (fouls + interceptions + won defensive duels + sliding tackles) in final 60%"
+        },
+        {
+          "id": "ppda.opta-analyst",
+          "formula": "Opta Analyst high-press PPDA variant"
+        },
+        {
+          "id": "ppda.stats-perform-2016",
+          "formula": "Stats Perform 2016 PPDA variant"
+        },
+        {
+          "id": "ppda.understat",
+          "formula": "Understat PPDA variant"
+        }
+      ],
+      "caveats": [
+        "Mide únicamente presión alta; un equipo que presiona en bloque medio/bajo parece pasivo.",
+        "Ninguna definición pública incluye recuperaciones de balón (ball recoveries) en el denominador.",
+        "Valores entre variantes difieren sustancialmente (ej. 7.42 StatsBomb vs 9.77 Trainor en final Mundial 2022)."
+      ]
+    },
+    "pass_completion": {
+      "cardId": "pass_completion",
+      "name": "Pass Completion",
+      "availableInStatsHub": true,
+      "daradorStatus": "AVAILABLE_COVARIATE",
+      "defaultVariant": "pass_completion.opta",
+      "nonComparableWith": [],
+      "variants": [
+        {
+          "id": "pass_completion.statsbomb-hudl",
+          "formula": "count(pass outcome = completed) / count(all passes)"
+        },
+        {
+          "id": "pass_completion.opta",
+          "formula": "successful passes / attempted passes (Opta pass events, usually excluding crosses)"
+        },
+        {
+          "id": "pass_completion.wyscout",
+          "formula": "successful passes / passes (excluding goal kicks, corners, free-kick crosses and throw-ins)"
+        }
+      ],
+      "caveats": [
+        "Ignora la dificultad del pase (pases largos, centros y presión reducen el porcentaje).",
+        "El conjunto de pases incluidos en el denominador varía entre proveedores."
+      ]
+    },
+    "progressive_passes": {
+      "cardId": "progressive_passes",
+      "name": "Progressive Passes",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_ONLY_NO_LIVE_FEED",
+      "defaultVariant": "progressive_passes.fbref-opta",
+      "nonComparableWith": [],
+      "variants": [
+        {
+          "id": "progressive_passes.wyscout",
+          "formula": "gain >= 30 m (own half), >= 15 m (across halfway), or >= 10 m (opponent half); includes unsuccessful passes"
+        },
+        {
+          "id": "progressive_passes.fbref-opta",
+          "formula": "completed pass starting outside defending 40% moving >= 10 yards closer than furthest point of last 6 passes or into penalty area"
+        },
+        {
+          "id": "progressive_passes.opta-analyst",
+          "formula": "completed open-play pass in attacking two-thirds reducing distance to goal by >= 25%"
+        },
+        {
+          "id": "progressive_passes.asa",
+          "formula": "ASA 25% remaining distance progressive pass definition"
+        },
+        {
+          "id": "progressive_passes.statsbomb-blog-2023",
+          "formula": "StatsBomb 2023 blog progressive pass definition"
+        }
+      ],
+      "caveats": [
+        "Wyscout incluye pases fallidos; FBref, Opta Analyst, ASA y StatsBomb solo cuentan completados.",
+        "Las cifras no son comparables (en el mismo partido varían de 50 en ASA a 176 en Wyscout)."
+      ]
+    },
+    "progressive_carries": {
+      "cardId": "progressive_carries",
+      "name": "Progressive Carries",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_ONLY_NO_LIVE_FEED",
+      "defaultVariant": "progressive_carries.fbref-opta",
+      "nonComparableWith": [],
+      "variants": [
+        {
+          "id": "progressive_carries.wyscout",
+          "formula": "gain >= 30 m (own half), >= 15 m (across halfway), or >= 10 m (opponent half)"
+        },
+        {
+          "id": "progressive_carries.fbref-opta",
+          "formula": "carry ending outside defending 50% advancing >= 10 yards from furthest point of last 6 passes or into penalty area"
+        },
+        {
+          "id": "progressive_carries.opta-analyst",
+          "formula": "carry with forward length gain > 5 m"
+        },
+        {
+          "id": "progressive_carries.stats-perform-2019",
+          "formula": "carry > 5 m ending >= 5 m closer to goal in opposition half"
+        },
+        {
+          "id": "progressive_carries.statsbomb-blog-2023",
+          "formula": "carry reducing remaining distance to goal by >= 25%"
+        }
+      ],
+      "caveats": [
+        "Los carries son eventos derivados (no observados directamente) y cada proveedor los deriva distinto.",
+        "Valores entre variantes difieren hasta 3.6x (48 en Wyscout vs 173 en Opta Analyst en final Mundial 2022)."
+      ]
+    },
+    "xt": {
+      "cardId": "xt",
+      "name": "xT (Expected Threat)",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_ONLY_NO_LIVE_FEED",
+      "defaultVariant": "xt.singh-2019",
+      "nonComparableWith": ["vaep"],
+      "variants": [
+        {
+          "id": "xt.singh-2019",
+          "formula": "xT(x,y) = s(x,y)*g(x,y) + m(x,y)*sum(T((x,y)->(z,w))*xT(z,w)); action value = xT(end) - xT(start)"
+        },
+        {
+          "id": "xt.singh-open-12x8",
+          "formula": "action value = surface[end zone] - surface[start zone] on Singh 12x8 open grid"
+        },
+        {
+          "id": "xt.socceraction",
+          "formula": "iterative xT in socceraction with T = successful moves / all move attempts"
+        },
+        {
+          "id": "xt.databallpy",
+          "formula": "databallpy xT surface implementation"
+        }
+      ],
+      "caveats": [
+        "Valora únicamente acciones de progresión con balón (pases, centros, conducciones); ignora defensa y riesgo tras pérdida.",
+        "El tamaño de grilla y los datos de entrenamiento cambian la superficie; citar siempre variante."
+      ]
+    },
+    "vaep": {
+      "cardId": "vaep",
+      "name": "VAEP (Valuing Actions by Estimating Probabilities)",
+      "availableInStatsHub": false,
+      "daradorStatus": "DOCUMENTED_ONLY_NO_LIVE_FEED",
+      "defaultVariant": "vaep.decroos-2019",
+      "nonComparableWith": ["xt"],
+      "variants": [
+        {
+          "id": "vaep.decroos-2019",
+          "formula": "V(a_i) = [P_score(S_i) - P_score(S_{i-1})] - [P_concede(S_i) - P_concede(S_{i-1})], k = 10 actions ahead"
+        },
+        {
+          "id": "vaep.socceraction",
+          "formula": "vaep.decroos-2019 with probability reset after >10s gap or scored shot, fixed priors 0.792453 (penalty) and 0.0465 (corner)"
+        },
+        {
+          "id": "vaep.atomic",
+          "formula": "vaep.decroos-2019 over Atomic-SPADL actions"
+        }
+      ],
+      "caveats": [
+        "Depende del modelo entrenado; no hay valores fijos comparables entre modelos distintos.",
+        "Valora únicamente acciones con balón; ignora posicionamiento defensivo sin balón."
+      ]
+    }
+  }
+}
