@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:14:22.908Z",
+  "last_updated": "2026-12-05T01:05:56.512Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -31,17 +31,17 @@
       "confidence": "90%",
       "rationale": "Piso estructural muy superior a @2.00 (50.0% implícita): 90% L10 (9/10), 80% L20 (16/20), 67.5% L40 (27/40) y 84.6% en Bundesliga (11/13). Titular en 5/5 recientes y proyectado en el XI.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -81,7 +81,10 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 remate total (90 min · Bayern 1-0 Paderborn)",
+      "profit_units": 1,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_raphael_obermair_shots_0_5",
@@ -112,17 +115,17 @@
       "confidence": "92%",
       "rationale": "Muestra monumental de 100 titularidades con protección Bet365 Super Sub: 76.0% carrera (76/100), 72.5% L40 (29/40), 75.0% L20 (15/20), 80.0% L10 y 81.8% en Bundesliga (9/11) frente a 57.9% implícita.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ANULADA_NO_TITULAR",
+      "sports_result": "ANULADA_NO_TITULAR",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "NO_TITULAR",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 100,
@@ -162,7 +165,10 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "No jugó / No titular (0 min · Bayern 1-0 Paderborn)",
+      "profit_units": 0,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_bologna_sot_3_5",
@@ -193,17 +199,17 @@
       "confidence": "89%",
       "rationale": "Fuerte convergencia en Serie A: Bologna registró 4+ remates al arco en 100% L5 (5/5), 80% L10 (8/10) y 73% L15 tanto en Serie A como en todas las competiciones; Roma concedió 4+ en 60% L5/L10 y 67% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -243,7 +249,10 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "7 remates al arco (4 PT · 3 ST · Bologna 1-0 Roma)",
+      "profit_units": 0.8,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_al_faisaly_goals_0_5",
@@ -274,17 +283,17 @@
       "confidence": "89%",
       "rationale": "Doble simetría 80%+ en liga: Al-Faisaly anotó en 100% L5 (5/5), 80% L10 y 80% L15, mientras Al-Ahli recibió gol en 80% L5, 80% L10 y 80% L15 en Saudi Pro League.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T15:15:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -324,7 +333,10 @@
           "confidenceScore": 0.87,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 gol (80' A. Mendy · Al-Ahli 2-1 Al-Faisaly)",
+      "profit_units": 0.67,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_jong_az_corners_3_5",
@@ -355,17 +367,17 @@
       "confidence": "90%",
       "rationale": "Convergencia liguera pura en Eerste Divisie: Jong AZ superó 3.5 córners en 100% L5 (5/5), 90% L10 (9/10) y 80% L15 (12/15), mientras RKC Waalwijk concedió 4+ córners en 80% L10 y 73% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -405,7 +417,10 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "4 córners a favor (1 PT · 3 ST · RKC 4-0 Jong AZ)",
+      "profit_units": 0.63,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_espanyol_sot_2_5",
@@ -436,17 +451,17 @@
       "confidence": "91%",
       "rationale": "Doble convergencia élite en LaLiga: Espanyol registró 3+ remates al arco en 100% L5 (5/5), 80% L10 (8/10) y 87% L15 (13/15), mientras Deportivo Alavés concedió 3+ al arco en 90% L10 de LaLiga y 87% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -486,7 +501,10 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "4 remates al arco (2 PT · 2 ST · Alavés 2-2 Espanyol)",
+      "profit_units": 0.5,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_thomas_jorgensen_sot_0_5",
@@ -517,17 +535,17 @@
       "confidence": "87%",
       "rationale": "Cuota de alto valor (@2.25 con Super Sub en Bet365; @2.35 BetMGM) respaldada en todas las ventanas: 80% L5, 70% L10 (1.10 SOT/p), 58.3% en Toulouse/Ligue 1 (7/12), 55.0% L40 Super Sub y 4/4 (100%) actuando como RM.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.19,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -567,7 +585,10 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "0 remates al arco (90 min · Toulouse 0-2 PSG)",
+      "profit_units": -1,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_mark_mckenzie_foulswon_0_5",
@@ -598,17 +619,17 @@
       "confidence": "88%",
       "rationale": "Racha perfecta de 10 titularidades consecutivas (100% L10 · 15/20 L20 · 87% L15) desde su consolidación como RCB con salida conducida ante presión alta, respaldada por Bet365 Super Sub a @1.91 (BetMGM paga @1.42).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 90,
       "sample_size": 27,
@@ -648,7 +669,10 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 falta ganada (90 min · Toulouse 0-2 PSG · 11/11 L11)",
+      "profit_units": 0.91,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_leonardo_balerdi_tackles_1_5",
@@ -679,17 +703,17 @@
       "confidence": "92%",
       "rationale": "Mercado #1 histórico de DaradorIA (87.5% WR, +3.21U) con muestra irrefutable de 100 titularidades: 75.0% carrera (75/100, media 2.60/p), 77.4% visitante (41/53), 75.0% en Roma (6/8, 3.00/p) y 80.0% L10 (2.90/p).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 90,
       "sample_size": 100,
@@ -729,7 +753,10 @@
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "3 entradas (90 min · Bologna 1-0 Roma)",
+      "profit_units": 0.55,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_sampdoria_goals_0_5",
@@ -760,17 +787,17 @@
       "confidence": "90%",
       "rationale": "Doble convergencia consistente en Serie B: Sampdoria anotó en 100% L5 (5/5), 90% L10 (9/10) y 80% L15 (12/15), mientras Pisa concedió gol en 80% L5, 80% L10 y 80% L15 en liga.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:30:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -810,7 +837,10 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "0 goles (Pisa 2-0 Sampdoria)",
+      "profit_units": -1,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_casper_tengstedt_sot_0_5",
@@ -841,17 +871,17 @@
       "confidence": "89%",
       "rationale": "Rendimiento explosivo desde su llegada a Toulouse: 7/8 titularidades (87.5%, 1.38 SOT/p), 9/10 L10 (90%), 17/20 L20 con Super Sub (85%) y 18/21 como LST (85.7%). Super Sub activo en Bet365.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 80,
       "sample_size": 20,
@@ -891,7 +921,10 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 remate al arco (2 totales · 90 min · Toulouse 0-2 PSG)",
+      "profit_units": 0.53,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_harrison_burrows_shots_0_5",
@@ -922,17 +955,17 @@
       "confidence": "90%",
       "rationale": "Muestra masiva e irrefutable de 100 titularidades: 70.0% carrera (70/100), 70.0% L40 (28/40), 80.0% L20 (16/20), 80.0% L10 y 77.4% de local en Bramall Lane (41/53, media 1.38 remates/p).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 100,
@@ -972,7 +1005,10 @@
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "1 remate total (97 min · Sheffield Utd 1-1 West Ham)",
+      "profit_units": 0.53,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_laurin_curda_shots_0_5",
@@ -1003,17 +1039,17 @@
       "confidence": "88%",
       "rationale": "Carrilero derecho con volumen sostenido y protección Bet365 Super Sub: 80% L10 (8/10), 72.5% L40 (29/40, 1.65 remates/p), 76.9% en Bundesliga (10/13) y 74.5% como RWB (38/51) vs 61.9% implícita.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T19:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1053,7 +1089,10 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "2 remates totales (90 min · Bayern 1-0 Paderborn)",
+      "profit_units": 0.62,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_morato_fouls_0_5",
@@ -1084,17 +1123,17 @@
       "confidence": "88%",
       "rationale": "Convergencia de perfil físico y matchup: Morato cometió falta en 100% L5 (5/5), 80% L10 (8/10), 80% L20 (16/20) y 72.7% en West Ham (8/11), frente a un Sheffield United que provoca 14.44 faltas/p de local (vs 11.33 media liga).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 85,
       "sample_size": 20,
@@ -1134,7 +1173,10 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "0 faltas cometidas (97 min · Sheffield Utd 1-1 West Ham)",
+      "profit_units": -1,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261204_nahuel_tenaglia_fouls_0_5",
@@ -1165,17 +1207,17 @@
       "confidence": "88%",
       "rationale": "Piso sólido en 93 titularidades de LaLiga: 80% L5, 70% L10, 72.5% L40 (29/40), 66.7% local en Mendizorroza (36/54) y 70.0% como RCB (21/30) frente a un Espanyol que provoca 12.86 faltas/p fuera de casa.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-04T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 85,
       "sample_size": 93,
@@ -1215,7 +1257,10 @@
           "confidenceScore": 0.87,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "actual_stat": "0 faltas cometidas (90 min · Alavés 2-2 Espanyol)",
+      "profit_units": -1,
+      "settled_at": "2026-12-05T01:05:56.512Z"
     },
     {
       "id": "pick_20261203_den_bosch_corners_2_5",
@@ -27234,80 +27279,83 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-04T01:32:45.450Z",
+  "last_settled_at": "2026-12-05T01:05:56.512Z",
   "parlays": [
     {
       "id": "parlay-europe-20261204",
       "name": "Combinada Europea +EV (04-12)",
       "type": "Valor",
-      "confidence": "Alto Valor Estructural · 04/12/2026",
-      "target_odds": 4.02,
+      "confidence": "✅ GANADA (+1.33 U · Cuota recalc. @2.33) · 2 Acertadas · 1 Anulada",
+      "target_odds": 2.33,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "FC Bayern München vs SC Paderborn 07 (Bundesliga · 16:30 ART)",
-          "selection": "Raphael Obermair — Más de 0.5 Remates (76% en 100 titularidades · Super Sub)",
+          "selection": "🚫 Raphael Obermair — Anulada (No jugó · cuota @1.00)",
           "odds": 1.73
         },
         {
           "match": "Bologna vs Roma (Serie A · 16:45 ART)",
-          "selection": "Leonardo Balerdi — Más de 1.5 Entradas (75% en 100 titularidades · 77.4% visita)",
+          "selection": "✅ Leonardo Balerdi — 3 entradas (90 min)",
           "odds": 1.55
         },
         {
           "match": "Deportivo Alavés vs Espanyol (LaLiga · 17:00 ART)",
-          "selection": "Espanyol — Más de 2.5 Remates al Arco (100% L5 · 87% L15 vs Alavés 90% Liga)",
+          "selection": "✅ Espanyol — 4 remates al arco (línea +2.5)",
           "odds": 1.5
         }
       ],
-      "rationale": "Trío europeo independiente basado en muestras masivas (100 titularidades en Obermair y Balerdi + convergencia 87%/90% en Espanyol SOT) con edges superiores al +11% en cada pata."
+      "rationale": "Trío europeo independiente basado en muestras masivas (100 titularidades en Obermair y Balerdi + convergencia 87%/90% en Espanyol SOT) con edges superiores al +11% en cada pata.",
+      "status": "GANADA"
     },
     {
       "id": "parlay-safe-20261204",
       "name": "Combinada Conservadora (04-12)",
       "type": "Conservadora",
-      "confidence": "Confianza Máxima · 04/12/2026",
+      "confidence": "❌ FALLADA (-1.00 U) · 1/2 Acertadas",
       "target_odds": 2.3,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "Pisa vs Sampdoria (Serie B · 16:30 ART)",
-          "selection": "Sampdoria — Más de 0.5 Goles (100% L5 · 90% L10 vs Pisa 80% concesión)",
+          "selection": "❌ Sampdoria — 0 goles (Pisa 2-0 Sampdoria)",
           "odds": 1.5
         },
         {
           "match": "Sheffield United vs West Ham (Championship · 17:00 ART)",
-          "selection": "Harrison Burrows — Más de 0.5 Remates (80% L10/L20 · 77.4% local)",
+          "selection": "✅ Harrison Burrows — 1 remate (97 min)",
           "odds": 1.53
         }
       ],
-      "rationale": "Dos selecciones independientes de altísimo piso estadístico: Sampdoria anotó en 9/10 L10 (5/5 L5) frente a un Pisa que encajó en 8/10 L10 y 12/15 L15, y Harrison Burrows suma 77.4% de local (41/53) y 80% L10/L20 en Bramall Lane."
+      "rationale": "Dos selecciones independientes de altísimo piso estadístico: Sampdoria anotó en 9/10 L10 (5/5 L5) frente a un Pisa que encajó en 8/10 L10 y 12/15 L15, y Harrison Burrows suma 77.4% de local (41/53) y 80% L10/L20 en Bramall Lane.",
+      "status": "PERDIDA"
     },
     {
       "id": "parlay-value-20261204",
       "name": "Combinada de Valor (+EV) (04-12)",
       "type": "Valor",
-      "confidence": "Alto Valor Esperado · 04/12/2026",
+      "confidence": "✅ GANADA (+4.51 U) · 3/3 Acertadas",
       "target_odds": 5.51,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "FC Bayern München vs SC Paderborn 07 (Bundesliga · 16:30 ART)",
-          "selection": "Santiago Castañeda — Más de 0.5 Remates (90% L10 · 84.6% Bundesliga)",
+          "selection": "✅ Santiago Castañeda — 1 remate (90 min)",
           "odds": 2
         },
         {
           "match": "Bologna vs Roma (Serie A · 16:45 ART)",
-          "selection": "Bologna — Más de 3.5 Remates al Arco (100% L5 · 80% L10)",
+          "selection": "✅ Bologna — 7 remates al arco (línea +3.5)",
           "odds": 1.8
         },
         {
           "match": "Toulouse vs Paris Saint-Germain (Ligue 1 · 16:45 ART)",
-          "selection": "Casper Tengstedt — Más de 0.5 Remates al Arco (90% L10 · Super Sub)",
+          "selection": "✅ Casper Tengstedt — 1 remate al arco (90 min)",
           "odds": 1.53
         }
       ],
-      "rationale": "Trío independiente de mañana 04-12 con edges estructurales verificados: Castañeda (@2.00 con 90% L10 y 67.5% L40), Bologna (5/5 L5 y 8/10 L10 en remates a puerta) y Tengstedt (87.5% en Toulouse con protección Bet365 Super Sub)."
+      "rationale": "Trío independiente de mañana 04-12 con edges estructurales verificados: Castañeda (@2.00 con 90% L10 y 67.5% L40), Bologna (5/5 L5 y 8/10 L10 en remates a puerta) y Tengstedt (87.5% en Toulouse con protección Bet365 Super Sub).",
+      "status": "GANADA"
     },
     {
       "id": "parlay-safe-20261203",
