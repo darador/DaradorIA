@@ -1,0 +1,3129 @@
+{
+  "phase": "FASE B — ENTITY IDENTITY RESOLUTION (REEP INTEGRATION)",
+  "mode": "SHADOW / EXPERIMENTAL",
+  "generatedAtUtc": "2026-12-06T02:28:14.103Z",
+  "baseCommit": "54d9c52",
+  "isolationGuarantee": {
+    "modifiedFilesOutsideExperimentalIdentity": 0,
+    "productionBlocked": true,
+    "statshubOriginalIdsPreserved": true,
+    "frozenIntegrity116Sha256": {
+      "verifiedBy": "engine/prediction/observationTracker.js",
+      "total": 116,
+      "intact": 116,
+      "altered": 0
+    }
+  },
+  "reepCapabilitiesAudit": {
+    "loaded": true,
+    "source": "Reep Public Register (https://reep.football)",
+    "release_tag": "2026-11-23.1",
+    "release_date": "2026-11-23",
+    "generated_at": "2026-11-23T01:37:04.204805+00:00",
+    "extracted_at_utc": "2026-12-06T02:17:45.013Z",
+    "license": "CC0-1.0 Universal (Public Domain)",
+    "schema_version": "reep-public-register/5",
+    "statshub_native_bridge_exists": false,
+    "full_register_summary": {
+      "release_tag": "2026-11-23.1",
+      "release_date": "2026-11-23",
+      "generated_at": "2026-11-23T01:37:04.204805+00:00",
+      "headline_counts": {
+        "entities": 2060636,
+        "bridges": 11157985,
+        "redirects": 7916,
+        "overlay_links": 162019,
+        "overlay_aliases": 887572,
+        "provider_aliases": 1160592
+      },
+      "entities_by_type": {
+        "coach": 26542,
+        "competition": 1654,
+        "match": 1496974,
+        "player": 470216,
+        "referee": 6921,
+        "season": 10100,
+        "stage": 18477,
+        "team": 28648,
+        "venue": 1104
+      },
+      "bridges_by_provider": {
+        "api_football": 784412,
+        "besoccer": 200577,
+        "capology": 49294,
+        "driblab": 254501,
+        "eafc": 79960,
+        "fbref": 17219,
+        "fbref_dsg": 70877,
+        "fifa": 204990,
+        "fotmob": 897074,
+        "impect": 307609,
+        "jleague": 17628,
+        "kicker": 891,
+        "national_football_teams": 9698,
+        "opta": 2111191,
+        "scisports": 87145,
+        "second_spectrum": 9833,
+        "skillcorner": 339991,
+        "soccerdonna": 59622,
+        "sofascore": 700829,
+        "sofifa": 732,
+        "sportmonks": 331927,
+        "sportradar": 123062,
+        "statsbomb": 27519,
+        "transfermarkt": 1508337,
+        "uefa": 70045,
+        "understat": 5906,
+        "whoscored": 908159,
+        "worldfootball": 417993,
+        "wyscout": 1560964
+      }
+    },
+    "snapshot_counts": {
+      "total_entities": 1113,
+      "players": 482,
+      "teams": 552,
+      "competitions": 79,
+      "total_bridges": 9842,
+      "redirects": 31
+    },
+    "loadedEntitiesInMemory": 1113,
+    "indexedBridgesInMemory": 9842,
+    "redirectsInMemory": 31
+  },
+  "legacyDiagnostics": [
+    {
+      "id": "DIAG-01",
+      "problem": "IDs truncados en CandidateNormalizer.generateCanonicalId() producen colisiones exactas entre mercados y partidos distintos",
+      "file": "engine/discovery/candidateNormalizer.js (L15-L27)",
+      "reproducibleExample": {
+        "marketCollision": {
+          "inputA": "Bukayo Saka · Remates · Más de 1.5",
+          "inputB": "Bukayo Saka · Remates al arco · Más de 1.5",
+          "legacyIdA": "cand_can_20261205_arsenalv_bukayosa_remate_msde15",
+          "legacyIdB": "cand_can_20261205_arsenalv_bukayosa_remate_msde15",
+          "collidedInLegacy": true,
+          "phaseBIdA": "dar_cand_48feebf560eeafed",
+          "phaseBIdB": "dar_cand_8395b6c8927f9022",
+          "collidedInPhaseB": false
+        },
+        "matchCollision": {
+          "inputA": "Manchester United vs Arsenal",
+          "inputB": "Manchester City vs Chelsea",
+          "legacyIdA": "cand_can_20261205_manchest_equipo_crners_msde45",
+          "legacyIdB": "cand_can_20261205_manchest_equipo_crners_msde45",
+          "collidedInLegacy": true
+        }
+      },
+      "risk": "CRITICAL — Fusiona cuotas de \"Remates\" con \"Remates al arco\" (o dos partidos de Manchester el mismo día) sobrescribiendo el candidato.",
+      "priority": "P0",
+      "proposedSolution": "Reemplazar slice(0,8)/slice(0,6) por SHA-256 sobre (fecha, canonical_match_id, canonical_entity_id, canonical_market, line)."
+    },
+    {
+      "id": "DIAG-02",
+      "problem": "Resolución de competiciones mediante .includes() acepta ligas no autorizadas y mezcla ligas por subcadena",
+      "file": "engine/data/competitionRegistry.js (L61-L85) y engine/discovery/discoveryEngine3.js (L95-L98)",
+      "reproducibleExample": {
+        "austrianBundesligaMarkedActive": true,
+        "russianPremierLeagueMarkedActive": true,
+        "findCompetitionLigaReturns": "LaLiga",
+        "discoveryIdBug": "discoveryEngine3.js L97 compara fix.competitionId (\"premier-league.0z9xjh1\") contra c.id (\"premier-league\"), nunca coincide y depende del .includes() de L96."
+      },
+      "risk": "HIGH — Ingresa ligas fuera de catálogo (Austrian Bundesliga, Russian Premier League, ligas juveniles/femeninas) como si fueran Tier 1.",
+      "priority": "P1",
+      "proposedSolution": "Usar CompetitionIdentityResolver con coincidencia exacta por (source, namespace, competitionId) o (alias verificado + país + género + división)."
+    },
+    {
+      "id": "DIAG-03",
+      "problem": "Tokens base36 compartidos entre competitionId y stageId + 8 competiciones habilitadas sin ID oficial ni país",
+      "file": "engine/storage_data/competitions_config.json (L41, L101, L256, L308, L325, L356, L401-L455)",
+      "reproducibleExample": {
+        "sharedSuffixExamples": [
+          "08twh9o -> Eredivisie.competitionId vs Liga Portugal Betclic.stageId",
+          "11gsq3d -> LaLiga.stageId vs League One.competitionId",
+          "01t3c53 -> Trendyol Süper Lig.stageId vs 2. Bundesliga.competitionId",
+          "0atylbf -> League Two.competitionId vs LaLiga 2.stageId"
+        ],
+        "competitionsMissingIdsCount": 8,
+        "competitionsMissingIds": [
+          "primera-federaci-n (Primera Federación)",
+          "ligue-2 (Ligue 2)",
+          "conmebol-libertadores (CONMEBOL Libertadores)",
+          "conmebol-sudamericana (CONMEBOL Sudamericana)",
+          "brasileir-o-s-rie-b (Brasileirão Série B)",
+          "primera-divisi-n-paraguay- (Primera División (Paraguay))",
+          "primera-divisi-n-uruguay- (Primera División (Uruguay))",
+          "liga-mx (Liga MX)"
+        ]
+      },
+      "risk": "HIGH — Sin separación de namespace (competition vs stage), una búsqueda por token colisiona ligas distintas.",
+      "priority": "P1",
+      "proposedSolution": "Indexar siempre por tupla (source, namespace, external_id) y completar metadatos oficiales en registro canónico."
+    },
+    {
+      "id": "DIAG-04",
+      "problem": "Matching bidireccional .includes() en Lucía (MatchIntelligenceAnalyst) dispara falsos vetos CRITICAL y falsos titulares confirmados",
+      "file": "engine/agents/matchIntelligenceAnalyst.js (L196 y L322)",
+      "reproducibleExample": {
+        "falseVeto_Silva_vs_BernardoSilva": true,
+        "falseVeto_Rodri_vs_RodrigoHernandez": true,
+        "falseNegative_ViniJr_vs_ViniciusJunior": true,
+        "teamPropDetectionBug": "L138 trata cualquier equipo sin \"(Equipo)\" ni isTeamProp===true como prop de jugador."
+      },
+      "risk": "CRITICAL — Veta picks sanos por lesión de un homónimo/compañero o confirma titularidad falsa con confianza 0.98.",
+      "priority": "P0",
+      "proposedSolution": "Reemplazar .includes() por PlayerIdentityResolver.matchPlayerAgainstRosterItem() (ID/token primero, bloqueo de token único vs nombre completo)."
+    },
+    {
+      "id": "DIAG-05",
+      "problem": "Duplicación de jugadores por variación de slug en StatsHub IDs + falta de control temporal jugador-club + registros de test en stores",
+      "file": "engine/storage_data/research_candidates.json, engine/storage_data/approved_picks.json, engine/audit/provenanceGuard.js (L31-L35)",
+      "reproducibleExample": {
+        "realStatsHubSlugDuplicates": [
+          {
+            "token": "1pjm7hg",
+            "variants": [
+              "gustavo-marques-alves-dos-santos.1pjm7hg (Gustavo Marques Alves dos Santos)",
+              "gustavo-marques.1pjm7hg (Gustavo Marques)"
+            ]
+          },
+          {
+            "token": "1rlzdu3",
+            "variants": [
+              "simon-ebonog.1rlzdu3 (Simon Ebonog)",
+              "ebonog-simon.1rlzdu3 (Ebonog, Simon)"
+            ]
+          }
+        ],
+        "historicalInvalidPlayerTeamPatches": [
+          "cand_20261121_banzuzi_tackles",
+          "cand_20261121_archer_sot",
+          "cand_20261121_hojlund_sot"
+        ],
+        "testRecordsFoundInStores": [
+          {
+            "store": "research_candidates.json",
+            "id": "cand_test_agent_01",
+            "name": "Gabriel Barbosa"
+          },
+          {
+            "store": "research_candidates.json",
+            "id": "cand_test_vetoed_isolation_01",
+            "name": "Jugador Vetado Test"
+          },
+          {
+            "store": "approved_picks.json",
+            "id": "cand_test_agent_01",
+            "name": "Gabriel Barbosa"
+          }
+        ]
+      },
+      "risk": "HIGH — Duplica perfiles del mismo jugador, mezcla historial de clubes anteriores y exige listas negras hardcodeadas.",
+      "priority": "P1",
+      "proposedSolution": "Consolidar por token StatsHub + verificación de nombre/equipo preservando todos los IDs, y validar afiliación temporal team_at_match_date."
+    },
+    {
+      "id": "DIAG-06",
+      "problem": "Detección de localía en Valentina (TeamAnalyst) usa match.startsWith(team) sensible a acentos/alias",
+      "file": "engine/agents/teamAnalyst.js (L103)",
+      "reproducibleExample": {
+        "match": "Atletico Madrid vs Betis",
+        "team": "Atlético Madrid",
+        "legacyIsHomeResult": false,
+        "impact": "Invierte home->away y consulta getTeamPerformance(venue: \"away\") en un partido de local."
+      },
+      "risk": "MEDIUM-HIGH — Contamina el split local/visitante consultado en StatsHub MCP.",
+      "priority": "P2",
+      "proposedSolution": "Determinar localía comparando canonical_team_id contra match.home_team_id."
+    }
+  ],
+  "precisionRecallBenchmark": {
+    "positiveTotal": 8,
+    "negativeTotal": 12,
+    "tp": 8,
+    "fp": 0,
+    "tn": 12,
+    "fn": 0,
+    "precision": 1,
+    "recall": 1,
+    "falsePositiveRate": 0,
+    "legacyFalsePositivesReproduced": 11,
+    "falsePositivesPreventedByPhaseB": 11,
+    "details": [
+      {
+        "id": "POS-01",
+        "group": "POSITIVE",
+        "expected": "dar_comp_pl_eng",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_comp_pl_eng",
+        "passed": true
+      },
+      {
+        "id": "POS-02",
+        "group": "POSITIVE",
+        "expected": "dar_comp_bl2_deu",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_comp_bl2_deu",
+        "passed": true
+      },
+      {
+        "id": "POS-03",
+        "group": "POSITIVE",
+        "expected": "dar_team_inter_ita",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_team_inter_ita",
+        "passed": true
+      },
+      {
+        "id": "POS-04",
+        "group": "POSITIVE",
+        "expected": "dar_team_fcsb",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_team_fcsb",
+        "passed": true
+      },
+      {
+        "id": "POS-05",
+        "group": "POSITIVE",
+        "expected": "dar_player_gmarques",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_player_gmarques",
+        "passed": true
+      },
+      {
+        "id": "POS-06",
+        "group": "POSITIVE",
+        "expected": "dar_player_ebonog",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_player_ebonog",
+        "passed": true
+      },
+      {
+        "id": "POS-07",
+        "group": "POSITIVE",
+        "expected": "dar_player_hojlund",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_player_hojlund",
+        "passed": true
+      },
+      {
+        "id": "POS-08",
+        "group": "POSITIVE",
+        "expected": "dar_player_bsilva",
+        "gotStatus": "VERIFIED",
+        "gotId": "dar_player_bsilva",
+        "passed": true
+      },
+      {
+        "id": "NEG-01",
+        "group": "NEGATIVE",
+        "desc": "Austrian Bundesliga vs German Bundesliga",
+        "gotStatus": "VERIFIED",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-02",
+        "group": "NEGATIVE",
+        "desc": "Russian Premier League vs English Premier League",
+        "gotStatus": "VERIFIED",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-03",
+        "group": "NEGATIVE",
+        "desc": "Serie A con país Brazil vs Serie A Italy",
+        "gotStatus": "REJECTED",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-04",
+        "group": "NEGATIVE",
+        "desc": "UEFA Womens Champions League vs Men UCL",
+        "gotStatus": "VERIFIED",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-05",
+        "group": "NEGATIVE",
+        "desc": "Inter Miami (USA) vs Inter Milan (Italy)",
+        "gotStatus": "PROBABLE",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-06",
+        "group": "NEGATIVE",
+        "desc": "AS Roma Women (F) vs AS Roma Men (M)",
+        "gotStatus": "AMBIGUOUS",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-07",
+        "group": "NEGATIVE",
+        "desc": "Rasmus Hojlund asignado a Napoli en Nov 2026 (club real Man Utd)",
+        "gotStatus": "REJECTED",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-08",
+        "group": "NEGATIVE",
+        "desc": "Nombre suelto \"Silva\" sin contexto (homónimos Bernardo/Fabio)",
+        "gotStatus": "AMBIGUOUS",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-09",
+        "group": "NEGATIVE",
+        "desc": "Nombre único sin atributos independientes \"Bernardo Silva\" (solo nombre)",
+        "gotStatus": "PROBABLE",
+        "gotId": "dar_player_bsilva",
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-10",
+        "group": "NEGATIVE",
+        "desc": "Jugador inexistente con typo fuzzy \"Bernado Sylva\"",
+        "gotStatus": "UNRESOLVED",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-11",
+        "group": "NEGATIVE",
+        "desc": "Lucía roster matching: \"Silva\" vs \"Bernardo Silva\"",
+        "gotStatus": "AMBIGUOUS",
+        "gotId": null,
+        "falsePositive": false
+      },
+      {
+        "id": "NEG-12",
+        "group": "NEGATIVE",
+        "desc": "Lucía roster matching: \"Rodri\" vs \"Rodrigo Hernandez\"",
+        "gotStatus": "AMBIGUOUS",
+        "gotId": null,
+        "falsePositive": false
+      }
+    ]
+  },
+  "historicalReconciliationCounts": {
+    "totalEntitiesAudited": 1127,
+    "competitions": 39,
+    "teams": 141,
+    "players": 89,
+    "matches": 858,
+    "matchesFromC5Snapshot": 809,
+    "matchesFromResearchCandidatesNew": 49,
+    "matchesCrossSourceReconciled": 14
+  },
+  "qualityMetrics": {
+    "benchmarkPrecisionVerified": 1,
+    "benchmarkRecallVerifiable": 1,
+    "benchmarkFalsePositiveRate": 0,
+    "legacyFalsePositivesReproduced": 11,
+    "falsePositivesPrevented": 11,
+    "statusDistributionAllEntities": {
+      "VERIFIED": 1001,
+      "PROBABLE": 48,
+      "AMBIGUOUS": 23,
+      "UNRESOLVED": 48,
+      "REJECTED": 7
+    },
+    "pctVerifiedSafeAuto": 88.82,
+    "pctProbable": 4.26,
+    "pctAmbiguous": 2.04,
+    "pctUnresolved": 4.26,
+    "pctRejectedOrConflict": 0.62,
+    "reepCoverageUniquePct": 68.4,
+    "reepCoverageAnyCandidatePct": 85.13,
+    "reepCoverageByType": {
+      "competitions": {
+        "total": 39,
+        "uniqueReep": 24,
+        "ambiguousReep": 0,
+        "noReep": 15,
+        "uniquePct": 61.54
+      },
+      "teams": {
+        "total": 141,
+        "uniqueReep": 108,
+        "ambiguousReep": 31,
+        "noReep": 2,
+        "uniquePct": 76.6
+      },
+      "players": {
+        "total": 89,
+        "uniqueNameShortlistReep": 52,
+        "ambiguousHomonymsReep": 14,
+        "noReep": 19,
+        "uniqueShortlistPct": 58.43
+      }
+    },
+    "statshubCoveragePct": 84.38,
+    "statshubCoverageByType": {
+      "competitions": "21/39 (53.8%)",
+      "teams": "43/141 (30.5%)",
+      "players": "49/89 (55.1%)",
+      "matches": "838/858 (97.7%)"
+    },
+    "duplicatesDetectedCount": 2,
+    "duplicatesDetected": [
+      {
+        "entity_type": "player",
+        "statshub_token": "1pjm7hg",
+        "ids": [
+          "gustavo-marques-alves-dos-santos.1pjm7hg",
+          "gustavo-marques.1pjm7hg"
+        ],
+        "names": [
+          "Gustavo Marques Alves dos Santos",
+          "Gustavo Marques"
+        ],
+        "reason": "STATSHUB_SLUG_VARIATION_SAME_BASE36_TOKEN"
+      },
+      {
+        "entity_type": "player",
+        "statshub_token": "1rlzdu3",
+        "ids": [
+          "simon-ebonog.1rlzdu3",
+          "ebonog-simon.1rlzdu3"
+        ],
+        "names": [
+          "Simon Ebonog",
+          "Ebonog, Simon"
+        ],
+        "reason": "STATSHUB_SLUG_VARIATION_SAME_BASE36_TOKEN"
+      }
+    ],
+    "conflictsDetectedCount": 4,
+    "meanResolutionTimeMs": 0.5408,
+    "confidenceDistribution": {
+      "0.00-0.44": 81,
+      "0.45-0.79": 45,
+      "0.80-0.99": 1001
+    }
+  },
+  "manualReviewQueueSummary": {
+    "totalItemsNeedingReview": 135,
+    "byEntityType": {
+      "competition": 11,
+      "team": 53,
+      "player": 49,
+      "match": 22
+    },
+    "sampleItems": [
+      {
+        "entity_type": "competition",
+        "name": "Brasileirão Série B",
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Primera División (Paraguay)",
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Primera División (Uruguay)",
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Uruguayan Primera División",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Danish 1st Division",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Bundesliga (Germany)",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Ligue 1 (France)",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "LaLiga (Spain)",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "LigaPro Serie A",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "Premier League (England)",
+        "statshub_id": null,
+        "status": "UNRESOLVED",
+        "reason": "Coincidencia probabilística/fuzzy bloqueada para auto-verificación; marcada para revisión."
+      },
+      {
+        "entity_type": "competition",
+        "name": "LaLiga 2 (Spain)",
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Peñarol",
+        "gender": "M",
+        "league": "Uruguayan Primera División",
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 4,
+        "reason": "Múltiples candidatos viables (4) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Fulham",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Leeds United",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Chelsea",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "SC Paderborn 07",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Bayer 04 Leverkusen",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Real Betis",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Sevilla",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Cagliari",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Lille",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "1. FC Union Berlin",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Paris FC",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Angers",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Torino",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Borussia M'gladbach",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Real Madrid",
+        "gender": "M",
+        "league": "UEFA Champions League",
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "FC Porto",
+        "gender": "M",
+        "league": "UEFA Champions League",
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 3,
+        "reason": "Múltiples candidatos viables (3) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Feyenoord",
+        "gender": "M",
+        "league": "UEFA Champions League",
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Arsenal",
+        "gender": "M",
+        "league": "UEFA Champions League",
+        "statshub_id": null,
+        "status": "REJECTED",
+        "reep_candidates": 5,
+        "reason": "Asociación rechazada por conflicto duro verificable (HARD_GENDER_CONFLICT)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Barcelona",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 6,
+        "reason": "Múltiples candidatos viables (6) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Liverpool",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 3,
+        "reason": "Múltiples candidatos viables (3) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Real Sociedad",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Flamengo",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Rangers",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 8,
+        "reason": "Múltiples candidatos viables (10) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Dundee United",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Athletico",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Cruzeiro",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      },
+      {
+        "entity_type": "team",
+        "name": "Bournemouth",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "AMBIGUOUS",
+        "reep_candidates": 2,
+        "reason": "Múltiples candidatos viables (2) sin atributo diferenciador concluyente; requiere revisión manual."
+      },
+      {
+        "entity_type": "team",
+        "name": "Brighton & Hove Albion",
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "status": "PROBABLE",
+        "reep_candidates": 1,
+        "reason": "Coincidencia basada solo en nombre sin atributo independiente verificable; bloqueada para VERIFIED (PROBABLE)."
+      }
+    ]
+  },
+  "entityAuditSamples": {
+    "competitions": [
+      {
+        "name": "Championship",
+        "country": "England",
+        "gender": "M",
+        "statshub_id": "championship.0wn0f9v",
+        "canonical_id": "dar_comp_a3535708e696c01e",
+        "reep_id": "rl7fb1e4fdde0a52",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Eredivisie",
+        "country": "Netherlands",
+        "gender": "M",
+        "statshub_id": "eredivisie.08twh9o",
+        "canonical_id": "dar_comp_5174726f538e09cb",
+        "reep_id": "rl53a4e154c377bd",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Ligue 1",
+        "country": "France",
+        "gender": "M",
+        "statshub_id": "ligue-1.13zyav8",
+        "canonical_id": "dar_comp_d3ae1ab97e336792",
+        "reep_id": "rld42008a5833064",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Premier League",
+        "country": "England",
+        "gender": "M",
+        "statshub_id": "premier-league.0z9xjh1",
+        "canonical_id": "dar_comp_dd7db865729fcd10",
+        "reep_id": "rlceee8c6f01551d",
+        "reep_bridges_count": 18,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "LaLiga",
+        "country": "Spain",
+        "gender": "M",
+        "statshub_id": "laliga.1ddpw68",
+        "canonical_id": "dar_comp_88deb87e286e3f0c",
+        "reep_id": "rl1771b83674027e",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Serie A",
+        "country": "Italy",
+        "gender": "M",
+        "statshub_id": "serie-a.17atem7",
+        "canonical_id": "dar_comp_c987dfc58006a107",
+        "reep_id": "rl0bdfb18f78bfef",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Bundesliga",
+        "country": "Germany",
+        "gender": "M",
+        "statshub_id": "bundesliga.19a8rva",
+        "canonical_id": "dar_comp_211c5ec9e75c20f5",
+        "reep_id": "rl38800203b4a843",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Brasileirão Série A",
+        "country": "Brazil",
+        "gender": "M",
+        "statshub_id": "brasileirao-serie-a.1ap1kr4",
+        "canonical_id": "dar_comp_6fc31a0c1673c083",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Liga Profesional de Fútbol",
+        "country": "Argentina",
+        "gender": "M",
+        "statshub_id": "liga-profesional-de-futbol.1wbxpsy",
+        "canonical_id": "dar_comp_b777337ccc60ac2e",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "UEFA Champions League",
+        "country": "Europe",
+        "gender": "M",
+        "statshub_id": "uefa-champions-league.1xa8iez",
+        "canonical_id": "dar_comp_9099418787e8225e",
+        "reep_id": "rl08490872b1abd6",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "UEFA Europa League",
+        "country": "Europe",
+        "gender": "M",
+        "statshub_id": "uefa-europa-league.11wsie0",
+        "canonical_id": "dar_comp_b77445e71e8fd5c1",
+        "reep_id": "rl0173c34b3874f2",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "UEFA Conference League",
+        "country": "Europe",
+        "gender": "M",
+        "statshub_id": "uefa-conference-league.157707k",
+        "canonical_id": "dar_comp_2feef03d9d9809cc",
+        "reep_id": "rl4ee342c3e046b3",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Liga Portugal Betclic",
+        "country": "Portugal",
+        "gender": "M",
+        "statshub_id": "liga-portugal-betclic.0q4vd91",
+        "canonical_id": "dar_comp_f602bf51f1caff50",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Pro League",
+        "country": "Belgium",
+        "gender": "M",
+        "statshub_id": "pro-league.01ug690",
+        "canonical_id": "dar_comp_128f584310aac45a",
+        "reep_id": "rlaa9622ae7c45dd",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Scottish Premiership",
+        "country": "Scotland",
+        "gender": "M",
+        "statshub_id": "scottish-premiership.1atdcyn",
+        "canonical_id": "dar_comp_c8b5c4791a9456f6",
+        "reep_id": "rle0418625bca61d",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Trendyol Süper Lig",
+        "country": "Turkey",
+        "gender": "M",
+        "statshub_id": "trendyol-super-lig.1onxznz",
+        "canonical_id": "dar_comp_26c4e87e0a374622",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "League One",
+        "country": "England",
+        "gender": "M",
+        "statshub_id": "league-one.11gsq3d",
+        "canonical_id": "dar_comp_5239aaac8fabc5f9",
+        "reep_id": "rleeb2a0d9545661",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "League Two",
+        "country": "England",
+        "gender": "M",
+        "statshub_id": "league-two.0atylbf",
+        "canonical_id": "dar_comp_fa16332be8939c43",
+        "reep_id": "rlc8c4c634aaf487",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "2. Bundesliga",
+        "country": "Germany",
+        "gender": "M",
+        "statshub_id": "2-bundesliga.01t3c53",
+        "canonical_id": "dar_comp_482e0ee81352fe7e",
+        "reep_id": "rlbdf24bc47e7cfc",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Serie B",
+        "country": "Italy",
+        "gender": "M",
+        "statshub_id": "serie-b.0hy1oe0",
+        "canonical_id": "dar_comp_c78ecb2b68136a48",
+        "reep_id": "rl1a4493c7c271de",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "LaLiga 2",
+        "country": "Spain",
+        "gender": "M",
+        "statshub_id": "laliga-2.16i000w",
+        "canonical_id": "dar_comp_b9cf9e5be84d9df6",
+        "reep_id": "rla1f2da45d02b3d",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Primera Federación",
+        "country": "ESP",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_89ff6e5a78a1e251",
+        "reep_id": "rle749ed2209b5f7",
+        "reep_bridges_count": 5,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Ligue 2",
+        "country": "FRA",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_0d80eafdae2f208e",
+        "reep_id": "rl2b54955f540449",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "CONMEBOL Libertadores",
+        "country": "SAM",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_eb5bd2f869a59397",
+        "reep_id": "rl88306324a7d64c",
+        "reep_bridges_count": 13,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "CONMEBOL Sudamericana",
+        "country": "SAM",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_cff41d7f9b210d05",
+        "reep_id": "rl68552a3fab7d4a",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Brasileirão Série B",
+        "country": "BRA",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_9ced7bfa85717411",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "AMBIGUOUS",
+        "identity_confidence": 0.06
+      },
+      {
+        "name": "Primera División (Paraguay)",
+        "country": "PRY",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_403f4dc866279ffd",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.46
+      },
+      {
+        "name": "Primera División (Uruguay)",
+        "country": "URY",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_54269617b5d1b07b",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.46
+      },
+      {
+        "name": "Liga MX",
+        "country": "MEX",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_bf084a6da2222cad",
+        "reep_id": "rl3b561144cb088c",
+        "reep_bridges_count": 10,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Uruguayan Primera División",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_7d319030f857efb1",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "UEFA Women's Champions League",
+        "country": "EUR",
+        "gender": "F",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_e1710fe1753646b7",
+        "reep_id": "rld1e6d56fbd7c56",
+        "reep_bridges_count": 9,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Algerian Ligue 1",
+        "country": "DZA",
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_80a63789677b4b53",
+        "reep_id": "rla7eeac3b604aef",
+        "reep_bridges_count": 13,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Danish 1st Division",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_06d78f058435379d",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "Bundesliga (Germany)",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_af4b6a7b74113029",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "Ligue 1 (France)",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_3b666acf5b517d69",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "LaLiga (Spain)",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_67103064041edf67",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "LigaPro Serie A",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_fecb2794adacf7f2",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "Premier League (England)",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_b86147fc3f6038cb",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0.18
+      },
+      {
+        "name": "LaLiga 2 (Spain)",
+        "country": null,
+        "gender": "M",
+        "statshub_id": null,
+        "canonical_id": "dar_comp_444fdfc75f6f8fc5",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "AMBIGUOUS",
+        "identity_confidence": 0
+      }
+    ],
+    "teamsSample": [
+      {
+        "name": "Vitória",
+        "country": "BRA",
+        "gender": "M",
+        "league": "Brasileirão Série A",
+        "statshub_id": "vitoria.1dxu6hf",
+        "canonical_id": "dar_team_e8d0b6a01d9838b2",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Internacional",
+        "country": "BRA",
+        "gender": "M",
+        "league": "Brasileirão Série A",
+        "statshub_id": "internacional.060ldg4",
+        "canonical_id": "dar_team_2e3f30836f0577b0",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Red Bull Bragantino",
+        "country": "BRA",
+        "gender": "M",
+        "league": "Brasileirão Série A",
+        "statshub_id": "red-bull-bragantino.1eit3gl",
+        "canonical_id": "dar_team_5179f0c2ec59c279",
+        "reep_id": "rt785c40a781a82a",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Vasco da Gama",
+        "country": "BRA",
+        "gender": "M",
+        "league": "Brasileirão Série A",
+        "statshub_id": null,
+        "canonical_id": "dar_team_4eea8297709d801a",
+        "reep_id": "rt4755b887b873fc",
+        "reep_bridges_count": 11,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Cerro Largo",
+        "country": null,
+        "gender": "M",
+        "league": "Uruguayan Primera División",
+        "statshub_id": "cerro-largo.15t8dub",
+        "canonical_id": "dar_team_342dace873f4b533",
+        "reep_id": "rt016bd35e84eb81",
+        "reep_bridges_count": 11,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Peñarol",
+        "country": null,
+        "gender": "M",
+        "league": "Uruguayan Primera División",
+        "statshub_id": null,
+        "canonical_id": null,
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 4,
+        "resolution_status": "AMBIGUOUS",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Olympique Lyonnais",
+        "country": null,
+        "gender": "F",
+        "league": "UEFA Women's Champions League",
+        "statshub_id": "olympique-lyonnais.1eis7ia",
+        "canonical_id": "dar_team_0a30c45a0a8301d5",
+        "reep_id": "rtff8f5eb08e0593",
+        "reep_bridges_count": 10,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Arsenal",
+        "country": null,
+        "gender": "F",
+        "league": "UEFA Women's Champions League",
+        "statshub_id": "arsenal.0c4uaz8",
+        "canonical_id": "dar_team_229dcdabcf9c5324",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 0,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "AS Roma",
+        "country": null,
+        "gender": "F",
+        "league": "UEFA Women's Champions League",
+        "statshub_id": "as-roma.1pkz2cf",
+        "canonical_id": "dar_team_dc994cbfe9b29be8",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Benfica",
+        "country": null,
+        "gender": "F",
+        "league": "UEFA Women's Champions League",
+        "statshub_id": null,
+        "canonical_id": "dar_team_d80690b17d177648",
+        "reep_id": "rtfb62815e30425f",
+        "reep_bridges_count": 9,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "USM Alger",
+        "country": "DZA",
+        "gender": "M",
+        "league": "Algerian Ligue 1",
+        "statshub_id": "usm-alger.0epcow2",
+        "canonical_id": "dar_team_ee1cf355a122224a",
+        "reep_id": "rt3757229874ee96",
+        "reep_bridges_count": 9,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "JS Kabylie",
+        "country": "DZA",
+        "gender": "M",
+        "league": "Algerian Ligue 1",
+        "statshub_id": null,
+        "canonical_id": "dar_team_601c884a5441ebc2",
+        "reep_id": "rt666d1ea9160fa2",
+        "reep_bridges_count": 10,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Hillerød",
+        "country": null,
+        "gender": "M",
+        "league": "Danish 1st Division",
+        "statshub_id": "hillerod.1mogy56",
+        "canonical_id": "dar_team_815e05b00d6d445a",
+        "reep_id": "rt4ef1f07ea8af3e",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "FC Fredericia",
+        "country": null,
+        "gender": "M",
+        "league": "Danish 1st Division",
+        "statshub_id": null,
+        "canonical_id": "dar_team_6bc5125d895ebd1c",
+        "reep_id": "rtc44d26c96b9cd5",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Progreso",
+        "country": null,
+        "gender": "M",
+        "league": "Uruguayan Primera División",
+        "statshub_id": "progreso.134328a",
+        "canonical_id": "dar_team_7786a45d4b483608",
+        "reep_id": "rtf5e88ec035b29e",
+        "reep_bridges_count": 11,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Montevideo City Torque",
+        "country": null,
+        "gender": "M",
+        "league": "Uruguayan Primera División",
+        "statshub_id": null,
+        "canonical_id": "dar_team_7785a19f0329906a",
+        "reep_id": "rt6be5c1ab65fda0",
+        "reep_bridges_count": 11,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Santos",
+        "country": "BRA",
+        "gender": "M",
+        "league": "Brasileirão Série A",
+        "statshub_id": null,
+        "canonical_id": "dar_team_447d836e7d73629c",
+        "reep_id": "rta1b061380a4b09",
+        "reep_bridges_count": 13,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Coritiba",
+        "country": "BRA",
+        "gender": "M",
+        "league": "Brasileirão Série A",
+        "statshub_id": null,
+        "canonical_id": "dar_team_701ba6abedb88de0",
+        "reep_id": "rt6ef1560fec6329",
+        "reep_bridges_count": 13,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "1. FC Köln",
+        "country": null,
+        "gender": "M",
+        "league": "Bundesliga (Germany)",
+        "statshub_id": "1-fc-koln.09m2xx6",
+        "canonical_id": "dar_team_ef9aece248acfb25",
+        "reep_id": "rta05788088ae5c0",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "FC Bayern München",
+        "country": null,
+        "gender": "M",
+        "league": "Bundesliga (Germany)",
+        "statshub_id": null,
+        "canonical_id": "dar_team_564d2cedc2e8b7ad",
+        "reep_id": "rte09cffe6a3e617",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Troyes",
+        "country": "FRA",
+        "gender": "M",
+        "league": "Ligue 1 (France)",
+        "statshub_id": "troyes.0kr5iw9",
+        "canonical_id": "dar_team_8e5a5985c288b4e1",
+        "reep_id": "rt78790fdf1c4306",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Le Havre",
+        "country": "FRA",
+        "gender": "M",
+        "league": "Ligue 1 (France)",
+        "statshub_id": "le-havre.0vwyr28",
+        "canonical_id": "dar_team_51bc3e9041042ae0",
+        "reep_id": "rt7738e40dbc4866",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Athletic Club",
+        "country": null,
+        "gender": "M",
+        "league": "LaLiga (Spain)",
+        "statshub_id": "athletic-club.0nvau8k",
+        "canonical_id": "dar_team_279812b84c4eecfe",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 3,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Espanyol",
+        "country": null,
+        "gender": "M",
+        "league": "LaLiga (Spain)",
+        "statshub_id": "espanyol.1asl0y3",
+        "canonical_id": "dar_team_7f83e003f55a6e12",
+        "reep_id": "rtcac7c533504c13",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Macará",
+        "country": null,
+        "gender": "M",
+        "league": "LigaPro Serie A",
+        "statshub_id": "macara.0voldm3",
+        "canonical_id": "dar_team_9bfc84975e535edf",
+        "reep_id": "rt70f344d39ea785",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Independiente del Valle",
+        "country": null,
+        "gender": "M",
+        "league": "LigaPro Serie A",
+        "statshub_id": null,
+        "canonical_id": "dar_team_fcc5b2857996b439",
+        "reep_id": "rt0f571685a7f75f",
+        "reep_bridges_count": 13,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "1. FC Heidenheim",
+        "country": "DEU",
+        "gender": "M",
+        "league": "2. Bundesliga",
+        "statshub_id": "1-fc-heidenheim.13kbq1w",
+        "canonical_id": "dar_team_17b6921f6f4e707f",
+        "reep_id": "rt34e8e6e3731857",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Darmstadt 98",
+        "country": "DEU",
+        "gender": "M",
+        "league": "2. Bundesliga",
+        "statshub_id": null,
+        "canonical_id": "dar_team_4d496f6b87d2ca2c",
+        "reep_id": "rt530a160f6aad5c",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Fulham",
+        "country": null,
+        "gender": "M",
+        "league": null,
+        "statshub_id": null,
+        "canonical_id": null,
+        "reep_id": "rtcb5205b7f83a93",
+        "reep_bridges_count": 18,
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Manchester City",
+        "country": null,
+        "gender": "M",
+        "league": "UEFA Champions League",
+        "statshub_id": "manchester-city.0z9xjh1",
+        "canonical_id": "dar_team_36254dc0e01e16bd",
+        "reep_id": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      }
+    ],
+    "players": [
+      {
+        "name": "Jamerson",
+        "aliases_seen": [
+          "Jamerson"
+        ],
+        "statshub_ids": [
+          "jamerson.1ej51bc"
+        ],
+        "statshub_token": "1ej51bc",
+        "slug_duplicate_merged": false,
+        "team": "Vitória",
+        "canonical_id": "dar_player_cbf1d3fbfb8eef75",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 5,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Bruno Gomes",
+        "aliases_seen": [
+          "Bruno Gomes"
+        ],
+        "statshub_ids": [
+          "bruno-gomes.198ch3a"
+        ],
+        "statshub_token": "198ch3a",
+        "slug_duplicate_merged": false,
+        "team": "Internacional",
+        "canonical_id": "dar_player_93ff05e51dbceaf4",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 4,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Gustavo Marques Alves dos Santos",
+        "aliases_seen": [
+          "Gustavo Marques Alves dos Santos",
+          "Gustavo Marques"
+        ],
+        "statshub_ids": [
+          "gustavo-marques-alves-dos-santos.1pjm7hg",
+          "gustavo-marques.1pjm7hg"
+        ],
+        "statshub_token": "1pjm7hg",
+        "slug_duplicate_merged": true,
+        "team": "Red Bull Bragantino",
+        "canonical_id": "dar_player_e71b4abd840b5895",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpb8dc7039260abc",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Wallace Yan",
+        "aliases_seen": [
+          "Wallace Yan"
+        ],
+        "statshub_ids": [
+          "wallace-yan.1yhqlnd"
+        ],
+        "statshub_token": "1yhqlnd",
+        "slug_duplicate_merged": false,
+        "team": "Red Bull Bragantino",
+        "canonical_id": "dar_player_8ec5685abdb5fbb7",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp7fe3495f71d572",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Said El Mala",
+        "aliases_seen": [
+          "Said El Mala"
+        ],
+        "statshub_ids": [
+          "said-el-mala.0pdll21"
+        ],
+        "statshub_token": "0pdll21",
+        "slug_duplicate_merged": false,
+        "team": "1. FC Köln",
+        "canonical_id": "dar_player_7c9b367d95f2f65c",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpb9275f034f1afb",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Karim Dermane",
+        "aliases_seen": [
+          "Karim Dermane"
+        ],
+        "statshub_ids": [
+          "karim-dermane.1j2tqf2"
+        ],
+        "statshub_token": "1j2tqf2",
+        "slug_duplicate_merged": false,
+        "team": "Troyes",
+        "canonical_id": "dar_player_0b64370302f850f7",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp2a74cf0901e95a",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Hugo Rincon",
+        "aliases_seen": [
+          "Hugo Rincon"
+        ],
+        "statshub_ids": [
+          "hugo-rincon.1g1rwa8"
+        ],
+        "statshub_token": "1g1rwa8",
+        "slug_duplicate_merged": false,
+        "team": "Athletic Club",
+        "canonical_id": "dar_player_9126dacfa363b0e2",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp0ad975fc48b449",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Sebastian Soraas Sebulonsen",
+        "aliases_seen": [
+          "Sebastian Soraas Sebulonsen"
+        ],
+        "statshub_ids": [
+          "sebastian-soraas-sebulonsen.0bm0qwa"
+        ],
+        "statshub_token": "0bm0qwa",
+        "slug_duplicate_merged": false,
+        "team": "1. FC Köln",
+        "canonical_id": "dar_player_e78538ced5ed5278",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpdbba92a5fb821d",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Joel Schmied",
+        "aliases_seen": [
+          "Joel Schmied"
+        ],
+        "statshub_ids": [
+          "joel-schmied.0qt7ios"
+        ],
+        "statshub_token": "0qt7ios",
+        "slug_duplicate_merged": false,
+        "team": "1. FC Köln",
+        "canonical_id": "dar_player_d767588d19f6dc15",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp05243adbd3586a",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Simon Ebonog",
+        "aliases_seen": [
+          "Simon Ebonog",
+          "Ebonog, Simon"
+        ],
+        "statshub_ids": [
+          "simon-ebonog.1rlzdu3",
+          "ebonog-simon.1rlzdu3"
+        ],
+        "statshub_token": "1rlzdu3",
+        "slug_duplicate_merged": true,
+        "team": "Le Havre",
+        "canonical_id": "dar_player_a93dbdbc65ffc5d5",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpe7d06428a61a1f",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Josh Maja",
+        "aliases_seen": [
+          "Josh Maja"
+        ],
+        "statshub_ids": [
+          "josh-maja.0lbq3eu"
+        ],
+        "statshub_token": "0lbq3eu",
+        "slug_duplicate_merged": false,
+        "team": "Le Havre",
+        "canonical_id": "dar_player_89ba76cd32ac7e54",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpd95cbe10847164",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Marius Bulter",
+        "aliases_seen": [
+          "Marius Bulter"
+        ],
+        "statshub_ids": [
+          "marius-bulter.1ds3o1c"
+        ],
+        "statshub_token": "1ds3o1c",
+        "slug_duplicate_merged": false,
+        "team": "1. FC Köln",
+        "canonical_id": "dar_player_15d1cb44430e1eda",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpe85204b4269a6a",
+        "reep_bridges_count": 17,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Quilindschy Hartman",
+        "aliases_seen": [
+          "Quilindschy Hartman"
+        ],
+        "statshub_ids": [
+          "quilindschy-hartman.1t09vxh"
+        ],
+        "statshub_token": "1t09vxh",
+        "slug_duplicate_merged": false,
+        "team": "Espanyol",
+        "canonical_id": "dar_player_151726885af26146",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpd28582408e2d68",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Roberto Fernandez",
+        "aliases_seen": [
+          "Roberto Fernandez"
+        ],
+        "statshub_ids": [
+          "roberto-fernandez.12ihmwl"
+        ],
+        "statshub_token": "12ihmwl",
+        "slug_duplicate_merged": false,
+        "team": "Espanyol",
+        "canonical_id": "dar_player_997627114fc00e37",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 7,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Javi Puado",
+        "aliases_seen": [
+          "Javi Puado"
+        ],
+        "statshub_ids": [
+          "javi-puado.1jis94b"
+        ],
+        "statshub_token": "1jis94b",
+        "slug_duplicate_merged": false,
+        "team": "Espanyol",
+        "canonical_id": "dar_player_40104ed046f88eeb",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp76f60c207fbca4",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Leandro Cabrera",
+        "aliases_seen": [
+          "Leandro Cabrera"
+        ],
+        "statshub_ids": [
+          "leandro-cabrera.12271gr"
+        ],
+        "statshub_token": "12271gr",
+        "slug_duplicate_merged": false,
+        "team": "Espanyol",
+        "canonical_id": "dar_player_44b3081df98ddde8",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Lucas Maronnier",
+        "aliases_seen": [
+          "Lucas Maronnier"
+        ],
+        "statshub_ids": [
+          "lucas-maronnier.02obdvo"
+        ],
+        "statshub_token": "02obdvo",
+        "slug_duplicate_merged": false,
+        "team": "Troyes",
+        "canonical_id": "dar_player_1f439df887253247",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp3dd5f937dd3b9a",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Antoine Mille",
+        "aliases_seen": [
+          "Antoine Mille"
+        ],
+        "statshub_ids": [
+          "antoine-mille.0tco00a"
+        ],
+        "statshub_token": "0tco00a",
+        "slug_duplicate_merged": false,
+        "team": "Troyes",
+        "canonical_id": "dar_player_498316627c2bca3f",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp4d0a5b0ecc27f8",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Mbwana Ally Samatta",
+        "aliases_seen": [
+          "Mbwana Ally Samatta"
+        ],
+        "statshub_ids": [
+          "mbwana-ally-samatta.1v3e1fq"
+        ],
+        "statshub_token": "1v3e1fq",
+        "slug_duplicate_merged": false,
+        "team": "Le Havre",
+        "canonical_id": "dar_player_4866c285cf38b3bf",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp13f33a07ec50b1",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Ismael Boura",
+        "aliases_seen": [
+          "Ismael Boura"
+        ],
+        "statshub_ids": [
+          "ismael-boura.0npzjoe"
+        ],
+        "statshub_token": "0npzjoe",
+        "slug_duplicate_merged": false,
+        "team": "Troyes",
+        "canonical_id": "dar_player_e9943bdf7e19a4c6",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp157cbbd4712e3d",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Konrad Laimer",
+        "aliases_seen": [
+          "Konrad Laimer"
+        ],
+        "statshub_ids": [
+          "konrad-laimer.1xfe6aw"
+        ],
+        "statshub_token": "1xfe6aw",
+        "slug_duplicate_merged": false,
+        "team": "FC Bayern München",
+        "canonical_id": "dar_player_a98735bfd0e6fb7d",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp59a6e0edfd5fe3",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Beñat Gerenabarrena",
+        "aliases_seen": [
+          "Beñat Gerenabarrena"
+        ],
+        "statshub_ids": [
+          "benat-gerenabarrena.0afgmhy"
+        ],
+        "statshub_token": "0afgmhy",
+        "slug_duplicate_merged": false,
+        "team": "Athletic Club",
+        "canonical_id": "dar_player_2b184194aac4aa63",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpecdebf27b96ff0",
+        "reep_bridges_count": 13,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Wilfried Gnonto",
+        "aliases_seen": [
+          "Wilfried Gnonto"
+        ],
+        "statshub_ids": [
+          "wilfried-gnonto.1n5pmjr"
+        ],
+        "statshub_token": "1n5pmjr",
+        "slug_duplicate_merged": false,
+        "team": "Monza",
+        "canonical_id": "dar_player_2456264f6dca73d1",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpafb764979b8f7d",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Maxence Caqueret",
+        "aliases_seen": [
+          "Maxence Caqueret"
+        ],
+        "statshub_ids": [
+          "maxence-caqueret.0m7hfqe"
+        ],
+        "statshub_token": "0m7hfqe",
+        "slug_duplicate_merged": false,
+        "team": "Como",
+        "canonical_id": "dar_player_388cb4e90a857786",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpb983d38a8918d8",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Leopold Querfeld",
+        "aliases_seen": [
+          "Leopold Querfeld"
+        ],
+        "statshub_ids": [
+          "leopold-querfeld.181gx4n"
+        ],
+        "statshub_token": "181gx4n",
+        "slug_duplicate_merged": false,
+        "team": "1. FC Union Berlin",
+        "canonical_id": "dar_player_c718d5ca33de081e",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp8094b6f94c5555",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Thibault De Smet",
+        "aliases_seen": [
+          "Thibault De Smet"
+        ],
+        "statshub_ids": [
+          "thibault-de-smet.1o5sl7b"
+        ],
+        "statshub_token": "1o5sl7b",
+        "slug_duplicate_merged": false,
+        "team": "Paris FC",
+        "canonical_id": "dar_player_ec59cfb8b2244996",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpb791e635c189ea",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Rasmus Højlund",
+        "aliases_seen": [
+          "Rasmus Højlund"
+        ],
+        "statshub_ids": [
+          "rasmus-hojlund.1dpji41"
+        ],
+        "statshub_token": "1dpji41",
+        "slug_duplicate_merged": false,
+        "team": "Napoli",
+        "canonical_id": "dar_player_d4baf10e7258c3b4",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp1d82458fa35eea",
+        "reep_bridges_count": 19,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Serhou Guirassy",
+        "aliases_seen": [
+          "Serhou Guirassy"
+        ],
+        "statshub_ids": [
+          "serhou-guirassy.1k84cpn"
+        ],
+        "statshub_token": "1k84cpn",
+        "slug_duplicate_merged": false,
+        "team": "Borussia M'gladbach",
+        "canonical_id": "dar_player_4e1013c358ddb6d0",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp139439099ca4ea",
+        "reep_bridges_count": 17,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Federico Redondo",
+        "aliases_seen": [
+          "Federico Redondo"
+        ],
+        "statshub_ids": [
+          "federico-redondo.199c4mu"
+        ],
+        "statshub_token": "199c4mu",
+        "slug_duplicate_merged": false,
+        "team": "Levante UD",
+        "canonical_id": "dar_player_6a9471c0e73b3c1f",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpda27b86bf68f70",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Thierno Barry",
+        "aliases_seen": [
+          "Thierno Barry"
+        ],
+        "statshub_ids": [
+          "thierno-barry.1ej1wwq"
+        ],
+        "statshub_token": "1ej1wwq",
+        "slug_duplicate_merged": false,
+        "team": "Everton",
+        "canonical_id": "dar_player_bc24c5dfade436c4",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Vitaly Janelt",
+        "aliases_seen": [
+          "Vitaly Janelt"
+        ],
+        "statshub_ids": [
+          "vitaly-janelt.0uveqx1"
+        ],
+        "statshub_token": "0uveqx1",
+        "slug_duplicate_merged": false,
+        "team": "Brentford",
+        "canonical_id": "dar_player_16a603ac4165f476",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp3f53ba102d2c4b",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "German Valera",
+        "aliases_seen": [
+          "German Valera"
+        ],
+        "statshub_ids": [
+          "german-valera.1g81hjr"
+        ],
+        "statshub_token": "1g81hjr",
+        "slug_duplicate_merged": false,
+        "team": "Elche",
+        "canonical_id": "dar_player_2b3b904c5db7399c",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp0c738b24855c8a",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Carlos Hernandez",
+        "aliases_seen": [
+          "Carlos Hernandez"
+        ],
+        "statshub_ids": [
+          "carlos-hernandez.17rqovh"
+        ],
+        "statshub_token": "17rqovh",
+        "slug_duplicate_merged": false,
+        "team": "AD Ceuta",
+        "canonical_id": "dar_player_51aa3071e06cd703",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 8,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Sven Mijnans",
+        "aliases_seen": [
+          "Sven Mijnans"
+        ],
+        "statshub_ids": [
+          "sven-mijnans.0ttues5"
+        ],
+        "statshub_token": "0ttues5",
+        "slug_duplicate_merged": false,
+        "team": "PSV Eindhoven",
+        "canonical_id": "dar_player_7db99e3f8f420a24",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp950412c1e2d04f",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Ruben Aguilar",
+        "aliases_seen": [
+          "Ruben Aguilar"
+        ],
+        "statshub_ids": [
+          "ruben-aguilar.0xnovxe"
+        ],
+        "statshub_token": "0xnovxe",
+        "slug_duplicate_merged": false,
+        "team": "RC Lens",
+        "canonical_id": "dar_player_e5207375dbb97eee",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpf3fea99a486c0c",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Florian Thauvin",
+        "aliases_seen": [
+          "Florian Thauvin"
+        ],
+        "statshub_ids": [
+          "florian-thauvin.1crvlv8"
+        ],
+        "statshub_token": "1crvlv8",
+        "slug_duplicate_merged": false,
+        "team": "RC Lens",
+        "canonical_id": "dar_player_edc9167ba52d7900",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp3370ce8b89342a",
+        "reep_bridges_count": 16,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Alberto Costa",
+        "aliases_seen": [
+          "Alberto Costa"
+        ],
+        "statshub_ids": [
+          "alberto-costa.0ou3sd6"
+        ],
+        "statshub_token": "0ou3sd6",
+        "slug_duplicate_merged": false,
+        "team": "FC Porto",
+        "canonical_id": "dar_player_d41c3c0c518a2cb7",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Terry Devlin",
+        "aliases_seen": [
+          "Terry Devlin"
+        ],
+        "statshub_ids": [
+          "terry-devlin.0jthqh6"
+        ],
+        "statshub_token": "0jthqh6",
+        "slug_duplicate_merged": false,
+        "team": "Portsmouth",
+        "canonical_id": "dar_player_777f6fdd56a795e0",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpeceb03d3927115",
+        "reep_bridges_count": 12,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Alex Mowatt",
+        "aliases_seen": [
+          "Alex Mowatt"
+        ],
+        "statshub_ids": [
+          "alex-mowatt.0tnsmsg"
+        ],
+        "statshub_token": "0tnsmsg",
+        "slug_duplicate_merged": false,
+        "team": "Derby County",
+        "canonical_id": "dar_player_8ef78d4c879631f1",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpf826c5c0a6e930",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Alexander Barboza",
+        "aliases_seen": [
+          "Alexander Barboza"
+        ],
+        "statshub_ids": [
+          "alexander-barboza.1897533"
+        ],
+        "statshub_token": "1897533",
+        "slug_duplicate_merged": false,
+        "team": "Chapecoense",
+        "canonical_id": "dar_player_4ed8c46474ba9eb9",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpb9f1760561aaf1",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Gabriele Zappa",
+        "aliases_seen": [
+          "Gabriele Zappa"
+        ],
+        "statshub_ids": [
+          "gabriele-zappa.1wg49yt"
+        ],
+        "statshub_token": "1wg49yt",
+        "slug_duplicate_merged": false,
+        "team": "Hellas Verona",
+        "canonical_id": "dar_player_4f1b2306187ca527",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp6eb4fa0f907a13",
+        "reep_bridges_count": 15,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Raffaele Russo",
+        "aliases_seen": [
+          "Raffaele Russo"
+        ],
+        "statshub_ids": [
+          "raffaele-russo.1tz8xzi"
+        ],
+        "statshub_token": "1tz8xzi",
+        "slug_duplicate_merged": false,
+        "team": "Avellino",
+        "canonical_id": "dar_player_4eb9514a624551e5",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 3,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Barnabás Varga",
+        "aliases_seen": [
+          "Barnabás Varga"
+        ],
+        "statshub_ids": [
+          "barnabas-varga.1e0vgki"
+        ],
+        "statshub_token": "1e0vgki",
+        "slug_duplicate_merged": false,
+        "team": "AEK Athens",
+        "canonical_id": "dar_player_94d80ec8602133f1",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp440c580f4c6d60",
+        "reep_bridges_count": 14,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Filip Kostić",
+        "aliases_seen": [
+          "Filip Kostić"
+        ],
+        "statshub_ids": [
+          "filip-kostic.0zc6qri"
+        ],
+        "statshub_token": "0zc6qri",
+        "slug_duplicate_merged": false,
+        "team": "PSV Eindhoven",
+        "canonical_id": "dar_player_74b7cae2b8a51a06",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_bridges_count": 0,
+        "reep_candidates_count": 2,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Aaron Wan-Bissaka",
+        "aliases_seen": [
+          "Aaron Wan-Bissaka"
+        ],
+        "statshub_ids": [
+          "aaron-wan-bissaka.0bmt4kl"
+        ],
+        "statshub_token": "0bmt4kl",
+        "slug_duplicate_merged": false,
+        "team": "Aston Villa",
+        "canonical_id": "dar_player_007c6319ec4eb284",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp87bab4e76e2382",
+        "reep_bridges_count": 19,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Scott McTominay",
+        "aliases_seen": [
+          "Scott McTominay"
+        ],
+        "statshub_ids": [
+          "scott-mctominay.0l3oxts"
+        ],
+        "statshub_token": "0l3oxts",
+        "slug_duplicate_merged": false,
+        "team": "Napoli",
+        "canonical_id": "dar_player_f342d30905e95220",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp652030ab6ed1f0",
+        "reep_bridges_count": 17,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Ruairi McConville",
+        "aliases_seen": [
+          "Ruairi McConville"
+        ],
+        "statshub_ids": [
+          "mcconville-ruairi.0hbbd6f"
+        ],
+        "statshub_token": "0hbbd6f",
+        "slug_duplicate_merged": false,
+        "team": "Norwich City",
+        "canonical_id": "dar_player_ce9d914451fd5bb4",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp5a60cc76c2a969",
+        "reep_bridges_count": 11,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Gabriel Magalhães",
+        "aliases_seen": [
+          "Gabriel Magalhães"
+        ],
+        "statshub_ids": [
+          "gabriel-magalhaes.06cj6sy"
+        ],
+        "statshub_token": "06cj6sy",
+        "slug_duplicate_merged": false,
+        "team": "Arsenal",
+        "canonical_id": "dar_player_fc4772c9dcd13a5d",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpe32943ceca4f2b",
+        "reep_bridges_count": 17,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Jarrod Bowen",
+        "aliases_seen": [
+          "Jarrod Bowen"
+        ],
+        "statshub_ids": [
+          "jarrod-bowen.0becfqp"
+        ],
+        "statshub_token": "0becfqp",
+        "slug_duplicate_merged": false,
+        "team": "West Ham United",
+        "canonical_id": "dar_player_18c5a898fbf76af8",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpd6960e037a3be3",
+        "reep_bridges_count": 19,
+        "reep_candidates_count": 1,
+        "resolution_status": "VERIFIED",
+        "identity_confidence": 0.99
+      },
+      {
+        "name": "Gabriel Barbosa",
+        "statshub_ids": [],
+        "team": "Santos",
+        "canonical_id": null,
+        "reep_candidate_status": "TEST_CONTAMINATION_REJECTED",
+        "resolution_status": "REJECTED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Jugador Vetado Test",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "TEST_CONTAMINATION_REJECTED",
+        "resolution_status": "REJECTED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Brian Brobbey",
+        "statshub_ids": [],
+        "team": "Sunderland",
+        "canonical_id": null,
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp839691657827d5",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Lamine Yamal (Barcelona vs Atlético Madrid)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Ao Tanaka (Man City vs Leeds United)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Vinícius Júnior (Real Sociedad vs Real Madrid)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Alexander Isak (Liverpool vs Sunderland)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Kylian Mbappé (Real Sociedad vs Real Madrid)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Artur Guimarães (Athletico vs São Paulo)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Matheus Pereira (Cruzeiro vs Internacional)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Evanilson (Bournemouth vs Brighton)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Kaio César (Remo vs Corinthians)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Gabriel Magalhães (Brentford vs Arsenal)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_fc4772c9dcd13a5d",
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.35
+      },
+      {
+        "name": "Tinga (Palmeiras vs Coritiba)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Diego Gómez (Bournemouth vs Brighton)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Jarrad Branthwaite (Aston Villa vs Everton)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Tyrick Mitchell (Chelsea vs Crystal Palace)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Clayton Diandy (Al-Hilal vs Al-Diraiyah)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Abdoulaye Kante (Al-Shabab vs Al-Ettifaq)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Armand Laurienté (Juventus vs Sassuolo)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Sander Berge (Tottenham vs Fulham)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Gonzalo García (Tottenham vs Fulham)",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "NO_REEP_MATCH",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 0,
+        "resolution_status": "UNRESOLVED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Jamerson",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_cbf1d3fbfb8eef75",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 5,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.35
+      },
+      {
+        "name": "Gustavo Marques",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_e71b4abd840b5895",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 3,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Bruno Gomes",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_93ff05e51dbceaf4",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 4,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Gustavo Marques Alves dos Santos",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_e71b4abd840b5895",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rpb8dc7039260abc",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Karim Dermane",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_0b64370302f850f7",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp2a74cf0901e95a",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Javi Puado",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_40104ed046f88eeb",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp76f60c207fbca4",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Kylian Mbappé",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp160fa6b8a94b1f",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Vinícius Júnior",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp8597ee1ee95449",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Scott McTominay",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_f342d30905e95220",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp652030ab6ed1f0",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Marcus Thuram",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp1230647c4fe494",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Lautaro Martínez",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp270d6ac24cf2eb",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Tay Abed",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp1740f5d4d80216",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.5
+      },
+      {
+        "name": "Carlos Hernandez",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_51aa3071e06cd703",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 8,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Thierno Barry",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_bc24c5dfade436c4",
+        "reep_candidate_status": "AMBIGUOUS_HOMONYMS",
+        "reep_id_candidate": null,
+        "reep_candidates_count": 2,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Vitaly Janelt",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_16a603ac4165f476",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp3f53ba102d2c4b",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "German Valera",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": "dar_player_2b3b904c5db7399c",
+        "reep_candidate_status": "UNIQUE_NAME_SHORTLIST",
+        "reep_id_candidate": "rp0c738b24855c8a",
+        "reep_candidates_count": 1,
+        "resolution_status": "PROBABLE",
+        "identity_confidence": 0.55
+      },
+      {
+        "name": "Bukayo Saka",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "TEST_CONTAMINATION_REJECTED",
+        "resolution_status": "REJECTED",
+        "identity_confidence": 0
+      },
+      {
+        "name": "Darwin Núñez",
+        "statshub_ids": [],
+        "team": null,
+        "canonical_id": null,
+        "reep_candidate_status": "TEST_CONTAMINATION_REJECTED",
+        "resolution_status": "REJECTED",
+        "identity_confidence": 0
+      }
+    ]
+  },
+  "finalDecision": {
+    "classification": "PROMISING",
+    "readyForFutureShadowIntegration": true,
+    "readyForProduction": false,
+    "rationale": "Precisión 100% (FPR 0.0%) en benchmark adversarial, 11/11 falsos positivos legados bloqueados, cobertura única Reep 68.4% (61.54% ligas, 76.6% equipos, 58.43% shortlist único jugadores) y 88.82% de resolución segura automática sobre 1127 entidades reales. Apto para integración futura controlada en Shadow Mode (manteniendo Reep como registro auxiliar y cola de revisión manual para homónimos y entidades sin ID StatsHub)."
+  }
+}
