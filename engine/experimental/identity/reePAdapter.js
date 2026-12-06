@@ -268,11 +268,16 @@ class ReepAdapter {
         : (entityType === 'team' ? normalizeTeamName(name, expectedGender) : normalizeCompetitionName(name, expectedGender));
 
       for (const ent of this.byTypeList[entityType]) {
+        const target = entityType === 'team' ? normQuery.coreName : normQuery.normalized;
+        if (!target) break;
         let bestSim = 0;
         let bestMode = 'NONE';
 
         for (const alias of ent.all_aliases) {
           if (entityType === 'player') {
+            const normAlias = normalizeBaseText(alias);
+            if (!normAlias || Math.abs(normAlias.length - target.length) > 5) continue;
+            if (normAlias[0] !== target[0] && !normAlias.includes(target.slice(0, 3))) continue;
             const cmp = comparePersonNames(normQuery, alias);
             if (cmp.matchKind !== 'NONE' && cmp.similarity > bestSim) {
               bestSim = cmp.similarity;
@@ -282,8 +287,8 @@ class ReepAdapter {
             const na = entityType === 'team'
               ? normalizeTeamName(alias, ent.gender_code).coreName
               : normalizeCompetitionName(alias, ent.gender_code).normalized;
-            const target = entityType === 'team' ? normQuery.coreName : normQuery.normalized;
-            if (!na || !target) continue;
+            if (!na || Math.abs(na.length - target.length) > 5) continue;
+            if (na[0] !== target[0] && !na.includes(target.slice(0, 3))) continue;
             const lev = levenshteinSimilarity(target, na);
             const jac = tokenJaccardSimilarity(target, na);
             const blended = Number((0.55 * lev + 0.45 * jac).toFixed(4));
