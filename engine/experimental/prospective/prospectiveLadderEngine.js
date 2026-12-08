@@ -71,6 +71,8 @@ function loadCalibrationMetrics() {
 class ProspectiveLadderEngine {
   constructor(options = {}) {
     this.statePath = options.statePath || DEFAULT_LADDER_STATE_PATH;
+    this.ladderId = options.ladderId || null;
+    this.ladderName = options.ladderName || null;
     this.initialCapital = options.initialCapital ?? OFFICIAL_PARAMS.initialCapital;
     this.targetCapital = options.targetCapital ?? OFFICIAL_PARAMS.targetCapital;
     this.minOdds = options.minOdds ?? OFFICIAL_PARAMS.minOdds;
@@ -81,8 +83,18 @@ class ProspectiveLadderEngine {
 
   _loadState() {
     if (!fs.existsSync(this.statePath)) {
+      const nowIso = new Date().toISOString();
+      const targetMult = this.initialCapital > 0
+        ? Number((this.targetCapital / this.initialCapital).toFixed(2))
+        : null;
       return {
-        schemaVersion: '2.0.0',
+        schemaVersion: '2.1.0',
+        ladderId: this.ladderId || 'ladder_active_cycle_1',
+        ladderName: this.ladderName || 'RETO ESCALERA',
+        status: 'ACTIVE', // ACTIVE | WON | ARCHIVED
+        locked: false,
+        createdAtUtc: nowIso,
+        closedAtUtc: null,
         mode: 'SIMULACIÓN — DINERO VIRTUAL',
         simulationOnly: true,
         realCapitalAllowed: false,
@@ -91,6 +103,7 @@ class ProspectiveLadderEngine {
         initialCapital: this.initialCapital,
         currentCapital: this.initialCapital,
         targetCapital: this.targetCapital,
+        targetMultiplier: targetMult,
         reinvestmentPct: 100,
         minOdds: this.minOdds,
         referenceOdds: this.targetOdds,
@@ -103,20 +116,225 @@ class ProspectiveLadderEngine {
         cumulativeProfit: 0,
         lastSettlement: null,
         stepHistory: [],
-        evaluatedOpportunities: []
+        evaluatedOpportunities: [],
+        archivedLadders: []
       };
     }
     const st = JSON.parse(fs.readFileSync(this.statePath, 'utf8'));
     if (!st.objectiveStatus) {
       st.objectiveStatus = st.currentCapital >= (st.targetCapital || this.targetCapital) ? 'OBJECTIVE_REACHED' : 'IN_PROGRESS';
     }
+    if (!st.status) {
+      st.status = st.locked ? 'WON' : 'ACTIVE';
+    }
+    if (!Array.isArray(st.archivedLadders)) {
+      st.archivedLadders = [];
+    }
+    if (st.targetMultiplier == null && st.initialCapital > 0 && st.targetCapital > 0) {
+      st.targetMultiplier = Number((st.targetCapital / st.initialCapital).toFixed(2));
+    }
     return st;
+  }
+
+  _assertOperable(state, targetLadderId = null) {
+    if (targetLadderId) {
+      const archived = (state.archivedLadders || []).find(a => a.ladderId === targetLadderId);
+      if (archived) {
+        throw new Error(`ARCHIVED_LADDER_LOCKED: La escalera "${targetLadderId}" está cerrada (${archived.status}) y bloqueada para nuevas operaciones.`);
+      }
+      if (state.ladderId && targetLadderId !== state.ladderId) {
+        throw new Error(`LADDER_ID_MISMATCH: La escalera "${targetLadderId}" no coincide con la escalera activa (${state.ladderId}).`);
+      }
+    }
+    if (state.locked === true || (state.status && state.status !== 'ACTIVE')) {
+      throw new Error(`LADDER_CLOSED_LOCKED: La escalera "${state.ladderId || 'actual'}" está en estado ${state.status || 'CERRADA'} y no admite nuevas operaciones.`);
+    }
   }
 
   getState() {
     const s = this._loadState();
-    const progressPct = Number(Math.min(100, (s.currentCapital / s.targetCapital) * 100).toFixed(4));
+    const initCap = Number(s.initialCapital ?? this.initialCapital);
+    const tgtCap = Number(s.targetCapital ?? this.targetCapital);
+    const curCap = Number(s.currentCapital ?? initCap);
+    const span = tgtCap - initCap;
+    const rawPct = span > 0 ? ((curCap - initCap) / span) * 100 : (curCap >= tgtCap ? 100 : 0);
+    const progressPct = Number(Math.min(100, Math.max(0, rawPct)).toFixed(4));
     return { ...s, progressPct };
+  }
+
+  listAllLadders() {
+    const active = this.getState();
+    const activeEntry = {
+      ladderId: active.ladderId || `ladder_cycle_${active.currentCycle || 1}`,
+      name: active.ladderName || 'RETO ESCALERA',
+      status: active.status || 'ACTIVE',
+      isActive: (active.status || 'ACTIVE') === 'ACTIVE',
+      locked: Boolean(active.locked),
+      cycleNumber: active.currentCycle || 1,
+      initialCapital: active.initialCapital,
+      currentCapital: active.currentCapital,
+      targetCapital: active.targetCapital,
+      targetMultiplier: active.targetMultiplier,
+      progressPct: active.progressPct,
+      currentStep: active.currentStep,
+      stepsCompleted: (active.stepHistory || []).length,
+      createdAtUtc: active.createdAtUtc || null,
+      closedAtUtc: active.closedAtUtc || null
+    };
+    const archivedEntries = (active.archivedLadders || []).map(a => ({
+      ...a,
+      isActive: false
+    }));
+    return [activeEntry, ...archivedEntries];
+  }
+
+  getLadderById(ladderId) {
+    const active = this.getState();
+    if (active.ladderId === ladderId) {
+      return { ...active, isActive: (active.status || 'ACTIVE') === 'ACTIVE' };
+    }
+    const found = (active.archivedLadders || []).find(a => a.ladderId === ladderId);
+    return found ? { ...JSON.parse(JSON.stringify(found)), isActive: false } : null;
+  }
+
+  /**
+   * Cierra la escalera activa actual (p. ej. WON confirmado manualmente por el administrador),
+   * archiva íntegramente sus escalones y estadísticas bloqueando futuras operaciones sobre ella,
+   * y crea un nuevo ciclo independiente activo con parámetros propios.
+   */
+  closeActiveAndStartNewLadder(closeOptions = {}, newLadderOptions = {}) {
+    const state = this._loadState();
+    this._assertOperable(state);
+
+    const hasActiveOpenBet = Boolean(state.openBet && state.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES');
+    if (hasActiveOpenBet) {
+      throw new Error(`OPEN_BET_EXISTS: No se puede cerrar la escalera mientras exista una apuesta abierta (${state.openBet.betId}).`);
+    }
+
+    const nowIso = new Date().toISOString();
+    const closedAtUtc = closeOptions.closedAtUtc || nowIso;
+    const createdAtUtc = newLadderOptions.createdAtUtc || nowIso;
+    const prevLadderId = state.ladderId || closeOptions.previousLadderId || `ladder_cycle_${state.currentCycle || 1}`;
+    const newLadderId = String(newLadderOptions.ladderId || `ladder_${Date.now()}`).trim();
+    const newName = String(newLadderOptions.ladderName || newLadderOptions.name || '').trim();
+    const newInitialCapital = Number(newLadderOptions.initialCapital);
+    const newTargetCapital = Number(newLadderOptions.targetCapital);
+
+    if (!newName) throw new Error('NEW_LADDER_NAME_REQUIRED: Debe especificarse el nombre de la nueva escalera.');
+    if (!Number.isFinite(newInitialCapital) || newInitialCapital <= 0) {
+      throw new Error('INVALID_INITIAL_CAPITAL: Capital inicial inválido.');
+    }
+    if (!Number.isFinite(newTargetCapital) || newTargetCapital <= newInitialCapital) {
+      throw new Error('INVALID_TARGET_CAPITAL: El capital objetivo debe ser mayor al capital inicial.');
+    }
+
+    const existingIds = new Set([prevLadderId, ...(state.archivedLadders || []).map(a => a.ladderId)]);
+    if (existingIds.has(newLadderId)) {
+      throw new Error(`DUPLICATE_LADDER_ID: El identificador "${newLadderId}" ya existe en el historial.`);
+    }
+
+    const prevSteps = JSON.parse(JSON.stringify(state.stepHistory || []));
+    const stepsWon = prevSteps.filter(h => String(h.status || h.outcome || '').toUpperCase() === 'WON').length;
+    const stepsLost = prevSteps.filter(h => String(h.status || h.outcome || '').toUpperCase() === 'LOST').length;
+    const stepsVoid = prevSteps.filter(h => String(h.status || h.outcome || '').toUpperCase() === 'VOID').length;
+    const decided = stepsWon + stepsLost;
+    const oddsVals = prevSteps.map(h => Number(h.odds)).filter(v => Number.isFinite(v) && v > 0);
+    const avgOdds = oddsVals.length > 0
+      ? Number((oddsVals.reduce((s, v) => s + v, 0) / oddsVals.length).toFixed(3))
+      : null;
+
+    const finalCapital = Number((state.currentCapital ?? state.initialCapital).toFixed(2));
+    const initialCapitalPrev = Number((state.initialCapital ?? OFFICIAL_PARAMS.initialCapital).toFixed(2));
+    const economicResult = Number((finalCapital - initialCapitalPrev).toFixed(2));
+    const roiPct = initialCapitalPrev > 0
+      ? Number(((economicResult / initialCapitalPrev) * 100).toFixed(2))
+      : 0;
+    const multiplierAchieved = initialCapitalPrev > 0
+      ? Number((finalCapital / initialCapitalPrev).toFixed(2))
+      : 1;
+
+    const archivedRecord = {
+      ladderId: prevLadderId,
+      name: closeOptions.previousLadderName || state.ladderName || `RETO ESCALERA — CICLO ${state.currentCycle || 1}`,
+      status: String(closeOptions.finalStatus || 'WON').toUpperCase(),
+      displayStatus: closeOptions.displayStatus || 'GANADA',
+      objectiveStatus: 'CLOSED_WON_ADMIN_CONFIRMED',
+      locked: true,
+      allowOperations: false,
+      cycleNumber: state.currentCycle || 1,
+      createdAtUtc: closeOptions.previousCreatedAtUtc || state.createdAtUtc || (prevSteps[0]?.openedAtUtc || null),
+      closedAtUtc,
+      closedBy: closeOptions.closedBy || 'Administrador (Confirmación Manual)',
+      closureReason: closeOptions.closureReason || 'Cierre confirmado manualmente por el administrador con resultado GANADA.',
+      initialCapital: initialCapitalPrev,
+      finalCapital,
+      targetCapital: Number(state.targetCapital ?? OFFICIAL_PARAMS.targetCapital),
+      economicResult,
+      cumulativeProfit: Number((state.cumulativeProfit ?? economicResult).toFixed(2)),
+      roiPct,
+      multiplierAchieved,
+      reinvestmentPct: state.reinvestmentPct ?? 100,
+      minOdds: state.minOdds ?? this.minOdds,
+      maxOdds: state.maxOdds ?? this.maxOdds,
+      referenceOdds: state.referenceOdds ?? this.targetOdds,
+      minEvPct: state.minEvPct ?? this.minEvPct,
+      stepsCompleted: prevSteps.length,
+      stepsWon,
+      stepsLost,
+      stepsVoid,
+      hitRatePct: decided > 0 ? Number(((stepsWon / decided) * 100).toFixed(1)) : 0,
+      avgOdds,
+      lastSettlement: state.lastSettlement ? JSON.parse(JSON.stringify(state.lastSettlement)) : null,
+      stepHistory: prevSteps,
+      evaluatedOpportunities: JSON.parse(JSON.stringify(state.evaluatedOpportunities || [])),
+      legacyBets: JSON.parse(JSON.stringify(state.legacyBets || []))
+    };
+
+    const newMultiplier = Number(newLadderOptions.targetMultiplier ?? (newTargetCapital / newInitialCapital).toFixed(2));
+    const nextState = {
+      schemaVersion: '2.1.0',
+      ladderId: newLadderId,
+      ladderName: newName,
+      status: 'ACTIVE',
+      locked: false,
+      createdAtUtc,
+      closedAtUtc: null,
+      mode: state.mode || 'SIMULACIÓN — DINERO VIRTUAL',
+      simulationOnly: state.simulationOnly ?? true,
+      realCapitalAllowed: state.realCapitalAllowed ?? false,
+      autoExecutionAllowed: state.autoExecutionAllowed ?? false,
+      objectiveStatus: 'IN_PROGRESS',
+      initialCapital: newInitialCapital,
+      currentCapital: newInitialCapital,
+      targetCapital: newTargetCapital,
+      targetMultiplier: newMultiplier,
+      reinvestmentPct: state.reinvestmentPct ?? 100,
+      minOdds: newLadderOptions.minOdds ?? state.minOdds ?? this.minOdds,
+      referenceOdds: newLadderOptions.referenceOdds ?? state.referenceOdds ?? this.targetOdds,
+      maxOdds: newLadderOptions.maxOdds ?? state.maxOdds ?? this.maxOdds,
+      minEvPct: newLadderOptions.minEvPct ?? state.minEvPct ?? this.minEvPct,
+      currentStep: 1,
+      currentCycle: (state.currentCycle || 1) + 1,
+      openBet: null,
+      committedStake: 0,
+      cumulativeProfit: 0,
+      lastSettlement: null,
+      stepHistory: [],
+      evaluatedOpportunities: [],
+      legacyBets: [],
+      archivedLadders: [archivedRecord, ...(state.archivedLadders || [])],
+      lastSearchAtUtc: state.lastSearchAtUtc || nowIso,
+      searchCoverageByMarket: state.searchCoverageByMarket || {},
+      pendingLineupOpportunities: state.pendingLineupOpportunities || [],
+      eligibleOpportunities: state.eligibleOpportunities || [],
+      opportunities: state.opportunities || []
+    };
+
+    atomicWriteJson(this.statePath, nextState);
+    return {
+      archivedLadder: archivedRecord,
+      activeLadder: this.getState()
+    };
   }
 
   /**
@@ -142,8 +360,14 @@ class ProspectiveLadderEngine {
     const st = state || this._loadState();
     const reasons = [];
 
+    if (st.locked === true || (st.status && st.status !== 'ACTIVE')) {
+      reasons.push(`LADDER_CLOSED_LOCKED: Escalera en estado ${st.status || 'CERRADA'}. Nuevas operaciones bloqueadas.`);
+    }
+    if (snapshot && snapshot.ladderId && st.ladderId && snapshot.ladderId !== st.ladderId) {
+      reasons.push(`ARCHIVED_LADDER_LOCKED: La escalera "${snapshot.ladderId}" no es la escalera activa (${st.ladderId}).`);
+    }
     if (st.objectiveStatus === 'OBJECTIVE_REACHED' || st.currentCapital >= st.targetCapital) {
-      reasons.push('OBJECTIVE_REACHED_LOCKED: Objetivo de $10.000.000 ARS alcanzado. Nuevas apuestas bloqueadas automáticamente.');
+      reasons.push(`OBJECTIVE_REACHED_LOCKED: Objetivo de $${Number(st.targetCapital || this.targetCapital).toLocaleString('es-AR')} ARS alcanzado. Nuevas apuestas bloqueadas automáticamente.`);
     }
     const hasActiveOpenBet = Boolean(st.openBet && st.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES');
     if (hasActiveOpenBet) {
@@ -357,8 +581,9 @@ class ProspectiveLadderEngine {
     const state = this._loadState();
     const nowIso = new Date().toISOString();
 
+    this._assertOperable(state, input && input.ladderId ? input.ladderId : null);
     if (state.objectiveStatus === 'OBJECTIVE_REACHED' || state.currentCapital >= state.targetCapital) {
-      throw new Error('OBJECTIVE_REACHED_LOCKED: Meta de $10.000.000 ARS alcanzada. Nuevas apuestas bloqueadas.');
+      throw new Error(`OBJECTIVE_REACHED_LOCKED: Meta de $${Number(state.targetCapital || this.targetCapital).toLocaleString('es-AR')} ARS alcanzada. Nuevas apuestas bloqueadas.`);
     }
     const hasActiveOpenBet = Boolean(state.openBet && state.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES');
     if (hasActiveOpenBet) {
@@ -380,10 +605,11 @@ class ProspectiveLadderEngine {
 
     const stake = Number(state.currentCapital.toFixed(2));
     const potentialReturn = Number((stake * odds).toFixed(2));
-    const betId = `ladder_manual_${Date.now()}_step${state.currentStep}`;
+    const betId = `ladder_c${state.currentCycle || 1}_manual_${Date.now()}_step${state.currentStep}`;
 
     const bet = {
       betId,
+      ladderId: state.ladderId || null,
       cycle: state.currentCycle,
       step: state.currentStep,
       snapshotId: `manual_live_${Date.now()}`,
@@ -454,7 +680,8 @@ class ProspectiveLadderEngine {
     const stake = Number(state.currentCapital.toFixed(2));
     const potentialReturn = Number((stake * check.odds).toFixed(2));
     const bet = {
-      betId: `ladder_bet_${Date.now()}_${state.stepHistory.length + 1}`,
+      betId: `ladder_bet_c${state.currentCycle || 1}_${Date.now()}_${state.stepHistory.length + 1}`,
+      ladderId: state.ladderId || null,
       cycle: state.currentCycle,
       step: state.currentStep,
       snapshotId: snapshot.snapshotId,
@@ -502,6 +729,7 @@ class ProspectiveLadderEngine {
    */
   settleOpenBet(betId, settlementInput) {
     const state = this._loadState();
+    this._assertOperable(state, settlementInput && settlementInput.ladderId ? settlementInput.ladderId : null);
     const existing = state.stepHistory.find(h => h.betId === betId);
     if (existing) {
       return { settled: true, duplicate: true, record: existing, state: this.getState() };

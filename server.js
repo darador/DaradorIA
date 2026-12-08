@@ -32,6 +32,36 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // API Reto Escalera: Consulta independiente de ciclos (activo + archivados)
+  if (reqPath === '/api/ladder/cycles' && req.method === 'GET') {
+    res.writeHead(200, {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Access-Control-Allow-Origin': '*',
+      'Cache-Control': 'no-store, no-cache, must-revalidate'
+    });
+    try {
+      const { ProspectiveLadderEngine } = require('./engine/experimental/prospective/prospectiveLadderEngine');
+      const engine = new ProspectiveLadderEngine();
+      const urlParams = new URLSearchParams(req.url.split('?')[1] || '');
+      const ladderId = urlParams.get('ladderId');
+      if (ladderId) {
+        const found = engine.getLadderById(ladderId);
+        if (!found) {
+          res.writeHead(404, { 'Content-Type': 'application/json; charset=utf-8' });
+          res.end(JSON.stringify({ status: 'error', message: `Escalera "${ladderId}" no encontrada.` }));
+          return;
+        }
+        res.end(JSON.stringify({ status: 'ok', ladder: found }, null, 2));
+        return;
+      }
+      res.end(JSON.stringify({ status: 'ok', ladders: engine.listAllLadders() }, null, 2));
+    } catch (err) {
+      res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8' });
+      res.end(JSON.stringify({ status: 'error', message: err.message }));
+    }
+    return;
+  }
+
   // API Reto Escalera: Liquidación manual de la apuesta abierta
   if (reqPath === '/api/ladder/settle' && req.method === 'POST') {
     res.writeHead(200, {
@@ -78,6 +108,7 @@ const server = http.createServer((req, res) => {
 
         const nowIso = new Date().toISOString();
         const result = engine.settleOpenBet(betId, {
+          ladderId: payload.ladderId || null,
           confirmed: true,
           outcome: 'WON',
           settledAtUtc: nowIso,
@@ -177,6 +208,7 @@ const server = http.createServer((req, res) => {
 
         if (!betId) {
           const opened = engine.openManualBet({
+            ladderId: payload.ladderId || null,
             match: payload.match,
             competition: payload.competition || 'Manual',
             market: payload.market || 'Apuesta en Vivo',
@@ -191,6 +223,7 @@ const server = http.createServer((req, res) => {
         // 2. Liquidar inmediatamente como WON y exportar dashboard JSON
         const nowIso = payload.settledAtUtc || new Date().toISOString();
         const result = engine.settleOpenBet(betId, {
+          ladderId: payload.ladderId || null,
           confirmed: true,
           outcome: 'WON',
           settledAtUtc: nowIso,

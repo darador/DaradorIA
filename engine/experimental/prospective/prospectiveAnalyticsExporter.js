@@ -104,8 +104,14 @@ class ProspectiveAnalyticsExporter {
     const settleMap = new Map(settlements.map(s => [s.opportunityKey, s]));
     const chain = this.store.verifyChain();
     const ladderState = this.ladder.getState();
-    ladderState.eligibleOpportunities = this.ladder.getEligibleRankedOpportunities(prospectiveOnly);
-    ladderState.pendingLineupOpportunities = this.ladder.getPendingLineupOpportunities(prospectiveOnly);
+    const computedEligible = this.ladder.getEligibleRankedOpportunities(prospectiveOnly);
+    const computedPending = this.ladder.getPendingLineupOpportunities(prospectiveOnly);
+    if (computedEligible.length > 0 || !Array.isArray(ladderState.eligibleOpportunities) || ladderState.eligibleOpportunities.length === 0) {
+      ladderState.eligibleOpportunities = computedEligible;
+    }
+    if (computedPending.length > 0 || !Array.isArray(ladderState.pendingLineupOpportunities)) {
+      ladderState.pendingLineupOpportunities = computedPending;
+    }
     const historicalReplay = readJson(REPLAY_PATH, null);
 
     const overall = computeStats(prospectiveOnly, settleMap);
