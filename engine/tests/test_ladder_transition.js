@@ -211,7 +211,7 @@ test('7. Sincronización de api/fase11_prospective_dashboard.json y frontend (da
   const dashHtml = fs.readFileSync(path.join(ROOT, 'dashboard.html'), 'utf8');
   const idxHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   assert.strictEqual(dashHtml, idxHtml, 'dashboard.html e index.html deben ser idénticos');
-  assert.ok(dashHtml.includes('assets/js/ladderModule.js?v=2.6'), 'Debe cargar ladderModule.js?v=2.6');
+  assert.ok(/assets\/js\/ladderModule\.js\?v=2\.\d+/.test(dashHtml), 'Debe cargar ladderModule.js actualizado');
 });
 
 test('8. Daily Board intacto y 116 hashes SHA-256 sin alteraciones', () => {

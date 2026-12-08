@@ -48,7 +48,8 @@
     return `${datePart} · ${timePart} ART`;
   }
 
-  let activeTab = 'principal'; // 'principal' | 'oportunidades' | 'historial' | 'reglas'
+  let activeTab = 'principal'; // 'principal' | 'historial' | 'reglas'
+  let oppFilter = 'all'; // 'all' | 'eligible' | 'investigating' | 'rejected'
   let cachedPayload = null;
   let loadError = null;
   let uiNotice = null; // { type: 'ok' | 'err', text: string }
@@ -502,7 +503,7 @@
     return 50.5 + ratio * (100 - 50.5);
   }
 
-  // ================= FASE 1: HERO DE PROGRESO + BANDA EJECUTIVA =================
+  // ================= FASE 1: HERO CONSOLIDADO + 3 INDICADORES COMPACTOS =================
   function renderHero(l) {
     const av = getAvatar(currentAvatarId);
     const step = l.currentStep || 1;
@@ -511,7 +512,6 @@
     const target = Number(l.targetCapital ?? OFFICIAL.targetCapital);
     const multiplier = Number(l.targetMultiplier ?? (initialCap > 0 ? (target / initialCap).toFixed(0) : OFFICIAL.targetMultiplier));
     const ladderTitle = l.ladderName || 'EL CAMINO AL MILLÓN';
-    const reward = getMilestoneReward(step, target);
     const cap = Number(l.currentCapital ?? initialCap);
     const progress = computeRealProgressPct(l);
     const barWidthPct = computeMilestoneBarWidthPct(cap, initialCap, target);
@@ -522,72 +522,70 @@
     const isCompleted = l.objectiveStatus === 'OBJECTIVE_REACHED' || cap >= target;
     const targetCompactLabel = target >= 1000000 ? `$${(target / 1000000).toFixed(target % 1000000 === 0 ? 0 : 1)}M` : formatArsCompact(target);
     const archivedCount = (l.archivedLadders || []).length;
+    const wonStepsCount = (l.stepHistory || []).filter(h => h.status === 'WON' || h.outcome === 'WON').length;
 
     const confirmedLocal = !l.openBet && selectedProposal && selectedProposal.status === 'CONFIRMED';
     const committed = Number(l.committedStake ?? (l.openBet ? l.openBet.stake : (confirmedLocal ? (selectedProposal.stake || cap) : 0)));
     const profit = Number(l.cumulativeProfit ?? (cap - initialCap));
-    const minO = l.minOdds || OFFICIAL.minOdds;
-    const maxO = l.maxOdds || OFFICIAL.maxOdds;
+    const remaining = Math.max(0, target - cap);
 
     return `
-      <section class="climb-hero" aria-label="Progreso de ${ladderTitle}">
+      <section class="climb-hero climb-hero--compact" aria-label="Resumen de ${ladderTitle}">
         <div class="climb-hero-accent-line" aria-hidden="true"></div>
-        <div class="climb-hero-body">
-          <div class="climb-hero-top">
-            <div class="climb-player-block">
-              <button type="button" class="climb-avatar-trigger" onclick="window.LadderModule.toggleAvatarSelector()" title="Cambiar Avatar del Reto">
+        <div class="climb-hero-body climb-hero-body--compact">
+          <div class="climb-hero-top climb-hero-top--compact">
+            <div class="climb-player-block climb-player-block--compact">
+              <button type="button" class="climb-avatar-trigger climb-avatar-trigger--sm" onclick="window.LadderModule.toggleAvatarSelector()" title="Cambiar Avatar (${av.name})">
                 <img src="${av.img}" alt="${av.name}" class="climb-avatar-img">
                 <span class="climb-avatar-tag">${av.badge}</span>
               </button>
 
               <div class="climb-player-info">
                 <div class="climb-badges-row">
-                  <span class="climb-cycle-pill">● ${l.status === 'ACTIVE' ? 'ACTIVA' : (l.status || 'ACTIVA')} · Ciclo ${cycle} · Escalón ${step}</span>
-                  <span class="climb-rank-pill">★ ${reward.badge} · Meta ${multiplier}x</span>
+                  <span class="climb-cycle-pill">● ${l.status === 'ACTIVE' ? 'ACTIVA' : (l.status || 'ACTIVA')} · Ciclo ${cycle}</span>
+                  <span class="climb-rank-pill">Meta ${multiplier}x</span>
                   ${isCompleted ? '<span class="climb-complete-pill">✓ Objetivo Alcanzado</span>' : ''}
+                  ${archivedCount > 0 ? `<button type="button" class="climb-link-btn climb-link-inline" onclick="window.LadderModule.setTab('historial')">🏆 ${archivedCount} ganada${archivedCount > 1 ? 's' : ''}</button>` : ''}
                 </div>
-                <h2 class="climb-hero-title">
+                <h2 class="climb-hero-title climb-hero-title--compact">
                   <span>${ladderTitle}</span>
                   <span class="climb-hero-subtitle-tag">RETO ESCALERA</span>
                 </h2>
-                <div class="climb-player-meta">
-                  <span>Jugador activo: <strong style="color:var(--ds-fg);">${av.name}</strong> (${av.title})</span>
-                  <span>·</span>
-                  <button type="button" class="climb-link-btn" onclick="window.LadderModule.toggleAvatarSelector()">Cambiar avatar</button>
-                  ${archivedCount > 0 ? `<span>·</span><button type="button" class="climb-link-btn" onclick="window.LadderModule.setTab('historial')" style="color:#38B987;">Ver ${archivedCount} escalera${archivedCount > 1 ? 's' : ''} ganada${archivedCount > 1 ? 's' : ''}</button>` : ''}
-                </div>
               </div>
             </div>
 
             <div class="climb-hero-actions">
-              <button type="button" class="climb-btn climb-btn-gold" onclick="window.LadderModule.toggleFullLadderModal()">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
-                <span>Ver Mapa Completo (${targetCompactLabel})</span>
+              <button type="button" class="climb-btn climb-btn-gold climb-btn-sm" onclick="window.LadderModule.toggleFullLadderModal()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+                <span>Mapa (${targetCompactLabel})</span>
               </button>
-              <button type="button" class="climb-btn" onclick="window.LadderModule.reload()" title="Sincronizar estado persistido">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.reload()" title="Sincronizar estado persistido">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
                 <span>Sincronizar</span>
               </button>
             </div>
           </div>
 
-          <!-- Barra Protagonista hacia la Meta -->
-          <div class="climb-summit-box">
+          <!-- Bloque financiero consolidado: Capital actual + Objetivo + Progreso + Restante -->
+          <div class="climb-summit-box climb-summit-box--compact">
             <div class="climb-summit-header">
               <div class="climb-capital-display">
                 <span class="climb-capital-now">${formatArs(cap)}</span>
-                <span class="climb-capital-goal">de <strong>${formatArs(target)}</strong> (${multiplier}x)</span>
+                <span class="climb-capital-goal">de <strong>${formatArs(target)}</strong></span>
               </div>
-              <span class="climb-progress-pct-pill" title="Progreso compuesto por escalones: ${compoundPct.toFixed(1)}%">${progress.toFixed(2)}% hacia la cima</span>
+              <div class="climb-summit-right">
+                <span class="climb-remaining-inline">Restante: <strong>${formatArs(remaining)}</strong></span>
+                <span class="climb-progress-pct-pill" title="Progreso compuesto por escalones: ${compoundPct.toFixed(1)}%">${progress.toFixed(2)}%</span>
+              </div>
             </div>
 
-            <div class="climb-bar-track" role="progressbar" aria-valuenow="${progress.toFixed(2)}" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso hacia ${formatArs(target)}">
+            <div class="climb-bar-track climb-bar-track--slim" role="progressbar" aria-valuenow="${progress.toFixed(2)}" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso hacia ${formatArs(target)}">
               <div class="climb-bar-fill" style="width:${barWidthPct.toFixed(2)}%;"></div>
               <span class="climb-bar-tick" style="left:25.5%;" aria-hidden="true"></span>
               <span class="climb-bar-tick" style="left:50.5%;" aria-hidden="true"></span>
             </div>
 
-            <div class="climb-bar-markers">
+            <div class="climb-bar-markers climb-bar-markers--compact">
               <div class="climb-bar-marker ${cap >= initialCap ? 'reached' : ''}">
                 <span class="climb-bar-marker-dot"></span>
                 <span>${milestones.labels[0]}</span>
@@ -605,34 +603,21 @@
                 <span>${milestones.labels[3]}</span>
               </div>
             </div>
-
-            <div class="climb-summit-footer">
-              <span>Rango actual: <strong>${reward.title}</strong> (${reward.desc})</span>
-              <span>Escalones completados: <strong style="font-family:var(--ds-font-mono); color:var(--ds-success);">${(l.stepHistory || []).filter(h => h.status === 'WON' || h.outcome === 'WON').length}</strong> · Restante a la cima: <strong style="font-family:var(--ds-font-mono); color:#F3D48B;">${formatArs(Math.max(0, target - cap))}</strong></span>
-            </div>
           </div>
         </div>
 
-        <!-- Banda Ejecutiva Unificada de Métricas Financieras -->
-        <div class="climb-metrics-band">
+        <!-- 3 Indicadores Compactos sin redundancia -->
+        <div class="climb-metrics-band climb-metrics-band--three">
           <div class="climb-metric-cell">
-            <span class="climb-metric-lbl">Capital Inicial</span>
-            <span class="climb-metric-val">${formatArs(initialCap)}</span>
+            <span class="climb-metric-lbl">Escalón Actual</span>
+            <span class="climb-metric-val gold">Escalón ${step} <span class="climb-metric-sub">· ${wonStepsCount} ganados</span></span>
           </div>
           <div class="climb-metric-cell">
-            <span class="climb-metric-lbl">Capital Actual</span>
-            <span class="climb-metric-val pos">${formatArs(cap)}</span>
-          </div>
-          <div class="climb-metric-cell">
-            <span class="climb-metric-lbl">Objetivo (${multiplier}x)</span>
-            <span class="climb-metric-val gold">${formatArs(target)}</span>
-          </div>
-          <div class="climb-metric-cell">
-            <span class="climb-metric-lbl">En Apuesta Activa</span>
+            <span class="climb-metric-lbl">Comprometido Activo</span>
             <span class="climb-metric-val ${committed > 0 ? 'gold' : ''}">${formatArs(committed)}</span>
           </div>
           <div class="climb-metric-cell">
-            <span class="climb-metric-lbl">Beneficio Ciclo</span>
+            <span class="climb-metric-lbl">Beneficio Neto Ciclo</span>
             <span class="climb-metric-val ${profit >= 0 ? 'pos' : 'neg'}">${profit >= 0 ? '+' : ''}${formatArs(profit)}</span>
           </div>
         </div>
@@ -640,7 +625,7 @@
     `;
   }
 
-  // ================= FASE 2 & 3: ESCALERA ASCENDENTE + PANEL ACTIVO =================
+  // ================= FASE 2: ESCALERA ASCENDENTE COMPACTA =================
   function renderVisualStairs(l) {
     const currentStep = l.currentStep || 1;
     const route = buildProgressionRoute(l);
@@ -661,11 +646,11 @@
     const wonBanner = lastWonStepAnim ? `
       <div class="climb-victory-banner">
         <div>
-          <div style="font-family:var(--ds-font-display); font-size:15px; font-weight:700; color:#38B987;">
+          <div style="font-family:var(--ds-font-display); font-size:14px; font-weight:700; color:#38B987;">
             ✓ ¡Escalón ${lastWonStepAnim} conquistado con éxito!
           </div>
-          <div style="font-size:12.5px; color:var(--ds-muted); margin-top:2px;">
-            Capital acumulado actualizado y avance directo al <strong style="color:var(--ds-fg);">Escalón ${currentStep}</strong>.
+          <div style="font-size:12px; color:var(--ds-muted); margin-top:2px;">
+            Capital acumulado actualizado · Avance al <strong style="color:var(--ds-fg);">Escalón ${currentStep}</strong>.
           </div>
         </div>
         <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.dismissWonAnim()">Cerrar</button>
@@ -673,42 +658,38 @@
     ` : '';
 
     const stairsHtml = `
-      <div class="climb-stairs-stage">
-        <div class="climb-stairs-grid">
+      <div class="climb-stairs-stage climb-stairs-stage--compact">
+        <div class="climb-stairs-grid climb-stairs-grid--compact">
           ${visibleSteps.map((st, idx) => {
             const isWon = st.state === 'won';
             const isActive = st.state === 'active';
-            const isFuture = st.state === 'future';
             const isSelected = activeDetailStep === st.step;
             const stateClass = isWon ? 'is-won' : (isActive ? 'is-active' : 'is-future');
-            const risePx = idx * 14;
+            const risePx = idx * 6;
 
             const badgeHtml = isWon
               ? `<span class="climb-rung-state won">✓ Ganado</span>`
               : (isActive
                 ? `<span class="climb-rung-state active"><span class="climb-beacon"></span>Activo</span>`
-                : `<span class="climb-rung-state future">${st.isSummit ? '★ Cima' : 'Próximo'}</span>`);
+                : `<span class="climb-rung-state future">${st.isSummit ? '★ Cima' : 'Futuro'}</span>`);
 
             return `
               <div class="climb-rung-col ${stateClass}">
                 ${isActive ? `
-                  <div class="climb-player-marker" title="Tu posición actual en la escalera">
+                  <div class="climb-player-marker climb-player-marker--sm" title="Escalón activo">
                     <img src="${av.img}" alt="${av.name}">
-                    <span>Estás aquí</span>
+                    <span>Activo</span>
                   </div>
                 ` : ''}
-                <button type="button" class="climb-rung ${stateClass} ${isSelected ? 'is-selected' : ''}" onclick="window.LadderModule.toggleStepDetail(${st.step})">
+                <button type="button" class="climb-rung climb-rung--compact ${stateClass} ${isSelected ? 'is-selected' : ''}" onclick="window.LadderModule.toggleStepDetail(${st.step})">
                   <div class="climb-rung-head">
-                    <span class="climb-rung-num">Escalón ${st.step}</span>
+                    <span class="climb-rung-num">E${st.step}</span>
                     ${badgeHtml}
                   </div>
-                  <div>
-                    <div class="climb-rung-cap-lbl">${isWon ? 'Alcanzado' : (isActive ? 'Disponible' : 'Entrada prev.')}</div>
-                    <div class="climb-rung-cap">${formatArsCompact(isWon ? st.potentialCapital : st.capital)}</div>
-                  </div>
+                  <div class="climb-rung-cap">${formatArsCompact(st.capital)}</div>
                   <div class="climb-rung-foot">
-                    <span>${isWon ? 'Ganancia' : 'Objetivo'}</span>
-                    <strong>${isWon ? '+' + formatArsCompact(st.potentialProfit) : formatArsCompact(st.potentialCapital)}</strong>
+                    <span>Salida</span>
+                    <strong>${formatArsCompact(st.potentialCapital)}</strong>
                   </div>
                 </button>
                 <div class="climb-rung-riser" style="--rung-rise:${risePx}px;" aria-hidden="true"></div>
@@ -724,20 +705,19 @@
     const detailHtml = renderStepDetailPanel(l, selectedNode);
 
     return `
-      <section class="climb-stairs-panel" aria-label="Escalera visual ascendente">
+      <section class="climb-stairs-panel climb-stairs-panel--compact" aria-label="Escalera visual ascendente">
         <div class="climb-panel-head">
           <div class="climb-panel-title-wrap">
             <h3 class="climb-panel-title">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D5A64B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
-              <span>Escalera Ascendente — Escalones ${visibleSteps[0]?.step || 1} al ${visibleSteps[visibleSteps.length - 1]?.step || currentStep}</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D5A64B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              <span>Escalera Ascendente · E${visibleSteps[0]?.step || 1}–E${visibleSteps[visibleSteps.length - 1]?.step || currentStep}</span>
             </h3>
-            <span class="climb-panel-sub">Hacé clic en cualquier peldaño para inspeccionar su desafío, pick o resultado histórico.</span>
           </div>
 
           <div class="climb-stairs-controls">
-            <button type="button" class="climb-btn climb-btn-sm" ${!canPrev ? 'disabled' : ''} onclick="window.LadderModule.shiftStairsWindow(-3)">← Anteriores</button>
-            <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">Escalón ${currentStep}</button>
-            <button type="button" class="climb-btn climb-btn-sm" ${!canNext ? 'disabled' : ''} onclick="window.LadderModule.shiftStairsWindow(3)">Siguientes →</button>
+            <button type="button" class="climb-btn climb-btn-sm" ${!canPrev ? 'disabled' : ''} onclick="window.LadderModule.shiftStairsWindow(-3)">← Ant.</button>
+            <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">E${currentStep}</button>
+            <button type="button" class="climb-btn climb-btn-sm" ${!canNext ? 'disabled' : ''} onclick="window.LadderModule.shiftStairsWindow(3)">Sig. →</button>
           </div>
         </div>
 
@@ -751,24 +731,20 @@
   function renderStepDetailPanel(l, node) {
     if (!node) return '';
     const currentStep = l.currentStep || 1;
-    const cycle = l.currentCycle || 1;
     const targetOdds = Number((l.referenceOdds || OFFICIAL.targetOdds || 1.20).toFixed(2));
-    const nowMs = Date.now();
-    const isFuture = item => !item.kickoffUtc || new Date(item.kickoffUtc).getTime() > nowMs;
-    const oppCount = (l.eligibleOpportunities || []).filter(isFuture).length;
 
-    // CASO 1: ESCALÓN ACTIVO (PANEL DE DESAFÍO)
+    // CASO 1: ESCALÓN ACTIVO (sin duplicar los KPIs ya mostrados en el Hero)
     if (node.state === 'active') {
       const bet = l.openBet;
 
       if (l.objectiveStatus === 'OBJECTIVE_REACHED') {
         return `
-          <div class="climb-detail-card is-won">
+          <div class="climb-detail-card is-won climb-detail-card--slim">
             <div class="climb-detail-top">
               <div>
                 <span class="climb-detail-kicker won">★ Objetivo Alcanzado</span>
                 <h4 class="climb-detail-heading">Meta de ${formatArs(l.targetCapital)} conquistada</h4>
-                <p class="climb-detail-copy">Nuevas apuestas bloqueadas automáticamente. Capital final preservado: <strong>${formatArs(l.currentCapital)}</strong>.</p>
+                <p class="climb-detail-copy">Nuevas apuestas bloqueadas automáticamente. Capital preservado: <strong>${formatArs(l.currentCapital)}</strong>.</p>
               </div>
             </div>
           </div>
@@ -777,42 +753,18 @@
 
       if (bet) {
         return `
-          <div class="climb-detail-card is-active">
+          <div class="climb-detail-card is-active climb-detail-card--slim">
             <div class="climb-detail-top">
               <div>
-                <span class="climb-detail-kicker active">Escalón ${bet.step} · Ciclo ${bet.cycle} · Apuesta Activa</span>
+                <span class="climb-detail-kicker active">Apuesta Activa · Escalón ${bet.step}</span>
                 <h4 class="climb-detail-heading">${bet.match}</h4>
-                <p class="climb-detail-copy">Selección: <strong style="color:#F3D48B;">${bet.selection}</strong> — ${bet.market}${bet.line ? ' · ' + bet.line : ''} · ${bet.competition || 'Competición oficial'}</p>
+                <p class="climb-detail-copy"><strong style="color:#F3D48B;">${bet.selection}</strong> · ${bet.market}${bet.line ? ' (' + bet.line + ')' : ''} · <strong style="font-family:var(--ds-font-mono); color:#F3D48B;">@${Number(bet.odds).toFixed(2)}</strong> · Retorno potencial <strong style="font-family:var(--ds-font-mono); color:#38B987;">${formatArs(bet.potentialReturn)}</strong></p>
               </div>
-              <span style="font-family:var(--ds-font-mono); font-size:11px; color:var(--ds-muted);">ID: ${bet.betId}</span>
-            </div>
-
-            <div class="climb-detail-stats-grid">
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Cuota Oficial</span>
-                <span class="climb-detail-stat-val gold">@${Number(bet.odds).toFixed(2)}</span>
-              </div>
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Capital en Juego</span>
-                <span class="climb-detail-stat-val">${formatArs(bet.stake)}</span>
-              </div>
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Retorno Potencial</span>
-                <span class="climb-detail-stat-val green">${formatArs(bet.potentialReturn)}</span>
-              </div>
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Elena / Riesgo</span>
-                <span class="climb-detail-stat-val green">✓ ${bet.elenaDecision || 'APROBADO'}</span>
-              </div>
-            </div>
-
-            <div class="climb-detail-actions">
               <div class="climb-detail-btn-group">
-                <button type="button" class="climb-btn climb-btn-primary" onclick="window.LadderModule.requestManualSettleWon('${bet.betId}')">
-                  ✓ Marcar Escalón como GANADO
+                <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.requestManualSettleWon('${bet.betId}')">
+                  ✓ Marcar Escalón GANADO
                 </button>
               </div>
-              <span style="font-size:12px; color:var(--ds-muted);">Al confirmar victoria se acredita el retorno y avanzás automáticamente al <strong style="color:var(--ds-fg);">Escalón ${bet.step + 1}</strong>.</span>
             </div>
           </div>
         `;
@@ -823,107 +775,50 @@
         const cap = selectedProposal.stake ?? l.currentCapital ?? OFFICIAL.initialCapital;
         const potReturn = selectedProposal.potentialReturn ?? Number((cap * Number(selectedProposal.odds)).toFixed(2));
         return `
-          <div class="climb-detail-card ${isConfirmed ? 'is-won' : 'is-active'}">
+          <div class="climb-detail-card ${isConfirmed ? 'is-won' : 'is-active'} climb-detail-card--slim">
             <div class="climb-detail-top">
               <div>
                 <span class="climb-detail-kicker ${isConfirmed ? 'won' : 'active'}">
-                  ${isConfirmed ? `✓ Apuesta Confirmada · Escalón ${currentStep}` : `Pick Seleccionado · Pendiente de Confirmación`}
+                  ${isConfirmed ? `✓ APROBADA · Escalón ${currentStep}` : `Selección en Revisión · Escalón ${currentStep}`}
                 </span>
                 <h4 class="climb-detail-heading">${selectedProposal.match}</h4>
                 <p class="climb-detail-copy">
-                  <strong style="color:#F3D48B;">${selectedProposal.selection}</strong> — ${selectedProposal.market}${selectedProposal.line ? ' · ' + selectedProposal.line : ''} · ${formatKickoffArt(selectedProposal.kickoffUtc)}
+                  <strong style="color:#F3D48B;">${selectedProposal.selection}</strong> · ${selectedProposal.market} · <strong style="font-family:var(--ds-font-mono);">@${Number(selectedProposal.odds).toFixed(2)}</strong> · EV <strong style="color:#38B987;">+${selectedProposal.expectedValuePct}%</strong> · Salida <strong style="font-family:var(--ds-font-mono); color:#38B987;">${formatArs(potReturn)}</strong>
                 </p>
               </div>
-              <span style="font-family:var(--ds-font-mono); font-size:11px; color:var(--ds-muted);">Elena: ${selectedProposal.elenaDecision || 'APROBADO'}</span>
-            </div>
-
-            <div class="climb-detail-stats-grid">
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Cuota</span>
-                <span class="climb-detail-stat-val gold">@${Number(selectedProposal.odds).toFixed(2)}</span>
-              </div>
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Valor Esperado</span>
-                <span class="climb-detail-stat-val green">+${selectedProposal.expectedValuePct}%</span>
-              </div>
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">${isConfirmed ? 'Capital Comprometido' : 'Capital Previsto'}</span>
-                <span class="climb-detail-stat-val">${formatArs(cap)}</span>
-              </div>
-              <div class="climb-detail-stat">
-                <span class="climb-detail-stat-lbl">Retorno Potencial</span>
-                <span class="climb-detail-stat-val green">${formatArs(potReturn)}</span>
-              </div>
-            </div>
-
-            <div class="climb-detail-actions">
               <div class="climb-detail-btn-group">
-                ${isConfirmed ? '' : '<button type="button" class="climb-btn climb-btn-primary" onclick="window.LadderModule.confirmSelection()">✓ Confirmar selección</button>'}
-                <button type="button" class="climb-btn climb-btn-danger" onclick="window.LadderModule.cancelSelection()">✕ Liberar selección</button>
-                <button type="button" class="climb-btn" onclick="window.LadderModule.backToOpportunities()">Ver otras oportunidades</button>
+                ${isConfirmed ? `<button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.openManualBetModalWith('${selectedProposal.snapshotId}')">Abrir / Liquidar</button>` : '<button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.confirmSelection()">✓ Aprobar selección</button>'}
+                <button type="button" class="climb-btn climb-btn-danger climb-btn-sm" onclick="window.LadderModule.cancelSelection()">✕ Liberar</button>
               </div>
-              <span style="font-size:12px; color:var(--ds-muted);">${isConfirmed ? 'Selección confirmada para este escalón.' : 'El capital todavía no está comprometido hasta confirmar.'}</span>
             </div>
           </div>
         `;
       }
 
-      // Estado listo para conquistar (sin apuesta abierta)
+      // Barra operativa compacta de 1 línea (evita duplicar Capital Disponible ya visible en el Hero)
       const capAvail = Number(l.currentCapital ?? OFFICIAL.initialCapital);
       const stepTarget = Number((capAvail * targetOdds).toFixed(2));
       const diffNeeded = Number((stepTarget - capAvail).toFixed(2));
 
       return `
-        <div class="climb-detail-card is-active">
-          <div class="climb-detail-top">
-            <div>
-              <span class="climb-detail-kicker active">Desafío Activo · Ciclo ${cycle}</span>
-              <h4 class="climb-detail-heading">ESCALÓN ${currentStep} — TU PRÓXIMO DESAFÍO</h4>
-              <p class="climb-detail-copy">
-                Tenés <strong style="color:#38B987; font-family:var(--ds-font-mono);">${formatArs(capAvail)}</strong> disponibles para conquistar este nivel y avanzar al Escalón ${currentStep + 1}.
-              </p>
-            </div>
-            <span style="font-family:var(--ds-font-mono); font-size:11.5px; color:#F3D48B;">${oppCount} oportunidades elegibles hoy</span>
+        <div class="climb-op-strip">
+          <div class="climb-op-strip-info">
+            <span class="climb-detail-kicker active" style="margin:0;">Escalón ${currentStep} Listo</span>
+            <span class="climb-op-strip-text">
+              Meta nivel (@${targetOdds.toFixed(2)}): <strong style="font-family:var(--ds-font-mono); color:#F3D48B;">${formatArs(stepTarget)}</strong>
+              <span style="color:#38B987; font-family:var(--ds-font-mono);">(+${formatArsCompact(diffNeeded)})</span>
+              <span class="climb-op-strip-rule">· Rango ${(l.minOdds || OFFICIAL.minOdds).toFixed(2)}–${(l.maxOdds || OFFICIAL.maxOdds).toFixed(2)}</span>
+            </span>
           </div>
-
-          <div class="climb-detail-stats-grid">
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Capital Disponible</span>
-              <span class="climb-detail-stat-val">${formatArs(capAvail)}</span>
-            </div>
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Objetivo del Nivel (@${targetOdds.toFixed(2)})</span>
-              <span class="climb-detail-stat-val gold">${formatArs(stepTarget)}</span>
-            </div>
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Ganancia Objetivo</span>
-              <span class="climb-detail-stat-val green">+${formatArs(diffNeeded)}</span>
-            </div>
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Estado Actual</span>
-              <span class="climb-detail-stat-val">Listo para jugar</span>
-            </div>
-          </div>
-
-          <div class="climb-detail-actions">
-            <div class="climb-detail-btn-group">
-              <button type="button" class="climb-btn climb-btn-primary" onclick="window.LadderModule.setTab('oportunidades')">
-                Consultar Oportunidades (${oppCount})
-              </button>
-              <button type="button" class="climb-btn climb-btn-gold" onclick="window.LadderModule.openManualBetModal()">
-                Cargar Pick en Vivo
-              </button>
-              <button type="button" class="climb-btn" onclick="window.LadderModule.openDirectSettleModal(${currentStep})">
-                Liquidar Escalón Manual
-              </button>
-            </div>
-            <span style="font-size:12px; color:var(--ds-muted);">Regla activa: 1 apuesta a la vez · Rango ${(l.minOdds || OFFICIAL.minOdds).toFixed(2)}–${(l.maxOdds || OFFICIAL.maxOdds).toFixed(2)}</span>
+          <div class="climb-detail-btn-group">
+            <button type="button" class="climb-btn climb-btn-gold climb-btn-sm" onclick="window.LadderModule.openManualBetModal()">+ Cargar Pick en Vivo</button>
+            <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.openDirectSettleModal(${currentStep})">Liquidar Manual</button>
           </div>
         </div>
       `;
     }
 
-    // CASO 2: ESCALÓN CONQUISTADO (HISTÓRICO REAL)
+    // CASO 2: ESCALÓN CONQUISTADO (HISTÓRICO REAL — inspección compacta)
     if (node.state === 'won') {
       const h = node.histItem;
       const capBefore = h ? (h.capBefore ?? h.stake ?? node.capital) : node.capital;
@@ -931,72 +826,36 @@
       const profit = h ? (h.profitDelta ?? (capAfter - capBefore)) : node.potentialProfit;
 
       return `
-        <div class="climb-detail-card is-won">
+        <div class="climb-detail-card is-won climb-detail-card--slim">
           <div class="climb-detail-top">
             <div>
-              <span class="climb-detail-kicker won">✓ Escalón ${node.step} · Conquistado (${h ? (h.status || 'WON') : 'WON'})</span>
+              <span class="climb-detail-kicker won">✓ Escalón ${node.step} · Conquistado</span>
               <h4 class="climb-detail-heading">${h ? h.match : 'Escalón completado'}</h4>
               <p class="climb-detail-copy">
-                ${h ? `Pick: <strong style="color:#38B987;">${h.selection}</strong> — ${h.market || ''}${h.line ? ' · ' + h.line : ''}` : 'Nivel registrado en el ciclo actual.'}
-                ${h && h.settledAtUtc ? ' · Liquidado: ' + formatKickoffArt(h.settledAtUtc) : ''}
+                ${h ? `<strong style="color:#38B987;">${h.selection}</strong> · ${h.market || ''} @<strong>${Number(h.odds || node.targetOdds).toFixed(2)}</strong> · ` : ''}
+                ${formatArs(capBefore)} → <strong style="color:#38B987;">${formatArs(capAfter)}</strong> (+${formatArs(profit)})
+                ${h && h.settledAtUtc ? ' · ' + formatKickoffArt(h.settledAtUtc) : ''}
               </p>
             </div>
-            <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">Volver al Escalón ${currentStep}</button>
-          </div>
-
-          <div class="climb-detail-stats-grid">
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Capital Inicial</span>
-              <span class="climb-detail-stat-val">${formatArs(capBefore)}</span>
-            </div>
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Capital Logrado</span>
-              <span class="climb-detail-stat-val green">${formatArs(capAfter)}</span>
-            </div>
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Beneficio Obtenido</span>
-              <span class="climb-detail-stat-val green">+${formatArs(profit)}</span>
-            </div>
-            <div class="climb-detail-stat">
-              <span class="climb-detail-stat-lbl">Cuota · Tipo</span>
-              <span class="climb-detail-stat-val gold">@${Number(h ? h.odds : node.targetOdds).toFixed(2)} · ${h && h.settlementType ? h.settlementType : 'OFICIAL'}</span>
-            </div>
+            <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">Volver a E${currentStep}</button>
           </div>
         </div>
       `;
     }
 
-    // CASO 3: ESCALÓN FUTURO (PRÓXIMO DESAFÍO)
-    const futureReward = getMilestoneReward(node.step, l.targetCapital);
+    // CASO 3: ESCALÓN FUTURO (inspección discreta)
     const targetDisplay = formatArs(l.targetCapital || OFFICIAL.targetCapital);
     return `
-      <div class="climb-detail-card is-future">
+      <div class="climb-detail-card is-future climb-detail-card--slim">
         <div class="climb-detail-top">
           <div>
-            <span class="climb-detail-kicker future">Escalón ${node.step} · Próximo Desafío</span>
-            <h4 class="climb-detail-heading">${node.isSummit ? `Cima del Desafío — Objetivo ${targetDisplay}` : `Nivel ${node.step} en la ruta del interés compuesto`}</h4>
-            <p class="climb-detail-copy">Rango en este nivel: <strong>${futureReward.badge}</strong> (${futureReward.title}). Completá los escalones previos para desbloquearlo.</p>
+            <span class="climb-detail-kicker future">Escalón ${node.step} · Proyección Futura</span>
+            <h4 class="climb-detail-heading">${node.isSummit ? `Cima del Desafío — ${targetDisplay}` : `Nivel ${node.step} proyectado (@${Number(node.targetOdds).toFixed(2)})`}</h4>
+            <p class="climb-detail-copy">
+              Entrada prevista: <strong>${formatArs(node.capital)}</strong> → Salida: <strong style="color:#F3D48B;">${formatArs(node.potentialCapital)}</strong> (<span style="color:#38B987;">+${formatArs(node.potentialProfit)}</span>)
+            </p>
           </div>
-          <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">Volver al Escalón ${currentStep}</button>
-        </div>
-
-        <div class="climb-detail-stats-grid">
-          <div class="climb-detail-stat">
-            <span class="climb-detail-stat-lbl">Capital Entrada Previsto</span>
-            <span class="climb-detail-stat-val">${formatArs(node.capital)}</span>
-          </div>
-          <div class="climb-detail-stat">
-            <span class="climb-detail-stat-lbl">Objetivo Proyectado</span>
-            <span class="climb-detail-stat-val gold">${formatArs(node.potentialCapital)}</span>
-          </div>
-          <div class="climb-detail-stat">
-            <span class="climb-detail-stat-lbl">Ganancia Estimada</span>
-            <span class="climb-detail-stat-val green">+${formatArs(node.potentialProfit)}</span>
-          </div>
-          <div class="climb-detail-stat">
-            <span class="climb-detail-stat-lbl">Cuota de Referencia</span>
-            <span class="climb-detail-stat-val">@${Number(node.targetOdds).toFixed(2)}</span>
-          </div>
+          <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">Volver a E${currentStep}</button>
         </div>
       </div>
     `;
@@ -1049,155 +908,317 @@
       `;
     }
 
-    const lastSettle = l.lastSettlement
-      ? `<div style="font-size:12px; color:var(--ds-muted); padding:0 4px;">
-           <strong style="color:var(--ds-fg);">Última conquista registrada:</strong> Escalón ${l.lastSettlement.step} · ${l.lastSettlement.match} (${l.lastSettlement.status}) · Capital alcanzado: <strong style="font-family:var(--ds-font-mono); color:#38B987;">${formatArs(l.lastSettlement.capAfter)}</strong>
-         </div>`
-      : '';
-
-    return noticeHtml + renderVisualStairs(l) + renderRanksPanel(l) + lastSettle;
+    return noticeHtml + renderVisualStairs(l) + renderOportunidades(l);
   }
 
-  // ================= FASE 3B: OPORTUNIDADES DEL RETO =================
+  // Cruza datos reales del Daily Board ya cargados en memoria (sin inventar datos)
+  function findRelatedDailyPick(opp) {
+    try {
+      const picks = (global.EMBEDDED_PICKS_DATA && Array.isArray(global.EMBEDDED_PICKS_DATA.top_picks))
+        ? global.EMBEDDED_PICKS_DATA.top_picks
+        : [];
+      if (!opp || picks.length === 0) return null;
+      const mNorm = String(opp.match || '').toLowerCase();
+      const sNorm = String(opp.selection || '').toLowerCase();
+      return picks.find(p => {
+        if (!p || !p.match) return false;
+        const sameMatch = String(p.match).toLowerCase() === mNorm;
+        if (!sameMatch) return false;
+        const pPlayer = String(p.player || '').toLowerCase().split('(')[0].trim();
+        const pTeam = String(p.team || '').toLowerCase();
+        return (pPlayer && sNorm.includes(pPlayer)) || (pTeam && sNorm.includes(pTeam));
+      }) || null;
+    } catch {
+      return null;
+    }
+  }
+
+  function resolveOpportunityState(item, l) {
+    const isOpenBet = Boolean(l.openBet && (
+      (l.openBet.snapshotId && l.openBet.snapshotId === item.snapshotId) ||
+      (l.openBet.opportunityKey && l.openBet.opportunityKey === item.opportunityKey)
+    ));
+    const isConfirmedSel = Boolean(selectedProposal && selectedProposal.status === 'CONFIRMED' && selectedProposal.snapshotId === item.snapshotId);
+    const isPendingSel = Boolean(selectedProposal && selectedProposal.status !== 'CONFIRMED' && selectedProposal.snapshotId === item.snapshotId);
+
+    if (isOpenBet || isConfirmedSel) {
+      return { code: 'APROBADA', label: 'APROBADA', cls: 'is-approved', detail: isOpenBet ? 'Apuesta activa en el escalón vigente' : 'Aprobada y confirmada manualmente para el escalón' };
+    }
+    if (item._sourceState === 'REJECTED') {
+      return { code: 'RECHAZADA', label: 'RECHAZADA', cls: 'is-rejected', detail: (item.reasons && item.reasons.length) ? item.reasons.join(' · ') : 'Descartada por criterios del motor o Risk Manager' };
+    }
+    if (item._sourceState === 'INVESTIGATING' || isPendingSel) {
+      return { code: 'EN INVESTIGACIÓN', label: 'EN INVESTIGACIÓN', cls: 'is-investigating', detail: isPendingSel ? 'Seleccionada para revisión — pendiente de confirmación final' : 'Esperando confirmación oficial de alineación (T-60)' };
+    }
+    if (item._sourceState === 'DETECTED') {
+      return { code: 'DETECTADA', label: 'DETECTADA', cls: 'is-detected', detail: 'Detectada por el motor — pendiente de evaluación completa' };
+    }
+    return { code: 'ELEGIBLE', label: 'ELEGIBLE', cls: 'is-eligible', detail: 'Cumple reglas del motor, Elena y Risk Manager — pendiente de aprobación manual' };
+  }
+
+  // ================= FASE 3: OPORTUNIDADES PARA EL PRÓXIMO ESCALÓN (EN PANTALLA PRINCIPAL) =================
   function renderOportunidades(l) {
     const minO = l.minOdds || OFFICIAL.minOdds;
     const maxO = l.maxOdds || OFFICIAL.maxOdds;
     const minEv = l.minEvPct || OFFICIAL.minEvPct;
     const currentCap = Number(l.currentCapital ?? OFFICIAL.initialCapital);
-    const cov = l.searchCoverageByMarket || null;
-
-    let covHtml = '';
-    if (cov && Object.keys(cov).length > 0) {
-      covHtml = `
-        <div class="climb-cov-strip">
-          <strong style="color:var(--ds-muted);">Cobertura por mercado:</strong>
-          ${Object.entries(cov).map(([mkt, info]) => `
-            <span class="climb-cov-chip">
-              <span>${mkt}</span>
-              <span style="font-family:var(--ds-font-mono); color:var(--ds-muted);">${info.eligibleCount}/${info.opportunitiesAnalyzed}</span>
-              <span style="font-size:10px; font-weight:700; color:${info.status === 'ELIGIBLE_FOUND' ? '#38B987' : (info.status === 'ONLY_REJECTED' ? '#D5A64B' : 'var(--ds-muted)')};">${info.status === 'ELIGIBLE_FOUND' ? 'Elegibles' : (info.status === 'ONLY_REJECTED' ? 'Descartadas' : 'Sin flujo')}</span>
-            </span>
-          `).join('')}
-        </div>
-      `;
-    }
+    const currentStep = l.currentStep || 1;
+    const cov = l.searchCoverageByMarket || {};
 
     const nowOppsMs = Date.now();
     const isUpcoming = item => !item.kickoffUtc || new Date(item.kickoffUtc).getTime() > nowOppsMs;
     const rawOpps = (l.eligibleOpportunities && l.eligibleOpportunities.length > 0)
       ? l.eligibleOpportunities
       : (l.opportunities || []);
-    const eligible = rawOpps.filter(e => isUpcoming(e) &&
-      Number.isFinite(Number(e.odds)) && Number(e.odds) >= minO && Number(e.odds) <= maxO &&
-      (e.expectedValuePct == null || Number(e.expectedValuePct) >= (minEv > 3 ? 0.5 : minEv))
-    );
-    const pendingLineup = (l.pendingLineupOpportunities || []).filter(e => isUpcoming(e) &&
-      Number.isFinite(Number(e.odds)) && Number(e.odds) >= minO && Number(e.odds) <= maxO
-    );
-    const discardedCount = Math.max(0, (l.evaluatedOpportunities || []).length - eligible.length - pendingLineup.length);
 
-    if (eligible.length === 0 && pendingLineup.length === 0) {
-      return covHtml + `
-        <div class="climb-detail-card is-future">
-          <span class="climb-detail-kicker future">Esperando Oportunidad Válida</span>
-          <h4 class="climb-detail-heading">Sin candidatos vigentes en este momento</h4>
-          <p class="climb-detail-copy">
-            Ninguna oportunidad actual cumple simultáneamente las reglas oficiales (cuota <strong>${minO.toFixed(2)}–${maxO.toFixed(2)}</strong>, <strong>EV ≥ +${minEv}%</strong>, Elena APROBADO y sin veto). Podés cargar un pick en vivo desde el panel del Escalón ${l.currentStep || 1}.
-          </p>
-        </div>
-      `;
-    }
+    // Mantener el orden exacto de calidad del motor existente (rank / compositeScore), sin inventar rankings nuevos
+    const eligible = rawOpps
+      .filter(e => isUpcoming(e) &&
+        Number.isFinite(Number(e.odds)) && Number(e.odds) >= minO && Number(e.odds) <= maxO &&
+        (e.expectedValuePct == null || Number(e.expectedValuePct) >= (minEv > 3 ? 0.5 : minEv))
+      )
+      .slice()
+      .sort((a, b) => {
+        if (a.rank != null && b.rank != null) return Number(a.rank) - Number(b.rank);
+        return Number(b.compositeScore ?? b.safetyScore ?? 0) - Number(a.compositeScore ?? a.safetyScore ?? 0);
+      })
+      .map(e => ({ ...e, _sourceState: 'ELIGIBLE' }));
 
-    const allRows = [
-      ...eligible.map(e => ({ ...e, isPendingLineup: false })),
-      ...pendingLineup.map(p => ({ ...p, isPendingLineup: true }))
-    ].sort((a, b) => {
-      if (a.isPendingLineup !== b.isPendingLineup) return a.isPendingLineup ? 1 : -1;
-      const sa = Number(a.safetyScore ?? (a.modelProbability ? Math.round(Number(a.modelProbability) * 100) : 0));
-      const sb = Number(b.safetyScore ?? (b.modelProbability ? Math.round(Number(b.modelProbability) * 100) : 0));
-      return sb - sa;
+    const investigating = (l.pendingLineupOpportunities || [])
+      .filter(e => isUpcoming(e) && Number.isFinite(Number(e.odds)) && Number(e.odds) >= minO && Number(e.odds) <= maxO)
+      .map(e => ({ ...e, _sourceState: 'INVESTIGATING' }));
+
+    const rejected = (l.evaluatedOpportunities || [])
+      .filter(e => e && e.enteredLadder === false)
+      .slice(-8)
+      .reverse()
+      .map((e, idx) => ({
+        snapshotId: e.snapshotId || `rej_${idx}`,
+        opportunityKey: e.opportunityKey || `rej_key_${idx}`,
+        match: e.match || 'Evento evaluado',
+        competition: e.competition || 'Evaluación previa',
+        market: e.market || 'Mercado',
+        selection: e.selection || '—',
+        odds: e.odds,
+        expectedValuePct: e.evPct ?? null,
+        elenaDecision: 'RECHAZADO',
+        riskManagerDecision: 'DESCARTE_REGLAS',
+        reasons: e.reasons || [],
+        _sourceState: 'REJECTED'
+      }));
+
+    const coverageAnalyzed = Object.values(cov).reduce((sum, info) => sum + Number(info?.opportunitiesAnalyzed || 0), 0);
+    const detectedCount = Math.max(eligible.length + investigating.length + rejected.length, coverageAnalyzed);
+    const researchStatusText = eligible.length > 0
+      ? (investigating.length > 0 ? 'Investigación activa · T-60 en curso' : 'Evaluación completa · Listas para revisión')
+      : (investigating.length > 0 ? 'Esperando alineaciones T-60' : 'Sin candidatos vigentes en ventana');
+
+    const allCombined = [...eligible, ...investigating, ...rejected];
+    const visibleRows = allCombined.filter(item => {
+      if (oppFilter === 'eligible') return item._sourceState === 'ELIGIBLE';
+      if (oppFilter === 'investigating') return item._sourceState === 'INVESTIGATING';
+      if (oppFilter === 'rejected') return item._sourceState === 'REJECTED';
+      return item._sourceState !== 'REJECTED'; // Por defecto "Todas activas" muestra elegibles + en investigación; Rechazadas en su filtro dedicado
     });
 
-    const listHtml = `
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px; font-size:12px; color:var(--ds-muted);">
-        <span><strong style="color:#38B987; font-family:var(--ds-font-mono);">${eligible.length}</strong> aprobadas (ordenadas por mayor Score) · <strong style="color:#D5A64B; font-family:var(--ds-font-mono);">${pendingLineup.length}</strong> pendientes T-60 · <strong style="font-family:var(--ds-font-mono);">${discardedCount}</strong> descartadas</span>
-        <span>Capital del Escalón ${l.currentStep || 1}: <strong style="color:var(--ds-fg); font-family:var(--ds-font-mono);">${formatArs(currentCap)}</strong></span>
-      </div>
-      <div class="climb-opps-list">
-        ${allRows.map((e, idx) => {
-          const isPending = e.isPendingLineup;
-          const isUsed = Boolean((l.openBet && l.openBet.snapshotId === e.snapshotId) || (selectedProposal && selectedProposal.snapshotId === e.snapshotId));
-          const oddsNum = Number(e.odds);
-          const potReturn = Number((currentCap * oddsNum).toFixed(2));
-          const cardClass = isUsed ? 'is-selected' : (isPending ? 'is-pending' : (e.isTopRecommended ? 'is-top' : ''));
-          const scoreVal = Number.isFinite(Number(e.safetyScore))
-            ? Math.round(Number(e.safetyScore))
-            : (e.modelProbability ? Math.min(99, Math.round(Number(e.modelProbability) * 100)) : 80);
-          const scoreTierClass = scoreVal >= 93 ? '' : (scoreVal >= 88 ? 'is-gold' : 'is-blue');
-          const probPct = e.modelProbability ? (Number(e.modelProbability) * 100).toFixed(1) + '%' : (scoreVal + '%');
+    const filterBtns = [
+      ['all', `Activas (${eligible.length + investigating.length})`],
+      ['eligible', `Elegibles (${eligible.length})`],
+      ...(investigating.length > 0 ? [['investigating', `En investigación (${investigating.length})`]] : []),
+      ...(rejected.length > 0 ? [['rejected', `Rechazadas (${rejected.length})`]] : [])
+    ];
 
-          const stateBadge = isUsed
-            ? '<span class="climb-rank-pill">★ En uso / Seleccionada</span>'
-            : (isPending
-              ? '<span class="climb-rank-pill">Pendiente formación T-60</span>'
-              : (e.isTopRecommended
-                ? '<span class="climb-cycle-pill">★ #1 Recomendada</span>'
-                : `<span class="climb-cycle-pill">Aprobada #${e.rank || (idx + 1)}</span>`));
+    const listHtml = visibleRows.length === 0
+      ? `
+        <div class="climb-detail-card is-future climb-detail-card--slim">
+          <span class="climb-detail-kicker future">Esperando Oportunidad Válida</span>
+          <h4 class="climb-detail-heading">Sin candidatos en este filtro</h4>
+          <p class="climb-detail-copy">
+            Reglas vigentes: cuota <strong>${minO.toFixed(2)}–${maxO.toFixed(2)}</strong>, Elena APROBADO y sin veto de Risk Manager. Podés cargar un pick en vivo desde el botón superior.
+          </p>
+        </div>
+      `
+      : `
+        <div class="climb-opps-grid" role="list">
+          ${visibleRows.map((e, idx) => {
+            const st = resolveOpportunityState(e, l);
+            const isApproved = st.code === 'APROBADA';
+            const isInvestigating = st.code === 'EN INVESTIGACIÓN';
+            const isRejected = st.code === 'RECHAZADA';
+            const isPendingSel = Boolean(selectedProposal && selectedProposal.status !== 'CONFIRMED' && selectedProposal.snapshotId === e.snapshotId);
+            const oddsNum = Number(e.odds);
+            const potReturn = Number.isFinite(oddsNum) ? Number((currentCap * oddsNum).toFixed(2)) : null;
+            const breakevenPct = (Number.isFinite(oddsNum) && oddsNum > 1) ? ((1 / oddsNum) * 100).toFixed(1) : null;
+            const scoreVal = Number.isFinite(Number(e.safetyScore))
+              ? Math.round(Number(e.safetyScore))
+              : (e.modelProbability ? Math.min(99, Math.round(Number(e.modelProbability) * 100)) : null);
+            const probPct = e.modelProbability ? (Number(e.modelProbability) * 100).toFixed(1) + '%' : (scoreVal ? scoreVal + '%' : 'N/D');
+            const relatedDaily = findRelatedDailyPick(e);
+            const agentReports = relatedDaily && relatedDaily.agent_reports ? relatedDaily.agent_reports : null;
+            const marketCov = cov[e.market] || null;
+            const isPlayerMarket = ['Remates totales', 'Entradas (Tackles)', 'Faltas cometidas', 'Faltas ganadas', 'Remates al arco'].includes(e.market);
 
-          const scoreBadge = `<span class="climb-score-pill ${scoreTierClass}" title="Score de probabilidad y solidez estadística (0-100): a mayor score, mayor probabilidad de acierto">SCORE ${scoreVal}/100</span>`;
+            const risksList = [];
+            if (isRejected && Array.isArray(e.reasons) && e.reasons.length) {
+              e.reasons.forEach(r => risksList.push(r));
+            } else {
+              if (isPlayerMarket) {
+                risksList.push('Mercado de jugador: validar titularidad oficial T-60 antes de comprometer capital.');
+              } else {
+                risksList.push('Mercado colectivo de equipo: inmune a rotaciones individuales; sujeto a guion de partido.');
+              }
+              if (e.kickoffUtc) {
+                risksList.push(`Ventana de ejecución previa al inicio (${formatKickoffArt(e.kickoffUtc)}).`);
+              }
+              risksList.push('Una apuesta abierta a la vez; aprobación manual obligatoria (sin ejecución automática).');
+            }
 
-          const actionBtn = isPending
-            ? '<button type="button" class="climb-btn climb-btn-sm" disabled title="Alineación oficial T-60 pendiente">Gated T-60</button>'
-            : (isUsed
-              ? '<button type="button" class="climb-btn climb-btn-gold climb-btn-sm" onclick="window.LadderModule.setTab(\'principal\')">Ver en Escalón</button>'
-              : `<button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.selectOpportunity('${e.snapshotId}')">Elegir para Escalón ${l.currentStep || 1}</button>`);
+            const elenaStatus = e.elenaDecision || e.elenaVerdict || 'PENDIENTE';
+            const rmStatus = e.riskManagerDecision || 'PENDIENTE';
 
-          return `
-            <article class="climb-opp-card ${cardClass}">
-              <div class="climb-opp-main">
-                <div class="climb-opp-badges">
-                  ${stateBadge}
-                  ${scoreBadge}
-                  <span style="font-size:11px; color:var(--ds-muted);">${e.competition || ''}</span>
-                  <span style="font-family:var(--ds-font-mono); font-size:11px; color:var(--ds-muted);">· ${formatKickoffArt(e.kickoffUtc)}</span>
-                </div>
-                <div class="climb-opp-match">${e.match || '-'}</div>
-                <div class="climb-opp-pick">
-                  <strong>${e.selection || '-'}</strong> · ${e.market || ''}${e.line ? ' (' + e.line + ')' : ''}
-                </div>
-                <div class="climb-score-meter">
-                  <div class="climb-score-track" aria-hidden="true"><div class="climb-score-fill ${scoreTierClass}" style="width:${Math.max(10, Math.min(100, scoreVal))}%;"></div></div>
-                  <span style="font-family:var(--ds-font-mono); font-size:10.5px; color:var(--ds-muted);">Prob. estimada <strong style="color:var(--ds-fg);">${probPct}</strong></span>
-                </div>
-                ${e.rationale ? `<div class="climb-opp-rationale">${e.rationale}</div>` : ''}
-              </div>
+            return `
+              <article class="climb-opp-item ${st.cls} ${e.isTopRecommended && !isRejected ? 'is-top' : ''}" role="listitem">
+                <details class="climb-opp-details">
+                  <summary class="climb-opp-summary">
+                    <span class="climb-opp-summary-main">
+                      <span class="climb-opp-row-top">
+                        <span class="climb-status-badge ${st.cls}">${st.label}</span>
+                        ${e.rank && !isRejected ? `<span class="climb-rank-mini">#${e.rank}</span>` : ''}
+                        <span class="climb-opp-comp">${e.competition || 'Competición'}</span>
+                        ${e.kickoffUtc ? `<span class="climb-opp-time">· ${formatKickoffArt(e.kickoffUtc)}</span>` : ''}
+                      </span>
+                      <span class="climb-opp-title-line">${e.match || '—'}</span>
+                      <span class="climb-opp-sel-line">
+                        <strong>${e.selection || '—'}</strong>
+                        <span class="climb-opp-mkt">· ${e.market || ''}${e.line ? ' (' + e.line + ')' : ''}</span>
+                      </span>
+                    </span>
 
-              <div class="climb-opp-metrics">
-                <div class="climb-opp-metric">
-                  <span>Cuota / EV</span>
-                  <strong style="color:#F3D48B;">@${oddsNum.toFixed(2)} <span style="color:#38B987; font-size:11px;">+${e.expectedValuePct ?? 0}%</span></strong>
-                </div>
-                <div class="climb-opp-metric">
-                  <span>Capital Escalón</span>
-                  <strong>${formatArsCompact(currentCap)}</strong>
-                </div>
-                <div class="climb-opp-metric">
-                  <span>Potencial Retorno</span>
-                  <strong style="color:#38B987;">${formatArsCompact(potReturn)}</strong>
-                </div>
-              </div>
+                    <span class="climb-opp-summary-kpis">
+                      <span class="climb-opp-kpi">
+                        <span class="climb-opp-kpi-lbl">Cuota</span>
+                        <strong class="climb-opp-kpi-val gold">${Number.isFinite(oddsNum) ? '@' + oddsNum.toFixed(2) : '—'}</strong>
+                      </span>
+                      <span class="climb-opp-kpi">
+                        <span class="climb-opp-kpi-lbl">EV</span>
+                        <strong class="climb-opp-kpi-val green">${e.expectedValuePct != null ? '+' + Number(e.expectedValuePct).toFixed(1) + '%' : 'N/D'}</strong>
+                      </span>
+                      <span class="climb-opp-kpi">
+                        <span class="climb-opp-kpi-lbl">Score</span>
+                        <strong class="climb-opp-kpi-val">${scoreVal != null ? scoreVal + '/100' : probPct}</strong>
+                      </span>
+                      <span class="climb-opp-expand-hint">Ver análisis</span>
+                    </span>
+                  </summary>
 
-              <div class="climb-opp-actions">
-                <span style="font-size:11px; color:#38B987; font-weight:600;">✓ Elena: ${e.elenaDecision || e.elenaVerdict || 'APROBADO'}</span>
-                ${actionBtn}
-              </div>
-            </article>
-          `;
-        }).join('')}
-      </div>
+                  <div class="climb-opp-expanded">
+                    <div class="climb-opp-detail-grid">
+                      <div class="climb-opp-detail-block">
+                        <span class="climb-opp-detail-lbl">Análisis Estadístico</span>
+                        <p class="climb-opp-detail-text">${e.rationale || (relatedDaily && relatedDaily.rationale) || 'Sin detalle estadístico adicional en snapshot.'}</p>
+                        <div class="climb-opp-mini-chips">
+                          <span>Prob. modelo: <strong>${probPct}</strong></span>
+                          ${breakevenPct ? `<span>Breakeven: <strong>${breakevenPct}%</strong></span>` : ''}
+                          ${e.bookmaker ? `<span>Casa: <strong>${e.bookmaker}</strong></span>` : ''}
+                          ${potReturn ? `<span>Salida E${currentStep}: <strong style="color:#38B987;">${formatArs(potReturn)}</strong></span>` : ''}
+                        </div>
+                      </div>
+
+                      <div class="climb-opp-detail-block">
+                        <span class="climb-opp-detail-lbl">Rendimiento & Contexto Táctico</span>
+                        <p class="climb-opp-detail-text">
+                          ${agentReports?.teamAnalyst?.tacticalSummary ? `<strong>Equipos:</strong> ${agentReports.teamAnalyst.tacticalSummary}<br>` : ''}
+                          ${agentReports?.matchContext?.contextSummary ? `<strong>Contexto:</strong> ${agentReports.matchContext.contextSummary}` : `<strong>Mercado (${e.market || '—'}):</strong> ${marketCov ? `${marketCov.eligibleCount} elegibles sobre ${marketCov.opportunitiesAnalyzed} analizadas en cobertura.` : 'Partido verificado en ventana prepartido oficial.'}`}
+                        </p>
+                      </div>
+
+                      <div class="climb-opp-detail-block">
+                        <span class="climb-opp-detail-lbl">Argumentos de los Agentes</span>
+                        ${agentReports ? `
+                          <ul class="climb-opp-agent-list">
+                            ${agentReports.playerAnalyst?.summary ? `<li><strong>Sofía:</strong> ${agentReports.playerAnalyst.summary}</li>` : ''}
+                            ${agentReports.oddsAnalyst?.marketAnalysis ? `<li><strong>Renata:</strong> ${agentReports.oddsAnalyst.marketAnalysis}</li>` : ''}
+                            ${agentReports.matchIntel?.summary ? `<li><strong>Lucía:</strong> ${agentReports.matchIntel.summary}</li>` : ''}
+                          </ul>
+                        ` : `
+                          <ul class="climb-opp-agent-list">
+                            <li><strong>Motor Calibrado:</strong> Score compuesto ${e.compositeScore ?? 'N/D'} (orden oficial del motor).</li>
+                            <li><strong>Evaluación Elena:</strong> ${elenaStatus} · <strong>Risk Manager:</strong> ${rmStatus}.</li>
+                          </ul>
+                        `}
+                      </div>
+
+                      <div class="climb-opp-detail-block">
+                        <span class="climb-opp-detail-lbl">Riesgos & Decisión Final</span>
+                        <ul class="climb-opp-risk-list">
+                          ${risksList.map(rk => `<li>${rk}</li>`).join('')}
+                        </ul>
+                        <div class="climb-opp-verdict-bar">
+                          <span>Elena: <strong style="color:${elenaStatus === 'APROBADO' ? '#38B987' : '#F2A3A3'};">${elenaStatus}</strong></span>
+                          <span>Risk Manager: <strong style="color:${rmStatus === 'APROBADO' ? '#38B987' : '#F2A3A3'};">${rmStatus}</strong></span>
+                          <span>Decisión: <strong class="climb-verdict-tag ${st.cls}">${st.label}</strong></span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="climb-opp-detail-footer">
+                      <span class="climb-opp-footer-note">${st.detail}</span>
+                      <div class="climb-detail-btn-group">
+                        ${isRejected ? '' : (isInvestigating && !isPendingSel ? `
+                          <button type="button" class="climb-btn climb-btn-sm" disabled title="Esperando alineación oficial T-60">Gated T-60</button>
+                        ` : (isApproved ? `
+                          <button type="button" class="climb-btn climb-btn-gold climb-btn-sm" onclick="window.LadderModule.openManualBetModalWith('${e.snapshotId}')">Abrir / Liquidar en Escalón ${currentStep}</button>
+                          <button type="button" class="climb-btn climb-btn-danger climb-btn-sm" onclick="window.LadderModule.cancelSelection()">✕ Liberar</button>
+                        ` : (isPendingSel ? `
+                          <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.confirmSelection()">✓ Aprobar para Escalón ${currentStep}</button>
+                          <button type="button" class="climb-btn climb-btn-danger climb-btn-sm" onclick="window.LadderModule.cancelSelection()">✕ Rechazar</button>
+                        ` : `
+                          <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.selectOpportunity('${e.snapshotId}')">Elegir para Escalón ${currentStep}</button>
+                          <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.openManualBetModalWith('${e.snapshotId}')">Cargar en Vivo</button>
+                        `)))}
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+    return `
+      <section id="climbOpportunitiesSection" class="climb-opps-section" aria-labelledby="climbOppsHeading">
+        <div class="climb-opps-head">
+          <div class="climb-opps-title-block">
+            <h3 id="climbOppsHeading" class="climb-opps-title">OPORTUNIDADES PARA EL PRÓXIMO ESCALÓN</h3>
+            <div class="climb-opps-meta">
+              <span class="climb-opps-stat">Detectadas: <strong>${detectedCount}</strong></span>
+              <span class="climb-opps-stat">Elegibles: <strong style="color:#38B987;">${eligible.length}</strong></span>
+              <span class="climb-opps-research-pill">${researchStatusText}</span>
+            </div>
+          </div>
+
+          <div class="climb-opps-controls">
+            <div class="climb-filter-pills" role="group" aria-label="Filtrar oportunidades por estado">
+              ${filterBtns.map(([id, label]) => `
+                <button type="button" class="climb-filter-pill ${oppFilter === id ? 'active' : ''}" onclick="window.LadderModule.setOppFilter('${id}')">${label}</button>
+              `).join('')}
+            </div>
+          </div>
+        </div>
+
+        <div class="climb-state-legend" aria-label="Leyenda de estados del análisis">
+          <span class="climb-status-badge is-detected">DETECTADA</span>
+          <span class="climb-status-badge is-investigating">EN INVESTIGACIÓN</span>
+          <span class="climb-status-badge is-eligible">ELEGIBLE</span>
+          <span class="climb-status-badge is-approved">APROBADA</span>
+          <span class="climb-status-badge is-rejected">RECHAZADA</span>
+          <span class="climb-legend-note">Hacé clic en cualquier tarjeta para desplegar análisis y aprobar sin salir de la pantalla.</span>
+        </div>
+
+        ${listHtml}
+      </section>
     `;
-
-    return covHtml + listHtml;
   }
 
   // ================= FASE 4B: HISTORIAL DE AVENTURA (ACTIVO + ESCALERAS FINALIZADAS) =================
@@ -1406,6 +1427,9 @@
           <li>Aprobación obligatoria de Elena (CRO) y ausencia de veto del Risk Manager.</li>
           <li>Una pérdida reinicia un nuevo ciclo en ${formatArs(initCap)} preservando el historial completo; VOID conserva el capital; al alcanzar ${formatArs(tgtCap)} pasa a <code>OBJECTIVE_REACHED</code> y bloquea nuevas apuestas automáticamente.</li>
         </ul>
+      </div>
+      <div style="margin-top:14px;">
+        ${renderRanksPanel(l)}
       </div>
     `;
   }
@@ -1683,15 +1707,13 @@
     const histCount = (l.stepHistory || []).length + archivedStepsTotal;
 
     const tabs = [
-      ['principal', 'La Escalera', null],
-      ['oportunidades', 'Oportunidades', oppCount],
+      ['principal', 'La Escalera', oppCount],
       ['historial', 'Historial de Aventura', histCount],
       ['reglas', 'Reglas Oficiales', null]
     ];
 
     let bodyHtml = '';
     if (activeTab === 'principal') bodyHtml = renderPrincipal(l);
-    else if (activeTab === 'oportunidades') bodyHtml = renderOportunidades(l);
     else if (activeTab === 'historial') bodyHtml = renderHistorial(l);
     else bodyHtml = renderReglas(l);
 
@@ -1850,6 +1872,34 @@
 
   function openManualBetModal() {
     showManualBetModal = true;
+    paint();
+  }
+
+  function openManualBetModalWith(snapshotId) {
+    const l = cachedPayload && cachedPayload.prospectiveLadder;
+    const pool = [
+      ...((l && l.eligibleOpportunities) || []),
+      ...((l && l.opportunities) || []),
+      ...(selectedProposal ? [selectedProposal] : [])
+    ];
+    const opp = pool.find(o => o && o.snapshotId === snapshotId);
+    if (opp) {
+      manualBetForm = {
+        match: opp.match || '',
+        competition: opp.competition || '',
+        market: opp.market || 'Remates totales',
+        selection: opp.selection || '',
+        line: opp.line || '',
+        odds: opp.odds ? String(opp.odds) : '',
+        notes: opp.rationale || ''
+      };
+    }
+    showManualBetModal = true;
+    paint();
+  }
+
+  function setOppFilter(filter) {
+    oppFilter = filter || 'all';
     paint();
   }
 
@@ -2143,8 +2193,12 @@
 
   function backToOpportunities() {
     uiNotice = null;
-    activeTab = 'oportunidades';
+    activeTab = 'principal';
     paint();
+    const sec = document.getElementById('climbOpportunitiesSection');
+    if (sec && typeof sec.scrollIntoView === 'function') {
+      sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   }
 
   function dismissWonAnim() {
@@ -2173,6 +2227,15 @@
   }
 
   function setTab(tab) {
+    if (tab === 'oportunidades') {
+      activeTab = 'principal';
+      paint();
+      const sec = document.getElementById('climbOpportunitiesSection');
+      if (sec && typeof sec.scrollIntoView === 'function') {
+        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      return;
+    }
     activeTab = tab;
     paint();
   }
@@ -2214,8 +2277,10 @@
     cancelManualSettle,
     executeManualSettle,
     openManualBetModal,
+    openManualBetModalWith,
     closeManualBetModal,
     openDirectSettleModal,
+    setOppFilter,
     submitDirectSettleWon,
     updateManualField,
     submitManualBet,
