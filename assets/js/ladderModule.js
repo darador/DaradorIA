@@ -19,6 +19,7 @@
 
   const PROPOSAL_STORAGE_KEY = 'darador_reto_escalera_selected_proposal_v1';
   const LOCAL_OVERRIDE_STORAGE_KEY = 'darador_reto_escalera_local_override_v1';
+  const PARLAY_BUILDER_STORAGE_KEY = 'darador_reto_escalera_parlay_builder_v1';
   const TIMEZONE_ART = 'America/Argentina/Buenos_Aires';
 
   const arsFmt = new Intl.NumberFormat('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -85,6 +86,42 @@
 
   let selectedProposal = loadSelectedProposal();
 
+  function loadParlayBuilder() {
+    try {
+      const raw = global.localStorage ? global.localStorage.getItem(PARLAY_BUILDER_STORAGE_KEY) : null;
+      const parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && Array.isArray(parsed.legs)) return parsed;
+    } catch {}
+    return { ladderId: null, legs: [], finalOdds: '', customOddsEdited: false, notes: '' };
+  }
+
+  function saveParlayBuilder(state) {
+    try {
+      if (!global.localStorage) return;
+      if (!state || !state.legs || state.legs.length === 0) {
+        global.localStorage.removeItem(PARLAY_BUILDER_STORAGE_KEY);
+      } else {
+        global.localStorage.setItem(PARLAY_BUILDER_STORAGE_KEY, JSON.stringify(state));
+      }
+    } catch {}
+  }
+
+  let parlayBuilder = loadParlayBuilder();
+
+  function computeParlayProductOdds(legs) {
+    if (!Array.isArray(legs) || legs.length === 0) return 0;
+    const prod = legs.reduce((acc, item) => acc * (Number(item.odds) || 1), 1);
+    return Number(prod.toFixed(2));
+  }
+
+  function sanitizeParlayBuilderForLadder(l) {
+    if (!l || !parlayBuilder || !Array.isArray(parlayBuilder.legs)) return;
+    if (l.ladderId && parlayBuilder.ladderId && parlayBuilder.ladderId !== l.ladderId) {
+      parlayBuilder = { ladderId: l.ladderId, legs: [], finalOdds: '', customOddsEdited: false, notes: '' };
+      saveParlayBuilder(parlayBuilder);
+    }
+  }
+
   function loadLocalOverride() {
     try {
       const raw = global.localStorage ? global.localStorage.getItem(LOCAL_OVERRIDE_STORAGE_KEY) : null;
@@ -104,6 +141,7 @@
 
   function applyLocalOverride(l) {
     if (!l) return l;
+    sanitizeParlayBuilderForLadder(l);
 
     if (selectedProposal) {
       const sameLadder = !l.ladderId || !selectedProposal.ladderId || selectedProposal.ladderId === l.ladderId;
@@ -956,6 +994,93 @@
     return { code: 'ELEGIBLE', label: 'ELEGIBLE', cls: 'is-eligible', detail: 'Cumple reglas del motor, Elena y Risk Manager — pendiente de aprobación manual' };
   }
 
+  function renderParlayBuilderPanel(l) {
+    const legs = (parlayBuilder && Array.isArray(parlayBuilder.legs)) ? parlayBuilder.legs : [];
+    if (legs.length === 0) return '';
+
+    const currentCap = Number(l.currentCapital ?? OFFICIAL.initialCapital);
+    const currentStep = l.currentStep || 1;
+    const prodOdds = computeParlayProductOdds(legs);
+    const rawFinal = parlayBuilder.customOddsEdited ? parlayBuilder.finalOdds : String(prodOdds.toFixed(2));
+    const effOdds = Number(String(rawFinal).replace(',', '.'));
+    const validOdds = Number.isFinite(effOdds) && effOdds >= 1.01;
+    const potReturn = validOdds ? Number((currentCap * effOdds).toFixed(2)) : null;
+    const potProfit = validOdds ? Number((potReturn - currentCap).toFixed(2)) : null;
+    const hasOpenBet = Boolean(l.openBet && l.openBet.legacyStatus !== 'LEGACY_OUT_OF_RULES');
+
+    return `
+      <div id="climbParlayBuilder" class="climb-parlay-builder" role="region" aria-label="Armador de Combinada Reto Escalera">
+        <div class="climb-parlay-head">
+          <div>
+            <div class="climb-parlay-kicker">Armador de Combinada · Escalón ${currentStep}</div>
+            <div class="climb-parlay-title">${legs.length} ${legs.length === 1 ? 'selección agregada' : 'selecciones combinadas'}</div>
+          </div>
+          <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.clearParlayBuilder()">Limpiar</button>
+        </div>
+
+        <div class="climb-parlay-legs">
+          ${legs.map((leg, i) => `
+            <div class="climb-parlay-leg">
+              <span class="climb-parlay-leg-idx">${i + 1}</span>
+              <div class="climb-parlay-leg-info">
+                <strong>${leg.selection}</strong>
+                <span>${leg.match} · ${leg.market}${leg.line ? ' (' + leg.line + ')' : ''}</span>
+              </div>
+              <span class="climb-parlay-leg-odds">@${Number(leg.odds || 0).toFixed(2)}</span>
+              <button type="button" class="climb-parlay-leg-rm" aria-label="Quitar ${leg.selection}" onclick="window.LadderModule.toggleParlayLeg('${leg.snapshotId}')">&times;</button>
+            </div>
+          `).join('')}
+        </div>
+
+        <div class="climb-parlay-calc">
+          <div class="climb-parlay-odds-field">
+            <label class="climb-field-label" for="parlayFinalOddsInput">Cuota final real * (ref. @${prodOdds.toFixed(2)})</label>
+            <input
+              type="text"
+              inputmode="decimal"
+              id="parlayFinalOddsInput"
+              class="climb-input climb-parlay-odds-input"
+              placeholder="${prodOdds.toFixed(2)}"
+              value="${rawFinal}"
+              oninput="window.LadderModule.updateParlayFinalOdds(this.value)"
+            >
+          </div>
+
+          <div class="climb-parlay-preview-grid">
+            <div class="climb-parlay-preview-item">
+              <span>Stake E${currentStep} (100%)</span>
+              <strong>${formatArs(currentCap)}</strong>
+            </div>
+            <div class="climb-parlay-preview-item">
+              <span>Retorno Potencial</span>
+              <strong id="parlayReturnPreview" style="color:#38B987;">${potReturn != null ? formatArs(potReturn) : 'Ingresá cuota'}</strong>
+            </div>
+            <div class="climb-parlay-preview-item">
+              <span>Ganancia Estimada</span>
+              <strong id="parlayProfitPreview" style="color:#F3D48B;">${potProfit != null ? '+' + formatArs(potProfit) : '—'}</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="climb-parlay-footer">
+          <span class="climb-parlay-hint">
+            ${legs.length < 2
+              ? 'Sumá al menos 1 pick más para armar combinada (o podés abrir igual editando la cuota final).'
+              : (hasOpenBet ? 'Ya tenés una apuesta activa en este escalón.' : 'Ingresá la cuota final exacta de tu casa de apuestas antes de abrir o liquidar.')}
+          </span>
+          <div class="climb-detail-btn-group">
+            <button type="button" class="climb-btn climb-btn-gold climb-btn-sm" ${hasOpenBet ? 'disabled' : ''} onclick="window.LadderModule.submitParlayBet(false)">
+              Abrir Combinada (E${currentStep})
+            </button>
+            <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" ${hasOpenBet ? 'disabled' : ''} onclick="window.LadderModule.submitParlayBet(true)">
+              ✓ Combinada GANADA Directo
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
   // ================= FASE 3: OPORTUNIDADES PARA EL PRÓXIMO ESCALÓN (EN PANTALLA PRINCIPAL) =================
   function renderOportunidades(l) {
     const minO = l.minOdds || OFFICIAL.minOdds;
@@ -1075,14 +1200,17 @@
 
             const elenaStatus = e.elenaDecision || e.elenaVerdict || 'PENDIENTE';
             const rmStatus = e.riskManagerDecision || 'PENDIENTE';
+            const inParlay = Boolean(parlayBuilder && Array.isArray(parlayBuilder.legs) && parlayBuilder.legs.some(leg => leg.snapshotId === e.snapshotId));
 
             return `
-              <article class="climb-opp-item ${st.cls} ${e.isTopRecommended && !isRejected ? 'is-top' : ''}" role="listitem">
+              <article class="climb-opp-item ${st.cls} ${e.isTopRecommended && !isRejected ? 'is-top' : ''} ${inParlay ? 'is-in-parlay' : ''}" role="listitem">
+                <div class="climb-opp-item-shell">
                 <details class="climb-opp-details">
                   <summary class="climb-opp-summary">
                     <span class="climb-opp-summary-main">
                       <span class="climb-opp-row-top">
                         <span class="climb-status-badge ${st.cls}">${st.label}</span>
+                        ${inParlay ? '<span class="climb-parlay-tag">✓ En combinada</span>' : ''}
                         ${e.rank && !isRejected ? `<span class="climb-rank-mini">#${e.rank}</span>` : ''}
                         <span class="climb-opp-comp">${e.competition || 'Competición'}</span>
                         ${e.kickoffUtc ? `<span class="climb-opp-time">· ${formatKickoffArt(e.kickoffUtc)}</span>` : ''}
@@ -1173,13 +1301,26 @@
                           <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.confirmSelection()">✓ Aprobar para Escalón ${currentStep}</button>
                           <button type="button" class="climb-btn climb-btn-danger climb-btn-sm" onclick="window.LadderModule.cancelSelection()">✕ Rechazar</button>
                         ` : `
-                          <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.selectOpportunity('${e.snapshotId}')">Elegir para Escalón ${currentStep}</button>
+                          <button type="button" class="climb-btn ${inParlay ? 'climb-btn-gold' : ''} climb-btn-sm" onclick="window.LadderModule.toggleParlayLeg('${e.snapshotId}')">${inParlay ? '✓ Quitar de Combinada' : '+ Sumar a Combinada'}</button>
+                          <button type="button" class="climb-btn climb-btn-primary climb-btn-sm" onclick="window.LadderModule.selectOpportunity('${e.snapshotId}')">Elegir Simple (E${currentStep})</button>
                           <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.openManualBetModalWith('${e.snapshotId}')">Cargar en Vivo</button>
                         `)))}
                       </div>
                     </div>
                   </div>
                 </details>
+                ${!isRejected && !(isInvestigating && !isPendingSel) ? `
+                  <div class="climb-opp-parlay-rail">
+                    <button
+                      type="button"
+                      class="climb-parlay-toggle-btn ${inParlay ? 'is-added' : ''}"
+                      aria-pressed="${inParlay ? 'true' : 'false'}"
+                      title="${inParlay ? 'Quitar de la combinada' : 'Sumar este pick a la combinada del escalón'}"
+                      onclick="window.LadderModule.toggleParlayLeg('${e.snapshotId}')"
+                    >${inParlay ? '✓ En comb.' : '+ Combinada'}</button>
+                  </div>
+                ` : ''}
+                </div>
               </article>
             `;
           }).join('')}
@@ -1213,9 +1354,10 @@
           <span class="climb-status-badge is-eligible">ELEGIBLE</span>
           <span class="climb-status-badge is-approved">APROBADA</span>
           <span class="climb-status-badge is-rejected">RECHAZADA</span>
-          <span class="climb-legend-note">Hacé clic en cualquier tarjeta para desplegar análisis y aprobar sin salir de la pantalla.</span>
+          <span class="climb-legend-note">Desplegá cualquier tarjeta o sumá 2+ picks con <strong>+ Combinada</strong> y cargá tu cuota final.</span>
         </div>
 
+        ${renderParlayBuilderPanel(l)}
         ${listHtml}
       </section>
     `;
@@ -1903,6 +2045,127 @@
     paint();
   }
 
+  function toggleParlayLeg(snapshotId) {
+    const l = cachedPayload && cachedPayload.prospectiveLadder;
+    if (!l) return;
+    const pool = [
+      ...((l.eligibleOpportunities) || []),
+      ...((l.opportunities) || [])
+    ];
+    const opp = pool.find(o => o && o.snapshotId === snapshotId);
+    const legs = Array.isArray(parlayBuilder.legs) ? parlayBuilder.legs.slice() : [];
+    const idx = legs.findIndex(x => x.snapshotId === snapshotId);
+
+    if (idx >= 0) {
+      legs.splice(idx, 1);
+    } else {
+      if (!opp) return;
+      legs.push({
+        snapshotId: opp.snapshotId,
+        opportunityKey: opp.opportunityKey || opp.snapshotId,
+        match: opp.match || 'Partido',
+        competition: opp.competition || 'Competición',
+        market: opp.market || 'Mercado',
+        selection: opp.selection || 'Selección',
+        line: opp.line || '',
+        odds: Number(opp.odds || 1)
+      });
+    }
+
+    const nextProd = computeParlayProductOdds(legs);
+    parlayBuilder = {
+      ladderId: l.ladderId || null,
+      legs,
+      finalOdds: legs.length > 0 ? nextProd.toFixed(2) : '',
+      customOddsEdited: false,
+      notes: parlayBuilder.notes || ''
+    };
+    saveParlayBuilder(parlayBuilder);
+    paint();
+  }
+
+  function clearParlayBuilder() {
+    const l = cachedPayload && cachedPayload.prospectiveLadder;
+    parlayBuilder = { ladderId: l ? l.ladderId : null, legs: [], finalOdds: '', customOddsEdited: false, notes: '' };
+    saveParlayBuilder(parlayBuilder);
+    paint();
+  }
+
+  function updateParlayFinalOdds(rawValue) {
+    const l = cachedPayload && cachedPayload.prospectiveLadder;
+    parlayBuilder.finalOdds = String(rawValue ?? '');
+    parlayBuilder.customOddsEdited = true;
+    saveParlayBuilder(parlayBuilder);
+
+    // Actualización directa del preview sin re-renderizar todo el DOM (conserva el foco del input al escribir)
+    const cap = Number(l ? l.currentCapital : OFFICIAL.initialCapital);
+    const parsed = Number(String(rawValue || '').replace(',', '.'));
+    const retEl = typeof document !== 'undefined' ? document.getElementById('parlayReturnPreview') : null;
+    const profEl = typeof document !== 'undefined' ? document.getElementById('parlayProfitPreview') : null;
+    if (Number.isFinite(parsed) && parsed >= 1.01) {
+      const potRet = Number((cap * parsed).toFixed(2));
+      const potProf = Number((potRet - cap).toFixed(2));
+      if (retEl) retEl.textContent = formatArs(potRet);
+      if (profEl) profEl.textContent = '+' + formatArs(potProf);
+    } else {
+      if (retEl) retEl.textContent = 'Cuota inválida';
+      if (profEl) profEl.textContent = '—';
+    }
+  }
+
+  async function submitParlayBet(settleDirectWon = false) {
+    const l = cachedPayload && cachedPayload.prospectiveLadder;
+    if (!l) return;
+    const legs = (parlayBuilder && Array.isArray(parlayBuilder.legs)) ? parlayBuilder.legs : [];
+    if (legs.length === 0) {
+      uiNotice = { type: 'err', text: 'Agregá al menos una selección para armar tu combinada.' };
+      paint();
+      return;
+    }
+
+    const rawOdds = parlayBuilder.customOddsEdited
+      ? parlayBuilder.finalOdds
+      : String(computeParlayProductOdds(legs).toFixed(2));
+    const finalOdds = Number(String(rawOdds || '').replace(',', '.'));
+    if (!Number.isFinite(finalOdds) || finalOdds < 1.01) {
+      uiNotice = { type: 'err', text: 'Ingresá una cuota final válida mayor a 1.00 (ej: 1.38).' };
+      paint();
+      return;
+    }
+
+    const uniqueMatches = [...new Set(legs.map(x => x.match))];
+    const uniqueComps = [...new Set(legs.map(x => x.competition).filter(Boolean))];
+    const matchTitle = legs.length === 1
+      ? legs[0].match
+      : `Combinada (${legs.length} picks): ${uniqueMatches.slice(0, 2).join(' + ')}${uniqueMatches.length > 2 ? ` (+${uniqueMatches.length - 2})` : ''}`;
+    const selectionSummary = legs
+      .map((leg, i) => `${i + 1}) ${leg.selection} (@${Number(leg.odds).toFixed(2)})`)
+      .join(' + ');
+    const marketLabel = legs.length === 1 ? legs[0].market : `Combinada (${legs.length} selecciones)`;
+    const lineLabel = `${legs.length} ${legs.length === 1 ? 'selección' : 'patas'} · Cuota final @${finalOdds.toFixed(2)}`;
+    const notesText = `Combinada armada por el usuario (${legs.length} selecciones · ref. @${computeParlayProductOdds(legs).toFixed(2)} · cuota final real @${finalOdds.toFixed(2)}): ${legs.map(x => `${x.match} [${x.selection} @${Number(x.odds).toFixed(2)}]`).join(' | ')}`;
+
+    manualBetForm = {
+      match: matchTitle,
+      competition: uniqueComps.join(' / ') || 'Combinada Reto Escalera',
+      market: marketLabel,
+      selection: selectionSummary,
+      line: lineLabel,
+      odds: finalOdds.toFixed(2),
+      notes: notesText
+    };
+
+    // Limpiar el armador antes de ejecutar para dejar la vista lista
+    parlayBuilder = { ladderId: l.ladderId || null, legs: [], finalOdds: '', customOddsEdited: false, notes: '' };
+    saveParlayBuilder(parlayBuilder);
+
+    if (settleDirectWon) {
+      await submitDirectSettleWon();
+    } else {
+      await submitManualBet(null);
+    }
+  }
+
   function closeManualBetModal() {
     showManualBetModal = false;
     paint();
@@ -2281,6 +2544,10 @@
     closeManualBetModal,
     openDirectSettleModal,
     setOppFilter,
+    toggleParlayLeg,
+    clearParlayBuilder,
+    updateParlayFinalOdds,
+    submitParlayBet,
     submitDirectSettleWon,
     updateManualField,
     submitManualBet,
