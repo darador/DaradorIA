@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T17:22:03.934Z",
+  "last_updated": "2026-12-08T19:32:23.562Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -39,7 +39,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -78,7 +78,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente (fit), proyectado titular (4/5 titularidades recientes). Ancla ideal para Daily, Escalera y Combinada Conservadora.",
+          "summary": "XI OFICIAL CONFIRMADO: E. Kayembe (#39 LB) titular en Watford vs Birmingham City (17:00 ART).",
           "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
@@ -121,7 +121,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -160,7 +160,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular 5/5 seguidos. Candidato #1 para Escalón 16 (Escalera) y ancla de combinada.",
+          "summary": "XI OFICIAL CONFIRMADO: A. Guðjohnsen (#9 ST) titular en Blackburn vs Norwich (16:45 ART).",
           "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
@@ -203,7 +203,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -242,7 +242,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y proyectado titular (4/5 starts recientes). Validar planilla oficial T-60 a las 15:45 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: Y. Salech (#9 ST) titular en Cardiff vs West Brom (16:45 ART).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -367,7 +367,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -406,7 +406,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente (fit), titular en 5/5 partidos recientes. Validar planilla T-60 a las 15:45 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: A. Armstrong (#10 ST) titular en Wolves vs QPR (16:45 ART).",
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
@@ -449,7 +449,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -488,7 +488,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Línea contrarian con 100% L15 defensivo del rival en UCL (★ 85).",
+          "summary": "XI OFICIAL CONFIRMADO (Bayern con rotación ofensiva: Ulreich, Bischof, L. Karl #9; favorece Under 9.5 SOT).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -531,7 +531,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -570,7 +570,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Pick de equipo con mejor convergencia del día en Championship (★ 85), sin riesgo de sustitución individual.",
+          "summary": "XI OFICIAL CONFIRMADO en Swansea vs Bolton (16:45 ART).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -695,7 +695,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -734,7 +734,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular fijo (5/5 titularidades seguidas). Confirmar planilla oficial T-60 a las 16:00 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: C. Brittain (#2 RB) titular en Middlesbrough vs West Ham (17:00 ART).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -816,11 +816,16 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "TITULAR CONFIRMADO (#26 RB) en el XI oficial de Feyenoord vs Viking FK (14:45 ART). Habilitado T-60.",
+          "summary": "XI OFICIAL CONFIRMADO (#26 RB) + APROBACIÓN MANUAL AUTORIZADA POR USUARIO con partido en curso (Viking FK vs Feyenoord · 14:45 ART).",
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "evaluationExpired": false,
+      "manualOverride": true,
+      "manualOverrideStatus": "APPROVED",
+      "manualOverrideAtUtc": "2026-12-08T19:32:23.562Z",
+      "manualOverrideReason": "Aprobación explícita del usuario aunque el partido Viking FK vs Feyenoord ya comenzó (G. Read #26 RB titular confirmado)."
     },
     {
       "id": "pick_20261208_cian_ashford_shots_0_5",
@@ -859,7 +864,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -898,7 +903,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente, pero con 3/5 titularidades recientes: operar únicamente si confirma titularidad a las 15:45 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: C. Ashford (#45 RW) titular en Cardiff vs West Brom (16:45 ART).",
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
@@ -941,7 +946,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -980,7 +985,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Excelente lectura de valor (+EV +23.5%) respaldada por 90% de concesión de Bayern en UCL.",
+          "summary": "XI OFICIAL CONFIRMADO en Bayern vs Slavia Praha (17:00 ART; Bayern con rotación defensiva).",
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
@@ -1023,7 +1028,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1062,7 +1067,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular 5/5 consecutivos. Validar XI oficial a las 16:00 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: M. Araújo (#20 LWB) titular en Sporting vs Roma (17:00 ART).",
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
@@ -1105,7 +1110,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1144,7 +1149,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Línea contrarian de equipo bien respaldada por 100% L10 y 93% L15 rival en UEFA Champions League.",
+          "summary": "XI OFICIAL CONFIRMADO en Bayern vs Slavia Praha (17:00 ART; rotación de Bayern refuerza Under 8.5 córners).",
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
@@ -1187,7 +1192,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1226,7 +1231,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular fijo (5/5). Apto para Escalera y Combinada Doble Conservadora + UCL.",
+          "summary": "XI OFICIAL CONFIRMADO: R. Højlund (#19 ST) titular en Napoli vs Club Brugge (17:00 ART).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -1269,7 +1274,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1308,7 +1313,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente con 3/5 titularidades recientes: estrictamente condicionado a confirmar XI a las 15:45 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: C. Forino (#3 RCB) titular en Bolton vs Swansea (16:45 ART).",
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
@@ -1351,7 +1356,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1390,7 +1395,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular fijo (5/5). Confirmar XI oficial a las 16:00 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: E. Anderson (#5 RCDM) titular en Man City vs Barcelona (17:00 ART).",
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
@@ -1433,7 +1438,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1472,7 +1477,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular 5/5 seguidos (90 min). Validar planilla T-60 a las 16:00 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: W. Orbán (#4 RCB) titular en RB Leipzig vs Man Utd (17:00 ART).",
           "confidenceScore": 0.87,
           "recommendation": "FAVORABLE"
         }
@@ -1515,7 +1520,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1554,7 +1559,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente, 3/5 titularidades recientes: estrictamente condicionado a figurar en el XI oficial T-60.",
+          "summary": "XI OFICIAL CONFIRMADO: W. Lankshear (#7 ST) titular en Middlesbrough vs West Ham (17:00 ART).",
           "confidenceScore": 0.85,
           "recommendation": "FAVORABLE"
         }
@@ -1597,7 +1602,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1636,7 +1641,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular en 4/5 encuentros recientes. Confirmar XI a las 16:00 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: A. Bardakcı (#42 LCB) titular en Galatasaray vs AEK Athens (17:00 ART).",
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
@@ -1679,7 +1684,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -1718,7 +1723,7 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Selección de valor de equipo (+EV +19.0%) en el cruce estelar de la fecha de Champions League.",
+          "summary": "XI OFICIAL CONFIRMADO en Man Utd vs RB Leipzig (17:00 ART).",
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
@@ -22339,12 +22344,12 @@
     "avg_hit_rate_l5": "88.1%",
     "avg_edge_pct": "10.2%",
     "today_count": 21,
-    "lineups_confirmed_today": 1
+    "lineups_confirmed_today": 19
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-08T17:22:03.934Z",
+  "updated_at": "2026-12-08T19:32:23.562Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
