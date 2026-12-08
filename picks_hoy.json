@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T05:06:43.979Z",
+  "last_updated": "2026-12-08T17:22:03.934Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -80,6 +80,252 @@
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Apto físicamente (fit), proyectado titular (4/5 titularidades recientes). Ancla ideal para Daily, Escalera y Combinada Conservadora.",
           "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_andri_gudjohnsen_shots_0_5",
+      "matchId": "blackburn-rovers-v-norwich-city.1wsdbgf",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Blackburn Rovers vs Norwich City",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Blackburn Rovers",
+      "opponent": "Norwich City",
+      "player": "Andri Guðjohnsen (Blackburn vs Norwich)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.17,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "88% (29/33 club)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.4,
+      "real_prob": 89,
+      "implied_prob": 85.5,
+      "edge_pct": 3.5,
+      "ev_pct": "+4.1%",
+      "fair_odds": 1.12,
+      "safety_score": 87,
+      "confidence": "92%",
+      "rationale": "Piso ultraseguro para Escalera y pata de Combinada Conservadora: 100% L5 (5/5), 100% L10 (10/10), 87.9% en Blackburn (29/33) y 89.5% como local. Apto y titular en 5/5 partidos recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 85,
+      "sample_size": 33,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10, 29/33 en Blackburn (87.9%) y 89.5% en casa con 5/5 titularidades. Ideal para Escalera y combinada conservadora."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Andri Guðjohnsen registra 10/10 L10 y 29/33 (87.9%) en Blackburn con al menos 1 disparo.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En casa eleva su efectividad al 89.5% siendo el principal finalizador de Blackburn Rovers.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): partido en Ewood Park ante Norwich City con perfil ofensivo favorable para el #9 local.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.17 (bet365). Probabilidad 89.0% vs 85.5% implícita → Cuota justa 1.12 · Edge +3.5% · EV +4.1%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular 5/5 seguidos. Candidato #1 para Escalón 16 (Escalera) y ancla de combinada.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_yousef_salech_sot_0_5",
+      "matchId": "west-bromwich-albion-v-cardiff-city.1wnjx7k",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "West Bromwich Albion vs Cardiff City",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Cardiff City",
+      "opponent": "West Bromwich Albion",
+      "player": "Yousef Salech (West Brom vs Cardiff)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.62,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "79% (23/29 Champ)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.6,
+      "real_prob": 74,
+      "implied_prob": 61.7,
+      "edge_pct": 12.3,
+      "ev_pct": "+19.9%",
+      "fair_odds": 1.35,
+      "safety_score": 86,
+      "confidence": "91%",
+      "rationale": "Piso muy sólido en Bet365 (@1.62 con Super Sub; BE 61.7%): 9/10 L10 (90%, media 1.6 SOT/p), 15/20 L20 (75%), 28/40 L40 (70%), 43/60 en Cardiff (71.7%) y 23/29 en Championship (79.3%). Apto y titular 4/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 61.7% implícito en L10 (90%), L20 (75%), L40 (70%), Cardiff (71.7%) y Championship (79.3%) con 4/5 titularidades."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Yousef Salech remató al arco en 9/10 L10 (1.60 SOT/p), 28/40 L40 (70%) y 23/29 en Championship (79.3%).",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Referencia #9 de Cardiff (43/60 titularidades con SOT, 71.7%) con protección Bet365 Super Sub.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): duelo físico ante West Brom donde Cardiff busca centros y juego directo al área.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.62 (bet365). Probabilidad 74.0% vs 61.7% implícita → Cuota justa 1.35 · Edge +12.3% · EV +19.9%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y proyectado titular (4/5 starts recientes). Validar planilla oficial T-60 a las 15:45 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_alianza_lima_goals_0_5",
+      "matchId": "universitario-v-alianza-lima.0pomvpn",
+      "league": "Liga 1",
+      "league_badge": "🇵🇪 Liga 1",
+      "match": "Universitario vs Alianza Lima",
+      "time": "20:00 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "20:00 hs (ART)",
+      "team": "Alianza Lima",
+      "opponent": "Universitario",
+      "player": "Alianza Lima (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "93% (14/15)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 78,
+      "implied_prob": 65.4,
+      "edge_pct": 12.6,
+      "ev_pct": "+19.3%",
+      "fair_odds": 1.28,
+      "safety_score": 86,
+      "confidence": "91%",
+      "rationale": "Convergencia perfecta de equipo en el Clásico peruano (@1.53 Bet365): Alianza Lima anotó en 100% L5 (5/5), 100% L10 (10/10) y 93% L15 (14/15) en todas las comps y Liga 1, mientras Universitario encajó gol en 80% L5, 80% L10 y 80% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T23:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Alianza Lima marca 1+ gol en 100% L5/L10 y 93% L15 (todas comps y Liga 1) vs Universitario concediendo 80% L5/L10/L15 (@1.53)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de goles: inmune a sustituciones individuales y basta con 1 gol de Alianza en 90 minutos.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "10/10 L10 y 14/15 L15 anotando de Alianza Lima frente a un Universitario que recibió gol en 12/15 L15 (80%).",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Liga 1 Perú (20:00 ART): clásico nocturno con alta tensión ofensiva y ritmo de ida y vuelta.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.53 (bet365). Probabilidad 78.0% vs 65.4% implícita → Cuota justa 1.28 · Edge +12.6% · EV +19.3%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mejor señal nocturna de equipo de la jornada (★ 86), con 100% L10 propio y 80% L15 de concesión rival.",
+          "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
       }
@@ -167,6 +413,88 @@
       }
     },
     {
+      "id": "pick_20261208_bayern_sot_u9_5",
+      "matchId": "fc-bayern-munchen-v-sk-slavia-praha.13g36hc",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "FC Bayern München vs SK Slavia Praha",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "FC Bayern München",
+      "opponent": "SK Slavia Praha",
+      "player": "FC Bayern München (Equipo)",
+      "market": "Remates al arco de equipo",
+      "line": "Menos de 9.5",
+      "odds": 1.67,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "87% (UCL L15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 6.4,
+      "real_prob": 75,
+      "implied_prob": 59.9,
+      "edge_pct": 15.1,
+      "ev_pct": "+25.3%",
+      "fair_odds": 1.33,
+      "safety_score": 85,
+      "confidence": "90%",
+      "rationale": "Línea extrema de 9.5 remates al arco (@1.67 Bet365): Bayern quedó en 9 o menos SOT en 80% L5, 90% L10 y 87% L15 en UCL, mientras Slavia Praha evitó conceder 10+ remates al arco en 100% L5, 100% L10 y 100% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T20:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.15,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Bayern Under 9.5 SOT cumple 90% L10 (87% UCL) vs Slavia Praha 100% L5/L10/L15 evitando 10+ SOT (@1.67)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado de equipo con umbral muy exigente (10+ tiros a puerta requeridos para perder).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Slavia Praha nunca concedió 10+ SOT en sus últimos 15 partidos (100% L5/L10/L15) y Bayern se mantuvo debajo en 9/10 L10.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Champions League (17:00 ART): incluso en victorias cómodas de local, Bayern rara vez alcanza doble dígito de remates entre los tres palos.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Menos de 9.5 @ 1.67 (bet365). Probabilidad 75.0% vs 59.9% implícita → Cuota justa 1.33 · Edge +15.1% · EV +25.3%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Línea contrarian con 100% L15 defensivo del rival en UCL (★ 85).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
       "id": "pick_20261208_bolton_sot_2_5",
       "matchId": "swansea-city-v-bolton-wanderers.0us94yt",
       "league": "Championship",
@@ -244,6 +572,88 @@
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Pick de equipo con mejor convergencia del día en Championship (★ 85), sin riesgo de sustitución individual.",
           "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_harrison_burrows_shots_0_5",
+      "matchId": "millwall-v-sheffield-united.00g2pmr",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Millwall vs Sheffield United",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Sheffield United",
+      "opponent": "Millwall",
+      "player": "Harrison Burrows (Millwall vs Sheffield Utd)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.55,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "80% (16/20 L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.1,
+      "real_prob": 73,
+      "implied_prob": 64.5,
+      "edge_pct": 8.5,
+      "ev_pct": "+13.2%",
+      "fair_odds": 1.37,
+      "safety_score": 84,
+      "confidence": "89%",
+      "rationale": "Consistencia sobresaliente en muestra larga (@1.55 BetVictor; BE 64.5%): 8/10 L10 (80%), 16/20 L20 (80%), 28/40 L40 (70%), 60/85 en Sheffield United (70.6%) y 58/83 en Championship (69.9%). Titular fijo 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.15,
+      "minutes_expected": 88,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 64.5% de breakeven en L10 (80%), L20 (80%), L40 (70%), club (70.6%) y Championship (69.9%) con 5/5 starts."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Harrison Burrows suma 16/20 L20 (80%), 28/40 L40 (70%) y 60/85 en Sheffield Utd (70.6%) con al menos 1 remate.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lateral con gran golpeo exterior y pelota parada en Sheffield United (58/83 en Championship, 69.9%).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): visita a Millwall donde los remates de media distancia y balón parado cobran peso.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.55 (BetVictor). Probabilidad 73.0% vs 64.5% implícita → Cuota justa 1.37 · Edge +8.5% · EV +13.2%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular indiscutido (5/5 titularidades seguidas). Confirmar planilla T-60 a las 15:45 ART.",
+          "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
       }
@@ -367,7 +777,7 @@
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-08T17:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
       "proximity_badge": "Hoy",
@@ -406,90 +816,8 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular en 5/5 encuentros recientes. Validar XI oficial a las 13:45 ART.",
+          "summary": "TITULAR CONFIRMADO (#26 RB) en el XI oficial de Feyenoord vs Viking FK (14:45 ART). Habilitado T-60.",
           "confidenceScore": 0.89,
-          "recommendation": "FAVORABLE"
-        }
-      }
-    },
-    {
-      "id": "pick_20261208_andri_gudjohnsen_shots_0_5",
-      "matchId": "blackburn-rovers-v-norwich-city.1wsdbgf",
-      "league": "Championship",
-      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
-      "match": "Blackburn Rovers vs Norwich City",
-      "time": "16:45 hs (ART)",
-      "date": "2026-12-08",
-      "eventDateLocal": "2026-12-08",
-      "kickoffTimeLocal": "16:45 hs (ART)",
-      "team": "Blackburn Rovers",
-      "opponent": "Norwich City",
-      "player": "Andri Guðjohnsen (Blackburn vs Norwich)",
-      "market": "Remates totales",
-      "line": "Más de 0.5",
-      "odds": 1.17,
-      "bookmaker": "bet365",
-      "hit_rate_l15": "88% (29/33 club)",
-      "hit_rate_l10": "100% (10/10)",
-      "hit_rate_l5": "100% (5/5)",
-      "avg_per_game": 2.4,
-      "real_prob": 89,
-      "implied_prob": 85.5,
-      "edge_pct": 3.5,
-      "ev_pct": "+4.1%",
-      "fair_odds": 1.12,
-      "safety_score": 87,
-      "confidence": "92%",
-      "rationale": "Piso ultraseguro para Escalera y pata de Combinada Conservadora: 100% L5 (5/5), 100% L10 (10/10), 87.9% en Blackburn (29/33) y 89.5% como local. Apto y titular en 5/5 partidos recientes.",
-      "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
-      "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
-      "shadow_mode": false,
-      "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
-      "uncertainty_index": 0.11,
-      "minutes_expected": 85,
-      "sample_size": 33,
-      "model_applied": "StatsHub-Structural-EV",
-      "risk_verdict": {
-        "finalStatus": "APROBADO",
-        "finalReason": "10/10 L10, 29/33 en Blackburn (87.9%) y 89.5% en casa con 5/5 titularidades. Ideal para Escalera y combinada conservadora."
-      },
-      "agent_reports": {
-        "playerAnalyst": {
-          "agentName": "Sofía (Player Analyst)",
-          "summary": "Andri Guðjohnsen registra 10/10 L10 y 29/33 (87.9%) en Blackburn con al menos 1 disparo.",
-          "confidenceScore": 0.94,
-          "recommendation": "FAVORABLE"
-        },
-        "teamAnalyst": {
-          "agentName": "Valentina (Team Analyst)",
-          "tacticalSummary": "En casa eleva su efectividad al 89.5% siendo el principal finalizador de Blackburn Rovers.",
-          "confidenceScore": 0.92,
-          "recommendation": "FAVORABLE"
-        },
-        "matchContext": {
-          "agentName": "Camila (Match Context)",
-          "contextSummary": "Championship (16:45 ART): partido en Ewood Park ante Norwich City con perfil ofensivo favorable para el #9 local.",
-          "confidenceScore": 0.89,
-          "recommendation": "FAVORABLE"
-        },
-        "oddsAnalyst": {
-          "agentName": "Renata (Odds Analyst)",
-          "marketAnalysis": "Remates totales Más de 0.5 @ 1.17 (bet365). Probabilidad 89.0% vs 85.5% implícita → Cuota justa 1.12 · Edge +3.5% · EV +4.1%.",
-          "confidenceScore": 0.91,
-          "recommendation": "FAVORABLE"
-        },
-        "matchIntel": {
-          "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular 5/5 seguidos. Candidato #1 para Escalón 16 (Escalera) y ancla de combinada.",
-          "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
       }
@@ -572,6 +900,170 @@
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Apto físicamente, pero con 3/5 titularidades recientes: operar únicamente si confirma titularidad a las 15:45 ART.",
           "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_slavia_praha_sot_2_5",
+      "matchId": "fc-bayern-munchen-v-sk-slavia-praha.13g36hc",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "FC Bayern München vs SK Slavia Praha",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "SK Slavia Praha",
+      "opponent": "FC Bayern München",
+      "player": "SK Slavia Praha (Equipo)",
+      "market": "Remates al arco de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.74,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 4.5,
+      "real_prob": 71,
+      "implied_prob": 57.5,
+      "edge_pct": 13.5,
+      "ev_pct": "+23.5%",
+      "fair_odds": 1.41,
+      "safety_score": 83,
+      "confidence": "88%",
+      "rationale": "Línea corta de 3+ remates al arco (@1.74 BetMGM UK; BE 57.5%): Slavia Praha la superó en 80% L5, 90% L10 y 87% L15, mientras Bayern (por su bloque adelantado) concedió 3+ SOT en 100% L5, 80% L10 y 90% en UCL.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T20:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Slavia cumple +2.5 SOT en 90% L10 y 87% L15 vs Bayern concediendo 3+ en 100% L5 y 90% UCL (@1.74)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado de equipo independiente de rotaciones; requiere solo 3 disparos a portería en 90 minutos.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bayern deja espacios a la espalda en transición y concedió 3+ remates al arco en 9/10 partidos de UCL (90%).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Champions League (17:00 ART): Slavia Praha sale a contragolpear ante la línea defensiva alta del Bayern.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Más de 2.5 @ 1.74 (BetMGM UK). Probabilidad 71.0% vs 57.5% implícita → Cuota justa 1.41 · Edge +13.5% · EV +23.5%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Excelente lectura de valor (+EV +23.5%) respaldada por 90% de concesión de Bayern en UCL.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_maximiliano_araujo_shots_0_5",
+      "matchId": "roma-v-sporting.1rj6bt5",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Roma vs Sporting",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Sporting",
+      "opponent": "Roma",
+      "player": "Maximiliano Araújo (Roma vs Sporting)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.5,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "75% (15/20 L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 74,
+      "implied_prob": 66.7,
+      "edge_pct": 7.3,
+      "ev_pct": "+11.0%",
+      "fair_odds": 1.35,
+      "safety_score": 83,
+      "confidence": "89%",
+      "rationale": "Tendencia fuerte en Sporting (@1.50 BetMGM UK; @1.62 Paf/LeoVegas ES): 100% L5 (5/5), 90% L10 (9/10, media 1.9 remates/p), 75% L20 (15/20) y 72.5% L40 (29/40), por encima del 66.7% implícito. Titular fijo 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera breakeven (66.7%) en L5 (100%), L10 (90%), L20 (75%) y L40 (72.5%) con 5/5 titularidades seguidas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Maximiliano Araújo disparó en 9/10 L10 (media 1.90/p) y 29/40 L40 (72.5%).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Carrilero izquierdo muy profundo de Sporting (78.3% Super Sub como LWB), llegando habitualmente al segundo palo.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Champions League (17:00 ART): duelo equilibrado en el Olímpico de Roma con transiciones por bandas.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.50 (BetMGM UK; Paf/LeoVegas @1.62). Probabilidad 74.0% vs 66.7% implícita → Cuota justa 1.35 · Edge +7.3% · EV +11.0%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular 5/5 consecutivos. Validar XI oficial a las 16:00 ART.",
+          "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
       }
@@ -736,6 +1228,252 @@
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Apto físicamente y titular fijo (5/5). Apto para Escalera y Combinada Doble Conservadora + UCL.",
           "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_chris_forino_shots_0_5",
+      "matchId": "swansea-city-v-bolton-wanderers.0us94yt",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Swansea City vs Bolton Wanderers",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Bolton Wanderers",
+      "opponent": "Swansea City",
+      "player": "Chris Forino (Swansea vs Bolton)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.95,
+      "bookmaker": "Coral",
+      "hit_rate_l15": "70% (70/100 carr.)",
+      "hit_rate_l10": "70% (14/20 L20)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.03,
+      "real_prob": 66,
+      "implied_prob": 51.3,
+      "edge_pct": 14.7,
+      "ev_pct": "+28.7%",
+      "fair_odds": 1.52,
+      "safety_score": 82,
+      "confidence": "87%",
+      "rationale": "Edge estructural enorme cerca del par (@1.95 Coral; @1.91 BetVictor; BE 51.3%): 70/100 en carrera (70%), 42/59 en Bolton (71.2%), 27/40 L40 (67.5%), 14/20 L20 (70%) y 35/54 de visitante (64.8%). Confirmar XI T-60 (3/5 starts).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T19:45:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 84,
+      "sample_size": 100,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera ampliamente el 51.3% implícito en L20 (70%), L40 (67.5%), club (71.2%), carrera (70%) y visitante (64.8%). Validar XI T-60."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Chris Forino remató en 70/100 titularidades de carrera (70%) y 42/59 en Bolton (71.2%), potencia aérea constante.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Principal objetivo de Bolton en jugadas a balón parado, manteniendo 64.8% de acierto como visitante.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): partido abierto ante Swansea; operar solo tras confirmar titularidad T-60.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.95 (Coral; BetVictor @1.91). Probabilidad 66.0% vs 51.3% implícita → Cuota justa 1.52 · Edge +14.7% · EV +28.7%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente con 3/5 titularidades recientes: estrictamente condicionado a confirmar XI a las 15:45 ART.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_elliot_anderson_foulswon_1_5",
+      "matchId": "barcelona-v-manchester-city.0x5twmk",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Barcelona vs Manchester City",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Manchester City",
+      "opponent": "Barcelona",
+      "player": "Elliot Anderson (Barcelona vs Man City)",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.53,
+      "bookmaker": "bet365",
+      "hit_rate_l15": "78% (14/18 City)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.1,
+      "real_prob": 73,
+      "implied_prob": 65.4,
+      "edge_pct": 7.6,
+      "ev_pct": "+11.7%",
+      "fair_odds": 1.37,
+      "safety_score": 82,
+      "confidence": "88%",
+      "rationale": "Mediocampista imán de infracciones en el duelo estelar (@1.53 Bet365; BE 65.4%): 8/10 L10 (80%, media 2.1 faltas recibidas/p), 15/20 L20 (75%) y 14/18 desde que juega en Manchester City (77.8%). Titular 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 85,
+      "sample_size": 20,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 65.4% implícito en L10 (80%), L20 (75%) y en Manchester City (77.8%, 14/18) con 5/5 titularidades."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Elliot Anderson promedia 2.1 faltas recibidas en L10 (8/10 sobre 1.5) y suma 14/18 en Man City (77.8%).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Conduce en zona de presión intensa ante el mediocampo agresivo del Barcelona, absorbiendo faltas tácticas.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Champions League (17:00 ART): partido de máxima intensidad y presión tras pérdida entre Barça y City.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 1.5 @ 1.53 (bet365). Probabilidad 73.0% vs 65.4% implícita → Cuota justa 1.37 · Edge +7.6% · EV +11.7%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular fijo (5/5). Confirmar XI oficial a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261208_willi_orban_shots_0_5",
+      "matchId": "manchester-united-v-rb-leipzig.1qrt84p",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Manchester United vs RB Leipzig",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-08",
+      "eventDateLocal": "2026-12-08",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "RB Leipzig",
+      "opponent": "Manchester United",
+      "player": "Willi Orbán (Man Utd vs RB Leipzig)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.95,
+      "bookmaker": "Ladbrokes",
+      "hit_rate_l15": "75% (15/20 L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.1,
+      "real_prob": 61,
+      "implied_prob": 51.3,
+      "edge_pct": 9.7,
+      "ev_pct": "+19.0%",
+      "fair_odds": 1.64,
+      "safety_score": 81,
+      "confidence": "86%",
+      "rationale": "Central cabeceador referencia en pelota parada de Leipzig a cuota casi par (@1.95 Ladbrokes; BE 51.3%): 8/10 L10 (80%, 1.1/p), 15/20 L20 (75%) y 23/40 L40 (57.5%). Titular indiscutido 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-08T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 90,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 51.3% de breakeven en L10 (80%), L20 (75%) y L40 (57.5%) con 5/5 titularidades en UCL."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Willi Orbán registró remate en 8/10 L10 (80%), 15/20 L20 (75%) y 23/40 L40 (57.5%).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Capitán y primer receptor aéreo de RB Leipzig en córners y tiros libres ofensivos.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Champions League (17:00 ART): Old Trafford ofrece alta carga de jugadas a balón parado para RB Leipzig.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.95 (Ladbrokes). Probabilidad 61.0% vs 51.3% implícita → Cuota justa 1.64 · Edge +9.7% · EV +19.0%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular 5/5 seguidos (90 min). Validar planilla T-60 a las 16:00 ART.",
+          "confidenceScore": 0.87,
           "recommendation": "FAVORABLE"
         }
       }
@@ -21591,22 +22329,22 @@
     }
   ],
   "summary_metrics": {
-    "total_picks": 270,
-    "approved_count": 216,
-    "pending_count": 12,
+    "total_picks": 279,
+    "approved_count": 225,
+    "pending_count": 21,
     "expired_count": 0,
     "settled_count": 239,
     "rejected_count": 0,
-    "avg_odds": 1.58,
-    "avg_hit_rate_l5": "89.2%",
-    "avg_edge_pct": "9.5%",
-    "today_count": 12,
-    "lineups_confirmed_today": 0
+    "avg_odds": 1.62,
+    "avg_hit_rate_l5": "88.1%",
+    "avg_edge_pct": "10.2%",
+    "today_count": 21,
+    "lineups_confirmed_today": 1
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-08T05:06:43.979Z",
+  "updated_at": "2026-12-08T17:22:03.934Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
