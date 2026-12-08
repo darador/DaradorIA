@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T19:32:23.562Z",
+  "last_updated": "2026-12-08T23:37:45.507Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -32,17 +32,17 @@
       "confidence": "93%",
       "rationale": "Piso estructural sobresaliente verificado en StatsHub: 100% L5 (5/5), 100% L10 (10/10), 95% L20 (19/20), 95% L40 (38/40), 83% en Watford (83/100) y 82% como visitante vs 71.4% implícita (@1.40 Bet365). Apto y en XI predicho (4/5 titularidades).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.12,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -82,7 +82,12 @@
           "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 remate total (1 al arco, 1 gol · 90 min · titular LB · Birmingham 3-3 Watford)",
+      "profit_units": 0.4,
+      "profit_loss": 0.4,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_andri_gudjohnsen_shots_0_5",
@@ -114,17 +119,17 @@
       "confidence": "92%",
       "rationale": "Piso ultraseguro para Escalera y pata de Combinada Conservadora: 100% L5 (5/5), 100% L10 (10/10), 87.9% en Blackburn (29/33) y 89.5% como local. Apto y titular en 5/5 partidos recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.11,
       "minutes_expected": 85,
       "sample_size": 33,
@@ -164,7 +169,12 @@
           "confidenceScore": 0.93,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (1 al arco · 90 min · titular ST · Blackburn 2-2 Norwich)",
+      "profit_units": 0.17,
+      "profit_loss": 0.17,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_yousef_salech_sot_0_5",
@@ -196,17 +206,17 @@
       "confidence": "91%",
       "rationale": "Piso muy sólido en Bet365 (@1.62 con Super Sub; BE 61.7%): 9/10 L10 (90%, media 1.6 SOT/p), 15/20 L20 (75%), 28/40 L40 (70%), 43/60 en Cardiff (71.7%) y 23/29 en Championship (79.3%). Apto y titular 4/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -246,7 +256,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates al arco (4 remates totales: 1 desviado, 3 bloqueados, 1 asistencia · 90 min · West Brom 1-1 Cardiff)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_alianza_lima_goals_0_5",
@@ -360,17 +375,17 @@
       "confidence": "91%",
       "rationale": "Fuerte discrepancia de cuota en Bet365 (@1.62 vs @1.18–@1.34 en resto del mercado): 100% L5 (5/5) y 100% L10 (10/10, media 3.2 remates/p), 70% L20 (14/20), 67.5% L40 (27/40) y 75.4% en Championship (49/65). Titular 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 86,
       "sample_size": 40,
@@ -410,7 +425,12 @@
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (2 al arco · 90 min · titular ST · QPR 0-1 Wolves)",
+      "profit_units": 0.62,
+      "profit_loss": 0.62,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_bayern_sot_u9_5",
@@ -442,17 +462,17 @@
       "confidence": "90%",
       "rationale": "Línea extrema de 9.5 remates al arco (@1.67 Bet365): Bayern quedó en 9 o menos SOT en 80% L5, 90% L10 y 87% L15 en UCL, mientras Slavia Praha evitó conceder 10+ remates al arco en 100% L5, 100% L10 y 100% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -492,7 +512,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "9 remates al arco (1T: 4, 2T: 5 · Bayern 3-5 Slavia Praha)",
+      "profit_units": 0.67,
+      "profit_loss": 0.67,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_bolton_sot_2_5",
@@ -524,17 +549,17 @@
       "confidence": "90%",
       "rationale": "Simetría sólida de equipo verificada en StatsHub: Bolton registró 3+ remates al arco en 80% L5 (4/5), 90% L10 (9/10) y 93% L15 (14/15), enfrentando a un Swansea que concedió 3+ al arco en 80% L5 y 80% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -574,7 +599,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "6 remates al arco (14 remates totales · Swansea 1-2 Bolton)",
+      "profit_units": 0.62,
+      "profit_loss": 0.62,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_harrison_burrows_shots_0_5",
@@ -606,17 +636,17 @@
       "confidence": "89%",
       "rationale": "Consistencia sobresaliente en muestra larga (@1.55 BetVictor; BE 64.5%): 8/10 L10 (80%), 16/20 L20 (80%), 28/40 L40 (70%), 60/85 en Sheffield United (70.6%) y 58/83 en Championship (69.9%). Titular fijo 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 88,
       "sample_size": 40,
@@ -652,11 +682,16 @@
         },
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y titular indiscutido (5/5 titularidades seguidas). Confirmar planilla T-60 a las 15:45 ART.",
+          "summary": "XI OFICIAL CONFIRMADO: H. Burrows (#14 LWB) titular en Sheffield United vs Millwall (16:45 ART).",
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (2 bloqueados, 1 asistencia · 90 min · titular LWB · Millwall 2-2 Sheffield Utd)",
+      "profit_units": 0.55,
+      "profit_loss": 0.55,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_callum_brittain_shots_0_5",
@@ -688,17 +723,17 @@
       "confidence": "89%",
       "rationale": "Consistencia probada por encima del breakeven (57.1% a @1.75 BetVictor; @1.67 Bet365): 90% L10 (9/10), 80% L20 (16/20), 65% L40 (26/40), 63.6% en Middlesbrough (42/66) y 60.8% de visitante. Titular 5/5 recientes y apto.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 88,
       "sample_size": 40,
@@ -738,7 +773,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (1 al arco, 1 bloqueado · 90 min · titular RB · West Ham 0-2 Middlesbrough)",
+      "profit_units": 0.75,
+      "profit_loss": 0.75,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_givairo_read_shots_0_5",
@@ -770,17 +810,17 @@
       "confidence": "89%",
       "rationale": "Gran precio de BetVictor (@1.73 vs @1.44–@1.54 resto del mercado) en Champions League: 90% L10 (9/10), 75% L20 (15/20) y 67.5% L40 (27/40), muy por encima del 57.8% de breakeven. Titular en 5/5 partidos recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T17:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -825,7 +865,12 @@
       "manualOverride": true,
       "manualOverrideStatus": "APPROVED",
       "manualOverrideAtUtc": "2026-12-08T19:32:23.562Z",
-      "manualOverrideReason": "Aprobación explícita del usuario aunque el partido Viking FK vs Feyenoord ya comenzó (G. Read #26 RB titular confirmado)."
+      "manualOverrideReason": "Aprobación explícita del usuario aunque el partido Viking FK vs Feyenoord ya comenzó (G. Read #26 RB titular confirmado).",
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (2 al arco, 1 gol · 90 min · titular RB · Viking FK 3-2 Feyenoord)",
+      "profit_units": 0.73,
+      "profit_loss": 0.73,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_cian_ashford_shots_0_5",
@@ -857,17 +902,17 @@
       "confidence": "90%",
       "rationale": "Alta regularidad de remate en Championship: 90% L10 (9/10), 90% L20 (18/20), 87.5% L40 (35/40), 83.9% en Cardiff (52/62) y 80% de visitante vs 80.0% implícita (@1.25 Bet365). Titular en 3/5 recientes: confirmar XI T-60.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 78,
       "sample_size": 40,
@@ -907,7 +952,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 remate total (90 min · titular RM · West Brom 1-1 Cardiff)",
+      "profit_units": 0.25,
+      "profit_loss": 0.25,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_slavia_praha_sot_2_5",
@@ -939,17 +989,17 @@
       "confidence": "88%",
       "rationale": "Línea corta de 3+ remates al arco (@1.74 BetMGM UK; BE 57.5%): Slavia Praha la superó en 80% L5, 90% L10 y 87% L15, mientras Bayern (por su bloque adelantado) concedió 3+ SOT en 100% L5, 80% L10 y 90% en UCL.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -989,7 +1039,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "5 remates al arco (5 goles, 7 remates totales · Bayern 3-5 Slavia Praha)",
+      "profit_units": 0.74,
+      "profit_loss": 0.74,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_maximiliano_araujo_shots_0_5",
@@ -1021,17 +1076,17 @@
       "confidence": "89%",
       "rationale": "Tendencia fuerte en Sporting (@1.50 BetMGM UK; @1.62 Paf/LeoVegas ES): 100% L5 (5/5), 90% L10 (9/10, media 1.9 remates/p), 75% L20 (15/20) y 72.5% L40 (29/40), por encima del 66.7% implícito. Titular fijo 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1071,7 +1126,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates totales (90 min · titular LWB · Roma 0-0 Sporting)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_bayern_corners_u8_5",
@@ -1103,17 +1163,17 @@
       "confidence": "89%",
       "rationale": "Línea inflada por favoritismo del Bayern (Menos de 8.5 córners @1.42 BetMGM UK): Bayern quedó por debajo de 9 córners en 100% L5 (5/5), 100% L10 (10/10) y 73% L15 (11/15), mientras Slavia Praha concedió <8.5 en 90% L10 y 93% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1153,7 +1213,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "13 córners a favor (1T: 5, 2T: 8 · Bayern 3-5 Slavia Praha)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_rasmus_hojlund_shots_1_5",
@@ -1185,17 +1250,17 @@
       "confidence": "89%",
       "rationale": "Volumen alto de remates como #9 titular de Napoli: 90% L10 (9/10 con media de 2.8 remates/p), 75% L20 (15/20) y 75% L40 (30/40), apto y titular 5/5 recientes. Excelente pieza de combinada UCL (@1.25 BetVictor).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.15,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -1235,7 +1300,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "5 remates totales (3 al arco, 1 gol · 88 min · titular ST · Napoli 2-1 Club Brugge)",
+      "profit_units": 0.25,
+      "profit_loss": 0.25,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_chris_forino_shots_0_5",
@@ -1267,17 +1337,17 @@
       "confidence": "87%",
       "rationale": "Edge estructural enorme cerca del par (@1.95 Coral; @1.91 BetVictor; BE 51.3%): 70/100 en carrera (70%), 42/59 en Bolton (71.2%), 27/40 L40 (67.5%), 14/20 L20 (70%) y 35/54 de visitante (64.8%). Confirmar XI T-60 (3/5 starts).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T19:45:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 84,
       "sample_size": 100,
@@ -1317,7 +1387,12 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 remate total (90 min · titular RCB · Swansea 1-2 Bolton)",
+      "profit_units": 0.95,
+      "profit_loss": 0.95,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_elliot_anderson_foulswon_1_5",
@@ -1349,17 +1424,17 @@
       "confidence": "88%",
       "rationale": "Mediocampista imán de infracciones en el duelo estelar (@1.53 Bet365; BE 65.4%): 8/10 L10 (80%, media 2.1 faltas recibidas/p), 15/20 L20 (75%) y 14/18 desde que juega en Manchester City (77.8%). Titular 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.17,
       "minutes_expected": 85,
       "sample_size": 20,
@@ -1399,7 +1474,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 faltas recibidas (50 min · titular RCDM · Barcelona 2-1 Man City)",
+      "profit_units": 0.53,
+      "profit_loss": 0.53,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_willi_orban_shots_0_5",
@@ -1431,17 +1511,17 @@
       "confidence": "86%",
       "rationale": "Central cabeceador referencia en pelota parada de Leipzig a cuota casi par (@1.95 Ladbrokes; BE 51.3%): 8/10 L10 (80%, 1.1/p), 15/20 L20 (75%) y 23/40 L40 (57.5%). Titular indiscutido 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 90,
       "sample_size": 40,
@@ -1481,7 +1561,12 @@
           "confidenceScore": 0.87,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 remate total (90 min · titular RCB · Man Utd 1-1 RB Leipzig)",
+      "profit_units": 0.95,
+      "profit_loss": 0.95,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_will_lankshear_shots_2_5",
@@ -1513,17 +1598,17 @@
       "confidence": "86%",
       "rationale": "Explosivo volumen de disparo en Middlesbrough: promedia 3.69 remates/p y superó 2.5 en 13/16 partidos con Boro (81.3%) y 8/10 L10 (80%) frente a solo 51.3% implícita (@1.95 BetVictor). Opcional conservadora +1.5 @1.36 (14/16 = 87.5%). Confirmar XI T-60 (3/5 starts).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.19,
       "minutes_expected": 76,
       "sample_size": 16,
@@ -1563,7 +1648,12 @@
           "confidenceScore": 0.85,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "3 remates totales (3 al arco, 1 gol · 62 min · titular ST · West Ham 0-2 Middlesbrough)",
+      "profit_units": 0.95,
+      "profit_loss": 0.95,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_abdulkerim_bardakci_shots_0_5",
@@ -1595,17 +1685,17 @@
       "confidence": "85%",
       "rationale": "Central con enorme peso aéreo en balón parado a cuota cercana al par (@1.93 Unibet; @1.85 Coral): 70% L10 (7/10), 80% L20 (16/20) y 57.5% L40 (23/40), superando en todas las ventanas el 51.8% de breakeven. Apto y titular 4/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.19,
       "minutes_expected": 90,
       "sample_size": 40,
@@ -1645,7 +1735,12 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (1 desviado, 1 bloqueado · 90 min · titular LCB · AEK Athens 3-3 Galatasaray)",
+      "profit_units": 0.93,
+      "profit_loss": 0.93,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261208_rb_leipzig_goals_1_5",
@@ -1677,17 +1772,17 @@
       "confidence": "86%",
       "rationale": "Convergencia ofensiva/defensiva de alto valor en Old Trafford (@1.83 Bet365): RB Leipzig anotó 2+ goles en 80% L5 (4/5), 90% L10 (9/10) y 67% L15 (10/15), mientras Manchester United encajó 2+ en 90% L10 y 73% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T20:00:00Z",
       "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.19,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1727,7 +1822,12 @@
           "confidenceScore": 0.86,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "1 gol a favor (Ridle Baku · Man Utd 1-1 RB Leipzig)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "pick_20261205_celta_vigo_corners_1_5",
@@ -22336,20 +22436,20 @@
   "summary_metrics": {
     "total_picks": 279,
     "approved_count": 225,
-    "pending_count": 21,
+    "pending_count": 1,
     "expired_count": 0,
-    "settled_count": 239,
+    "settled_count": 259,
     "rejected_count": 0,
     "avg_odds": 1.62,
     "avg_hit_rate_l5": "88.1%",
     "avg_edge_pct": "10.2%",
     "today_count": 21,
-    "lineups_confirmed_today": 19
+    "lineups_confirmed_today": 20
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-08T19:32:23.562Z",
+  "updated_at": "2026-12-08T23:37:45.507Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -31268,85 +31368,97 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-08T05:06:43.979Z",
+  "last_settled_at": "2026-12-08T23:37:45.507Z",
   "parlays": [
     {
       "id": "parlay-safe-20261208",
       "name": "Combinada Conservadora (08-12)",
       "type": "Conservadora",
-      "confidence": "Confianza Máxima · 08/12/2026",
+      "confidence": "✅ GANADA (+1.65 U) · 3/3 Acertadas",
       "target_odds": 2.65,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "Birmingham City vs Watford (Championship · 17:00 ART)",
-          "selection": "Edo Kayembe — Más de 0.5 Remates (10/10 L10 · 38/40 L40 · ★ 88)",
+          "selection": "✅ Edo Kayembe — 1 remate (1 gol · línea +0.5 · Birmingham 3-3 Watford)",
           "odds": 1.4
         },
         {
           "match": "Queens Park Rangers vs Wolverhampton (Championship · 16:45 ART)",
-          "selection": "Adam Armstrong — Más de 1.5 Remates (10/10 L10 · 3.2/p · ★ 86)",
+          "selection": "✅ Adam Armstrong — 2 remates (2 al arco · línea +1.5 · QPR 0-1 Wolves)",
           "odds": 1.62
         },
         {
           "match": "Blackburn Rovers vs Norwich City (Championship · 16:45 ART)",
-          "selection": "Andri Guðjohnsen — Más de 0.5 Remates (10/10 L10 · 89.5% local · ★ 87)",
+          "selection": "✅ Andri Guðjohnsen — 2 remates (1 al arco · línea +0.5 · Blackburn 2-2 Norwich)",
           "odds": 1.17
         }
       ],
-      "rationale": "Trío independiente de Championship con triple 10/10 L10 (100% en las tres selecciones), todos aptos y proyectados titulares. Cuota combinada @2.65."
+      "rationale": "Trío independiente de Championship con triple 10/10 L10 (100% en las tres selecciones), todos aptos y proyectados titulares. Cuota combinada @2.65.",
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 1.65,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "parlay-value-20261208",
       "name": "Combinada Valor UCL + Championship (08-12)",
       "type": "Valor",
-      "confidence": "Alto Valor Esperado · 08/12/2026",
+      "confidence": "✅ GANADA (+3.90 U) · 3/3 Acertadas",
       "target_odds": 4.9,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "West Ham United vs Middlesbrough (Championship · 17:00 ART)",
-          "selection": "Callum Brittain — Más de 0.5 Remates (9/10 L10 · 16/20 L20 · ★ 84)",
+          "selection": "✅ Callum Brittain — 2 remates (1 al arco · línea +0.5 · West Ham 0-2 Middlesbrough)",
           "odds": 1.75
         },
         {
           "match": "Viking FK vs Feyenoord (UEFA Champions League · 14:45 ART)",
-          "selection": "Givairo Read — Más de 0.5 Remates (9/10 L10 · outlier @1.73 · ★ 84)",
+          "selection": "✅ Givairo Read — 2 remates (1 gol · línea +0.5 · Viking FK 3-2 Feyenoord)",
           "odds": 1.73
         },
         {
           "match": "Swansea City vs Bolton Wanderers (Championship · 16:45 ART)",
-          "selection": "Bolton Wanderers — Más de 2.5 Remates al Arco (90% L10 · 93% L15 · ★ 85)",
+          "selection": "✅ Bolton Wanderers — 6 remates al arco (línea +2.5 · Swansea 1-2 Bolton)",
           "odds": 1.62
         }
       ],
-      "rationale": "Trío independiente en Sweet Spot (@1.62–@1.75) combinando dos laterales con 9/10 L10 y el mejor equipo en SOT de Championship. Cuota combinada @4.90."
+      "rationale": "Trío independiente en Sweet Spot (@1.62–@1.75) combinando dos laterales con 9/10 L10 y el mejor equipo en SOT de Championship. Cuota combinada @4.90.",
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 3.9,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "parlay-ucl-20261208",
       "name": "Combinada Doble Conservadora + UCL (08-12)",
       "type": "Conservadora",
-      "confidence": "Alta Estabilidad · 08/12/2026",
+      "confidence": "✅ GANADA (+1.19 U) · 3/3 Acertadas",
       "target_odds": 2.19,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "Birmingham City vs Watford (Championship · 17:00 ART)",
-          "selection": "Edo Kayembe — Más de 0.5 Remates (10/10 L10 · 95% L40 · ★ 88)",
+          "selection": "✅ Edo Kayembe — 1 remate (1 gol · línea +0.5 · Birmingham 3-3 Watford)",
           "odds": 1.4
         },
         {
           "match": "West Bromwich Albion vs Cardiff City (Championship · 16:45 ART)",
-          "selection": "Cian Ashford — Más de 0.5 Remates (9/10 L10 · 87.5% L40 · confirmar XI · ★ 84)",
+          "selection": "✅ Cian Ashford — 1 remate (90 min · línea +0.5 · West Brom 1-1 Cardiff)",
           "odds": 1.25
         },
         {
           "match": "Napoli vs Club Brugge KV (UEFA Champions League · 17:00 ART)",
-          "selection": "Rasmus Højlund — Más de 1.5 Remates (9/10 L10 · 2.8/p · ★ 83)",
+          "selection": "✅ Rasmus Højlund — 5 remates (3 al arco, 1 gol · línea +1.5 · Napoli 2-1 Club Brugge)",
           "odds": 1.25
         }
       ],
-      "rationale": "Combinada de baja varianza (@2.19) anclada en Kayembe (95% L40), Ashford (87.5% L40, validar XI) y Højlund (9/10 L10 en Champions League)."
+      "rationale": "Combinada de baja varianza (@2.19) anclada en Kayembe (95% L40), Ashford (87.5% L40, validar XI) y Højlund (9/10 L10 en Champions League).",
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 1.19,
+      "settled_at": "2026-12-08T23:37:45.507Z"
     },
     {
       "id": "parlay-safe-20261205",
