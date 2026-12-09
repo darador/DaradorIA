@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T02:47:49.544Z",
+  "last_updated": "2026-12-09T22:28:53.066Z",
   "platform": "DaradorBET",
   "top_picks": [
     {
@@ -32,17 +32,17 @@
       "confidence": "95%",
       "rationale": "Piso histórico extraordinario para Reto Escalera y Combinada Conservadora (@1.25 BetVictor/Unibet vs @1.14 Bet365; BE 80%): 10/10 L10 (2.2/p), 20/20 L20 (100%), 39/40 L40 (97.5%, 2.08/p) y 42/46 de visitante (91.3%). Apto y en XI predicho.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.09,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -82,7 +82,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 remate total (1 bloqueado · 64 min · titular ST · RC Lens 4-0 Bodø/Glimt)",
+      "profit_units": 0.25,
+      "profit_loss": 0.25,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_kylian_mbappe_shots_3_5",
@@ -114,17 +119,17 @@
       "confidence": "93%",
       "rationale": "Pick estrella de Champions League (@1.90 BetVictor; BE 52.6%): Mbappé superó 3.5 remates en 5/5 L5, 9/10 L10 (media 5.3 rem/p), 17/20 L20 (85%, 5.25/p), 34/40 L40 (85%, 5.15/p) y 35/52 como visitante (67.3%, 4.37/p). Apto y en XI predicho (4/5 titularidades).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -164,7 +169,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "5 remates totales (3 al arco, 2 goles, rating 9.7 · 93 min · titular ST · Arsenal 2-4 Real Madrid)",
+      "profit_units": 0.9,
+      "profit_loss": 0.9,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_vinicius_junior_shots_1_5",
@@ -196,17 +206,17 @@
       "confidence": "92%",
       "rationale": "Gran precio en BetVictor (@1.61 vs @1.30–@1.53 en resto del mercado; BE 62.1%): Vinícius cumplió +1.5 remates en 8/10 L10 (2.9/p), 16/20 L20 (80%), 35/40 L40 (87.5%, 3.28/p) y 34/47 visitante (72.3%, 2.96/p). Apto y 4/5 titularidades.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ANULADA_LINEUP",
+      "status": "ANULADA_NO_TITULAR",
+      "sports_result": "ANULADA_NO_TITULAR",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "NO_TITULAR",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -246,7 +256,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ANULADA_NO_TITULAR",
+      "actual_stat": "No titular / ausente del acta oficial (Arsenal 2-4 Real Madrid)",
+      "profit_units": 0,
+      "profit_loss": 0,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_jaydon_banel_foulswon_0_5",
@@ -278,17 +293,17 @@
       "confidence": "92%",
       "rationale": "Piso sobresaliente en Bet365 (@1.33 vs @1.25 consenso; BE 75.2%): Banel recibió 1+ falta en 9/10 L10 (90%), 18/20 L20 (90%, 1.65/p), 35/40 L40 (87.5%) y 32/41 visitante (78%). Apto y titular 4/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.12,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -328,7 +343,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 faltas recibidas (59 min · titular LW · Southampton 1-1 Burnley)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_inter_corners_3_5",
@@ -360,17 +380,17 @@
       "confidence": "91%",
       "rationale": "Convergencia de equipo élite en Champions League (@1.52 BetMGM UK; BE 65.8%): Inter sacó 4+ córners en 100% L5 (5/5), 100% L10 (10/10) y 87% L15 (13/15) —y 100% L5 / 87% L15 en UCL—, ante un Dortmund que concedió 4+ en 80% L5, 70% L10 y 80% L10 en UCL.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
+      "operational_status": "ACEPTADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado (Pend. Stats)",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -442,17 +462,17 @@
       "confidence": "91%",
       "rationale": "Supera el 66.7% implícito (@1.50 Bet365) en LAS CINCO VENTANAS: 8/10 L10 (80%, 1.4 SOT/p), 14/20 L20 (70%), 29/40 L40 (72.5%), 68/100 en club (68%) y 40/54 como local (74.1%). Titular fijo 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ANULADA_LINEUP",
+      "status": "ANULADA_NO_TITULAR",
+      "sports_result": "ANULADA_NO_TITULAR",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "NO_TITULAR",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -492,7 +512,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ANULADA_NO_TITULAR",
+      "actual_stat": "No titular / ausente del acta oficial (PSV Eindhoven 1-1 Atlético Madrid)",
+      "profit_units": 0,
+      "profit_loss": 0,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_andraz_sporar_sot_0_5",
@@ -524,17 +549,17 @@
       "confidence": "91%",
       "rationale": "Referencia #9 indiscutida (5/5 titularidades) con piso limpio en todas las ventanas (@1.57 BetVictor; BE 63.7%): 9/10 L10 (90%, 1.9 SOT/p), 16/20 L20 (80%, 2.0/p), 30/40 L40 (75%) y 34/48 como local (70.8%).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ANULADA_LINEUP",
+      "status": "ANULADA_NO_TITULAR",
+      "sports_result": "ANULADA_NO_TITULAR",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T17:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "NO_TITULAR",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -574,7 +599,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ANULADA_NO_TITULAR",
+      "actual_stat": "No titular / ausente del acta oficial (ŠK Slovan Bratislava 0-3 Shakhtar Donetsk)",
+      "profit_units": 0,
+      "profit_loss": 0,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_burnley_corners_3_5",
@@ -606,17 +636,17 @@
       "confidence": "90%",
       "rationale": "Excelente precio de valor en Bet365 (@1.83; BE 54.6%): Burnley superó 3.5 córners en 100% L5 (5/5), 80% L10 (8/10) y 80% L15 (12/15) —idéntico en Championship—, ante un Southampton que concedió 4+ córners en 80% L5 y 70% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
+      "operational_status": "ACEPTADO",
       "status": "APROBADO",
       "sports_result": "PENDIENTE",
       "is_settled": false,
       "is_finished": false,
       "category": "operativos_hoy",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado (Pend. Stats)",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -688,17 +718,17 @@
       "confidence": "91%",
       "rationale": "Piso muy consistente en Bet365 (@1.30 vs @1.10–@1.18 resto del mercado; BE 76.9%): 10/10 L10 (100%, 1.6/p), 18/20 L20 (90%), 34/40 L40 (85%), 15/18 en UCL (83.3%) y 13/13 jugando como LCM (100%). Capitán y titular 5/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -738,7 +768,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 falta recibida (90 min · titular LCM · VfB Stuttgart 0-1 Lille)",
+      "profit_units": 0.3,
+      "profit_loss": 0.3,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_avellino_goals_0_5",
@@ -770,17 +805,17 @@
       "confidence": "90%",
       "rationale": "Racha goleadora sostenida en Serie B (@1.53 BetMGM UK; BE 65.4%): Avellino anotó en 100% L5 (5/5), 90% L10 (9/10) y 93% L15 (14/15) —idéntico en Serie B—, frente a un Hellas Verona que encajó en 80% L5, 70% L10 y 73% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T18:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -820,7 +855,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 goles a favor (17 remates, 4 al arco, 1.38 xG · Hellas Verona 1-0 Avellino)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_peter_pokorny_shots_0_5",
@@ -852,17 +892,17 @@
       "confidence": "90%",
       "rationale": "Cuotón de alto valor (@2.00 Paddy Power; @1.91 Betfair/Sky Bet; BE 50.0%): supera el 50% en las 5 ventanas: 9/10 L10 (90%, 1.3/p), 13/20 L20 (65%), 23/40 L40 (57.5%), 55/100 en club (55%) y 26/48 como local (54.2%). Titular 5/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T17:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -902,7 +942,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates totales (90 min · titular RCDM · Slovan Bratislava 0-3 Shakhtar)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_carlton_morris_sot_0_5",
@@ -934,17 +979,17 @@
       "confidence": "90%",
       "rationale": "Fuerte precio en Bet365 (@1.62 vs @1.43–@1.44 resto del mercado; BE 61.9%): 5/5 L5, 8/10 L10 (80%), 13/20 L20 (65%), 26/40 L40 (65%) y 33/51 como local (64.7%). Titular fijo 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -984,7 +1029,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates al arco (1 remate desviado · 73 min · titular RST · Derby 3-0 Bristol City)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_ayase_ueda_sot_0_5",
@@ -1016,17 +1066,17 @@
       "confidence": "90%",
       "rationale": "Piso superior al breakeven (66.7% @1.50 BetVictor; @1.44 Bet365) en las 4 ventanas clave: 9/10 L10 (90%, 1.5 SOT/p), 17/20 L20 (85%), 29/40 L40 (72.5%) y 36/49 de visitante (73.5%). Apto y en XI predicho.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1066,7 +1116,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates al arco (4 remates totales, 1 gol · 85 min · titular ST · VfB Stuttgart 0-1 Lille)",
+      "profit_units": 0.5,
+      "profit_loss": 0.5,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_ruben_van_bommel_shots_1_5",
@@ -1098,17 +1153,17 @@
       "confidence": "89%",
       "rationale": "Volumen constante de local (@1.57 BetVictor; @1.53 Bet365; BE 63.7%): 9/10 L10 (90%, 2.3 rem/p), 15/20 L20 (75%), 28/40 L40 (70%) y 38/55 en casa (69.1%, 2.24/p). Apto y titular 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1148,7 +1203,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "1 remate total (1 al arco · 78 min · titular LW · PSV 1-1 Atlético Madrid)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_bristol_city_corners_3_5",
@@ -1180,17 +1240,17 @@
       "confidence": "90%",
       "rationale": "Doble convergencia sólida en Championship (@1.38 BetMGM UK; BE 72.5%): Bristol City logró 4+ córners en 100% L5, 80% L10 y 80% L15 (todas comps y Championship), mientras Derby County concedió 4+ en 100% L5, 90% L10 y 87% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T19:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1230,7 +1290,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "3 córners a favor (1T: 1, 2T: 2 · Derby County 3-0 Bristol City)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_lincoln_city_sot_u4_5",
@@ -1262,17 +1327,17 @@
       "confidence": "89%",
       "rationale": "Under estructural con doble respaldo en Bet365 (@1.62; BE 61.7%): Lincoln City remató ≤4 veces al arco en 100% L5, 80% L10 y 87% L15 (80% en Championship), y Stoke City evitó conceder 5+ SOT en 80% L5, 80% L10 y 73% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T19:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1312,7 +1377,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "8 remates al arco (Hackett-Fairchild 3, Ogbene 2, Draper 1, Elerewe 1, Street 1 · Lincoln 2-0 Stoke)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_fc_andorra_goals_u1_5",
@@ -1344,17 +1414,17 @@
       "confidence": "90%",
       "rationale": "Bloque defensivo de Mallorca muy por encima de la cuota (@1.52 BetMGM UK; BE 65.8%): FC Andorra anotó ≤1 gol en 100% L5, 80% L10 y 80% L15, mientras Mallorca evitó recibir 2+ goles en 100% L5, 90% L10 y 93% L15 (90% L10 en LaLiga 2).",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1394,7 +1464,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 gol a favor (FC Andorra 1-0 Mallorca · HT 1-0)",
+      "profit_units": 0.52,
+      "profit_loss": 0.52,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_rob_dickie_shots_0_5",
@@ -1426,17 +1501,17 @@
       "confidence": "88%",
       "rationale": "Valor claro de pelota parada (@2.20 BetVictor; @2.10 Bet365; BE 45.5%): central dominante en balón aéreo con 8/10 L10 (80%), 12/20 L20 (60%), 22/40 L40 (55%) y 50/100 en club (50%), en partido donde Derby concede 4+ córners en 90% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.16,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1476,7 +1551,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates totales (70 min · titular CB · Derby County 3-0 Bristol City)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_largie_ramazani_sot_0_5",
@@ -1508,17 +1588,17 @@
       "confidence": "89%",
       "rationale": "Volumen ofensivo explosivo (@1.67 Paddy Power/Betfair; BE 59.9%): 5/5 L5, 8/10 L10 (80%, 1.40 SOT/p), 14/20 L20 (70%, 1.25/p) y 29/40 L40 (72.5%, 1.15/p), respaldado por 3.8 remates totales/p en L10 y 5/5 titularidades.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1558,7 +1638,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "3 remates al arco (5 remates totales · 97 min · titular RW · Southampton 1-1 Burnley)",
+      "profit_units": 0.67,
+      "profit_loss": 0.67,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_shakhtar_goals_u2_5",
@@ -1590,17 +1675,17 @@
       "confidence": "89%",
       "rationale": "Umbral alto de 2.5 goles para un visitante en Champions League (@1.40 Bet365; BE 71.4%): Shakhtar quedó en ≤2 goles en 100% L5, 100% L10 y 80% L15 (90% L10 y 87% L15 en UCL), y Slovan evitó encajar 3+ en 100% L5 y 80% L10/L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T17:45:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1640,7 +1725,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "3 goles a favor (ŠK Slovan Bratislava 0-3 Shakhtar Donetsk)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_persebaya_goals_u1_5",
@@ -1672,17 +1762,17 @@
       "confidence": "89%",
       "rationale": "Partido temprano (09:00 ART) con doble simetría en Liga 1 (@1.58 BetMGM UK; BE 63.3%): Persebaya anotó ≤1 gol en 100% L5 (5/5), 80% L10 (8/10) y 73% L15, mientras Dewa United evitó encajar 2+ goles en 100% L5, 80% L10 y 80% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T12:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1722,7 +1812,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "0 goles a favor (Persebaya Surabaya 0-3 Dewa United FC · FT)",
+      "profit_units": 0.58,
+      "profit_loss": 0.58,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261209_jens_petter_hauge_shots_1_5",
@@ -1754,17 +1849,17 @@
       "confidence": "86%",
       "rationale": "Outlier masivo de precio en BetVictor (@2.15 vs media de mercado @1.55, edge de cuota +38.7%; BE 46.5%): Hauge cumplió +1.5 remates en 8/10 L10 (2.5/p), 14/20 L20 (70%, 2.3/p) y 22/40 L40 (55%). Titular fijo 5/5 recientes.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.18,
       "minutes_expected": 85,
       "sample_size": 40,
@@ -1804,7 +1899,12 @@
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates totales (64 min · titular LW · RC Lens 4-0 Bodø/Glimt)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "pick_20261208_edo_kayembe_shots_0_5",
@@ -24245,21 +24345,21 @@
   "summary_metrics": {
     "total_picks": 301,
     "approved_count": 247,
-    "pending_count": 22,
+    "pending_count": 2,
     "expired_count": 0,
-    "settled_count": 260,
+    "settled_count": 280,
     "rejected_count": 0,
     "avg_odds": 1.62,
     "avg_hit_rate_l5": "88.1%",
     "avg_edge_pct": "10.2%",
-    "today_count": 21,
-    "lineups_confirmed_today": 21,
-    "tomorrow_count": 22
+    "today_count": 22,
+    "lineups_confirmed_today": 19,
+    "tomorrow_count": 0
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-09T02:47:49.544Z",
+  "updated_at": "2026-12-09T22:28:53.066Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -33178,111 +33278,127 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-09T02:47:49.544Z",
+  "last_settled_at": "2026-12-09T22:28:53.066Z",
   "parlays": [
     {
       "id": "parlay-value-extra-20261209",
       "name": "Combinada Valor 5/5 Titulares (09-12)",
       "type": "Valor",
-      "confidence": "Alto Valor Esperado · 09/12/2026",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Anulada · 2 Falladas",
       "target_odds": 4.86,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "PSV Eindhoven vs Atlético Madrid (UEFA Champions League · 17:00 ART)",
-          "selection": "Sven Mijnans — Más de 0.5 Remates al arco (80% L10 · 74.1% local · 5/5 titular · ★ 86)",
+          "selection": "🚫 Sven Mijnans — Anulada (No titular · PSV 1-1 Atlético Madrid)",
           "odds": 1.5
         },
         {
           "match": "Derby County vs Bristol City (Championship · 16:45 ART)",
-          "selection": "Carlton Morris — Más de 0.5 Remates al arco (100% L5 · 80% L10 · 5/5 titular · ★ 85)",
+          "selection": "❌ Carlton Morris — 0 remates al arco (Derby 3-0 Bristol City)",
           "odds": 1.62
         },
         {
           "match": "ŠK Slovan Bratislava vs Shakhtar (UEFA Champions League · 14:45 ART)",
-          "selection": "Peter Pokorný — Más de 0.5 Remates (90% L10 · 65% L20 · 5/5 titular · ★ 85)",
+          "selection": "❌ Peter Pokorný — 0 remates totales (Slovan 0-3 Shakhtar)",
           "odds": 2
         }
       ],
-      "rationale": "Trío 100% independiente de 3 cruces distintos donde los 3 jugadores llegan con 5/5 titularidades seguidas y superan el breakeven en L10, L20, L40 y split de localía. Cuota combinada @4.86."
+      "rationale": "Trío 100% independiente de 3 cruces distintos donde los 3 jugadores llegan con 5/5 titularidades seguidas y superan el breakeven en L10, L20, L40 y split de localía. Cuota combinada @4.86.",
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "parlay-safe-20261209",
       "name": "Combinada Conservadora UCL + Champ (09-12)",
       "type": "Conservadora",
-      "confidence": "Confianza Máxima · 09/12/2026",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Acertada · 1 Pend. stats · 1 Fallada",
       "target_odds": 2.53,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "RC Lens vs Bodø/Glimt (UEFA Champions League · 17:00 ART)",
-          "selection": "Ola Brynhildsen — Más de 0.5 Remates (39/40 L40 · 20/20 L20 · ★ 90)",
+          "selection": "✅ Ola Brynhildsen — 1 remate (64 min · RC Lens 4-0 Bodø/Glimt)",
           "odds": 1.25
         },
         {
           "match": "Borussia Dortmund vs Inter (UEFA Champions League · 17:00 ART)",
-          "selection": "Inter — Más de 3.5 Córners (10/10 L10 · 87% L15 UCL · ★ 86)",
+          "selection": "⏳ Inter — Córners sin feed oficial en StatsHub (Dortmund 2-1 Inter)",
           "odds": 1.52
         },
         {
           "match": "Southampton vs Burnley (Championship · 17:00 ART)",
-          "selection": "Jaydon Banel — Más de 0.5 Faltas recibidas (18/20 L20 · 35/40 L40 · ★ 86)",
+          "selection": "❌ Jaydon Banel — 0 faltas recibidas (59 min · Southampton 1-1 Burnley)",
           "odds": 1.33
         }
       ],
-      "rationale": "Trío independiente de altísimo piso estadístico (Brynhildsen 97.5% L40, Inter 100% L10 en córners y Banel 87.5% L40 en faltas recibidas). Cuota combinada @2.53."
+      "rationale": "Trío independiente de altísimo piso estadístico (Brynhildsen 97.5% L40, Inter 100% L10 en córners y Banel 87.5% L40 en faltas recibidas). Cuota combinada @2.53.",
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "parlay-value-20261209",
       "name": "Combinada Valor Champions League (09-12)",
       "type": "Valor",
-      "confidence": "Alto Valor Esperado · 09/12/2026",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Acertada · 1 Anulada · 1 Fallada",
       "target_odds": 4.68,
       "suggested_stake": "0.5%",
       "legs": [
         {
           "match": "Arsenal vs Real Madrid (UEFA Champions League · 17:00 ART)",
-          "selection": "Kylian Mbappé — Más de 3.5 Remates (34/40 L40 · avg 5.3 · ★ 89)",
+          "selection": "✅ Kylian Mbappé — 5 remates, 2 goles (Arsenal 2-4 Real Madrid)",
           "odds": 1.9
         },
         {
           "match": "ŠK Slovan Bratislava vs Shakhtar (UEFA Champions League · 14:45 ART)",
-          "selection": "Andraž Šporar — Más de 0.5 Remates al arco (9/10 L10 · 5/5 titular · ★ 85)",
+          "selection": "🚫 Andraž Šporar — Anulada (No titular · Slovan 0-3 Shakhtar)",
           "odds": 1.57
         },
         {
           "match": "PSV Eindhoven vs Atlético Madrid (UEFA Champions League · 17:00 ART)",
-          "selection": "Ruben van Bommel — Más de 1.5 Remates (9/10 L10 · 5/5 titular · ★ 84)",
+          "selection": "❌ Ruben van Bommel — 1 remate (línea +1.5 · PSV 1-1 Atlético Madrid)",
           "odds": 1.57
         }
       ],
-      "rationale": "Trío 100% independiente de 3 cruces distintos de Champions League en Sweet Spot (@1.57–@1.90), todos superando breakeven en L10, L20, L40 y split local/visitante. Cuota @4.68."
+      "rationale": "Trío 100% independiente de 3 cruces distintos de Champions League en Sweet Spot (@1.57–@1.90), todos superando breakeven en L10, L20, L40 y split local/visitante. Cuota @4.68.",
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "parlay-teams-20261209",
       "name": "Combinada Mercados de Equipo (09-12)",
       "type": "Conservadora",
-      "confidence": "Inmune a Rotaciones · 09/12/2026",
+      "confidence": "❌ FALLADA (-1.00 U) · 1/3 Acertadas",
       "target_odds": 3.21,
       "suggested_stake": "0.5% - 1%",
       "legs": [
         {
           "match": "Derby County vs Bristol City (Championship · 16:45 ART)",
-          "selection": "Bristol City — Más de 3.5 Córners (100% L5 vs Derby 90% L10 · ★ 84)",
+          "selection": "❌ Bristol City — 3 córners (línea +3.5 · Derby 3-0 Bristol City)",
           "odds": 1.38
         },
         {
           "match": "FC Andorra vs Mallorca (LaLiga 2 · 17:00 ART)",
-          "selection": "FC Andorra — Menos de 1.5 Goles (100% L5 vs Mallorca 93% L15 · ★ 84)",
+          "selection": "✅ FC Andorra — 1 gol (línea -1.5 · FC Andorra 1-0 Mallorca)",
           "odds": 1.52
         },
         {
           "match": "Hellas Verona vs Avellino (Serie B · 15:00 ART)",
-          "selection": "Avellino — Más de 0.5 Goles (90% L10 · 93% L15 · ★ 85)",
+          "selection": "❌ Avellino — 0 goles (Hellas Verona 1-0 Avellino)",
           "odds": 1.53
         }
       ],
-      "rationale": "Trío 100% de mercados colectivos inmunes a lesiones o cambios de planilla, con simetría comprobada en liga local y todas las competencias. Cuota combinada @3.21."
+      "rationale": "Trío 100% de mercados colectivos inmunes a lesiones o cambios de planilla, con simetría comprobada en liga local y todas las competencias. Cuota combinada @3.21.",
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-09T22:28:53.066Z"
     },
     {
       "id": "parlay-safe-20261208",
@@ -33664,6 +33780,6 @@
       "status": "PERDIDA"
     }
   ],
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "bookmaker": "bet365"
 }

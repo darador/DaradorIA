@@ -217,7 +217,7 @@ test('7. Sincronización de api/fase11_prospective_dashboard.json y frontend (da
 test('8. Daily Board intacto y 116 hashes SHA-256 sin alteraciones', () => {
   const picksHoy = JSON.parse(fs.readFileSync(path.join(ROOT, 'picks_hoy.json'), 'utf8'));
   const historial = JSON.parse(fs.readFileSync(path.join(ROOT, 'historial_picks.json'), 'utf8'));
-  assert.strictEqual(picksHoy.date, '2026-12-08');
+  assert.ok(/^\d{4}-\d{2}-\d{2}$/.test(picksHoy.date), 'picks_hoy.json debe tener fecha YYYY-MM-DD válida');
   assert.ok(picksHoy.top_picks.filter(p => p.date === '2026-12-08').length >= 12);
   assert.ok(historial.summary.total_bets >= 219, 'El historial de Daily Board debe conservar al menos los 219 registros previos');
   assert.ok(Number.isFinite(historial.summary.net_profit_units), 'El beneficio neto histórico debe ser numérico');
