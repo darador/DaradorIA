@@ -301,6 +301,132 @@ const server = http.createServer((req, res) => {
     });
     return;
   }
+
+  // =========================================================================
+  // API COMBINADAS 2.0 — Gestión, registro, seguimiento y liquidación
+  // =========================================================================
+  if (reqPath === '/api/parlays/state' && req.method === 'GET') {
+    try {
+      const { ParlaysEngine } = require('./engine/parlays/parlaysEngine');
+      const engine = new ParlaysEngine();
+      engine.syncFromPicksHoy();
+      const urlParams = new URLSearchParams(req.url.split('?')[1] || '');
+      const circuit = urlParams.get('circuit') || 'ALL';
+      const includeLegacy = urlParams.get('includeLegacy') !== 'false';
+      const payload = engine.getDashboardPayload({ circuit, includeLegacy });
+      res.writeHead(200, {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Access-Control-Allow-Origin': '*',
+        'Cache-Control': 'no-store, no-cache, must-revalidate'
+      });
+      res.end(JSON.stringify({ status: 'ok', ...payload }, null, 2));
+    } catch (err) {
+      res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+      res.end(JSON.stringify({ status: 'error', message: err.message }));
+    }
+    return;
+  }
+
+  if (reqPath === '/api/parlays/register' && req.method === 'POST') {
+    let body = '';
+    req.on('data', chunk => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const payload = body ? JSON.parse(body) : {};
+        const { ParlaysEngine } = require('./engine/parlays/parlaysEngine');
+        const engine = new ParlaysEngine();
+        engine.syncFromPicksHoy();
+        const bet = engine.registerBet(payload);
+        const state = engine.getDashboardPayload({ circuit: 'ALL' });
+        res.writeHead(200, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*',
+          'Cache-Control': 'no-store'
+        });
+        res.end(JSON.stringify({ status: 'ok', bet, state }, null, 2));
+      } catch (err) {
+        const code = err.code === 'DUPLICATE_BET_PREVENTED' ? 409 : 400;
+        res.writeHead(code, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify({ status: 'error', code: err.code || 'BAD_REQUEST', message: err.message }));
+      }
+    });
+    return;
+  }
+
+  if (reqPath === '/api/parlays/update-leg' && req.method === 'POST') {
+    let body = '';
+    req.on('data', chunk => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const payload = body ? JSON.parse(body) : {};
+        const { ParlaysEngine } = require('./engine/parlays/parlaysEngine');
+        const engine = new ParlaysEngine();
+        const bet = engine.updateLegStatus(payload.betId, payload.legId, payload.status, {
+          actualStat: payload.actualStat,
+          actor: payload.actor || 'user'
+        });
+        const state = engine.getDashboardPayload({ circuit: 'ALL' });
+        res.writeHead(200, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*',
+          'Cache-Control': 'no-store'
+        });
+        res.end(JSON.stringify({ status: 'ok', bet, state }, null, 2));
+      } catch (err) {
+        res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify({ status: 'error', message: err.message }));
+      }
+    });
+    return;
+  }
+
+  if (reqPath === '/api/parlays/settle' && req.method === 'POST') {
+    let body = '';
+    req.on('data', chunk => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const payload = body ? JSON.parse(body) : {};
+        const { ParlaysEngine } = require('./engine/parlays/parlaysEngine');
+        const engine = new ParlaysEngine();
+        const result = engine.settleBet(payload.betId, {
+          legUpdates: payload.legUpdates,
+          actor: payload.actor || 'user'
+        });
+        const state = engine.getDashboardPayload({ circuit: 'ALL' });
+        res.writeHead(200, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*',
+          'Cache-Control': 'no-store'
+        });
+        res.end(JSON.stringify({ status: 'ok', ...result, state }, null, 2));
+      } catch (err) {
+        res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+        res.end(JSON.stringify({ status: 'error', code: err.code || 'SETTLE_ERROR', message: err.message }));
+      }
+    });
+    return;
+  }
+
+  if (reqPath === '/api/parlays/refresh-results' && req.method === 'POST') {
+    try {
+      const { ParlaysEngine } = require('./engine/parlays/parlaysEngine');
+      const engine = new ParlaysEngine();
+      engine.syncFromPicksHoy();
+      const syncRes = engine.refreshResultsFromLocalLedger();
+      const state = engine.getDashboardPayload({ circuit: 'ALL' });
+      res.writeHead(200, {
+        'Content-Type': 'application/json; charset=utf-8',
+        'Access-Control-Allow-Origin': '*',
+        'Cache-Control': 'no-store'
+      });
+      res.end(JSON.stringify({ status: 'ok', ...syncRes, state }, null, 2));
+    } catch (err) {
+      res.writeHead(500, { 'Content-Type': 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+      res.end(JSON.stringify({ status: 'error', message: err.message }));
+    }
+    return;
+  }
+
   if (reqPath === '/api/health') {
     res.writeHead(200, {
       'Content-Type': 'application/json; charset=utf-8',
