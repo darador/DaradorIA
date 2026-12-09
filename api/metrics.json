@@ -1,18 +1,26 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-08T23:37:45.507Z",
+  "updated_at": "2026-12-09T02:47:49.544Z",
   "summary": {
-    "total_bets": 239,
-    "settled_bets": 206,
-    "won_bets": 139,
+    "total_bets": 240,
+    "settled_bets": 207,
+    "won_bets": 140,
     "lost_bets": 67,
     "void_bets": 33,
     "pending_bets": 0,
-    "win_rate_pct": 67.5,
-    "total_staked_units": 206,
-    "net_profit_units": 20.29,
-    "roi_pct": 9.8,
+    "win_rate_pct": 67.6,
+    "total_staked_units": 207,
+    "net_profit_units": 20.82,
+    "roi_pct": 10.1,
     "by_market": {
+      "Goles de equipo": {
+        "total": 24,
+        "won": 15,
+        "lost": 9,
+        "void": 0,
+        "win_rate": "62.5%",
+        "profit": "+0.17U"
+      },
       "Remates totales": {
         "total": 62,
         "won": 38,
@@ -52,14 +60,6 @@
         "void": 1,
         "win_rate": "80.0%",
         "profit": "+1.81U"
-      },
-      "Goles de equipo": {
-        "total": 23,
-        "won": 14,
-        "lost": 9,
-        "void": 0,
-        "win_rate": "60.9%",
-        "profit": "-0.36U"
       },
       "Tarjetas de equipo": {
         "total": 7,

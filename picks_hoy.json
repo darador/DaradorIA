@@ -1,89 +1,7 @@
 {
-  "last_updated": "2026-12-09T00:28:30.538Z",
+  "last_updated": "2026-12-09T02:47:49.544Z",
   "platform": "DaradorBET",
   "top_picks": [
-    {
-      "id": "pick_20261209_kylian_mbappe_shots_3_5",
-      "matchId": "arsenal-v-real-madrid.1r3pcgc",
-      "league": "UEFA Champions League",
-      "league_badge": "🇪🇺 Champions League",
-      "match": "Arsenal vs Real Madrid",
-      "time": "17:00 hs (ART)",
-      "date": "2026-12-09",
-      "eventDateLocal": "2026-12-09",
-      "kickoffTimeLocal": "17:00 hs (ART)",
-      "team": "Real Madrid",
-      "opponent": "Arsenal",
-      "player": "Kylian Mbappé (Arsenal vs Real Madrid)",
-      "market": "Remates totales",
-      "line": "Más de 3.5",
-      "odds": 1.9,
-      "bookmaker": "BetVictor",
-      "hit_rate_l15": "85% (34/40 L40)",
-      "hit_rate_l10": "90% (9/10)",
-      "hit_rate_l5": "100% (5/5)",
-      "avg_per_game": 5.3,
-      "real_prob": 74,
-      "implied_prob": 52.6,
-      "edge_pct": 21.4,
-      "ev_pct": "+40.6%",
-      "fair_odds": 1.35,
-      "safety_score": 89,
-      "confidence": "93%",
-      "rationale": "Pick estrella de Champions League (@1.90 BetVictor; BE 52.6%): Mbappé superó 3.5 remates en 5/5 L5, 9/10 L10 (media 5.3 rem/p), 17/20 L20 (85%, 5.25/p), 34/40 L40 (85%, 5.15/p) y 35/52 como visitante (67.3%, 4.37/p). Apto y en XI predicho (4/5 titularidades).",
-      "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
-      "eventDateUtc": "2026-12-09T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
-      "shadow_mode": false,
-      "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
-      "uncertainty_index": 0.14,
-      "minutes_expected": 85,
-      "sample_size": 40,
-      "model_applied": "StatsHub-Structural-EV",
-      "risk_verdict": {
-        "finalStatus": "APROBADO",
-        "finalReason": "Supera el 52.6% implícito con margen masivo en todas las ventanas: L10 (90%), L20 (85%), L40 (85%) y visitante (67.3%)."
-      },
-      "agent_reports": {
-        "playerAnalyst": {
-          "agentName": "Sofía (Player Analyst)",
-          "summary": "Kylian Mbappé promedia 5.30 remates/partido en L10 (9/10) y 5.15 en L40 (34/40, 85%). Volumen de remate élite sostenido.",
-          "confidenceScore": 0.92,
-          "recommendation": "FAVORABLE"
-        },
-        "teamAnalyst": {
-          "agentName": "Valentina (Team Analyst)",
-          "tacticalSummary": "Real Madrid centraliza la finalización en transición sobre Mbappé; incluso de visitante sostiene 67.3% en +3.5 disparos.",
-          "confidenceScore": 0.9,
-          "recommendation": "FAVORABLE"
-        },
-        "matchContext": {
-          "agentName": "Camila (Match Context)",
-          "contextSummary": "UEFA Champions League (17:00 ART): duelo de alto ritmo en el Emirates Stadium ante Arsenal con espacios en transición.",
-          "confidenceScore": 0.88,
-          "recommendation": "FAVORABLE"
-        },
-        "oddsAnalyst": {
-          "agentName": "Renata (Odds Analyst)",
-          "marketAnalysis": "Remates totales Más de 3.5 @ 1.90 (BetVictor). Probabilidad 74.0% vs 52.6% implícita → Cuota justa 1.35 · Edge +21.4% · EV +40.6%.",
-          "confidenceScore": 0.92,
-          "recommendation": "FAVORABLE"
-        },
-        "matchIntel": {
-          "agentName": "Lucía (Match Intelligence)",
-          "summary": "Apto físicamente y en el XI predicho (4 titularidades y 1 ingreso en los últimos 5). Confirmar planilla T-60 (16:00 ART).",
-          "confidenceScore": 0.9,
-          "recommendation": "FAVORABLE"
-        }
-      }
-    },
     {
       "id": "pick_20261209_ola_brynhildsen_shots_0_5",
       "matchId": "rc-lens-v-bodo-glimt.032fokp",
@@ -161,6 +79,88 @@
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Apto físicamente y en XI predicho. Validar titularidad oficial T-60 a las 16:00 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_kylian_mbappe_shots_3_5",
+      "matchId": "arsenal-v-real-madrid.1r3pcgc",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Arsenal vs Real Madrid",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Madrid",
+      "opponent": "Arsenal",
+      "player": "Kylian Mbappé (Arsenal vs Real Madrid)",
+      "market": "Remates totales",
+      "line": "Más de 3.5",
+      "odds": 1.9,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "85% (34/40 L40)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.3,
+      "real_prob": 74,
+      "implied_prob": 52.6,
+      "edge_pct": 21.4,
+      "ev_pct": "+40.6%",
+      "fair_odds": 1.35,
+      "safety_score": 89,
+      "confidence": "93%",
+      "rationale": "Pick estrella de Champions League (@1.90 BetVictor; BE 52.6%): Mbappé superó 3.5 remates en 5/5 L5, 9/10 L10 (media 5.3 rem/p), 17/20 L20 (85%, 5.25/p), 34/40 L40 (85%, 5.15/p) y 35/52 como visitante (67.3%, 4.37/p). Apto y en XI predicho (4/5 titularidades).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 52.6% implícito con margen masivo en todas las ventanas: L10 (90%), L20 (85%), L40 (85%) y visitante (67.3%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Kylian Mbappé promedia 5.30 remates/partido en L10 (9/10) y 5.15 en L40 (34/40, 85%). Volumen de remate élite sostenido.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Real Madrid centraliza la finalización en transición sobre Mbappé; incluso de visitante sostiene 67.3% en +3.5 disparos.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): duelo de alto ritmo en el Emirates Stadium ante Arsenal con espacios en transición.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 3.5 @ 1.90 (BetVictor). Probabilidad 74.0% vs 52.6% implícita → Cuota justa 1.35 · Edge +21.4% · EV +40.6%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en el XI predicho (4 titularidades y 1 ingreso en los últimos 5). Confirmar planilla T-60 (16:00 ART).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -407,6 +407,88 @@
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Sin dependencias de un jugador individual; basta con 4 tiros de esquina del Inter en 90 minutos.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_sven_mijnans_sot_0_5",
+      "matchId": "psv-eindhoven-v-atletico-madrid.1aliijp",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "PSV Eindhoven vs Atlético Madrid",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "PSV Eindhoven",
+      "opponent": "Atlético Madrid",
+      "player": "Sven Mijnans (PSV vs Atlético Madrid)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.5,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "72.5% (29/40 L40)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 73,
+      "implied_prob": 66.7,
+      "edge_pct": 6.3,
+      "ev_pct": "+9.5%",
+      "fair_odds": 1.37,
+      "safety_score": 86,
+      "confidence": "91%",
+      "rationale": "Supera el 66.7% implícito (@1.50 Bet365) en LAS CINCO VENTANAS: 8/10 L10 (80%, 1.4 SOT/p), 14/20 L20 (70%), 29/40 L40 (72.5%), 68/100 en club (68%) y 40/54 como local (74.1%). Titular fijo 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Consistencia completa en L10 (80%), L20 (70%), L40 (72.5%), club (68%) y local (74.1%) con 5/5 titularidades."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Sven Mijnans acertó al menos 1 remate al arco en 8/10 L10 (1.40/p) y 29/40 L40 (72.5%).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En casa eleva su efectividad al 74.1% (40/54 titularidades) llegando desde segunda línea.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): PSV en el Philips Stadion genera alto volumen de remates frontales.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.50 (Bet365). Probabilidad 73.0% vs 66.7% implícita → Cuota justa 1.37 · Edge +6.3% · EV +9.5%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular indiscutido (5/5 titularidades seguidas). Validar XI oficial T-60 (16:00 ART).",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -735,6 +817,170 @@
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Sin dependencia de un solo jugador; consistencia idéntica en todas las competiciones y en Serie B.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_peter_pokorny_shots_0_5",
+      "matchId": "sk-slovan-bratislava-v-shakhtar-donetsk.1sse53l",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "ŠK Slovan Bratislava",
+      "opponent": "Shakhtar Donetsk",
+      "player": "Peter Pokorný (Slovan vs Shakhtar)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 2,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "65% (13/20 L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.3,
+      "real_prob": 60,
+      "implied_prob": 50,
+      "edge_pct": 10,
+      "ev_pct": "+20.0%",
+      "fair_odds": 1.67,
+      "safety_score": 85,
+      "confidence": "90%",
+      "rationale": "Cuotón de alto valor (@2.00 Paddy Power; @1.91 Betfair/Sky Bet; BE 50.0%): supera el 50% en las 5 ventanas: 9/10 L10 (90%, 1.3/p), 13/20 L20 (65%), 23/40 L40 (57.5%), 55/100 en club (55%) y 26/48 como local (54.2%). Titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T17:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera 50.0% de breakeven @2.00 en L10 (90%), L20 (65%), L40 (57.5%), club (55%) y local (54.2%) con 5/5 starts."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Peter Pokorný suma 9/10 L10 (90%, media 1.30 rem/p) y 23/40 L40 (57.5%) disparando desde media distancia y rechaces.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Titular fijo de Slovan (5/5 recientes); en casa mantiene 54.2% de acierto en remates totales.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (14:45 ART): partido temprano donde Slovan busca volumen ofensivo en Bratislava.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 2.00 (Paddy Power). Probabilidad 60.0% vs 50.0% implícita → Cuota justa 1.67 · Edge +10.0% · EV +20.0%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular 5/5. Confirmar XI oficial T-60 a las 13:45 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_carlton_morris_sot_0_5",
+      "matchId": "derby-county-v-bristol-city.09y8luw",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Derby County vs Bristol City",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Derby County",
+      "opponent": "Bristol City",
+      "player": "Carlton Morris (Derby vs Bristol City)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.62,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "65% (26/40 L40)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 0.9,
+      "real_prob": 68,
+      "implied_prob": 61.7,
+      "edge_pct": 6.3,
+      "ev_pct": "+10.2%",
+      "fair_odds": 1.47,
+      "safety_score": 85,
+      "confidence": "90%",
+      "rationale": "Fuerte precio en Bet365 (@1.62 vs @1.43–@1.44 resto del mercado; BE 61.9%): 5/5 L5, 8/10 L10 (80%), 13/20 L20 (65%), 26/40 L40 (65%) y 33/51 como local (64.7%). Titular fijo 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Precio Bet365 @1.62 muy por encima del consenso (@1.44), superando breakeven en L5 (100%), L10 (80%), L20/L40 (65%) y local (64.7%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Carlton Morris remató al arco en 5/5 L5, 8/10 L10 y 26/40 L40 (65%) siendo la referencia aérea de Derby.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En Pride Park suma 33/51 titularidades con disparo a puerta (64.7%), con 5/5 titularidades consecutivas.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): duelo directo en casa donde Derby centraliza centros al área sobre su #9.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.62 (Bet365). Probabilidad 68.0% vs 61.7% implícita → Cuota justa 1.47 · Edge +6.3% · EV +10.2%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular fijo 5/5. Confirmar XI oficial T-60 a las 15:45 ART.",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -1151,6 +1397,170 @@
       }
     },
     {
+      "id": "pick_20261209_rob_dickie_shots_0_5",
+      "matchId": "derby-county-v-bristol-city.09y8luw",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Derby County vs Bristol City",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Bristol City",
+      "opponent": "Derby County",
+      "player": "Rob Dickie (Derby vs Bristol City)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 2.2,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "60% (12/20 L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "60% (3/5)",
+      "avg_per_game": 0.9,
+      "real_prob": 55,
+      "implied_prob": 45.5,
+      "edge_pct": 9.5,
+      "ev_pct": "+21.0%",
+      "fair_odds": 1.82,
+      "safety_score": 84,
+      "confidence": "88%",
+      "rationale": "Valor claro de pelota parada (@2.20 BetVictor; @2.10 Bet365; BE 45.5%): central dominante en balón aéreo con 8/10 L10 (80%), 12/20 L20 (60%), 22/40 L40 (55%) y 50/100 en club (50%), en partido donde Derby concede 4+ córners en 90% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 45.5% implícito @2.20 en L10 (80%), L20 (60%), L40 (55%) y club (50%) con contexto ideal de córners a favor."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Rob Dickie conectó al menos 1 remate en 8/10 L10 (80%) y 22/40 L40 (55%), cifras notables para un zaguero central.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bristol City suma 5/5 L5 en +3.5 córners y Derby concede córners en 90% L10, multiplicando las acciones aéreas de Dickie.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): duelo físico en Pride Park donde el balón parado visitante es arma primaria.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 2.20 (BetVictor). Probabilidad 55.0% vs 45.5% implícita → Cuota justa 1.82 · Edge +9.5% · EV +21.0%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho (4/5 titularidades recientes). Confirmar planilla T-60 (15:45 ART).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_largie_ramazani_sot_0_5",
+      "matchId": "southampton-v-burnley.1uv7bif",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Southampton vs Burnley",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Burnley",
+      "opponent": "Southampton",
+      "player": "Largie Ramazani (Southampton vs Burnley)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.67,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "72.5% (29/40 L40)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 68,
+      "implied_prob": 59.9,
+      "edge_pct": 8.1,
+      "ev_pct": "+13.6%",
+      "fair_odds": 1.47,
+      "safety_score": 84,
+      "confidence": "89%",
+      "rationale": "Volumen ofensivo explosivo (@1.67 Paddy Power/Betfair; BE 59.9%): 5/5 L5, 8/10 L10 (80%, 1.40 SOT/p), 14/20 L20 (70%, 1.25/p) y 29/40 L40 (72.5%, 1.15/p), respaldado por 3.8 remates totales/p en L10 y 5/5 titularidades.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 59.9% implícito en L5 (100%), L10 (80%), L20 (70%) y L40 (72.5%) con 5/5 titularidades y 3.8 rem/p."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Largie Ramazani remató al arco en 8/10 L10 (1.40 SOT/p) y 29/40 L40 (72.5%), con media de 3.8 disparos totales en L10.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Titular fijo en el ataque de Burnley (5/5 recientes), frente a un Southampton que concede 3+ SOT en 70% L10.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (17:00 ART): partido abierto en St Mary's con transiciones veloces para los extremos visitantes.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.67 (Paddy Power). Probabilidad 68.0% vs 59.9% implícita → Cuota justa 1.47 · Edge +8.1% · EV +13.6%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular 5/5. Validar XI oficial T-60 a las 16:00 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
       "id": "pick_20261209_shakhtar_goals_u2_5",
       "matchId": "sk-slovan-bratislava-v-shakhtar-donetsk.1sse53l",
       "league": "UEFA Champions League",
@@ -1227,6 +1637,88 @@
         "matchIntel": {
           "agentName": "Lucía (Match Intelligence)",
           "summary": "Mercado colectivo validado tanto en todas las competiciones como en Champions League.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_persebaya_goals_u1_5",
+      "matchId": "persebaya-surabaya-v-dewa-united-fc.0jg9f3c",
+      "league": "Indonesia Liga 1",
+      "league_badge": "🇮🇩 Liga 1",
+      "match": "Persebaya Surabaya vs Dewa United FC",
+      "time": "09:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "09:00 hs (ART)",
+      "team": "Persebaya Surabaya",
+      "opponent": "Dewa United FC",
+      "player": "Persebaya Surabaya (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Menos de 1.5",
+      "odds": 1.58,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "73% (11/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 0.8,
+      "real_prob": 74,
+      "implied_prob": 63.3,
+      "edge_pct": 10.7,
+      "ev_pct": "+16.9%",
+      "fair_odds": 1.35,
+      "safety_score": 83,
+      "confidence": "89%",
+      "rationale": "Partido temprano (09:00 ART) con doble simetría en Liga 1 (@1.58 BetMGM UK; BE 63.3%): Persebaya anotó ≤1 gol en 100% L5 (5/5), 80% L10 (8/10) y 73% L15, mientras Dewa United evitó encajar 2+ goles en 100% L5, 80% L10 y 80% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T12:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Persebaya ≤1 gol en 100% L5 / 80% L10 vs Dewa United evitando 2+ goles en 100% L5 / 80% L10-L15 (@1.58)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo Under: inmune a rotaciones y Persebaya requiere 2+ goles para perder.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Simetría exacta entre todas las competencias y Liga 1: 100% L5 y 80% L10 de ambos lados.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Indonesia Liga 1 (09:00 ART): duelo matutino cerrado con fuerte solidez defensiva visitante.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 1.5 @ 1.58 (BetMGM UK). Probabilidad 74.0% vs 63.3% implícita → Cuota justa 1.35 · Edge +10.7% · EV +16.9%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado de equipo verificado en StatsHub Team Screener sin dependencia individual.",
           "confidenceScore": 0.9,
           "recommendation": "FAVORABLE"
         }
@@ -1605,17 +2097,17 @@
       "confidence": "91%",
       "rationale": "Convergencia perfecta de equipo en el Clásico peruano (@1.53 Bet365): Alianza Lima anotó en 100% L5 (5/5), 100% L10 (10/10) y 93% L15 (14/15) en todas las comps y Liga 1, mientras Universitario encajó gol en 80% L5, 80% L10 y 80% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "APROBADO",
-      "status": "APROBADO",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "operativos_hoy",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-08T23:00:00Z",
-      "lineup_status": "PENDIENTE_T60",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1655,7 +2147,12 @@
           "confidenceScore": 0.91,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 gol a favor (Universitario 0-1 Alianza Lima · HT 0-0 · FT)",
+      "profit_units": 0.53,
+      "profit_loss": 0.53,
+      "settled_at": "2026-12-09T02:47:49.544Z"
     },
     {
       "id": "pick_20261208_adam_armstrong_shots_1_5",
@@ -23746,23 +24243,23 @@
     }
   ],
   "summary_metrics": {
-    "total_picks": 295,
-    "approved_count": 241,
-    "pending_count": 17,
+    "total_picks": 301,
+    "approved_count": 247,
+    "pending_count": 22,
     "expired_count": 0,
-    "settled_count": 259,
+    "settled_count": 260,
     "rejected_count": 0,
     "avg_odds": 1.62,
     "avg_hit_rate_l5": "88.1%",
     "avg_edge_pct": "10.2%",
     "today_count": 21,
-    "lineups_confirmed_today": 20,
-    "tomorrow_count": 16
+    "lineups_confirmed_today": 21,
+    "tomorrow_count": 22
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-09T00:28:30.538Z",
+  "updated_at": "2026-12-09T02:47:49.544Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -32681,8 +33178,34 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-08T23:37:45.507Z",
+  "last_settled_at": "2026-12-09T02:47:49.544Z",
   "parlays": [
+    {
+      "id": "parlay-value-extra-20261209",
+      "name": "Combinada Valor 5/5 Titulares (09-12)",
+      "type": "Valor",
+      "confidence": "Alto Valor Esperado · 09/12/2026",
+      "target_odds": 4.86,
+      "suggested_stake": "0.5%",
+      "legs": [
+        {
+          "match": "PSV Eindhoven vs Atlético Madrid (UEFA Champions League · 17:00 ART)",
+          "selection": "Sven Mijnans — Más de 0.5 Remates al arco (80% L10 · 74.1% local · 5/5 titular · ★ 86)",
+          "odds": 1.5
+        },
+        {
+          "match": "Derby County vs Bristol City (Championship · 16:45 ART)",
+          "selection": "Carlton Morris — Más de 0.5 Remates al arco (100% L5 · 80% L10 · 5/5 titular · ★ 85)",
+          "odds": 1.62
+        },
+        {
+          "match": "ŠK Slovan Bratislava vs Shakhtar (UEFA Champions League · 14:45 ART)",
+          "selection": "Peter Pokorný — Más de 0.5 Remates (90% L10 · 65% L20 · 5/5 titular · ★ 85)",
+          "odds": 2
+        }
+      ],
+      "rationale": "Trío 100% independiente de 3 cruces distintos donde los 3 jugadores llegan con 5/5 titularidades seguidas y superan el breakeven en L10, L20, L40 y split de localía. Cuota combinada @4.86."
+    },
     {
       "id": "parlay-safe-20261209",
       "name": "Combinada Conservadora UCL + Champ (09-12)",
