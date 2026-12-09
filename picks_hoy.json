@@ -1,7 +1,1319 @@
 {
-  "last_updated": "2026-12-08T23:37:45.507Z",
+  "last_updated": "2026-12-09T00:28:30.538Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261209_kylian_mbappe_shots_3_5",
+      "matchId": "arsenal-v-real-madrid.1r3pcgc",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Arsenal vs Real Madrid",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Madrid",
+      "opponent": "Arsenal",
+      "player": "Kylian Mbappé (Arsenal vs Real Madrid)",
+      "market": "Remates totales",
+      "line": "Más de 3.5",
+      "odds": 1.9,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "85% (34/40 L40)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.3,
+      "real_prob": 74,
+      "implied_prob": 52.6,
+      "edge_pct": 21.4,
+      "ev_pct": "+40.6%",
+      "fair_odds": 1.35,
+      "safety_score": 89,
+      "confidence": "93%",
+      "rationale": "Pick estrella de Champions League (@1.90 BetVictor; BE 52.6%): Mbappé superó 3.5 remates en 5/5 L5, 9/10 L10 (media 5.3 rem/p), 17/20 L20 (85%, 5.25/p), 34/40 L40 (85%, 5.15/p) y 35/52 como visitante (67.3%, 4.37/p). Apto y en XI predicho (4/5 titularidades).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 52.6% implícito con margen masivo en todas las ventanas: L10 (90%), L20 (85%), L40 (85%) y visitante (67.3%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Kylian Mbappé promedia 5.30 remates/partido en L10 (9/10) y 5.15 en L40 (34/40, 85%). Volumen de remate élite sostenido.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Real Madrid centraliza la finalización en transición sobre Mbappé; incluso de visitante sostiene 67.3% en +3.5 disparos.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): duelo de alto ritmo en el Emirates Stadium ante Arsenal con espacios en transición.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 3.5 @ 1.90 (BetVictor). Probabilidad 74.0% vs 52.6% implícita → Cuota justa 1.35 · Edge +21.4% · EV +40.6%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en el XI predicho (4 titularidades y 1 ingreso en los últimos 5). Confirmar planilla T-60 (16:00 ART).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_ola_brynhildsen_shots_0_5",
+      "matchId": "rc-lens-v-bodo-glimt.032fokp",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "RC Lens vs Bodø/Glimt",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Bodø/Glimt",
+      "opponent": "RC Lens",
+      "player": "Ola Brynhildsen (RC Lens vs Bodø/Glimt)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.25,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "97.5% (39/40 L40)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.2,
+      "real_prob": 92,
+      "implied_prob": 80,
+      "edge_pct": 12,
+      "ev_pct": "+15.0%",
+      "fair_odds": 1.09,
+      "safety_score": 90,
+      "confidence": "95%",
+      "rationale": "Piso histórico extraordinario para Reto Escalera y Combinada Conservadora (@1.25 BetVictor/Unibet vs @1.14 Bet365; BE 80%): 10/10 L10 (2.2/p), 20/20 L20 (100%), 39/40 L40 (97.5%, 2.08/p) y 42/46 de visitante (91.3%). Apto y en XI predicho.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "39/40 L40 (97.5%), 20/20 L20 (100%) y 42/46 visitante (91.3%) frente a 80% implícito @1.25. Ancla #1 de la jornada."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Ola Brynhildsen registró al menos 1 remate en 39 de sus últimas 40 titularidades (97.5%) y 20/20 L20 con media de 2.20 rem/p.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bodø/Glimt mantiene propuesta vertical incluso de visitante (42/46, 91.3% de acierto de Brynhildsen fuera de casa).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): visita a RC Lens con tendencia a transiciones rápidas y volumen de remates.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.25 (BetVictor). Probabilidad 92.0% vs 80.0% implícita → Cuota justa 1.09 · Edge +12.0% · EV +15.0%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho. Validar titularidad oficial T-60 a las 16:00 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_vinicius_junior_shots_1_5",
+      "matchId": "arsenal-v-real-madrid.1r3pcgc",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Arsenal vs Real Madrid",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Madrid",
+      "opponent": "Arsenal",
+      "player": "Vinícius Júnior (Arsenal vs Real Madrid)",
+      "market": "Remates totales",
+      "line": "Más de 1.5",
+      "odds": 1.61,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "87.5% (35/40 L40)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.9,
+      "real_prob": 75,
+      "implied_prob": 62.1,
+      "edge_pct": 12.9,
+      "ev_pct": "+20.8%",
+      "fair_odds": 1.33,
+      "safety_score": 87,
+      "confidence": "92%",
+      "rationale": "Gran precio en BetVictor (@1.61 vs @1.30–@1.53 en resto del mercado; BE 62.1%): Vinícius cumplió +1.5 remates en 8/10 L10 (2.9/p), 16/20 L20 (80%), 35/40 L40 (87.5%, 3.28/p) y 34/47 visitante (72.3%, 2.96/p). Apto y 4/5 titularidades.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera 62.1% de breakeven en L10 (80%), L20 (80%), L40 (87.5%) y visitante (72.3%) con precio muy superior al consenso."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Vinícius Júnior acumula 35/40 L40 (87.5%) con media de 3.28 remates/partido y 8/10 en L10 (2.90/p).",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En partidos grandes fuera de casa mantiene 34/47 (72.3%) atacando la espalda del lateral derecho rival.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): duelo estelar ante Arsenal donde Real Madrid explota diagonal izquierda.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 1.5 @ 1.61 (BetVictor). Probabilidad 75.0% vs 62.1% implícita → Cuota justa 1.33 · Edge +12.9% · EV +20.8%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho (4 titularidades y 1 ingreso en los últimos 5). Confirmar XI T-60 (16:00 ART).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_jaydon_banel_foulswon_0_5",
+      "matchId": "southampton-v-burnley.1uv7bif",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Southampton vs Burnley",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Burnley",
+      "opponent": "Southampton",
+      "player": "Jaydon Banel (Southampton vs Burnley)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.33,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87.5% (35/40 L40)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.65,
+      "real_prob": 84,
+      "implied_prob": 75.2,
+      "edge_pct": 8.8,
+      "ev_pct": "+11.7%",
+      "fair_odds": 1.19,
+      "safety_score": 86,
+      "confidence": "92%",
+      "rationale": "Piso sobresaliente en Bet365 (@1.33 vs @1.25 consenso; BE 75.2%): Banel recibió 1+ falta en 9/10 L10 (90%), 18/20 L20 (90%, 1.65/p), 35/40 L40 (87.5%) y 32/41 visitante (78%). Apto y titular 4/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 75.2% implícito en L10 (90%), L20 (90%), L40 (87.5%) y visitante (78.0%) con 4/5 titularidades."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Jaydon Banel suma 18/20 L20 (90%) y 35/40 L40 (87.5%) recibiendo al menos una falta (1.65/p).",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Extremo desequilibrante en 1v1 de Burnley que provoca infracciones de forma constante incluso de visitante (78%).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (17:00 ART): visita a Southampton de alta intensidad física en bandas.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.33 (Bet365). Probabilidad 84.0% vs 75.2% implícita → Cuota justa 1.19 · Edge +8.8% · EV +11.7%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho (4 titularidades y 1 ingreso en los últimos 5). Confirmar planilla T-60.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_inter_corners_3_5",
+      "matchId": "borussia-dortmund-v-inter.1r99ejk",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "Borussia Dortmund vs Inter",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Inter",
+      "opponent": "Borussia Dortmund",
+      "player": "Inter (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.52,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.8,
+      "real_prob": 78,
+      "implied_prob": 65.8,
+      "edge_pct": 12.2,
+      "ev_pct": "+18.6%",
+      "fair_odds": 1.28,
+      "safety_score": 86,
+      "confidence": "91%",
+      "rationale": "Convergencia de equipo élite en Champions League (@1.52 BetMGM UK; BE 65.8%): Inter sacó 4+ córners en 100% L5 (5/5), 100% L10 (10/10) y 87% L15 (13/15) —y 100% L5 / 87% L15 en UCL—, ante un Dortmund que concedió 4+ en 80% L5, 70% L10 y 80% L10 en UCL.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Inter 10/10 L10 (100%) y 87% L15 en UCL frente a Dortmund concediendo 80% L10 en UCL (@1.52)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de córners: inmune a sustituciones individuales y respaldado por carrileros ofensivos del Inter.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Inter registra 100% L5/L10 en todas las competiciones y 87% L15 en Champions; Dortmund concede 4+ córners en el 80% L10 UCL.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): duelo de ritmo abierto en Signal Iduna Park con amplitud constante por bandas.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 3.5 @ 1.52 (BetMGM UK). Probabilidad 78.0% vs 65.8% implícita → Cuota justa 1.28 · Edge +12.2% · EV +18.6%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Sin dependencias de un jugador individual; basta con 4 tiros de esquina del Inter en 90 minutos.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_andraz_sporar_sot_0_5",
+      "matchId": "sk-slovan-bratislava-v-shakhtar-donetsk.1sse53l",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "ŠK Slovan Bratislava",
+      "opponent": "Shakhtar Donetsk",
+      "player": "Andraž Šporar (Slovan vs Shakhtar)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.57,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "80% (16/20 L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 74,
+      "implied_prob": 63.7,
+      "edge_pct": 10.3,
+      "ev_pct": "+16.2%",
+      "fair_odds": 1.35,
+      "safety_score": 85,
+      "confidence": "91%",
+      "rationale": "Referencia #9 indiscutida (5/5 titularidades) con piso limpio en todas las ventanas (@1.57 BetVictor; BE 63.7%): 9/10 L10 (90%, 1.9 SOT/p), 16/20 L20 (80%, 2.0/p), 30/40 L40 (75%) y 34/48 como local (70.8%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T17:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 63.7% implícito en L10 (90%), L20 (80%), L40 (75%) y local (70.8%) con 5/5 titularidades seguidas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Andraž Šporar remató a puerta en 9/10 L10 (1.90 SOT/p), 16/20 L20 (80%) y 30/40 L40 (75%).",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Delantero centro titular fijo de Slovan en casa (34/48, 70.8%), acaparando 4.1 remates totales/p en L10.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (14:45 ART): partido temprano en Bratislava ante un Shakhtar que concede espacios en transición.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.57 (BetVictor). Probabilidad 74.0% vs 63.7% implícita → Cuota justa 1.35 · Edge +10.3% · EV +16.2%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular fijo (5/5 titularidades recientes). Validar planilla T-60 a las 13:45 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_burnley_corners_3_5",
+      "matchId": "southampton-v-burnley.1uv7bif",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Southampton vs Burnley",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Burnley",
+      "opponent": "Southampton",
+      "player": "Burnley (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.83,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.2,
+      "real_prob": 68,
+      "implied_prob": 54.6,
+      "edge_pct": 13.4,
+      "ev_pct": "+24.4%",
+      "fair_odds": 1.47,
+      "safety_score": 85,
+      "confidence": "90%",
+      "rationale": "Excelente precio de valor en Bet365 (@1.83; BE 54.6%): Burnley superó 3.5 córners en 100% L5 (5/5), 80% L10 (8/10) y 80% L15 (12/15) —idéntico en Championship—, ante un Southampton que concedió 4+ córners en 80% L5 y 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Burnley 100% L5 y 80% L10/L15 en Championship frente a 54.6% implícito @1.83 (Bet365)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de córners: inmune a cambios individuales y con margen de +25 puntos sobre el breakeven.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Burnley genera 4+ tiros de esquina en 12 de sus últimos 15 juegos de Championship; Southampton concede 4+ en 80% L5.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (17:00 ART): duelo de candidatos en St Mary's con presión alta y juego por extremos.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 3.5 @ 1.83 (Bet365). Probabilidad 68.0% vs 54.6% implícita → Cuota justa 1.47 · Edge +13.4% · EV +24.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado de equipo aprobado por simetría completa entre todas las competencias y Championship.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_benjamin_andre_foulswon_0_5",
+      "matchId": "vfb-stuttgart-v-lille.1e0x29j",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "VfB Stuttgart vs Lille",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Lille",
+      "opponent": "VfB Stuttgart",
+      "player": "Benjamin André (Stuttgart vs Lille)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.3,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "90% (18/20 L20)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.6,
+      "real_prob": 84,
+      "implied_prob": 76.9,
+      "edge_pct": 7.1,
+      "ev_pct": "+9.2%",
+      "fair_odds": 1.19,
+      "safety_score": 85,
+      "confidence": "91%",
+      "rationale": "Piso muy consistente en Bet365 (@1.30 vs @1.10–@1.18 resto del mercado; BE 76.9%): 10/10 L10 (100%, 1.6/p), 18/20 L20 (90%), 34/40 L40 (85%), 15/18 en UCL (83.3%) y 13/13 jugando como LCM (100%). Capitán y titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10, 18/20 L20, 34/40 L40 (85%), 15/18 UCL (83.3%) y 13/13 en su rol actual LCM frente a 76.9% implícito."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Benjamin André suma 10/10 L10, 34/40 L40 (85%) y 13/13 (100%) en su posición actual de interior izquierdo (LCM).",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Capitán de Lille (100 titularidades en el club), imán de faltas tácticas ante la presión alta del Stuttgart.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): Stuttgart presiona agresivamente en mediocampo generando alto volumen de infracciones.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.30 (Bet365). Probabilidad 84.0% vs 76.9% implícita → Cuota justa 1.19 · Edge +7.1% · EV +9.2%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular indiscutido (5/5 titularidades seguidas). Confirmar planilla T-60 (16:00 ART).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_avellino_goals_0_5",
+      "matchId": "hellas-verona-v-avellino.1vqtrn1",
+      "league": "Serie B",
+      "league_badge": "🇮🇹 Serie B",
+      "match": "Hellas Verona vs Avellino",
+      "time": "15:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "15:00 hs (ART)",
+      "team": "Avellino",
+      "opponent": "Hellas Verona",
+      "player": "Avellino (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "93% (14/15)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.7,
+      "real_prob": 77,
+      "implied_prob": 65.4,
+      "edge_pct": 11.6,
+      "ev_pct": "+17.8%",
+      "fair_odds": 1.3,
+      "safety_score": 85,
+      "confidence": "90%",
+      "rationale": "Racha goleadora sostenida en Serie B (@1.53 BetMGM UK; BE 65.4%): Avellino anotó en 100% L5 (5/5), 90% L10 (9/10) y 93% L15 (14/15) —idéntico en Serie B—, frente a un Hellas Verona que encajó en 80% L5, 70% L10 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T18:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Avellino marca en 14/15 L15 (93%) y 9/10 L10 (90%) contra Verona recibiendo en 80% L5 y 73% L15 (@1.53)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de goles: basta un tanto de Avellino en 90 minutos sin riesgo de reemplazo individual.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Avellino mantuvo efectividad anotadora del 93% en sus últimos 15 duelos de Serie B; Verona concede gol con regularidad.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie B (15:00 ART): partido de media tarde en Verona donde el visitante llega con máxima eficacia ofensiva.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.53 (BetMGM UK). Probabilidad 77.0% vs 65.4% implícita → Cuota justa 1.30 · Edge +11.6% · EV +17.8%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Sin dependencia de un solo jugador; consistencia idéntica en todas las competiciones y en Serie B.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_ayase_ueda_sot_0_5",
+      "matchId": "vfb-stuttgart-v-lille.1e0x29j",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "VfB Stuttgart vs Lille",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Lille",
+      "opponent": "VfB Stuttgart",
+      "player": "Ayase Ueda (Stuttgart vs Lille)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.5,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "85% (17/20 L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.5,
+      "real_prob": 75,
+      "implied_prob": 66.7,
+      "edge_pct": 8.3,
+      "ev_pct": "+12.5%",
+      "fair_odds": 1.33,
+      "safety_score": 84,
+      "confidence": "90%",
+      "rationale": "Piso superior al breakeven (66.7% @1.50 BetVictor; @1.44 Bet365) en las 4 ventanas clave: 9/10 L10 (90%, 1.5 SOT/p), 17/20 L20 (85%), 29/40 L40 (72.5%) y 36/49 de visitante (73.5%). Apto y en XI predicho.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 66.7% implícito en L10 (90%), L20 (85%), L40 (72.5%) y visitante (73.5%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Ayase Ueda remató a puerta en 17/20 L20 (85%) y 29/40 L40 (72.5%), con media de 1.50 SOT/p en L10.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Principal finalizador de Lille; sostiene un 73.5% de efectividad fuera de casa (36/49 titularidades).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): Stuttgart juega con línea adelantada ofreciendo rupturas al espacio para el #9.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.50 (BetVictor). Probabilidad 75.0% vs 66.7% implícita → Cuota justa 1.33 · Edge +8.3% · EV +12.5%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho. Confirmar planilla oficial T-60 a las 16:00 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_ruben_van_bommel_shots_1_5",
+      "matchId": "psv-eindhoven-v-atletico-madrid.1aliijp",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "PSV Eindhoven vs Atlético Madrid",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "PSV Eindhoven",
+      "opponent": "Atlético Madrid",
+      "player": "Ruben van Bommel (PSV vs Atlético Madrid)",
+      "market": "Remates totales",
+      "line": "Más de 1.5",
+      "odds": 1.57,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "75% (15/20 L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.3,
+      "real_prob": 72,
+      "implied_prob": 63.7,
+      "edge_pct": 8.3,
+      "ev_pct": "+13.0%",
+      "fair_odds": 1.39,
+      "safety_score": 84,
+      "confidence": "89%",
+      "rationale": "Volumen constante de local (@1.57 BetVictor; @1.53 Bet365; BE 63.7%): 9/10 L10 (90%, 2.3 rem/p), 15/20 L20 (75%), 28/40 L40 (70%) y 38/55 en casa (69.1%, 2.24/p). Apto y titular 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera 63.7% implícito en L10 (90%), L20 (75%), L40 (70%) y local (69.1%) con 5/5 titularidades."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Ruben van Bommel registra 9/10 L10 (2.30 rem/p), 15/20 L20 (75%) y 28/40 L40 (70%) en +1.5 disparos.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "En el Philips Stadion PSV empuja por banda izquierda, donde Van Bommel promedia 2.24 remates en 55 titularidades de local.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): ante bloque medio-bajo de Atlético, los disparos exteriores desde banda ganan volumen.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 1.5 @ 1.57 (BetVictor). Probabilidad 72.0% vs 63.7% implícita → Cuota justa 1.39 · Edge +8.3% · EV +13.0%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular fijo (5/5 titularidades recientes). Validar planilla T-60 (16:00 ART).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_bristol_city_corners_3_5",
+      "matchId": "derby-county-v-bristol-city.09y8luw",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Derby County vs Bristol City",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Bristol City",
+      "opponent": "Derby County",
+      "player": "Bristol City (Equipo)",
+      "market": "Córners de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.38,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.4,
+      "real_prob": 81,
+      "implied_prob": 72.5,
+      "edge_pct": 8.5,
+      "ev_pct": "+11.8%",
+      "fair_odds": 1.23,
+      "safety_score": 84,
+      "confidence": "90%",
+      "rationale": "Doble convergencia sólida en Championship (@1.38 BetMGM UK; BE 72.5%): Bristol City logró 4+ córners en 100% L5, 80% L10 y 80% L15 (todas comps y Championship), mientras Derby County concedió 4+ en 100% L5, 90% L10 y 87% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T19:45:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Bristol City 100% L5 / 80% L10-L15 vs Derby concediendo 100% L5 / 90% L10 / 87% L15 (@1.38)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo de alta estabilidad, ideal para simple o ancla de combinada de equipos.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Derby County es uno de los equipos que más córners cede en Championship (90% L10, 87% L15) frente a un Bristol con 5/5 L5.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): duelo intenso en Pride Park con perfil favorable para llegadas por banda visitante.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 3.5 @ 1.38 (BetMGM UK). Probabilidad 81.0% vs 72.5% implícita → Cuota justa 1.23 · Edge +8.5% · EV +11.8%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado de equipo inmune a rotaciones de planilla; convergencia 100% idéntica en Championship.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_lincoln_city_sot_u4_5",
+      "matchId": "lincoln-city-v-stoke-city.1yweaxq",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Lincoln City vs Stoke City",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Lincoln City",
+      "opponent": "Stoke City",
+      "player": "Lincoln City (Equipo)",
+      "market": "Remates al arco de equipo",
+      "line": "Menos de 4.5",
+      "odds": 1.62,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% (13/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 3.1,
+      "real_prob": 74,
+      "implied_prob": 61.7,
+      "edge_pct": 12.3,
+      "ev_pct": "+19.9%",
+      "fair_odds": 1.35,
+      "safety_score": 84,
+      "confidence": "89%",
+      "rationale": "Under estructural con doble respaldo en Bet365 (@1.62; BE 61.7%): Lincoln City remató ≤4 veces al arco en 100% L5, 80% L10 y 87% L15 (80% en Championship), y Stoke City evitó conceder 5+ SOT en 80% L5, 80% L10 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T19:45:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Lincoln ≤4 SOT en 100% L5 y 87% L15 vs Stoke conteniendo al rival en 80% L5/L10 (@1.62 Bet365)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo Under: requiere 5+ tiros entre los tres palos de Lincoln para perder.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lincoln presenta bajo volumen a puerta (100% L5 debajo de 4.5) ante un Stoke City ordenado defensivamente (80% L10).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (16:45 ART): duelo cerrado y trabado con bajo promedio de remates a portería.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Menos de 4.5 @ 1.62 (Bet365). Probabilidad 74.0% vs 61.7% implícita → Cuota justa 1.35 · Edge +12.3% · EV +19.9%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado colectivo validado en todas las competencias y Championship.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_fc_andorra_goals_u1_5",
+      "matchId": "fc-andorra-v-mallorca.1e23q6o",
+      "league": "LaLiga 2",
+      "league_badge": "🇪🇸 LaLiga 2",
+      "match": "FC Andorra vs Mallorca",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "FC Andorra",
+      "opponent": "Mallorca",
+      "player": "FC Andorra (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Menos de 1.5",
+      "odds": 1.52,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 0.9,
+      "real_prob": 77,
+      "implied_prob": 65.8,
+      "edge_pct": 11.2,
+      "ev_pct": "+17.0%",
+      "fair_odds": 1.3,
+      "safety_score": 84,
+      "confidence": "90%",
+      "rationale": "Bloque defensivo de Mallorca muy por encima de la cuota (@1.52 BetMGM UK; BE 65.8%): FC Andorra anotó ≤1 gol en 100% L5, 80% L10 y 80% L15, mientras Mallorca evitó recibir 2+ goles en 100% L5, 90% L10 y 93% L15 (90% L10 en LaLiga 2).",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Andorra ≤1 gol en 100% L5 / 80% L10-L15 contra Mallorca evitando 2+ goles en 14/15 L15 (93%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo Under: Andorra necesita marcar 2+ goles ante la mejor defensa del cruce para fallar.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Mallorca solo encajó 2+ tantos en 1 de sus últimos 15 partidos (93% acierto) y Andorra suma 5/5 L5 en 0 o 1 gol.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga 2 (17:00 ART): partido táctico de ritmo controlado favorable al orden defensivo visitante.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 1.5 @ 1.52 (BetMGM UK). Probabilidad 77.0% vs 65.8% implícita → Cuota justa 1.30 · Edge +11.2% · EV +17.0%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado colectivo aprobado sin dependencia de titularidades individuales.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_shakhtar_goals_u2_5",
+      "matchId": "sk-slovan-bratislava-v-shakhtar-donetsk.1sse53l",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "ŠK Slovan Bratislava vs Shakhtar Donetsk",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "Shakhtar Donetsk",
+      "opponent": "ŠK Slovan Bratislava",
+      "player": "Shakhtar Donetsk (Equipo)",
+      "market": "Goles de equipo",
+      "line": "Menos de 2.5",
+      "odds": 1.4,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% (12/15)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.1,
+      "real_prob": 80,
+      "implied_prob": 71.4,
+      "edge_pct": 8.6,
+      "ev_pct": "+12.0%",
+      "fair_odds": 1.25,
+      "safety_score": 83,
+      "confidence": "89%",
+      "rationale": "Umbral alto de 2.5 goles para un visitante en Champions League (@1.40 Bet365; BE 71.4%): Shakhtar quedó en ≤2 goles en 100% L5, 100% L10 y 80% L15 (90% L10 y 87% L15 en UCL), y Slovan evitó encajar 3+ en 100% L5 y 80% L10/L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T17:45:00Z",
+      "lineup_status": "PENDIENTE_T60",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-TeamMatchup-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Shakhtar 10/10 L10 (90% L10 en UCL) sin llegar a 3 goles frente a Slovan 100% L5 / 80% L15 (@1.40)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mercado colectivo Under: Shakhtar tendría que convertir 3 o más goles de visitante para perder la apuesta.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Shakhtar registra 10/10 L10 y 87% L15 en Champions anotando 2 o menos goles; Slovan sostuvo ≤2 encajados en 5/5 L5.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (14:45 ART): cruce parejo en Bratislava donde un 3+ goles visitante es escenario de baja probabilidad.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 2.5 @ 1.40 (Bet365). Probabilidad 80.0% vs 71.4% implícita → Cuota justa 1.25 · Edge +8.6% · EV +12.0%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado colectivo validado tanto en todas las competiciones como en Champions League.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261209_jens_petter_hauge_shots_1_5",
+      "matchId": "rc-lens-v-bodo-glimt.032fokp",
+      "league": "UEFA Champions League",
+      "league_badge": "🇪🇺 Champions League",
+      "match": "RC Lens vs Bodø/Glimt",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-09",
+      "eventDateLocal": "2026-12-09",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Bodø/Glimt",
+      "opponent": "RC Lens",
+      "player": "Jens Petter Hauge (RC Lens vs Bodø/Glimt)",
+      "market": "Remates totales",
+      "line": "Más de 1.5",
+      "odds": 2.15,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "70% (14/20 L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.5,
+      "real_prob": 55,
+      "implied_prob": 46.5,
+      "edge_pct": 8.5,
+      "ev_pct": "+18.3%",
+      "fair_odds": 1.82,
+      "safety_score": 82,
+      "confidence": "86%",
+      "rationale": "Outlier masivo de precio en BetVictor (@2.15 vs media de mercado @1.55, edge de cuota +38.7%; BE 46.5%): Hauge cumplió +1.5 remates en 8/10 L10 (2.5/p), 14/20 L20 (70%, 2.3/p) y 22/40 L40 (55%). Titular fijo 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "APROBADO",
+      "status": "APROBADO",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "operativos_hoy",
+      "eventDateUtc": "2026-12-09T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 85,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Outlier real @2.15 (BE 46.5%) vs consenso @1.58–@1.83, respaldado por 80% L10, 70% L20 y 55% L40 con 5/5 starts."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Jens Petter Hauge superó 1.5 disparos en 8/10 L10 (media 2.50/p) y 14/20 L20 (70%, 2.30/p).",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Titular indiscutido en el tridente ofensivo de Bodø/Glimt (5/5 titularidades seguidas) con llegada constante al área.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Champions League (17:00 ART): precio muy desfasado respecto al volumen real actual del extremo noruego.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 1.5 @ 2.15 (BetVictor). Probabilidad 55.0% vs 46.5% implícita → Cuota justa 1.82 · Edge +8.5% · EV +18.3%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y titular fijo 5/5. Confirmar XI oficial T-60 a las 16:00 ART.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
     {
       "id": "pick_20261208_edo_kayembe_shots_0_5",
       "matchId": "birmingham-city-v-watford.0zhsavm",
@@ -22434,9 +23746,9 @@
     }
   ],
   "summary_metrics": {
-    "total_picks": 279,
-    "approved_count": 225,
-    "pending_count": 1,
+    "total_picks": 295,
+    "approved_count": 241,
+    "pending_count": 17,
     "expired_count": 0,
     "settled_count": 259,
     "rejected_count": 0,
@@ -22444,12 +23756,13 @@
     "avg_hit_rate_l5": "88.1%",
     "avg_edge_pct": "10.2%",
     "today_count": 21,
-    "lineups_confirmed_today": 20
+    "lineups_confirmed_today": 20,
+    "tomorrow_count": 16
   },
   "total_analyzed": 180,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-08T23:37:45.507Z",
+  "updated_at": "2026-12-09T00:28:30.538Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -31370,6 +32683,84 @@
   ],
   "last_settled_at": "2026-12-08T23:37:45.507Z",
   "parlays": [
+    {
+      "id": "parlay-safe-20261209",
+      "name": "Combinada Conservadora UCL + Champ (09-12)",
+      "type": "Conservadora",
+      "confidence": "Confianza Máxima · 09/12/2026",
+      "target_odds": 2.53,
+      "suggested_stake": "0.5% - 1%",
+      "legs": [
+        {
+          "match": "RC Lens vs Bodø/Glimt (UEFA Champions League · 17:00 ART)",
+          "selection": "Ola Brynhildsen — Más de 0.5 Remates (39/40 L40 · 20/20 L20 · ★ 90)",
+          "odds": 1.25
+        },
+        {
+          "match": "Borussia Dortmund vs Inter (UEFA Champions League · 17:00 ART)",
+          "selection": "Inter — Más de 3.5 Córners (10/10 L10 · 87% L15 UCL · ★ 86)",
+          "odds": 1.52
+        },
+        {
+          "match": "Southampton vs Burnley (Championship · 17:00 ART)",
+          "selection": "Jaydon Banel — Más de 0.5 Faltas recibidas (18/20 L20 · 35/40 L40 · ★ 86)",
+          "odds": 1.33
+        }
+      ],
+      "rationale": "Trío independiente de altísimo piso estadístico (Brynhildsen 97.5% L40, Inter 100% L10 en córners y Banel 87.5% L40 en faltas recibidas). Cuota combinada @2.53."
+    },
+    {
+      "id": "parlay-value-20261209",
+      "name": "Combinada Valor Champions League (09-12)",
+      "type": "Valor",
+      "confidence": "Alto Valor Esperado · 09/12/2026",
+      "target_odds": 4.68,
+      "suggested_stake": "0.5%",
+      "legs": [
+        {
+          "match": "Arsenal vs Real Madrid (UEFA Champions League · 17:00 ART)",
+          "selection": "Kylian Mbappé — Más de 3.5 Remates (34/40 L40 · avg 5.3 · ★ 89)",
+          "odds": 1.9
+        },
+        {
+          "match": "ŠK Slovan Bratislava vs Shakhtar (UEFA Champions League · 14:45 ART)",
+          "selection": "Andraž Šporar — Más de 0.5 Remates al arco (9/10 L10 · 5/5 titular · ★ 85)",
+          "odds": 1.57
+        },
+        {
+          "match": "PSV Eindhoven vs Atlético Madrid (UEFA Champions League · 17:00 ART)",
+          "selection": "Ruben van Bommel — Más de 1.5 Remates (9/10 L10 · 5/5 titular · ★ 84)",
+          "odds": 1.57
+        }
+      ],
+      "rationale": "Trío 100% independiente de 3 cruces distintos de Champions League en Sweet Spot (@1.57–@1.90), todos superando breakeven en L10, L20, L40 y split local/visitante. Cuota @4.68."
+    },
+    {
+      "id": "parlay-teams-20261209",
+      "name": "Combinada Mercados de Equipo (09-12)",
+      "type": "Conservadora",
+      "confidence": "Inmune a Rotaciones · 09/12/2026",
+      "target_odds": 3.21,
+      "suggested_stake": "0.5% - 1%",
+      "legs": [
+        {
+          "match": "Derby County vs Bristol City (Championship · 16:45 ART)",
+          "selection": "Bristol City — Más de 3.5 Córners (100% L5 vs Derby 90% L10 · ★ 84)",
+          "odds": 1.38
+        },
+        {
+          "match": "FC Andorra vs Mallorca (LaLiga 2 · 17:00 ART)",
+          "selection": "FC Andorra — Menos de 1.5 Goles (100% L5 vs Mallorca 93% L15 · ★ 84)",
+          "odds": 1.52
+        },
+        {
+          "match": "Hellas Verona vs Avellino (Serie B · 15:00 ART)",
+          "selection": "Avellino — Más de 0.5 Goles (90% L10 · 93% L15 · ★ 85)",
+          "odds": 1.53
+        }
+      ],
+      "rationale": "Trío 100% de mercados colectivos inmunes a lesiones o cambios de planilla, con simetría comprobada en liga local y todas las competencias. Cuota combinada @3.21."
+    },
     {
       "id": "parlay-safe-20261208",
       "name": "Combinada Conservadora (08-12)",
