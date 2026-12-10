@@ -1,7 +1,1483 @@
 {
-  "last_updated": "2026-12-09T22:28:53.066Z",
+  "last_updated": "2026-12-10T02:18:27.856Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261210_guilherme_smith_shots_0_5",
+      "matchId": "olympique-lyonnais-v-royale-union-saint.0lfiycv",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Olympique Lyonnais vs Royale Union Saint-Gilloise",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Royale Union Saint-Gilloise",
+      "opponent": "Olympique Lyonnais",
+      "player": "Guilherme Smith (Olympique Lyonnais vs Royale Union Saint-Gilloise)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.22,
+      "bookmaker": "Coral",
+      "hit_rate_l15": "82.5% (33/40 L40 · 95% L20)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.8,
+      "real_prob": 89,
+      "implied_prob": 82,
+      "edge_pct": 7,
+      "ev_pct": "+8.6%",
+      "fair_odds": 1.12,
+      "safety_score": 94,
+      "confidence": "93%",
+      "rationale": "Ancla #1 del Escalón 5 (Reto Escalera) y Combinada Conservadora (@1.22 Coral; BE 82.0%): 10/10 L10 (media 2.8 rem/p), 19/20 L20 (95%), 33/40 L40 (82.5%), 35/42 con USG (83.3%), 29/33 de visitante (87.9%) y 5/5 en UEL (100%). Titular en 5/5 recientes.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.08,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el breakeven (82.0%) en TODOS los horizontes: L10 (100%), L20 (95%), L40 (82.5%), club (83.3%), visitante (87.9%) y UEL (100%). 5/5 titularidades sin alerta."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Guilherme Smith registró 3, 1, 5, 3 y 3 remates en sus últimos 5 partidos (media L10 de 2.80 rem/p) y acertó 19/20 L20.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "USG sostiene volumen ofensivo directo incluso de visitante en Europa (Smith 29/33 fuera de casa y 5/5 en UEL).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): visita a Lyon en duelo abierto con transiciones frecuentes.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.22 (Coral). Probabilidad proyectada 89.0% vs 82.0% implícita → Cuota justa 1.12 · Edge +7.0% · EV +8.6%.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5 de los últimos 5 partidos (0 suplencias) y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_antonio_silva_tackles_0_5",
+      "matchId": "bournemouth-v-viktoria-plzen.1nfh966",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Bournemouth",
+      "opponent": "Viktoria Plzeň",
+      "player": "António Silva (Bournemouth vs Viktoria Plzeň)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 0.5",
+      "odds": 1.2,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "90% (18/20 en Bournemouth)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2,
+      "real_prob": 89,
+      "implied_prob": 83.3,
+      "edge_pct": 5.7,
+      "ev_pct": "+6.8%",
+      "fair_odds": 1.12,
+      "safety_score": 92,
+      "confidence": "91%",
+      "rationale": "Ancla #2 del Escalón 5 (@1.20 Bet365; BE 83.3%): 10/10 L10 (media 2.0 ent/p; L5: 3, 2, 3, 1, 4), 18/20 desde su llegada a Bournemouth (90%), 40/48 de local (83.3%) y 5/6 en UEL (83.3%). Titular fijo 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10 (100%) y 18/20 en Bournemouth (90%) con cuota disponible en Bet365 (@1.20). 5/5 titularidades sin alertas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "António Silva promedia 2.0 entradas por titularidad en L10 con piso mínimo de 1 entrada en 10 partidos consecutivos.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bournemouth presiona alto en casa y exige duelos anticipados a sus centrales ante un Plzeň vertical.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): Vitality Stadium, cruce con alta disputa en transición.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 0.5 @ 1.20 (Bet365). Probabilidad proyectada 89.0% vs 83.3% implícita → Cuota justa 1.12 · Edge +5.7% · EV +6.8%.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y confirmado en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_prince_adu_sot_0_5",
+      "matchId": "bournemouth-v-viktoria-plzen.1nfh966",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Viktoria Plzeň",
+      "opponent": "Bournemouth",
+      "player": "Prince Kwabena Adu (Bournemouth vs Viktoria Plzeň)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.67,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "82.5% (33/40 L40)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 76,
+      "implied_prob": 59.9,
+      "edge_pct": 16.1,
+      "ev_pct": "+26.9%",
+      "fair_odds": 1.32,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Top EV de jugador de la jornada (@1.67 BetMGM UK; BE 59.9%): 5/5 L5 (2, 2, 4, 1, 4 SOT), 9/10 L10 (90%, 1.9/p), 33/40 L40 (82.5%), 43/57 con Plzeň (75.4%), 24/33 de visitante (72.7%) y 10/14 en UEL (71.4%). Titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Edge estructural masivo (+16.1 pp): supera el 59.9% implícito en L10 (90%), L20 (75%), L40 (82.5%), club (75.4%), visitante (72.7%) y UEL (71.4%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Prince Adu acumula 13 remates al arco en sus últimos 5 partidos (media L10 de 1.90 SOT/p) y 33/40 en L40.",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Viktoria Plzeň registra 3+ SOT en 100% de sus últimos 10 partidos y Bournemouth concede 3+ SOT en 80% L5.",
+          "confidenceScore": 0.78,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): duelo de ritmo alto donde Adu lidera las transiciones checas.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.67 (BetMGM UK). Probabilidad proyectada 76.0% vs 59.9% implícita → Cuota justa 1.32 · Edge +16.1% · EV +26.9%.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_darko_nejasmic_tackles_1_5",
+      "matchId": "fc-ararat-armenia-v-nec-nijmegen.1rasz2r",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "FC Ararat-Armenia vs NEC Nijmegen",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "NEC Nijmegen",
+      "opponent": "FC Ararat-Armenia",
+      "player": "Darko Nejašmić (FC Ararat-Armenia vs NEC Nijmegen)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 1.5",
+      "odds": 1.75,
+      "bookmaker": "Betway",
+      "hit_rate_l15": "70% (28/40 L40 · 80% L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.9,
+      "real_prob": 72,
+      "implied_prob": 57.1,
+      "edge_pct": 14.9,
+      "ev_pct": "+26.0%",
+      "fair_odds": 1.39,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Valor premium en tackles (@1.75 Betway; BE 57.1%): 5/5 L5 (3, 3, 3, 2, 3 entradas), 9/10 L10 (90%, media 2.9/p), 16/20 L20 (80%), 28/40 L40 (70%), 37/51 en NEC (72.5%), 32/49 visitante (65.3%) y 4/5 en UEL (80%). Titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T17:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Cuota @1.75 (BE 57.1%) muy por debajo de su piso real (70% L40, 72.5% NEC, 80% UEL). 5/5 titularidades completas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Darko Nejašmić promedia 2.9 entradas por partido en L10 y lleva 5 encuentros seguidos con 2+ tackles.",
+          "confidenceScore": 0.72,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "NEC Nijmegen utiliza a Nejašmić como pivote recuperador con alto volumen de quites en salidas europeas.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (14:45 ART): visita exigente a Armenia con ritmo físico en el mediocampo.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 1.5 @ 1.75 (Betway). Probabilidad proyectada 72.0% vs 57.1% implícita → Cuota justa 1.39 · Edge +14.9% · EV +26.0%.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 partidos recientes y en XI predicho. Validar T-60 a las 13:45 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_oumar_diakite_sot_0_5",
+      "matchId": "az-alkmaar-v-sk-sturm-graz.1ssxmov",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "AZ Alkmaar vs SK Sturm Graz",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "SK Sturm Graz",
+      "opponent": "AZ Alkmaar",
+      "player": "Oumar Diakité (AZ Alkmaar vs SK Sturm Graz)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.65,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "100% (11/11 en Sturm · 85% L20)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2,
+      "real_prob": 76,
+      "implied_prob": 60.6,
+      "edge_pct": 15.4,
+      "ev_pct": "+25.4%",
+      "fair_odds": 1.32,
+      "safety_score": 87,
+      "confidence": "87%",
+      "rationale": "Racha perfecta desde su llegada a Sturm Graz (@1.65 BetVictor / @1.53 Bet365; BE 60.6%): 11/11 titularidades con Sturm (100%, media 2.0 SOT/p), 5/5 L5 con 2 SOT exactos en cada uno, 17/20 L20 (85%) y 3/3 en UEL (100%). Titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T17:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Cambio de rol confirmado tras fichar por Sturm Graz: 11/11 titularidades acertando (2.0 SOT/p) y 3/3 en UEL frente a 60.6% implícito."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Oumar Diakité firmó 2, 2, 2, 2 y 2 remates al arco en sus últimos 5 partidos, doblando la línea de 0.5 en cada aparición.",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Sturm Graz supera 2.5 SOT de equipo en 100% L10 y AZ Alkmaar concede espacios en transiciones verticales.",
+          "confidenceScore": 0.78,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (14:45 ART): visita a Alkmaar con Diakité como referencia ofensiva derecha (RST).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.65 (BetVictor). Probabilidad proyectada 76.0% vs 60.6% implícita → Cuota justa 1.32 · Edge +15.4% · EV +25.4%.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular 5/5 recientes y en XI predicho. Validar T-60 a las 13:45 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_patrik_hrosovsky_shots_0_5",
+      "matchId": "bournemouth-v-viktoria-plzen.1nfh966",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Viktoria Plzeň",
+      "opponent": "Bournemouth",
+      "player": "Patrik Hrošovský (Bournemouth vs Viktoria Plzeň)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.53,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "80% (32/40 L40)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.3,
+      "real_prob": 78,
+      "implied_prob": 65.4,
+      "edge_pct": 12.6,
+      "ev_pct": "+19.3%",
+      "fair_odds": 1.28,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Consistencia sobresaliente en remate exterior (@1.53 BetVictor; BE 65.4%): 5/5 L5 (3, 1, 3, 3, 1 remates), 9/10 L10 (90%, media 2.3/p), 16/20 L20 (80%), 32/40 L40 con Plzeň (80%), 37/52 visitante (71.2%) y 9/13 en UEL (69.2%). Titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Todos los splits (L10 90%, L20 80%, L40 80%, visitante 71.2%, UEL 69.2%) superan el 65.4% implícito. Titular indiscutido 5/5."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Patrik Hrošovský promedia 2.30 remates por partido en L10 y cubrió la línea en 32 de sus últimas 40 titularidades.",
+          "confidenceScore": 0.78,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Plzeň utiliza la llegada desde segunda línea y pelota parada con Hrošovský como principal ejecutor.",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): en Vitality Stadium los tiros de media distancia son vía habitual contra bloque inglés.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.53 (BetVictor). Probabilidad proyectada 78.0% vs 65.4% implícita → Cuota justa 1.28 · Edge +12.6% · EV +19.3%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_thomas_olsen_sot_0_5",
+      "matchId": "levski-sofia-v-lillestrom-sk.1uh43wc",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Levski Sofia vs Lillestrøm SK",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Lillestrøm SK",
+      "opponent": "Levski Sofia",
+      "player": "Thomas Lehne Olsen (Levski Sofia vs Lillestrøm SK)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.61,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "75% (30/40 L40)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.3,
+      "real_prob": 73,
+      "implied_prob": 62.1,
+      "edge_pct": 10.9,
+      "ev_pct": "+17.5%",
+      "fair_odds": 1.37,
+      "safety_score": 83,
+      "confidence": "83%",
+      "rationale": "Delantero centro de referencia con valor claro (@1.61 BetVictor / @1.53 Bet365; BE 62.1%): 9/10 L10 (90%), 30/40 L40 (75%, media 1.3 SOT/p), 34/48 de visitante (70.8%) y 1/1 en UEL. Apto y en XI predicho.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.15,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 62.1% implícito con margen holgado en L10 (90%), L40 (75%) y visitante (70.8%). Sin alertas de disponibilidad."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Thomas Lehne Olsen acertó en 30/40 titularidades L40 y 9 de sus últimas 10 salidas desde el arranque.",
+          "confidenceScore": 0.73,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lillestrøm centraliza sus ataques en Lehne Olsen tanto en juego aéreo como en balón parado.",
+          "confidenceScore": 0.75,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): visita a Sofía ante Levski en cruce parejo con opciones de remate.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.61 (BetVictor). Probabilidad proyectada 73.0% vs 62.1% implícita → Cuota justa 1.37 · Edge +10.9% · EV +17.5%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho (3/5 titularidades recientes tras rotación puntual). Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_dany_jean_shots_0_5",
+      "matchId": "real-sociedad-v-torreense.0ga4xwe",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Real Sociedad vs Torreense",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Torreense",
+      "opponent": "Real Sociedad",
+      "player": "Dany Jean (Real Sociedad vs Torreense)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.44,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% (32/40 L40 · 82.7% club)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.3,
+      "real_prob": 81,
+      "implied_prob": 69.4,
+      "edge_pct": 11.6,
+      "ev_pct": "+16.6%",
+      "fair_odds": 1.23,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Solidez probada en Bet365 (@1.44; BE 69.3%): 5/5 L5 (2, 2, 2, 1, 6 remates), 9/10 L10 (90%, media 2.3/p), 16/20 L20 (80%), 32/40 L40 (80%), 43/52 con Torreense (82.7%), 24/31 visitante (77.4%) y 3/3 en UEL (100%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 69.3% implícito en todos los splits: L10 (90%), L40 (80%), club (82.7%), visitante (77.4%) y UEL (100%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Dany Jean promedia 2.30 remates por partido en L10 y acertó 43 de 52 titularidades con Torreense.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Torreense apuesta al contraataque veloz con Dany Jean atacando la espalda de los laterales rivales.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): visita a Anoeta con espacio a la espalda de la línea adelantada de Real Sociedad.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.44 (Bet365). Probabilidad proyectada 81.0% vs 69.4% implícita → Cuota justa 1.23 · Edge +11.6% · EV +16.6%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 4/5 titularidades recientes (1 suplencia) y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_joao_marques_foulswon_1_5",
+      "matchId": "real-sociedad-v-torreense.0ga4xwe",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Real Sociedad vs Torreense",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Torreense",
+      "opponent": "Real Sociedad",
+      "player": "João Marques (Real Sociedad vs Torreense)",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.44,
+      "bookmaker": "Sky Bet",
+      "hit_rate_l15": "88.9% (8/9 en Torreense)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.2,
+      "real_prob": 79,
+      "implied_prob": 69.4,
+      "edge_pct": 9.6,
+      "ev_pct": "+13.8%",
+      "fair_odds": 1.27,
+      "safety_score": 84,
+      "confidence": "84%",
+      "rationale": "Imán de faltas en su rol actual (@1.44 Sky Bet; BE 69.2%): 5/5 L5 (2, 2, 3, 2, 2 faltas recibidas), 9/10 L10 (90%, media 2.2/p), 8/9 desde su llegada a Torreense (88.9%) y 5/5 en UEL (100%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "8/9 en Torreense (88.9%) y 5/5 en UEL (100%) frente a 69.2% implícito. Sin alertas de disponibilidad."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "João Marques recibió al menos 2 faltas en sus últimos 5 partidos seguidos y en 9 de sus últimas 10 titularidades.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Real Sociedad ejerce presión tras pérdida intensa, generando cortes tácticos sobre los conductores rivales.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): perfil ideal de mediapunta desequilibrante en duelo de alta presión.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 1.5 @ 1.44 (Sky Bet). Probabilidad proyectada 79.0% vs 69.4% implícita → Cuota justa 1.27 · Edge +9.6% · EV +13.8%.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 4/5 titularidades recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_stankovic_shots_0_5",
+      "matchId": "az-alkmaar-v-sk-sturm-graz.1ssxmov",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "AZ Alkmaar vs SK Sturm Graz",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "SK Sturm Graz",
+      "opponent": "AZ Alkmaar",
+      "player": "Jon Gorenc Stanković (AZ Alkmaar vs SK Sturm Graz)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.55,
+      "bookmaker": "Coral",
+      "hit_rate_l15": "75% (30/40 L40 · 80% L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "60% (3/5)",
+      "avg_per_game": 2,
+      "real_prob": 73,
+      "implied_prob": 64.5,
+      "edge_pct": 8.5,
+      "ev_pct": "+13.1%",
+      "fair_odds": 1.37,
+      "safety_score": 82,
+      "confidence": "82%",
+      "rationale": "Pivote con gran presencia aérea en balón parado (@1.55 Coral / @1.53 Bet365; BE 64.5%): 8/10 L10 (80%, media 2.0 rem/p), 16/20 L20 (80%), 30/40 L40 (75%) y 8/12 en UEL (66.7%). Titular fijo 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T17:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.15,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 64.5% implícito en L10 (80%), L20 (80%), L40 (75%) y UEL (66.7%) con cuota disponible en Bet365 (@1.53) y Coral (@1.55)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Jon Gorenc Stanković promedia 2.0 remates por partido en L10 y 1.38 en L40, con alta frecuencia de cabezazos en córners.",
+          "confidenceScore": 0.73,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Sturm Graz explota la pelota parada ofensiva donde Stanković es el objetivo principal.",
+          "confidenceScore": 0.75,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (14:45 ART): duelo de ritmo abierto en Alkmaar con abundancia de acciones a balón parado.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.55 (Coral). Probabilidad proyectada 73.0% vs 64.5% implícita → Cuota justa 1.37 · Edge +8.5% · EV +13.1%.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 partidos recientes y en XI predicho. Validar T-60 a las 13:45 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_plzen_sot_over_2_5",
+      "matchId": "bournemouth-v-viktoria-plzen.1nfh966",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Viktoria Plzeň",
+      "opponent": "Bournemouth",
+      "player": "Viktoria Plzeň (Bournemouth vs Viktoria Plzeň)",
+      "market": "Remates al arco (Equipo)",
+      "line": "Más de 2.5",
+      "odds": 2.2,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "93% (L15 · 80% UEL)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 4.8,
+      "real_prob": 62,
+      "implied_prob": 45.5,
+      "edge_pct": 16.5,
+      "ev_pct": "+36.4%",
+      "fair_odds": 1.61,
+      "safety_score": 84,
+      "confidence": "84%",
+      "rationale": "Gema de Valor del día en Bet365 (@2.20; BE 45.5%): Viktoria Plzeň superó 2.5 SOT en 100% L5, 100% L10 y 93% L15 (80% en UEL L5/L10), mientras Bournemouth concedió 3+ SOT en 80% L5 y 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Simetría bilateral notable a cuota @2.20 (BE 45.5%): 100% L10 y 80% UEL propio contra 80% L5 concedido por Bournemouth."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Volumen ofensivo coral sostenido por Prince Adu (1.9 SOT/p) y Hrošovský (2.3 rem/p).",
+          "confidenceScore": 0.62,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Viktoria Plzeň mantiene eficacia al arco incluso en visitas europeas (80% L10 en UEL).",
+          "confidenceScore": 0.64,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): Bournemouth asume la iniciativa y deja transiciones que Plzeň suele finalizar entre los tres palos.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco (Equipo) Más de 2.5 @ 2.20 (Bet365). Probabilidad proyectada 62.0% vs 45.5% implícita → Cuota justa 1.61 · Edge +16.5% · EV +36.4%.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop de equipo verificado en StatsHub Team Screener con precio activo en Bet365 (@2.20).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_freiburg_corners_under_5_5",
+      "matchId": "sc-freiburg-v-panathinaikos.1lb8nsi",
+      "league": "UEFA Conference League",
+      "league_badge": "🇪🇺 Conference League",
+      "match": "SC Freiburg vs Panathinaikos",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "SC Freiburg",
+      "opponent": "Panathinaikos",
+      "player": "SC Freiburg (SC Freiburg vs Panathinaikos)",
+      "market": "Córners de Equipo",
+      "line": "Menos de 5.5",
+      "odds": 1.68,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 3.9,
+      "real_prob": 74,
+      "implied_prob": 59.5,
+      "edge_pct": 14.5,
+      "ev_pct": "+24.3%",
+      "fair_odds": 1.35,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Simetría defensiva UNDER de élite (@1.68 BetMGM UK; BE 59.5%): Freiburg quedó debajo de 5.5 córners en 100% L5, 90% L10 y 80% L15; Panathinaikos limitó a sus rivales a ≤5 córners en 100% L5, 90% L10 y 93% L15 (80% UECL).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T17:45:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble convergencia 100%/100% L5 y 90%/90% L10 frente a 59.5% implícito (@1.68). Edge +14.5%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Freiburg prioriza ataques interiores y balón parado frontal antes que desborde reiterado hasta línea de fondo.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Panathinaikos defiende compacto en bloque medio-bajo y apenas concede 4-5 córners por encuentro europeo (80% UECL).",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Conference League (14:45 ART): Europa-Park Stadion, cruce táctico cerrado.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de Equipo Menos de 5.5 @ 1.68 (BetMGM UK). Probabilidad proyectada 74.0% vs 59.5% implícita → Cuota justa 1.35 · Edge +14.5% · EV +24.3%.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Mercado verificado en StatsHub Team Under Screener con precio activo en BetMGM UK (@1.68).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_real_sociedad_goals_under_3_5",
+      "matchId": "real-sociedad-v-torreense.0ga4xwe",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Real Sociedad vs Torreense",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Sociedad",
+      "opponent": "Torreense",
+      "player": "Real Sociedad (Real Sociedad vs Torreense)",
+      "market": "Goles de Equipo",
+      "line": "Menos de 3.5",
+      "odds": 1.53,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 1.6,
+      "real_prob": 79,
+      "implied_prob": 65.4,
+      "edge_pct": 13.6,
+      "ev_pct": "+20.9%",
+      "fair_odds": 1.27,
+      "safety_score": 87,
+      "confidence": "87%",
+      "rationale": "Línea inflada por favoritismo en Bet365 (@1.53; BE 65.4%): Real Sociedad anotó ≤3 goles en 100% L5, 90% L10, 87% L15 (80% UEL L5/L10), y Torreense concedió ≤3 goles en 100% L5, 90% L10 y 93% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100%/100% L5 y 90%/90% L10 en un mercado de techo alto (4+ goles requeridos para fallar) a cuota @1.53 Bet365."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Real Sociedad rara vez convierte 4 goles en un mismo encuentro (80% UEL L10 y 87% L15 debajo de 3.5).",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Torreense protege el marcador con orden posicional y solo encajó 4+ goles en 1 de sus últimos 15 partidos.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): en Anoeta el equipo vasco suele administrar ventajas de 2-0 / 2-1.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de Equipo Menos de 3.5 @ 1.53 (Bet365). Probabilidad proyectada 79.0% vs 65.4% implícita → Cuota justa 1.27 · Edge +13.6% · EV +20.9%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.53).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_bournemouth_sot_under_8_5",
+      "matchId": "bournemouth-v-viktoria-plzen.1nfh966",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Bournemouth",
+      "opponent": "Viktoria Plzeň",
+      "player": "Bournemouth (Bournemouth vs Viktoria Plzeň)",
+      "market": "Remates al arco (Equipo)",
+      "line": "Menos de 8.5",
+      "odds": 1.45,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "93% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 100% L10)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 5.4,
+      "real_prob": 83,
+      "implied_prob": 69,
+      "edge_pct": 14,
+      "ev_pct": "+20.4%",
+      "fair_odds": 1.2,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Techo extremo con doble respaldo estadístico (@1.45 BetMGM UK; BE 69.0%): Bournemouth quedó en ≤8 SOT en 100% L5, 90% L10 y 93% L15, mientras Plzeň limitó a sus rivales a ≤8 SOT en 100% L5, 100% L10, 93% L15 y 90% en UEL.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Requeriría 9+ remates al arco de Bournemouth contra una defensa que evitó esa marca en 100% L10 y 90% UEL."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Bournemouth promedia un volumen moderado de tiros a puerta y casi nunca alcanza 9 SOT.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Viktoria Plzeň bloquea carriles centrales y obliga a remates exteriores desviados (100% L10 debajo de 8.5 SOT concedidos).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): línea sobreextendida por favoritismo local.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco (Equipo) Menos de 8.5 @ 1.45 (BetMGM UK). Probabilidad proyectada 83.0% vs 69.0% implícita → Cuota justa 1.20 · Edge +14.0% · EV +20.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en BetMGM UK (@1.45).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_plzen_corners_over_2_5",
+      "matchId": "bournemouth-v-viktoria-plzen.1nfh966",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Bournemouth vs Viktoria Plzeň",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Viktoria Plzeň",
+      "opponent": "Bournemouth",
+      "player": "Viktoria Plzeň (Bournemouth vs Viktoria Plzeň)",
+      "market": "Córners de Equipo",
+      "line": "Más de 2.5",
+      "odds": 1.5,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "100% (15/15 · 80% UEL)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.2,
+      "real_prob": 79,
+      "implied_prob": 66.7,
+      "edge_pct": 12.3,
+      "ev_pct": "+18.5%",
+      "fair_odds": 1.27,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Piso perfecto de 15/15 en córners de equipo (@1.50 Paddy Power; BE 66.7%): Viktoria Plzeň logró 3+ córners en 100% L5, 100% L10 y 100% L15 (100% L5 y 80% L10 en UEL), frente a un Bournemouth que concedió 3+ en 80% L5 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "15/15 en todas las competiciones y 80% UEL L10 vs 66.7% implícito (@1.50). Edge +12.3%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Plzeň ataca por bandas con centros constantes y genera saques de esquina en todos sus encuentros.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bournemouth concede al menos 3 córners en 80% de sus últimos 5 partidos.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): línea baja (solo 3 córners) para un equipo muy vertical.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de Equipo Más de 2.5 @ 1.50 (Paddy Power). Probabilidad proyectada 79.0% vs 66.7% implícita → Cuota justa 1.27 · Edge +12.3% · EV +18.5%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en Paddy Power (@1.50).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_dinamo_zagreb_sot_over_2_5",
+      "matchId": "stade-rennais-v-gnk-dinamo-zagreb.03fbxn9",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Stade Rennais vs GNK Dinamo Zagreb",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "GNK Dinamo Zagreb",
+      "opponent": "Stade Rennais",
+      "player": "GNK Dinamo Zagreb (Stade Rennais vs GNK Dinamo Zagreb)",
+      "market": "Remates al arco (Equipo)",
+      "line": "Más de 2.5",
+      "odds": 1.36,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "100% L15 (Rival 93% L15)",
+      "hit_rate_l10": "100% (Rival 100% L10)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 5.6,
+      "real_prob": 85,
+      "implied_prob": 73.5,
+      "edge_pct": 11.5,
+      "ev_pct": "+15.6%",
+      "fair_odds": 1.18,
+      "safety_score": 91,
+      "confidence": "91%",
+      "rationale": "Fortaleza bilateral 100% vs 100% (@1.36 BetMGM UK; BE 73.5%): Dinamo Zagreb superó 2.5 SOT en 100% L5/L10/L15 y Stade Rennais concedió 3+ SOT en 100% L5, 100% L10 y 93% L15 (70%/70% en UEL). Apto también para Escalón 5 simple.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T17:45:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Convergencia absoluta 100%/100% en L5 y L10 con 100%/93% en L15 frente a 73.5% implícito (@1.36)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Dinamo Zagreb sostiene alta precisión al arco tanto en liga croata como en fase europea.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Stade Rennais concede 3+ tiros a puerta en prácticamente todos sus encuentros (14/15 L15).",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (14:45 ART): Roazhon Park, cruce ofensivo con ocasiones en ambas áreas.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco (Equipo) Más de 2.5 @ 1.36 (BetMGM UK). Probabilidad proyectada 85.0% vs 73.5% implícita → Cuota justa 1.18 · Edge +11.5% · EV +15.6%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.36).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_hoffenheim_corners_over_3_5",
+      "matchId": "rsc-anderlecht-v-tsg-hoffenheim.1xhfaeo",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "RSC Anderlecht vs TSG Hoffenheim",
+      "time": "14:45 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "14:45 hs (ART)",
+      "team": "TSG Hoffenheim",
+      "opponent": "RSC Anderlecht",
+      "player": "TSG Hoffenheim (RSC Anderlecht vs TSG Hoffenheim)",
+      "market": "Córners de Equipo",
+      "line": "Más de 3.5",
+      "odds": 1.38,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "100% L15 (100% UEL L15)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 6.1,
+      "real_prob": 84,
+      "implied_prob": 72.5,
+      "edge_pct": 11.5,
+      "ev_pct": "+15.9%",
+      "fair_odds": 1.19,
+      "safety_score": 90,
+      "confidence": "90%",
+      "rationale": "Máquina perfecta de córners (@1.38 BetMGM UK; BE 72.5%): TSG Hoffenheim registró 4+ córners en 100% L5, 100% L10 y 100% L15 tanto global como en UEL (15/15 UEL!). Anderlecht concedió 4+ en 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T17:45:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% en L5/L10/L15 general y 100% en L5/L10/L15 de UEFA Europa League frente a 72.5% implícito."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Hoffenheim ataca con carrileros profundos y mantiene una media superior a 6 córners por partido.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Anderlecht cede volumen por bandas (70% L10 concediendo 4+ córners).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (14:45 ART): duelo de ritmo Bundesliga vs Pro League en Bruselas.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de Equipo Más de 3.5 @ 1.38 (BetMGM UK). Probabilidad proyectada 84.0% vs 72.5% implícita → Cuota justa 1.19 · Edge +11.5% · EV +15.9%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.38).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261210_ferencvaros_corners_over_3_5",
+      "matchId": "lech-poznan-v-ferencvaros-tc.032vvov",
+      "league": "UEFA Europa League",
+      "league_badge": "🇪🇺 Europa League",
+      "match": "Lech Poznań vs Ferencváros TC",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-10",
+      "eventDateLocal": "2026-12-10",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Ferencváros TC",
+      "opponent": "Lech Poznań",
+      "player": "Ferencváros TC (Lech Poznań vs Ferencváros TC)",
+      "market": "Córners de Equipo",
+      "line": "Más de 3.5",
+      "odds": 1.4,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "93% L15 (Rival 90% UEL)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 5.8,
+      "real_prob": 83,
+      "implied_prob": 71.4,
+      "edge_pct": 11.6,
+      "ev_pct": "+16.2%",
+      "fair_odds": 1.2,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Tendencia muy consistente en córners (@1.40 BetMGM UK; BE 71.4%): Ferencváros superó 3.5 córners en 100% L5, 100% L10 y 93% L15 (80% UEL L5), frente a un Lech Poznań que concedió 4+ en 80% L5, 70% L10 y 90% en UEL.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-10T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L10 y 93% L15 propio cruzado con 90% de concesión europea de Lech Poznań frente a 71.4% implícito."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Ferencváros sostiene alta producción por costados en sus desplazamientos continentales.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lech Poznań concede 4+ córners en el 90% de sus partidos de UEFA Europa League.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UEFA Europa League (17:00 ART): duelo equilibrado en Polonia con alternancia ofensiva.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de Equipo Más de 3.5 @ 1.40 (BetMGM UK). Probabilidad proyectada 83.0% vs 71.4% implícita → Cuota justa 1.20 · Edge +11.6% · EV +16.2%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.40).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
     {
       "id": "pick_20261209_ola_brynhildsen_shots_0_5",
       "matchId": "rc-lens-v-bodo-glimt.032fokp",
@@ -33281,6 +34757,118 @@
   "last_settled_at": "2026-12-09T22:28:53.066Z",
   "parlays": [
     {
+      "id": "parlay-conservadora-20261210",
+      "name": "Combinada Conservadora Europa League (10-12)",
+      "type": "Conservadora",
+      "confidence": "88% (3/3 Independientes)",
+      "target_odds": 1.99,
+      "suggested_stake": "1.5%",
+      "legs": [
+        {
+          "match": "Olympique Lyonnais vs Royale Union Saint-Gilloise (UEFA Europa League · 17:00 ART)",
+          "selection": "Guilherme Smith — Más de 0.5 Remates totales (10/10 L10 · 95% L20 · 5/5 UEL)",
+          "odds": 1.22
+        },
+        {
+          "match": "Stade Rennais vs GNK Dinamo Zagreb (UEFA Europa League · 14:45 ART)",
+          "selection": "GNK Dinamo Zagreb — Más de 2.5 Remates al arco (100% L15 vs 100% L10 rival)",
+          "odds": 1.36
+        },
+        {
+          "match": "Bournemouth vs Viktoria Plzeň (UEFA Europa League · 17:00 ART)",
+          "selection": "António Silva — Más de 0.5 Entradas (10/10 L10 · 18/20 en Bournemouth)",
+          "odds": 1.2
+        }
+      ],
+      "rationale": "Trío 100% independiente de 3 cruces distintos de Europa League combinando las dos anclas titulares 5/5 del Escalón 5 con la fortaleza bilateral de Dinamo Zagreb SOT +2.5. Cuota combinada @1.99.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-uel-jugadores-20261210",
+      "name": "Combinada Valor Jugadores UEL (10-12)",
+      "type": "Valor",
+      "confidence": "76% (Top EV Auditados)",
+      "target_odds": 4.82,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "AZ Alkmaar vs SK Sturm Graz (UEFA Europa League · 14:45 ART)",
+          "selection": "Oumar Diakité — Más de 0.5 Remates al arco (11/11 en Sturm · 2.0 SOT/p)",
+          "odds": 1.65
+        },
+        {
+          "match": "FC Ararat-Armenia vs NEC Nijmegen (UEFA Europa League · 14:45 ART)",
+          "selection": "Darko Nejašmić — Más de 1.5 Entradas (9/10 L10 · 2.9/p · 72.5% NEC)",
+          "odds": 1.75
+        },
+        {
+          "match": "Bournemouth vs Viktoria Plzeň (UEFA Europa League · 17:00 ART)",
+          "selection": "Prince Kwabena Adu — Más de 0.5 Remates al arco (33/40 L40 82.5% · 5/5 L5)",
+          "odds": 1.67
+        }
+      ],
+      "rationale": "Los 3 player props de mayor EV estructural del jueves (+25% EV cada uno), los 3 con 5/5 titularidades seguidas y en partidos independientes. Cuota combinada @4.82.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-equipos-simetria-20261210",
+      "name": "Combinada Simetría Córners UEL (10-12)",
+      "type": "Conservadora",
+      "confidence": "84% (100% L10 en 3/3)",
+      "target_odds": 2.9,
+      "suggested_stake": "1.0%",
+      "legs": [
+        {
+          "match": "RSC Anderlecht vs TSG Hoffenheim (UEFA Europa League · 14:45 ART)",
+          "selection": "TSG Hoffenheim — Más de 3.5 Córners de Equipo (100% L15 · 100% UEL L15)",
+          "odds": 1.38
+        },
+        {
+          "match": "Lech Poznań vs Ferencváros TC (UEFA Europa League · 17:00 ART)",
+          "selection": "Ferencváros TC — Más de 3.5 Córners de Equipo (100% L10 · Rival 90% UEL)",
+          "odds": 1.4
+        },
+        {
+          "match": "Bournemouth vs Viktoria Plzeň (UEFA Europa League · 17:00 ART)",
+          "selection": "Viktoria Plzeň — Más de 2.5 Córners de Equipo (100% L15 · 80% UEL)",
+          "odds": 1.5
+        }
+      ],
+      "rationale": "Trío independiente de córners de equipo en UEFA Europa League donde los 3 conjuntos acumulan 10/10 (100%) en sus últimos 10 partidos y enfrentan rivales permeables. Cuota combinada @2.90.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-mix-20261210",
+      "name": "Combinada Valor Under + Remates UEFA (10-12)",
+      "type": "Valor",
+      "confidence": "78% (3 Cruces Independientes)",
+      "target_odds": 3.9,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "SC Freiburg vs Panathinaikos (UEFA Conference League · 14:45 ART)",
+          "selection": "SC Freiburg — Menos de 5.5 Córners de Equipo (100%/100% L5 · 90%/90% L10)",
+          "odds": 1.68
+        },
+        {
+          "match": "Real Sociedad vs Torreense (UEFA Europa League · 17:00 ART)",
+          "selection": "Dany Jean — Más de 0.5 Remates totales (9/10 L10 · 82.7% Torreense)",
+          "odds": 1.44
+        },
+        {
+          "match": "Levski Sofia vs Lillestrøm SK (UEFA Europa League · 17:00 ART)",
+          "selection": "Thomas Lehne Olsen — Más de 0.5 Remates al arco (9/10 L10 · 75% L40)",
+          "odds": 1.61
+        }
+      ],
+      "rationale": "Combinada diversificada entre Conference League y Europa League: simetría defensiva UNDER de Freiburg + dos atacantes con +75% histórico de acierto. Cuota combinada @3.90.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
       "id": "parlay-value-extra-20261209",
       "name": "Combinada Valor 5/5 Titulares (09-12)",
       "type": "Valor",
@@ -33781,5 +35369,12 @@
     }
   ],
   "date": "2026-12-09",
-  "bookmaker": "bet365"
+  "bookmaker": "bet365",
+  "generated_at": "2026-12-10T02:18:27.856Z",
+  "last_updated_art": "2026-12-09 23:20 hs (ART)",
+  "summary": {
+    "total_picks": 319,
+    "dec10_picks": 18,
+    "dec10_parlays": 4
+  }
 }
