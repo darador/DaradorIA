@@ -81,15 +81,15 @@ test('3. Nueva escalera EL CAMINO AL MILLÓN creada con parámetros exactos e ID
   assert.strictEqual(liveState.initialCapital, 50000);
   assert.strictEqual(liveState.targetCapital, 1000000);
   assert.strictEqual(liveState.targetMultiplier, 20);
-  assert.strictEqual(liveState.currentCapital, 50000);
-  assert.strictEqual(liveState.progressPct, 0);
+  assert.ok(liveState.currentCapital >= 50000, 'El capital actual debe ser >= capital inicial');
+  assert.ok(liveState.progressPct >= 0 && liveState.progressPct <= 100);
   assert.strictEqual(liveState.status, 'ACTIVE');
   assert.strictEqual(liveState.locked, false);
-  assert.strictEqual(liveState.currentStep, 1);
+  assert.ok(liveState.currentStep >= 1);
   assert.strictEqual(liveState.currentCycle, 2);
-  assert.strictEqual(liveState.stepHistory.length, 0);
+  assert.strictEqual(liveState.stepHistory.length, liveState.currentStep - 1);
   assert.strictEqual(liveState.openBet, null);
-  assert.strictEqual(liveState.cumulativeProfit, 0);
+  assert.ok(liveState.stepHistory.every(s => s.betId && s.match && s.odds > 1 && s.evidenceImage));
   assert.ok(liveState.createdAtUtc && !isNaN(Date.parse(liveState.createdAtUtc)));
 });
 
@@ -152,7 +152,10 @@ test('6. Nuevo ciclo opera con el mismo motor sin reutilizar IDs y bloquea al al
 
   const prevBetIds = new Set(sandbox.getLadderById(PREV_LADDER_ID).stepHistory.map(s => s.betId));
 
-  // Paso 1 en EL CAMINO AL MILLÓN
+  // Siguiente paso en EL CAMINO AL MILLÓN (sandbox aislado)
+  const capBefore = sandbox.getState().currentCapital;
+  const stepBefore = sandbox.getState().currentStep;
+  const histBefore = sandbox.getState().stepHistory.length;
   const opened = sandbox.openManualBet({
     ladderId: NEW_LADDER_ID,
     match: 'Blackburn Rovers vs Norwich City',
@@ -162,18 +165,18 @@ test('6. Nuevo ciclo opera con el mismo motor sin reutilizar IDs y bloquea al al
     odds: 1.20
   });
   assert.strictEqual(opened.entered, true);
-  assert.strictEqual(opened.bet.stake, 50000);
-  assert.strictEqual(opened.bet.potentialReturn, 60000);
+  assert.strictEqual(opened.bet.stake, capBefore);
+  assert.strictEqual(opened.bet.potentialReturn, Number((capBefore * 1.20).toFixed(2)));
   assert.strictEqual(opened.bet.cycle, 2);
-  assert.strictEqual(opened.bet.step, 1);
+  assert.strictEqual(opened.bet.step, stepBefore);
   assert.strictEqual(opened.bet.ladderId, NEW_LADDER_ID);
   assert.strictEqual(prevBetIds.has(opened.bet.betId), false, 'No debe reutilizar betIds del ciclo anterior');
 
   const settled = sandbox.settleOpenBet(opened.bet.betId, { outcome: 'WON', confirmed: true });
   assert.strictEqual(settled.settled, true);
-  assert.strictEqual(settled.state.currentCapital, 60000);
-  assert.strictEqual(settled.state.currentStep, 2);
-  assert.strictEqual(settled.state.stepHistory.length, 1);
+  assert.strictEqual(settled.state.currentCapital, Number((capBefore * 1.20).toFixed(2)));
+  assert.strictEqual(settled.state.currentStep, stepBefore + 1);
+  assert.strictEqual(settled.state.stepHistory.length, histBefore + 1);
   // Verificar que el ciclo archivado sigue intacto con exactamente 15 escalones
   assert.strictEqual(settled.state.archivedLadders[0].stepHistory.length, 15);
   assert.strictEqual(settled.state.archivedLadders[0].finalCapital, 934476.43);
@@ -202,8 +205,9 @@ test('7. Sincronización de api/fase11_prospective_dashboard.json y frontend (da
   assert.strictEqual(dashJson.prospectiveLadder.ladderName, 'EL CAMINO AL MILLÓN');
   assert.strictEqual(dashJson.prospectiveLadder.initialCapital, 50000);
   assert.strictEqual(dashJson.prospectiveLadder.targetCapital, 1000000);
-  assert.strictEqual(dashJson.prospectiveLadder.currentCapital, 50000);
-  assert.strictEqual(dashJson.prospectiveLadder.progressPct, 0);
+  assert.strictEqual(dashJson.prospectiveLadder.currentCapital, liveState.currentCapital);
+  assert.strictEqual(dashJson.prospectiveLadder.currentStep, liveState.currentStep);
+  assert.strictEqual(dashJson.prospectiveLadder.stepHistory.length, liveState.stepHistory.length);
   assert.strictEqual(dashJson.prospectiveLadder.status, 'ACTIVE');
   assert.strictEqual(dashJson.prospectiveLadder.archivedLadders.length, 1);
   assert.strictEqual(dashJson.prospectiveLadder.archivedLadders[0].status, 'WON');

@@ -57,6 +57,7 @@
   let pendingManualSettle = null;
   let isSettlingManual = false;
   let showManualBetModal = false;
+  let evidenceLightbox = null; // { src, step, match, selection, betId, ladderId }
   let manualBetForm = {
     match: '',
     competition: '',
@@ -64,7 +65,9 @@
     selection: '',
     line: '',
     odds: '',
-    notes: ''
+    notes: '',
+    evidenceDataUrl: '',
+    evidenceName: ''
   };
 
   function loadSelectedProposal() {
@@ -856,12 +859,15 @@
       `;
     }
 
-    // CASO 2: ESCALÓN CONQUISTADO (HISTÓRICO REAL — inspección compacta)
+    // CASO 2: ESCALÓN CONQUISTADO (HISTÓRICO REAL — inspección compacta + evidencia)
     if (node.state === 'won') {
       const h = node.histItem;
       const capBefore = h ? (h.capBefore ?? h.stake ?? node.capital) : node.capital;
       const capAfter = h ? (h.capAfter ?? h.returnCapital ?? node.potentialCapital) : node.potentialCapital;
       const profit = h ? (h.profitDelta ?? (capAfter - capBefore)) : node.potentialProfit;
+      const evImg = h && h.evidenceImage ? h.evidenceImage : null;
+      const safeBetId = h && h.betId ? String(h.betId).replace(/'/g, "\\'") : '';
+      const safeLadderId = (l && l.ladderId) ? String(l.ladderId).replace(/'/g, "\\'") : '';
 
       return `
         <div class="climb-detail-card is-won climb-detail-card--slim">
@@ -877,6 +883,16 @@
             </div>
             <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.focusActiveStep()">Volver a E${currentStep}</button>
           </div>
+          ${h ? `
+            <div class="climb-ev-strip">
+              ${evImg
+                ? `<img src="${evImg}" alt="Comprobante Escalón ${node.step}" class="climb-ev-thumb" onclick="window.LadderModule.openEvidenceLightbox('${node.step}', '${safeBetId}', '${safeLadderId}')" title="Ver comprobante completo">
+                   <button type="button" class="climb-ev-btn" onclick="window.LadderModule.openEvidenceLightbox('${node.step}', '${safeBetId}', '${safeLadderId}')">📎 Ver comprobante</button>
+                   <button type="button" class="climb-ev-btn is-upload" onclick="window.LadderModule.triggerStepEvidenceUpload(${node.step}, '${safeBetId}', '${safeLadderId}')">Cambiar foto</button>`
+                : `<button type="button" class="climb-ev-btn is-upload" onclick="window.LadderModule.triggerStepEvidenceUpload(${node.step}, '${safeBetId}', '${safeLadderId}')">📎 Subir evidencia del cupón</button>`
+              }
+            </div>
+          ` : ''}
         </div>
       `;
     }
@@ -1520,10 +1536,17 @@
                     </div>
                   </div>
 
-                  <div style="text-align:right;">
+                  <div style="text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:6px;">
                     <span class="${isWon ? 'climb-cycle-pill' : (isLost ? 'climb-notice err' : 'climb-rank-pill')}" style="padding:3px 9px; font-size:10.5px;">
                       ${isWon ? '✓ WON' : st}
                     </span>
+                    ${h.evidenceImage
+                      ? `<div style="display:flex; align-items:center; gap:6px;" onclick="event.stopPropagation()">
+                           <img src="${h.evidenceImage}" alt="Cupón Escalón ${h.step}" class="climb-ev-thumb" onclick="window.LadderModule.openEvidenceLightbox('${h.step}', '${String(h.betId || '').replace(/'/g, "\\'")}', '${String(l.ladderId || '').replace(/'/g, "\\'")}')" title="Ver comprobante">
+                           <button type="button" class="climb-ev-btn" onclick="window.LadderModule.openEvidenceLightbox('${h.step}', '${String(h.betId || '').replace(/'/g, "\\'")}', '${String(l.ladderId || '').replace(/'/g, "\\'")}')">📎 Ver</button>
+                         </div>`
+                      : `<button type="button" class="climb-ev-btn is-upload" onclick="event.stopPropagation(); window.LadderModule.triggerStepEvidenceUpload(${h.step}, '${String(h.betId || '').replace(/'/g, "\\'")}', '${String(l.ladderId || '').replace(/'/g, "\\'")}')">📎 Evidencia</button>`
+                    }
                   </div>
                 </article>
               `;
@@ -1753,6 +1776,19 @@
                 <input type="text" id="manual_notes" class="climb-input" placeholder="Ej: Dominio territorial y volumen de remates en vivo" value="${manualBetForm.notes}" oninput="window.LadderModule.updateManualField('notes', this.value)">
               </div>
 
+              <div>
+                <label class="climb-field-label" for="manual_evidence_file">Evidencia / Captura del cupón (Opcional · PNG/JPG/WEBP)</label>
+                <div class="climb-ev-upload-box">
+                  <input type="file" id="manual_evidence_file" accept="image/png,image/jpeg,image/webp" onchange="window.LadderModule.onManualEvidenceFile(this)" style="font-size:11.5px; color:var(--ds-muted); max-width:240px;">
+                  ${manualBetForm.evidenceDataUrl
+                    ? `<img src="${manualBetForm.evidenceDataUrl}" alt="Vista previa" class="climb-ev-thumb">
+                       <span style="font-size:11px; color:#6ee7b7;">${manualBetForm.evidenceName || 'Imagen lista'}</span>
+                       <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.clearManualEvidence()">Quitar</button>`
+                    : `<span style="font-size:11px; color:var(--ds-muted);">Adjuntá captura del boleto para dejar trazabilidad visual</span>`
+                  }
+                </div>
+              </div>
+
               <div style="display:flex; justify-content:flex-end; gap:8px; flex-wrap:wrap; padding-top:8px; border-top:1px solid var(--ds-border-subtle);">
                 <button type="button" class="climb-btn" onclick="window.LadderModule.closeManualBetModal()">Cancelar</button>
                 <button type="submit" class="climb-btn climb-btn-gold">Abrir como Apuesta Activa</button>
@@ -1878,7 +1914,157 @@
       ${renderFullLadderMapModal(l)}
       ${renderConfirmModal()}
       ${renderManualBetModal(l)}
+      ${renderEvidenceLightboxModal()}
     `;
+  }
+
+  function renderEvidenceLightboxModal() {
+    if (!evidenceLightbox) return '';
+    const ev = evidenceLightbox;
+    const safeBetId = String(ev.betId || '').replace(/'/g, "\\'");
+    const safeLadderId = String(ev.ladderId || '').replace(/'/g, "\\'");
+    return `
+      <div id="ladderEvidenceLightbox" class="climb-modal-backdrop" onclick="if(event.target === this) window.LadderModule.closeEvidenceLightbox()">
+        <div class="climb-modal" style="max-width:640px;">
+          <div class="climb-modal-head">
+            <div>
+              <h3 class="climb-modal-title">Comprobante Oficial — Escalón ${ev.step}</h3>
+              <p class="climb-modal-sub">${ev.match || ''}${ev.selection ? ' · ' + ev.selection : ''}</p>
+            </div>
+            <button type="button" class="climb-modal-close" onclick="window.LadderModule.closeEvidenceLightbox()" aria-label="Cerrar">&times;</button>
+          </div>
+          <div class="climb-modal-body" style="display:flex; flex-direction:column; gap:12px; align-items:center;">
+            <img src="${ev.src}" alt="Comprobante Escalón ${ev.step}" class="climb-ev-lightbox-img">
+            <div style="display:flex; justify-content:flex-end; width:100%; gap:8px; padding-top:8px; border-top:1px solid var(--ds-border-subtle);">
+              <button type="button" class="climb-ev-btn is-upload" onclick="window.LadderModule.triggerStepEvidenceUpload(${ev.step}, '${safeBetId}', '${safeLadderId}')">📎 Reemplazar evidencia</button>
+              <button type="button" class="climb-btn climb-btn-sm" onclick="window.LadderModule.closeEvidenceLightbox()">Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function onManualEvidenceFile(inputEl) {
+    const file = inputEl && inputEl.files && inputEl.files[0];
+    if (!file) return;
+    if (file.size > 5 * 1024 * 1024) {
+      uiNotice = { type: 'err', text: 'La imagen supera los 5 MB permitidos.' };
+      paint();
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = () => {
+      manualBetForm.evidenceDataUrl = String(reader.result || '');
+      manualBetForm.evidenceName = file.name;
+      paint();
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function clearManualEvidence() {
+    manualBetForm.evidenceDataUrl = '';
+    manualBetForm.evidenceName = '';
+    paint();
+  }
+
+  function openEvidenceLightbox(step, betId, ladderId) {
+    const l = cachedPayload && cachedPayload.prospectiveLadder;
+    if (!l) return;
+    let rec = (l.stepHistory || []).find(h => (betId && h.betId === betId) || Number(h.step) === Number(step));
+    if (!rec && Array.isArray(l.archivedLadders)) {
+      for (const a of l.archivedLadders) {
+        if (ladderId && a.ladderId !== ladderId) continue;
+        const found = (a.stepHistory || []).find(h => (betId && h.betId === betId) || Number(h.step) === Number(step));
+        if (found) { rec = found; break; }
+      }
+    }
+    if (!rec || !rec.evidenceImage) return;
+    evidenceLightbox = {
+      src: rec.evidenceImage,
+      step: rec.step || step,
+      match: rec.match || '',
+      selection: rec.selection || '',
+      betId: rec.betId || betId || '',
+      ladderId: ladderId || l.ladderId || ''
+    };
+    paint();
+  }
+
+  function closeEvidenceLightbox() {
+    evidenceLightbox = null;
+    paint();
+  }
+
+  function triggerStepEvidenceUpload(step, betId, ladderId) {
+    if (typeof document === 'undefined') return;
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/png,image/jpeg,image/webp';
+    input.onchange = () => {
+      const file = input.files && input.files[0];
+      if (!file) return;
+      if (file.size > 5 * 1024 * 1024) {
+        uiNotice = { type: 'err', text: 'La imagen supera el límite de 5 MB.' };
+        paint();
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = async () => {
+        const dataUrl = String(reader.result || '');
+        let savedOnServer = false;
+        let finalSrc = dataUrl;
+        try {
+          const resp = await fetch('/api/ladder/upload-evidence', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ladderId, step, betId, dataUrl })
+          });
+          if (resp && resp.ok) {
+            const json = await resp.json().catch(() => null);
+            if (json && json.status === 'ok') {
+              savedOnServer = true;
+              finalSrc = json.evidenceImage || dataUrl;
+            }
+          }
+        } catch (e) {}
+
+        if (!savedOnServer) {
+          const l = cachedPayload && cachedPayload.prospectiveLadder;
+          if (l && Array.isArray(l.stepHistory)) {
+            const nextHist = l.stepHistory.map(h =>
+              ((betId && h.betId === betId) || Number(h.step) === Number(step))
+                ? { ...h, evidenceImage: finalSrc }
+                : h
+            );
+            const ov = loadLocalOverride() || {};
+            saveLocalOverride({
+              ...ov,
+              ladderId: l.ladderId,
+              currentCycle: l.currentCycle,
+              currentStep: l.currentStep,
+              currentCapital: l.currentCapital,
+              cumulativeProfit: l.cumulativeProfit,
+              stepHistory: nextHist
+            });
+          }
+        }
+
+        if (evidenceLightbox && Number(evidenceLightbox.step) === Number(step)) {
+          evidenceLightbox.src = finalSrc;
+        }
+        uiNotice = {
+          type: 'ok',
+          text: savedOnServer
+            ? `✓ Evidencia del Escalón ${step} guardada en servidor (${finalSrc}).`
+            : `✓ Evidencia del Escalón ${step} guardada en este navegador (sin backend activo).`
+        };
+        await fetchLiveState();
+        paint();
+      };
+      reader.readAsDataURL(file);
+    };
+    input.click();
   }
 
   // ================= ACTIONS (100% PRESERVED ENGINE / API / STORAGE LOGIC) =================
@@ -1924,7 +2110,8 @@
       outcome: 'WON',
       settlementType: 'MANUAL',
       settledAtUtc: nowIso,
-      rationale: manualBetForm.notes || 'Liquidación manual directa ganada.'
+      rationale: manualBetForm.notes || 'Liquidación manual directa ganada.',
+      evidenceImage: manualBetForm.evidenceDataUrl || null
     };
 
     const prevHistory = (l && l.stepHistory) ? l.stepHistory.slice() : [];
@@ -1960,7 +2147,8 @@
           stepHistory: nextHistory,
           currentStep: newStep,
           currentCapital: newCap,
-          cumulativeProfit: newCumulative
+          cumulativeProfit: newCumulative,
+          evidenceDataUrl: manualBetForm.evidenceDataUrl || null
         })
       });
       if (resp && resp.ok) {
@@ -1978,7 +2166,7 @@
     } catch (e) {}
 
     showManualBetModal = false;
-    manualBetForm = { match: '', competition: '', market: 'Córners de equipo', selection: '', line: '', odds: '', notes: '' };
+    manualBetForm = { match: '', competition: '', market: 'Córners de equipo', selection: '', line: '', odds: '', notes: '', evidenceDataUrl: '', evidenceName: '' };
     lastWonStepAnim = stepNum;
     activeDetailStep = newStep;
     stairsWindowOffset = 0;
@@ -2203,7 +2391,8 @@
         selection: manualBetForm.selection,
         line: manualBetForm.line,
         odds: oddsNum,
-        notes: manualBetForm.notes
+        notes: manualBetForm.notes,
+        evidenceDataUrl: manualBetForm.evidenceDataUrl || null
       };
 
       let serverOk = false;
@@ -2260,7 +2449,7 @@
       }
 
       showManualBetModal = false;
-      manualBetForm = { match: '', competition: '', market: 'Córners de equipo', selection: '', line: '', odds: '', notes: '' };
+      manualBetForm = { match: '', competition: '', market: 'Córners de equipo', selection: '', line: '', odds: '', notes: '', evidenceDataUrl: '', evidenceName: '' };
       uiNotice = {
         type: 'ok',
         text: `✓ Pick en vivo cargado para el Escalón ${l ? l.currentStep : 1}: ${payload.match} — ${payload.selection} @${oddsNum.toFixed(2)}.`
@@ -2314,16 +2503,23 @@
     isSettlingManual = true;
     paint();
 
+    let persistedOnServer = false;
+    const lPre = (cachedPayload && cachedPayload.prospectiveLadder) ? cachedPayload.prospectiveLadder : null;
     try {
-      await fetch('/api/ladder/settle', {
+      const resp = await fetch('/api/ladder/settle', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          ladderId: lPre ? lPre.ladderId : null,
           betId: bet.betId,
           outcome: 'WON',
           settledBy: 'Usuario (Manual)'
         })
       });
+      if (resp && resp.ok) {
+        const json = await resp.json().catch(() => null);
+        if (json && json.status === 'ok') persistedOnServer = true;
+      }
     } catch (netErr) {}
 
     const l = (cachedPayload && cachedPayload.prospectiveLadder) ? cachedPayload.prospectiveLadder : null;
@@ -2354,18 +2550,22 @@
     const newTarget = (l && l.targetCapital) ? l.targetCapital : OFFICIAL.targetCapital;
     const newObjectiveStatus = capAfter >= newTarget ? 'OBJECTIVE_REACHED' : 'IN_PROGRESS';
 
-    saveLocalOverride({
-      ladderId: l ? l.ladderId : null,
-      currentCapital: capAfter,
-      currentStep: nextStep,
-      currentCycle: bet.cycle || (l ? l.currentCycle : 1),
-      committedStake: 0,
-      openBet: null,
-      lastSettlement: settledRecord,
-      stepHistory: currentHist,
-      objectiveStatus: newObjectiveStatus,
-      cumulativeProfit: Number(((l ? (l.cumulativeProfit || 0) : 0) + profitDelta).toFixed(2))
-    });
+    if (persistedOnServer) {
+      saveLocalOverride(null);
+    } else {
+      saveLocalOverride({
+        ladderId: l ? l.ladderId : null,
+        currentCapital: capAfter,
+        currentStep: nextStep,
+        currentCycle: bet.cycle || (l ? l.currentCycle : 1),
+        committedStake: 0,
+        openBet: null,
+        lastSettlement: settledRecord,
+        stepHistory: currentHist,
+        objectiveStatus: newObjectiveStatus,
+        cumulativeProfit: Number(((l ? (l.cumulativeProfit || 0) : 0) + profitDelta).toFixed(2))
+      });
+    }
 
     pendingManualSettle = null;
     isSettlingManual = false;
@@ -2374,7 +2574,9 @@
 
     uiNotice = {
       type: 'ok',
-      text: `✓ Pick ${bet.selection} marcado como GANADO. Escalón ${bet.step} completado · Capital: ${formatArs(capAfter)} · Escalón ${nextStep} activo.`
+      text: persistedOnServer
+        ? `✓ Pick ${bet.selection} marcado como GANADO y guardado en servidor. Escalón ${bet.step} completado · Capital: ${formatArs(capAfter)} · Escalón ${nextStep} activo.`
+        : `✓ Pick ${bet.selection} marcado como GANADO en este navegador (sin backend activo). Escalón ${bet.step} completado · Capital: ${formatArs(capAfter)} · Escalón ${nextStep} activo.`
     };
 
     lastWonStepAnim = bet.step;
@@ -2506,10 +2708,11 @@
   if (typeof document !== 'undefined') {
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
-      if (showAvatarSelector || showFullLadderModal || showManualBetModal || (pendingManualSettle && !isSettlingManual)) {
+      if (showAvatarSelector || showFullLadderModal || showManualBetModal || evidenceLightbox || (pendingManualSettle && !isSettlingManual)) {
         showAvatarSelector = false;
         showFullLadderModal = false;
         showManualBetModal = false;
+        evidenceLightbox = null;
         if (!isSettlingManual) pendingManualSettle = null;
         paint();
       }
@@ -2551,6 +2754,11 @@
     submitDirectSettleWon,
     updateManualField,
     submitManualBet,
+    onManualEvidenceFile,
+    clearManualEvidence,
+    openEvidenceLightbox,
+    closeEvidenceLightbox,
+    triggerStepEvidenceUpload,
     _formatKickoffArt: formatKickoffArt,
     _revalidateCandidate: revalidateCandidate
   };

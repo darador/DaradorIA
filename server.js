@@ -17,6 +17,87 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml'
 };
 
+function saveLadderEvidenceDataUrl(dataUrl, stepNum) {
+  if (!dataUrl || typeof dataUrl !== 'string') return null;
+  const match = dataUrl.match(/^data:image\/(png|jpeg|jpg|webp);base64,([A-Za-z0-9+/=]+)$/);
+  if (!match) {
+    throw new Error('Formato de imagen inválido. Solo se admiten PNG, JPG o WEBP.');
+  }
+  const ext = match[1] === 'jpeg' ? 'jpg' : match[1];
+  const buf = Buffer.from(match[2], 'base64');
+  if (buf.length > 5 * 1024 * 1024) {
+    throw new Error('La imagen supera el tamaño máximo permitido (5 MB).');
+  }
+  const dir = path.join(__dirname, 'assets', 'evidence', 'ladder');
+  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  const safeStep = Number.isFinite(Number(stepNum)) ? Number(stepNum) : 0;
+  const fileName = `ladder_step_${safeStep}_${Date.now()}.${ext}`;
+  fs.writeFileSync(path.join(dir, fileName), buf);
+  return `assets/evidence/ladder/${fileName}`;
+}
+
+function attachEvidenceToLadderDisk(evidencePath, { step, betId, ladderId }) {
+  if (!evidencePath) return null;
+  const statePath = path.join(__dirname, 'engine', 'storage_data', 'fase11_prospective_ladder.json');
+  const dashPath = path.join(__dirname, 'api', 'fase11_prospective_dashboard.json');
+  const st = JSON.parse(fs.readFileSync(statePath, 'utf8'));
+  let updated = false;
+
+  const matchRecord = (r) => r && (
+    (betId && r.betId === betId) ||
+    (step != null && Number(r.step) === Number(step))
+  );
+
+  if (!ladderId || st.ladderId === ladderId) {
+    if (st.openBet && matchRecord(st.openBet)) {
+      st.openBet.evidenceImage = evidencePath;
+      updated = true;
+    }
+    if (Array.isArray(st.stepHistory)) {
+      for (const h of st.stepHistory) {
+        if (matchRecord(h)) {
+          h.evidenceImage = evidencePath;
+          updated = true;
+        }
+      }
+    }
+    if (st.lastSettlement && matchRecord(st.lastSettlement)) {
+      st.lastSettlement.evidenceImage = evidencePath;
+    }
+  }
+  if (!updated && Array.isArray(st.archivedLadders)) {
+    for (const arch of st.archivedLadders) {
+      if (ladderId && arch.ladderId !== ladderId) continue;
+      for (const h of (arch.stepHistory || [])) {
+        if (matchRecord(h)) {
+          h.evidenceImage = evidencePath;
+          updated = true;
+        }
+      }
+    }
+  }
+
+  if (updated) {
+    fs.writeFileSync(statePath, JSON.stringify(st, null, 2) + '\n', 'utf8');
+    try {
+      const dash = JSON.parse(fs.readFileSync(dashPath, 'utf8'));
+      const initCap = Number(st.initialCapital || 50000);
+      const tgtCap = Number(st.targetCapital || 1000000);
+      const curCap = Number(st.currentCapital || initCap);
+      const span = tgtCap - initCap;
+      const progressPct = Number(Math.min(100, Math.max(0, span > 0 ? ((curCap - initCap) / span) * 100 : 0)).toFixed(4));
+      dash.generatedAtUtc = new Date().toISOString();
+      dash.prospectiveLadder = {
+        ...dash.prospectiveLadder,
+        ...st,
+        progressPct
+      };
+      fs.writeFileSync(dashPath, JSON.stringify(dash, null, 2) + '\n', 'utf8');
+    } catch (e) {}
+  }
+  return { updated, state: st };
+}
+
 const server = http.createServer((req, res) => {
   let reqPath = req.url.split('?')[0];
 
@@ -233,11 +314,31 @@ const server = http.createServer((req, res) => {
           manualNotes: payload.rationale || payload.notes || 'Liquidación manual directa ganada.'
         });
 
+        let savedEvidencePath = payload.evidenceImage || null;
+        if (payload.evidenceDataUrl) {
+          savedEvidencePath = saveLadderEvidenceDataUrl(payload.evidenceDataUrl, result.record.step);
+        }
+        if (savedEvidencePath) {
+          attachEvidenceToLadderDisk(savedEvidencePath, {
+            step: result.record.step,
+            betId: result.record.betId,
+            ladderId: payload.ladderId || result.state.ladderId
+          });
+          result.record.evidenceImage = savedEvidencePath;
+        }
+
         try {
           const exporter = new ProspectiveAnalyticsExporter();
           exporter.export();
         } catch (expErr) {
           console.warn('[Server] Error sincronizando export analítico (settle-direct):', expErr.message);
+        }
+        if (savedEvidencePath) {
+          attachEvidenceToLadderDisk(savedEvidencePath, {
+            step: result.record.step,
+            betId: result.record.betId,
+            ladderId: payload.ladderId || result.state.ladderId
+          });
         }
 
         res.writeHead(200, {
@@ -261,14 +362,8 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  // API Reto Escalera: Agregar pick manual en vivo
+  // API Reto Escalera: Agregar pick manual en vivo (corregido writeHead dentro de try/catch + evidencia opcional)
   if (reqPath === '/api/ladder/open-manual' && req.method === 'POST') {
-    res.writeHead(200, {
-      'Content-Type': 'application/json; charset=utf-8',
-      'Access-Control-Allow-Origin': '*',
-      'Cache-Control': 'no-store, no-cache, must-revalidate'
-    });
-
     let body = '';
     req.on('data', chunk => { body += chunk; });
     req.on('end', () => {
@@ -280,14 +375,38 @@ const server = http.createServer((req, res) => {
 
         const result = engine.openManualBet(payload);
 
-        let dashExport = null;
+        let savedEvidencePath = payload.evidenceImage || null;
+        if (payload.evidenceDataUrl) {
+          savedEvidencePath = saveLadderEvidenceDataUrl(payload.evidenceDataUrl, result.bet.step);
+        }
+        if (savedEvidencePath) {
+          attachEvidenceToLadderDisk(savedEvidencePath, {
+            step: result.bet.step,
+            betId: result.bet.betId,
+            ladderId: payload.ladderId || result.state.ladderId
+          });
+          result.bet.evidenceImage = savedEvidencePath;
+        }
+
         try {
           const exporter = new ProspectiveAnalyticsExporter();
-          dashExport = exporter.export();
+          exporter.export();
         } catch (expErr) {
           console.warn('[Server] Error sincronizando export analítico:', expErr.message);
         }
+        if (savedEvidencePath) {
+          attachEvidenceToLadderDisk(savedEvidencePath, {
+            step: result.bet.step,
+            betId: result.bet.betId,
+            ladderId: payload.ladderId || result.state.ladderId
+          });
+        }
 
+        res.writeHead(200, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*',
+          'Cache-Control': 'no-store, no-cache, must-revalidate'
+        });
         res.end(JSON.stringify({
           status: 'ok',
           message: `Pick manual abierto con éxito para el Escalón ${result.bet.step}: ${result.bet.match} — ${result.bet.selection} @${result.bet.odds}.`,
@@ -295,7 +414,51 @@ const server = http.createServer((req, res) => {
           state: result.state
         }, null, 2));
       } catch (err) {
-        res.writeHead(400, { 'Content-Type': 'application/json; charset=utf-8' });
+        res.writeHead(400, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*'
+        });
+        res.end(JSON.stringify({ status: 'error', message: err.message }));
+      }
+    });
+    return;
+  }
+
+  // API Reto Escalera: Subir / adjuntar captura de evidencia a un escalón
+  if (reqPath === '/api/ladder/upload-evidence' && req.method === 'POST') {
+    let body = '';
+    req.on('data', chunk => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const payload = body ? JSON.parse(body) : {};
+        if (!payload.dataUrl) {
+          throw new Error('Se requiere una imagen en base64 (dataUrl).');
+        }
+        const evidenceImage = saveLadderEvidenceDataUrl(payload.dataUrl, payload.step);
+        const resAttach = attachEvidenceToLadderDisk(evidenceImage, {
+          step: payload.step,
+          betId: payload.betId || null,
+          ladderId: payload.ladderId || null
+        });
+        if (!resAttach || !resAttach.updated) {
+          throw new Error(`No se encontró el Escalón ${payload.step || ''} para asociar la evidencia.`);
+        }
+        res.writeHead(200, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*',
+          'Cache-Control': 'no-store'
+        });
+        res.end(JSON.stringify({
+          status: 'ok',
+          message: `Evidencia guardada en ${evidenceImage}`,
+          evidenceImage,
+          state: resAttach.state
+        }, null, 2));
+      } catch (err) {
+        res.writeHead(400, {
+          'Content-Type': 'application/json; charset=utf-8',
+          'Access-Control-Allow-Origin': '*'
+        });
         res.end(JSON.stringify({ status: 'error', message: err.message }));
       }
     });
