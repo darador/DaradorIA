@@ -1,7 +1,1401 @@
 {
-  "last_updated": "2026-12-11T02:12:28.096Z",
+  "last_updated": "2026-12-11T02:49:06.793Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261211_soufiane_el_faouzi_foulswon_0_5",
+      "matchId": "hamburger-sv-v-fc-schalke-04.1agd93y",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "Hamburger SV vs FC Schalke 04",
+      "time": "16:30 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:30 hs (ART)",
+      "team": "FC Schalke 04",
+      "opponent": "Hamburger SV",
+      "player": "Soufiane El-Faouzi (Hamburger SV vs FC Schalke 04)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.17,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "92.5% (37/40 L40 · 93.8% Schalke)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.6,
+      "real_prob": 93.5,
+      "implied_prob": 85.5,
+      "edge_pct": 8,
+      "ev_pct": "+9.4%",
+      "fair_odds": 1.07,
+      "safety_score": 97,
+      "confidence": "95%",
+      "rationale": "Ancla #1 del Escalón 5 (Reto Escalera) y Combinada Conservadora (@1.17 Bet365; BE 85.8%): 10/10 L10 (100%, 1.6/p), 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.06,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Piso estructural excepcional que supera el 85.8% implícito en TODOS los horizontes: L10 (100%), L20 (95%), L40 (92.5%), Schalke (93.8%), visitante (95.3%) y Bundesliga (100%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Soufiane El-Faouzi recibió 1, 4, 2, 1 y 1 faltas en sus últimos 5 partidos y cubrió la línea en 45 de 48 titularidades con Schalke.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hamburger SV presiona agresivo en el Volksparkstadion (Adeline 2.1 faltas/p), generando infracciones constantes sobre el pivote rival.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Bundesliga viernes noche (16:30 ART): clásico histórico de máxima fricción entre HSV y Schalke 04.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.17 (Bet365). Probabilidad proyectada 93.5% vs 85.5% implícita → Cuota justa 1.07 · Edge +8.0% · EV +9.4%.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y confirmado en XI predicho. Validar T-60 a las 15:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_chris_forino_tackles_0_5",
+      "matchId": "bolton-wanderers-v-wrexham.0axxc2k",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Bolton Wanderers vs Wrexham",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Bolton Wanderers",
+      "opponent": "Wrexham",
+      "player": "Chris Forino (Bolton Wanderers vs Wrexham)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 0.5",
+      "odds": 1.22,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "90% (36/40 L40 · 20/20 L20)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 90.5,
+      "implied_prob": 82,
+      "edge_pct": 8.5,
+      "ev_pct": "+10.4%",
+      "fair_odds": 1.1,
+      "safety_score": 95,
+      "confidence": "93%",
+      "rationale": "Ancla #2 del Escalón 5 en Bet365 (@1.22; BE 81.8%): 10/10 L10 (1.9 ent/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%), 38/46 local (82.6%) y 12/12 en Championship (100%). Apto y en XI predicho.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.08,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "20/20 L20 (100%), 36/40 L40 (90%) y 12/12 en Championship (100%) frente a 81.8% implícito en Bet365 (@1.22)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Chris Forino acumula 20 titularidades consecutivas con al menos 1 entrada (media 1.9/p en L10).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Wrexham juega directo hacia Kieffer Moore y exige anticipaciones constantes a los centrales de Bolton.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (17:00 ART): duelo físico británico de alto contacto en Toughsheet Community Stadium.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 0.5 @ 1.22 (Bet365). Probabilidad proyectada 90.5% vs 82.0% implícita → Cuota justa 1.10 · Edge +8.5% · EV +10.4%.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho (3/5 titular, 2 ingresos recientes). Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_martin_adeline_fouls_1_5",
+      "matchId": "hamburger-sv-v-fc-schalke-04.1agd93y",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "Hamburger SV vs FC Schalke 04",
+      "time": "16:30 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:30 hs (ART)",
+      "team": "Hamburger SV",
+      "opponent": "FC Schalke 04",
+      "player": "Martin Adeline (Hamburger SV vs FC Schalke 04)",
+      "market": "Faltas cometidas",
+      "line": "Más de 1.5",
+      "odds": 1.8,
+      "bookmaker": "Betway",
+      "hit_rate_l15": "67.5% (27/40 L40 · 75% L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.1,
+      "real_prob": 70,
+      "implied_prob": 55.6,
+      "edge_pct": 14.4,
+      "ev_pct": "+26.0%",
+      "fair_odds": 1.43,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Top EV de jugador del viernes (@1.80 Betway / @1.50 Bet365; BE 55.6%): 4/5 L5 (2, 5, 2, 1, 2 faltas), 8/10 L10 (80%, media 2.1/p), 15/20 L20 (75%), 27/40 L40 (67.5%), 8/12 en HSV (66.7%) y 7/10 en Bundesliga (70%). Titular fijo 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Cuota @1.80 (BE 55.6%) ampliamente superada en L10 (80%), L20 (75%), L40 (67.5%) y Bundesliga (70%). 5/5 titularidades sin alertas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Martin Adeline promedia 2.1 faltas por titularidad en L10 y cometió 2+ faltas en 4 de sus últimos 5 partidos.",
+          "confidenceScore": 0.7,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Enfrenta a un Schalke con El-Faouzi (1.6 faltas recibidas/p) en un clásico de máxima intensidad en la medular.",
+          "confidenceScore": 0.72,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Bundesliga (16:30 ART): partido de viernes con alta tensión competitiva y ritmo de duelos en Volksparkstadion.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 1.5 @ 1.80 (Betway). Probabilidad proyectada 70.0% vs 55.6% implícita → Cuota justa 1.43 · Edge +14.4% · EV +26.0%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 partidos recientes y en XI predicho. Validar T-60 a las 15:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_chris_forino_shots_0_5",
+      "matchId": "bolton-wanderers-v-wrexham.0axxc2k",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Bolton Wanderers vs Wrexham",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Bolton Wanderers",
+      "opponent": "Wrexham",
+      "player": "Chris Forino (Bolton Wanderers vs Wrexham)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.73,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "67.5% (27/40 L40 · 71.7% Bolton)",
+      "hit_rate_l10": "70% (7/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 0.9,
+      "real_prob": 71,
+      "implied_prob": 57.8,
+      "edge_pct": 13.2,
+      "ev_pct": "+22.8%",
+      "fair_odds": 1.41,
+      "safety_score": 85,
+      "confidence": "85%",
+      "rationale": "Central dominante en pelota parada con valor muy alto (@1.73 Paddy Power / @1.57 Bet365; BE 57.9%): 4/5 L5 (1, 1, 1, 2, 0), 14/20 L20 (70%), 43/60 con Bolton (71.7%), 35/46 de local (76.1%) y 8/12 en Championship (66.7%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 57.9% implícito en todos los splits relevantes: L20 (70%), club (71.7%), local (76.1%) y Championship (66.7%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Chris Forino remató en 35 de 46 titularidades como local (76.1%) gracias a su poderío aéreo en córners y faltas laterales.",
+          "confidenceScore": 0.71,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bolton explota el balón parado en casa ante un Wrexham que concede faltas cerca del área.",
+          "confidenceScore": 0.73,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (17:00 ART): perfil ideal de duelo británico con alta densidad de córners y centros.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.73 (Paddy Power). Probabilidad proyectada 71.0% vs 57.8% implícita → Cuota justa 1.41 · Edge +13.2% · EV +22.8%.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_patrizio_masini_fouls_1_5",
+      "matchId": "udinese-v-frosinone.1ymvpqc",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Udinese vs Frosinone",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Frosinone",
+      "opponent": "Udinese",
+      "player": "Patrizio Masini (Udinese vs Frosinone)",
+      "market": "Faltas cometidas",
+      "line": "Más de 1.5",
+      "odds": 1.65,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "81.8% (9/11 Frosinone · 80% L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.2,
+      "real_prob": 73,
+      "implied_prob": 60.6,
+      "edge_pct": 12.4,
+      "ev_pct": "+20.4%",
+      "fair_odds": 1.37,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Especialista en cortes tácticos en Serie A (@1.65 BetVictor / @1.50 Bet365; BE 60.6%): 5/5 L5 (3, 2, 2, 4, 2 faltas), 8/10 L10 (80%, 2.2/p), 16/20 L20 (80%), 9/11 en Frosinone (81.8%), 26/33 visitante (78.8%) y 25/40 en Serie A (62.5%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 80% L10/L20, 81.8% en Frosinone y 78.8% de visitante frente a 60.6% implícito. Sin alertas de disponibilidad."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Patrizio Masini cometió 2+ faltas en sus últimos 5 partidos seguidos (13 faltas totales en ese tramo, media 2.6/p).",
+          "confidenceScore": 0.73,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Udinese cuenta con Zaniolo (2.0 faltas recibidas/p) atacando el carril central que defiende Masini.",
+          "confidenceScore": 0.75,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A (16:45 ART): visita a Bluenergy Stadium con Frosinone defendiendo en bloque agresivo.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 1.5 @ 1.65 (BetVictor). Probabilidad proyectada 73.0% vs 60.6% implícita → Cuota justa 1.37 · Edge +12.4% · EV +20.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 15:45 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_jacques_ekomie_foulswon_0_5",
+      "matchId": "bolton-wanderers-v-wrexham.0axxc2k",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Bolton Wanderers vs Wrexham",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Wrexham",
+      "opponent": "Bolton Wanderers",
+      "player": "Jacques Ekomié (Bolton Wanderers vs Wrexham)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.42,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "86.7% (13/15 Wrexham · 80% L40)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 83,
+      "implied_prob": 70.4,
+      "edge_pct": 12.6,
+      "ev_pct": "+17.9%",
+      "fair_odds": 1.2,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Consistencia élite en todos los cortes (@1.42 BetMGM UK / @1.36 Bet365; BE 70.4%): 8/10 L10 (1.4/p; L5: 2, 2, 2, 3, 0), 16/20 L20 (80%), 32/40 L40 (80%), 13/15 en Wrexham (86.7%), 29/35 visitante (82.9%) y 13/15 en Championship (86.7%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 70.4% implícito con +10 a +16 pp en L10 (80%), L40 (80%), Wrexham (86.7%), visitante (82.9%) y Championship (86.7%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Jacques Ekomié recibió 9 faltas en sus últimos 4 encuentros con registro positivo y acertó 13/15 en Wrexham.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bolton presiona alto por costados con laterales físicos (Stephenson 1.7 faltas/p), generando infracciones sobre Ekomié.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (17:00 ART): salida intensa de Wrexham con duelos constantes en banda.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.42 (BetMGM UK). Probabilidad proyectada 83.0% vs 70.4% implícita → Cuota justa 1.20 · Edge +12.6% · EV +17.9%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente y en XI predicho (3/5 titular, 2 ingresos). Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_kike_salas_tackles_1_5",
+      "matchId": "elche-v-sevilla.19b3biu",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Elche vs Sevilla",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Sevilla",
+      "opponent": "Elche",
+      "player": "Kike Salas (Elche vs Sevilla)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 1.5",
+      "odds": 1.53,
+      "bookmaker": "Coral",
+      "hit_rate_l15": "72.5% (29/40 L40 · 75% L20)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 2.2,
+      "real_prob": 74,
+      "implied_prob": 65.4,
+      "edge_pct": 8.6,
+      "ev_pct": "+13.2%",
+      "fair_odds": 1.35,
+      "safety_score": 84,
+      "confidence": "84%",
+      "rationale": "Defensor de alto volumen de quites en LaLiga (@1.53 Coral / @1.50 Bet365; BE 65.4%): 4/5 L5 (1, 2, 3, 3, 3 entradas), 8/10 L10 (80%, media 2.2/p), 15/20 L20 (75%), 29/40 L40 (72.5%) y 59/88 en Sevilla (67%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 65.4% implícito en L10 (80%), L20 (75%), L40 (72.5%) y club (67%). Cuota disponible también en Bet365 (@1.50)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Kike Salas sumó 12 entradas en sus últimos 5 partidos (media 2.4/p) y acertó en 29 de sus últimas 40 titularidades.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Elche ataca por el costado de Germán Valera, exigiendo salidas al cruce del central/lateral izquierdo sevillista.",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga viernes noche (17:00 ART): Estadio Martínez Valero, duelo parejo con alta disputa en banda.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 1.5 @ 1.53 (Coral). Probabilidad proyectada 74.0% vs 65.4% implícita → Cuota justa 1.35 · Edge +8.6% · EV +13.2%.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_fares_ghedjemis_sot_0_5",
+      "matchId": "udinese-v-frosinone.1ymvpqc",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Udinese vs Frosinone",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Frosinone",
+      "opponent": "Udinese",
+      "player": "Farès Ghedjemis (Udinese vs Frosinone)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.5,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "75% (15/20 L20 · 75% Serie A)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.5,
+      "real_prob": 75,
+      "implied_prob": 66.7,
+      "edge_pct": 8.3,
+      "ev_pct": "+12.5%",
+      "fair_odds": 1.33,
+      "safety_score": 85,
+      "confidence": "85%",
+      "rationale": "Racha encendida en Serie A (@1.50 BetVictor; BE 66.7%): 5/5 L5 (3, 1, 1, 1, 3 SOT), 9/10 L10 (90%, media 1.5 SOT/p), 15/20 L20 (75%), 27/40 L40 (67.5%) y 9/12 en Serie A (75%). Titular fijo 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 90% L10 y 75% tanto en L20 como en Serie A frente a 66.7% implícito. Titular indiscutido 5/5."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Farès Ghedjemis registró 9 remates al arco en sus últimos 5 partidos y acertó en 9 de sus últimas 10 titularidades.",
+          "confidenceScore": 0.75,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Frosinone canaliza sus transiciones exteriores por Ghedjemis a pierna cambiada buscando el disparo al arco.",
+          "confidenceScore": 0.77,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A (16:45 ART): visita a Udinese en duelo abierto con espacios al contragolpe.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.50 (BetVictor). Probabilidad proyectada 75.0% vs 66.7% implícita → Cuota justa 1.33 · Edge +8.3% · EV +12.5%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular 5/5 recientes y en XI predicho. Validar T-60 a las 15:45 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_casper_tengstedt_sot_0_5",
+      "matchId": "auxerre-v-toulouse.0k4q9ko",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "Auxerre vs Toulouse",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Toulouse",
+      "opponent": "Auxerre",
+      "player": "Casper Tengstedt (Auxerre vs Toulouse)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.36,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "88.9% (8/9 Toulouse y Ligue 1)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 82,
+      "implied_prob": 73.5,
+      "edge_pct": 8.5,
+      "ev_pct": "+11.5%",
+      "fair_odds": 1.22,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Nueve titular en gran momento con Toulouse (@1.36 Bet365; BE 73.4%): 9/10 L10 (90%, media 1.4 SOT/p y 3.6 remates totales/p), 8/9 desde su llegada a Toulouse (88.9%) y 8/9 en Ligue 1 (88.9%). Titular 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:45:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "8/9 en Toulouse y Ligue 1 (88.9%) con 3.6 remates totales por partido frente a 73.4% implícito en Bet365 (@1.36)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Casper Tengstedt dispara 3.6 veces por partido en L10 y puso al menos 1 remate al arco en 9 de sus últimos 10 inicios.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Toulouse genera 4+ SOT de equipo en 80% L10 y Auxerre concede ocasiones claras en casa.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 (16:45 ART): Stade de l’Abbé-Deschamps, partido de ida y vuelta entre dos equipos con gol.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.36 (Bet365). Probabilidad proyectada 82.0% vs 73.5% implícita → Cuota justa 1.22 · Edge +8.5% · EV +11.5%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y en XI predicho. Validar T-60 a las 15:45 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_roy_revivo_fouls_0_5",
+      "matchId": "elche-v-sevilla.19b3biu",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Elche vs Sevilla",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Elche",
+      "opponent": "Sevilla",
+      "player": "Roy Revivo (Elche vs Sevilla)",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.44,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "72.7% (8/11 Elche · 72.5% L40)",
+      "hit_rate_l10": "80% (8/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.1,
+      "real_prob": 75,
+      "implied_prob": 69.4,
+      "edge_pct": 5.6,
+      "ev_pct": "+8.0%",
+      "fair_odds": 1.33,
+      "safety_score": 83,
+      "confidence": "83%",
+      "rationale": "Lateral agresivo en casa (@1.44 Paddy Power; BE 69.4%): 4/5 L5 (2, 1, 1, 0, 1 faltas), 8/10 L10 (80%), 29/40 L40 (72.5%), 8/11 en Elche (72.7%), 37/52 de local (71.2%) y 8/11 en LaLiga (72.7%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.14,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 69.4% implícito en todos los cortes: L10 (80%), L40 (72.5%), Elche (72.7%), local (71.2%) y LaLiga (72.7%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Roy Revivo cometió al menos 1 falta en 8 de sus últimas 10 titularidades y en 8 de 11 encuentros en LaLiga.",
+          "confidenceScore": 0.75,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Sevilla ataca con extremos verticales como Félix Correia, forzando cortes tácticos del lateral de Elche.",
+          "confidenceScore": 0.77,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga (17:00 ART): choque de necesidad en Elche con ritmo alto en bandas.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 0.5 @ 1.44 (Paddy Power). Probabilidad proyectada 75.0% vs 69.4% implícita → Cuota justa 1.33 · Edge +5.6% · EV +8.0%.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 4/5 titularidades recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_club_aurora_goals_under_2_5",
+      "matchId": "club-aurora-v-blooming.1sd4rti",
+      "league": "División Profesional",
+      "league_badge": "🇧🇴 División Profesional",
+      "match": "Club Aurora vs Blooming",
+      "time": "19:30 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "19:30 hs (ART)",
+      "team": "Club Aurora",
+      "opponent": "Blooming",
+      "player": "Club Aurora (Club Aurora vs Blooming)",
+      "market": "Goles de equipo",
+      "line": "Menos de 2.5",
+      "odds": 1.73,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "93% L15 (Rival 87% L15)",
+      "hit_rate_l10": "100% (Rival 80% L10)",
+      "hit_rate_l5": "100% (100% Liga)",
+      "avg_per_game": 1,
+      "real_prob": 74,
+      "implied_prob": 57.8,
+      "edge_pct": 16.2,
+      "ev_pct": "+28.0%",
+      "fair_odds": 1.35,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Gema de Valor en Bet365 (@1.73; BE 57.8%): Club Aurora anotó ≤2 goles en 100% L5, 100% L10 y 93% L15 (idéntico 100%/100%/93% en División Profesional), mientras Blooming evitó recibir 3+ goles en 80% L10 y 87% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T22:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L10 y 93% L15 propio cruzado con 87% L15 de Blooming frente a solo 57.8% implícito en Bet365 (@1.73)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Aurora no convierte 3 goles en un partido desde hace más de 10 fechas consecutivas.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Blooming sostiene bloque defensivo ordenado fuera de casa (80% L10 y 87% L15 recibiendo ≤2 goles).",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "División Profesional Bolivia (19:30 ART): cuota @1.73 sobrevalorada por localía en Cochabamba.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 2.5 @ 1.73 (Bet365). Probabilidad proyectada 74.0% vs 57.8% implícita → Cuota justa 1.35 · Edge +16.2% · EV +28.0%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.73).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_al_fateh_corners_over_2_5",
+      "matchId": "al-qadsiah-v-al-fateh.1ruedm8",
+      "league": "Saudi Pro League",
+      "league_badge": "🇸🇦 Saudi Pro League",
+      "match": "Al-Qadsiah vs Al-Fateh",
+      "time": "08:40 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "08:40 hs (ART)",
+      "team": "Al-Fateh",
+      "opponent": "Al-Qadsiah",
+      "player": "Al-Fateh (Al-Qadsiah vs Al-Fateh)",
+      "market": "Córners de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.54,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% L15 (Rival 87% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "80% (Rival 80% L5)",
+      "avg_per_game": 4.9,
+      "real_prob": 81,
+      "implied_prob": 64.9,
+      "edge_pct": 16.1,
+      "ev_pct": "+24.7%",
+      "fair_odds": 1.23,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Simetría bilateral perfecta (@1.54 BetMGM UK; BE 64.9%): Al-Fateh logró 3+ córners en 80% L5, 90% L10 y 87% L15 (90% SPL), y Al-Qadsiah concedió 3+ córners en exactamente 80% L5, 90% L10 y 87% L15 (90% SPL).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T11:40:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Convergencia simétrica exacta 90%/90% en L10 y SPL + 87%/87% en L15 frente a 64.9% implícito (@1.54)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Al-Fateh genera volumen sostenido por bandas incluso ante equipos de parte alta en Arabia.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Al-Qadsiah concede al menos 3 córners en el 90% de sus partidos de Saudi Pro League.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Saudi Pro League (08:40 ART): primer turno de la jornada con línea baja (solo 3 córners).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 2.5 @ 1.54 (BetMGM UK). Probabilidad proyectada 81.0% vs 64.9% implícita → Cuota justa 1.23 · Edge +16.1% · EV +24.7%.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.54).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_volendam_corners_over_2_5",
+      "matchId": "heracles-almelo-v-fc-volendam.05aqzd6",
+      "league": "Eerste Divisie",
+      "league_badge": "🇳🇱 Eerste Divisie",
+      "match": "Heracles Almelo vs FC Volendam",
+      "time": "16:00 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:00 hs (ART)",
+      "team": "FC Volendam",
+      "opponent": "Heracles Almelo",
+      "player": "FC Volendam (Heracles Almelo vs FC Volendam)",
+      "market": "Córners de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.64,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% L15 (90% Eerste Div.)",
+      "hit_rate_l10": "90% (Rival 80% L10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 5.1,
+      "real_prob": 75,
+      "implied_prob": 61,
+      "edge_pct": 14,
+      "ev_pct": "+23.0%",
+      "fair_odds": 1.33,
+      "safety_score": 85,
+      "confidence": "85%",
+      "rationale": "Gran valor en línea baja de córners (@1.64 BetMGM UK; BE 61.0%): FC Volendam superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% en Eerste Divisie), frente a un Heracles que concedió 3+ en 80% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "90% L10 y 87% L15 propio + 80% L10 rival frente a 61.0% implícito (@1.64). Edge +14.0%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Volendam sostiene un estilo ofensivo de amplitud en la segunda división neerlandesa.",
+          "confidenceScore": 0.75,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Heracles concede 3+ córners en 8 de sus últimos 10 encuentros.",
+          "confidenceScore": 0.77,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Eerste Divisie (16:00 ART): fecha habitual de viernes con ritmo ofensivo alto en Países Bajos.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 2.5 @ 1.64 (BetMGM UK). Probabilidad proyectada 75.0% vs 61.0% implícita → Cuota justa 1.33 · Edge +14.0% · EV +23.0%.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.64).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_melbourne_city_corners_under_6_5",
+      "matchId": "perth-glory-v-melbourne-city.0hkjx6w",
+      "league": "A-League Men",
+      "league_badge": "🇦🇺 A-League Men",
+      "match": "Perth Glory vs Melbourne City",
+      "time": "07:45 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "07:45 hs (ART)",
+      "team": "Melbourne City",
+      "opponent": "Perth Glory",
+      "player": "Melbourne City (Perth Glory vs Melbourne City)",
+      "market": "Córners de equipo",
+      "line": "Menos de 6.5",
+      "odds": 1.52,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "73% L15 (Rival 73% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "80% (Rival 80% L5)",
+      "avg_per_game": 4.4,
+      "real_prob": 79,
+      "implied_prob": 65.8,
+      "edge_pct": 13.2,
+      "ev_pct": "+20.1%",
+      "fair_odds": 1.27,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Doble simetría 90%/90% en A-League (@1.52 BetMGM UK; BE 65.8%): Melbourne City quedó en ≤6 córners en 80% L5 y 90% L10 (90% A-League) y Perth Glory limitó a sus rivales a ≤6 córners en 80% L5 y 90% L10 (90% A-League).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T10:45:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Simetría 80%/80% L5 y 90%/90% L10 en la misma liga frente a 65.8% implícito (@1.52)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Melbourne City privilegia posesión elaborada por carriles interiores con volumen contenido de córners.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Perth Glory apenas cedió 7+ córners en 1 de sus últimos 10 partidos de A-League.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "A-League Men (07:45 ART): partido matutino en Perth con línea inflada en 6.5.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 6.5 @ 1.52 (BetMGM UK). Probabilidad proyectada 79.0% vs 65.8% implícita → Cuota justa 1.27 · Edge +13.2% · EV +20.1%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en BetMGM UK (@1.52).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_al_hilal_goals_under_3_5",
+      "matchId": "al-kholood-v-al-hilal.0xcbnml",
+      "league": "Saudi Pro League",
+      "league_badge": "🇸🇦 Saudi Pro League",
+      "match": "Al-Kholood vs Al-Hilal",
+      "time": "11:50 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "11:50 hs (ART)",
+      "team": "Al-Hilal",
+      "opponent": "Al-Kholood",
+      "player": "Al-Hilal (Al-Kholood vs Al-Hilal)",
+      "market": "Goles de equipo",
+      "line": "Menos de 3.5",
+      "odds": 1.4,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "93% L15 (Rival 87% L15)",
+      "hit_rate_l10": "100% (Rival 80% L10)",
+      "hit_rate_l5": "100% (Rival 80% L5)",
+      "avg_per_game": 2,
+      "real_prob": 84,
+      "implied_prob": 71.4,
+      "edge_pct": 12.6,
+      "ev_pct": "+17.6%",
+      "fair_odds": 1.19,
+      "safety_score": 91,
+      "confidence": "91%",
+      "rationale": "Techo muy exigente en Bet365 (@1.40; BE 71.4%): Al-Hilal anotó ≤3 goles en 100% L5, 100% L10 y 93% L15 (90% SPL), y Al-Kholood evitó encajar 4+ goles en 80% L5/L10 y 87% L15 (80% SPL). Apto para Escalón 5 simple.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T14:50:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Requiere 4+ goles visitantes de Al-Hilal cuando cumplió Under 3.5 en 10/10 L10 y 14/15 L15. Precio activo en Bet365 (@1.40)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Al-Hilal administra ventajas de 2-0 / 3-0 con control de posesión sin necesidad de forzar goleadas de 4+ tantos.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Al-Kholood cierra espacios en bloque bajo como local (87% L15 debajo de 3.5 goles concedidos).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Saudi Pro League (11:50 ART): duelo de mediodía con favoritismo excesivamente descontado en la línea de goles.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 3.5 @ 1.40 (Bet365). Probabilidad proyectada 84.0% vs 71.4% implícita → Cuota justa 1.19 · Edge +12.6% · EV +17.6%.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.40).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_magdeburg_corners_under_6_5",
+      "matchId": "1-fc-magdeburg-v-1-fc-nurnberg.1a27exw",
+      "league": "2. Bundesliga",
+      "league_badge": "🇩🇪 2. Bundesliga",
+      "match": "1. FC Magdeburg vs 1. FC Nürnberg",
+      "time": "14:30 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "14:30 hs (ART)",
+      "team": "1. FC Magdeburg",
+      "opponent": "1. FC Nürnberg",
+      "player": "1. FC Magdeburg (1. FC Magdeburg vs 1. FC Nürnberg)",
+      "market": "Córners de equipo",
+      "line": "Menos de 6.5",
+      "odds": 1.41,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "73% L15 (Rival 100% 2.BL)",
+      "hit_rate_l10": "80% (Rival 90% L10)",
+      "hit_rate_l5": "80% (Rival 100% L5)",
+      "avg_per_game": 4.6,
+      "real_prob": 83,
+      "implied_prob": 70.9,
+      "edge_pct": 12.1,
+      "ev_pct": "+17.0%",
+      "fair_odds": 1.2,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Muralla de Nürnberg en 2. Bundesliga (@1.41 BetMGM UK; BE 70.9%): Magdeburg quedó en ≤6 córners en 80% L5 y 80% L10 (80% liga), mientras Nürnberg limitó a sus rivales a ≤6 córners en 100% L5, 90% L10 y 100% en sus últimos 10 de 2. Bundesliga.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T17:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5 y 100% L10 de 2. Bundesliga de Nürnberg evitando 7+ córners rivales frente a 70.9% implícito (@1.41)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Magdeburg prioriza juego asociativo corto desde atrás antes que centros reiterados.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "1. FC Nürnberg lleva 10 partidos seguidos de 2. Bundesliga sin conceder 7 córners.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "2. Bundesliga (14:30 ART): apertura del viernes alemán en Avnet Arena.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 6.5 @ 1.41 (BetMGM UK). Probabilidad proyectada 83.0% vs 70.9% implícita → Cuota justa 1.20 · Edge +12.1% · EV +17.0%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en BetMGM UK (@1.41).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261211_auxerre_goals_over_0_5",
+      "matchId": "auxerre-v-toulouse.0k4q9ko",
+      "league": "Ligue 1",
+      "league_badge": "🇫🇷 Ligue 1",
+      "match": "Auxerre vs Toulouse",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-11",
+      "eventDateLocal": "2026-12-11",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Auxerre",
+      "opponent": "Toulouse",
+      "player": "Auxerre (Auxerre vs Toulouse)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.4,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 87% L15)",
+      "hit_rate_l10": "80% (Rival 80% L10)",
+      "hit_rate_l5": "60% (Rival 100% L5)",
+      "avg_per_game": 1.4,
+      "real_prob": 82,
+      "implied_prob": 71.4,
+      "edge_pct": 10.6,
+      "ev_pct": "+14.8%",
+      "fair_odds": 1.22,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Simetría bilateral de gol en Bet365 (@1.40; BE 71.4%): Auxerre marcó en 80% L10 y 87% L15 (80% Ligue 1), mientras Toulouse encajó al menos 1 gol en 100% L5, 80% L10 y 87% L15 (80% Ligue 1).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-11T19:45:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "87%/87% L15 y 80%/80% L10 en Ligue 1 con Toulouse recibiendo en 5/5 recientes frente a 71.4% implícito (@1.40 Bet365)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Auxerre encuentra peligro constante en casa con Cameron Archer (9/11 SOT en Auxerre).",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Toulouse no mantuvo la valla invicta en ninguno de sus últimos 5 partidos (100% L5 encajando).",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Ligue 1 (16:45 ART): partido abierto en casa de Auxerre.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.40 (Bet365). Probabilidad proyectada 82.0% vs 71.4% implícita → Cuota justa 1.22 · Edge +10.6% · EV +14.8%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en Bet365 (@1.40).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
     {
       "id": "pick_20261210_guilherme_smith_shots_0_5",
       "matchId": "olympique-lyonnais-v-royale-union-saint.0lfiycv",
@@ -34854,6 +36248,118 @@
   "last_settled_at": "2026-12-09T22:28:53.066Z",
   "parlays": [
     {
+      "id": "parlay-conservadora-20261211",
+      "name": "Combinada Conservadora Top 5 + Championship (11-12)",
+      "type": "Conservadora",
+      "confidence": "89% (3/3 Independientes · Bet365)",
+      "target_odds": 2,
+      "suggested_stake": "1.5%",
+      "legs": [
+        {
+          "match": "Hamburger SV vs FC Schalke 04 (Bundesliga · 16:30 ART)",
+          "selection": "Soufiane El-Faouzi — Más de 0.5 Faltas recibidas (11/11 BL · 45/48 Schalke)",
+          "odds": 1.17
+        },
+        {
+          "match": "Bolton Wanderers vs Wrexham (Championship · 17:00 ART)",
+          "selection": "Chris Forino — Más de 0.5 Entradas (20/20 L20 · 12/12 Championship)",
+          "odds": 1.22
+        },
+        {
+          "match": "Al-Kholood vs Al-Hilal (Saudi Pro League · 11:50 ART)",
+          "selection": "Al-Hilal — Menos de 3.5 Goles de equipo (100% L10 · 93% L15)",
+          "odds": 1.4
+        }
+      ],
+      "rationale": "Trío 100% independiente disponible completo en Bet365 combinando las dos anclas principales del Escalón 5 con el techo Under 3.5 goles de Al-Hilal (10/10 L10). Cuota combinada @2.00.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-top5-20261211",
+      "name": "Combinada Valor Jugadores Top 5 Europa (11-12)",
+      "type": "Valor",
+      "confidence": "76% (Bundesliga + Serie A + LaLiga)",
+      "target_odds": 4.54,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Hamburger SV vs FC Schalke 04 (Bundesliga · 16:30 ART)",
+          "selection": "Martin Adeline — Más de 1.5 Faltas cometidas (8/10 L10 · 2.1/p · 5/5 tit.)",
+          "odds": 1.8
+        },
+        {
+          "match": "Udinese vs Frosinone (Serie A · 16:45 ART)",
+          "selection": "Patrizio Masini — Más de 1.5 Faltas cometidas (5/5 L5 · 81.8% Frosinone)",
+          "odds": 1.65
+        },
+        {
+          "match": "Elche vs Sevilla (LaLiga · 17:00 ART)",
+          "selection": "Kike Salas — Más de 1.5 Entradas (8/10 L10 · 72.5% L40)",
+          "odds": 1.53
+        }
+      ],
+      "rationale": "Trío independiente en las tres grandes ligas europeas de la tarde-noche (Bundesliga, Serie A y LaLiga), todos con +13% a +26% EV estructural. Cuota combinada @4.54.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-simetria-equipos-20261211",
+      "name": "Combinada Simetría Córners Internacional (11-12)",
+      "type": "Conservadora",
+      "confidence": "84% (3 Cruces Simétricos)",
+      "target_odds": 3.56,
+      "suggested_stake": "1.0%",
+      "legs": [
+        {
+          "match": "Al-Qadsiah vs Al-Fateh (Saudi Pro League · 08:40 ART)",
+          "selection": "Al-Fateh — Más de 2.5 Córners de equipo (90%/90% L10 y SPL)",
+          "odds": 1.54
+        },
+        {
+          "match": "1. FC Magdeburg vs 1. FC Nürnberg (2. Bundesliga · 14:30 ART)",
+          "selection": "1. FC Magdeburg — Menos de 6.5 Córners de equipo (80% / Rival 100% 2.BL)",
+          "odds": 1.41
+        },
+        {
+          "match": "Heracles Almelo vs FC Volendam (Eerste Divisie · 16:00 ART)",
+          "selection": "FC Volendam — Más de 2.5 Córners de equipo (90% L10 · Rival 80% L10)",
+          "odds": 1.64
+        }
+      ],
+      "rationale": "Tres partidos independientes con doble convergencia estadística en córners de equipo a lo largo de la jornada (08:40, 14:30 y 16:00 ART). Cuota combinada @3.56.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-ataque-20261211",
+      "name": "Combinada Valor Remates Europa (11-12)",
+      "type": "Valor",
+      "confidence": "78% (Championship + Serie A + Ligue 1)",
+      "target_odds": 3.53,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Bolton Wanderers vs Wrexham (Championship · 17:00 ART)",
+          "selection": "Chris Forino — Más de 0.5 Remates totales (76.1% Local · 71.7% Bolton)",
+          "odds": 1.73
+        },
+        {
+          "match": "Udinese vs Frosinone (Serie A · 16:45 ART)",
+          "selection": "Farès Ghedjemis — Más de 0.5 Remates al arco (5/5 L5 · 9/10 L10)",
+          "odds": 1.5
+        },
+        {
+          "match": "Auxerre vs Toulouse (Ligue 1 · 16:45 ART)",
+          "selection": "Casper Tengstedt — Más de 0.5 Remates al arco (9/10 L10 · 8/9 Toulouse)",
+          "odds": 1.36
+        }
+      ],
+      "rationale": "Trío independiente de remates en Championship, Serie A y Ligue 1, respaldado por volumen real de intentos y titularidades confirmadas. Cuota combinada @3.53.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
       "id": "parlay-conservadora-20261210",
       "name": "Combinada Conservadora Europa League (10-12)",
       "type": "Conservadora",
@@ -35473,11 +36979,13 @@
   ],
   "date": "2026-12-10",
   "bookmaker": "bet365",
-  "generated_at": "2026-12-11T02:12:28.096Z",
-  "last_updated_art": "2026-12-10 23:12 hs (ART)",
+  "generated_at": "2026-12-11T02:49:06.793Z",
+  "last_updated_art": "2026-12-10 23:50 hs (ART)",
   "summary": {
-    "total_picks": 319,
+    "total_picks": 336,
     "dec10_picks": 18,
-    "dec10_parlays": 4
+    "dec10_parlays": 4,
+    "dec11_picks": 17,
+    "dec11_parlays": 4
   }
 }
