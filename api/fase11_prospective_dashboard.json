@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-11T02:49:06.793Z",
+  "generatedAtUtc": "2026-12-11T02:55:29.952Z",
   "phase": "FASE_11_PROSPECTIVE_OBSERVATION",
   "mode": "SIMULACIÓN — DINERO VIRTUAL",
   "autoExecutionAllowed": false,
@@ -813,7 +813,7 @@
     "autoExecutionAllowed": false,
     "objectiveStatus": "IN_PROGRESS",
     "initialCapital": 50000,
-    "currentCapital": 92482.5,
+    "currentCapital": 115603.13,
     "targetCapital": 1000000,
     "targetMultiplier": 20,
     "reinvestmentPct": 100,
@@ -821,23 +821,23 @@
     "referenceOdds": 1.2,
     "maxOdds": 1.35,
     "minEvPct": 0.5,
-    "currentStep": 5,
+    "currentStep": 6,
     "currentCycle": 2,
     "openBet": null,
     "committedStake": 0,
-    "cumulativeProfit": 42482.5,
+    "cumulativeProfit": 65603.13,
     "lastSettlement": {
-      "betId": "ladder_camino_20261209_step4_palmeiras_1x",
+      "betId": "ladder_camino_20261210_step5_juventus_win",
       "ladderId": "ladder_camino_al_millon_20261208",
       "cycle": 2,
-      "step": 4,
-      "snapshotId": "manual_bet365_20261209_step4",
-      "opportunityKey": "manual_bet365_20261209_step4",
-      "match": "Palmeiras vs Toluca",
-      "competition": "Copa Intercontinental / Internacional",
-      "market": "Doble oportunidad",
-      "selection": "Palmeiras o Empate (1X)",
-      "line": "1X",
+      "step": 5,
+      "snapshotId": "manual_bet365_20261210_step5",
+      "opportunityKey": "manual_bet365_20261210_step5",
+      "match": "Hapoel Be'er Sheva vs Juventus",
+      "competition": "UEFA Europa League",
+      "market": "Resultado final",
+      "selection": "Juventus (Victoria visitante)",
+      "line": "Juventus (2)",
       "odds": 1.25,
       "bookmaker": "bet365",
       "modelProbability": null,
@@ -845,20 +845,20 @@
       "elenaDecision": "APROBADO_MANUAL",
       "riskManagerDecision": "APROBADO_MANUAL",
       "origin": "MANUAL_BET365_EVIDENCE",
-      "manualNotes": "Comprobante Bet365 GANADOR: Simple $73.986,00 @1.25 -> $92.482,50 ARS (Palmeiras 2-1 Toluca FT).",
-      "stake": 73986,
-      "potentialReturn": 92482.5,
-      "openedAtUtc": "2026-12-09T18:00:00.000Z",
+      "manualNotes": "Comprobante Bet365 GANADOR: Simple $92.482,50 @1.25 -> $115.603,13 ARS (Hapoel Beer Sheva 1-5 Juventus FT).",
+      "stake": 92482.5,
+      "potentialReturn": 115603.13,
+      "openedAtUtc": "2026-12-10T17:45:00.000Z",
       "status": "WON",
       "outcome": "WON",
-      "capBefore": 73986,
-      "capAfter": 92482.5,
-      "profitDelta": 18496.5,
-      "settledAtUtc": "2026-12-09T20:15:00.000Z",
-      "source": "Comprobante Bet365 Verificado · 09/12/2026",
+      "capBefore": 92482.5,
+      "capAfter": 115603.13,
+      "profitDelta": 23120.63,
+      "settledAtUtc": "2026-12-10T19:45:00.000Z",
+      "source": "Comprobante Bet365 Verificado · 10/12/2026",
       "settlementType": "MANUAL",
       "settledBy": "Usuario (Evidencia Bet365)",
-      "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_4.png"
+      "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_5.png"
     },
     "stepHistory": [
       {
@@ -996,6 +996,40 @@
         "settlementType": "MANUAL",
         "settledBy": "Usuario (Evidencia Bet365)",
         "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_4.png"
+      },
+      {
+        "betId": "ladder_camino_20261210_step5_juventus_win",
+        "ladderId": "ladder_camino_al_millon_20261208",
+        "cycle": 2,
+        "step": 5,
+        "snapshotId": "manual_bet365_20261210_step5",
+        "opportunityKey": "manual_bet365_20261210_step5",
+        "match": "Hapoel Be'er Sheva vs Juventus",
+        "competition": "UEFA Europa League",
+        "market": "Resultado final",
+        "selection": "Juventus (Victoria visitante)",
+        "line": "Juventus (2)",
+        "odds": 1.25,
+        "bookmaker": "bet365",
+        "modelProbability": null,
+        "expectedValuePct": null,
+        "elenaDecision": "APROBADO_MANUAL",
+        "riskManagerDecision": "APROBADO_MANUAL",
+        "origin": "MANUAL_BET365_EVIDENCE",
+        "manualNotes": "Comprobante Bet365 GANADOR: Simple $92.482,50 @1.25 -> $115.603,13 ARS (Hapoel Beer Sheva 1-5 Juventus FT).",
+        "stake": 92482.5,
+        "potentialReturn": 115603.13,
+        "openedAtUtc": "2026-12-10T17:45:00.000Z",
+        "status": "WON",
+        "outcome": "WON",
+        "capBefore": 92482.5,
+        "capAfter": 115603.13,
+        "profitDelta": 23120.63,
+        "settledAtUtc": "2026-12-10T19:45:00.000Z",
+        "source": "Comprobante Bet365 Verificado · 10/12/2026",
+        "settlementType": "MANUAL",
+        "settledBy": "Usuario (Evidencia Bet365)",
+        "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_5.png"
       }
     ],
     "evaluatedOpportunities": [],
@@ -2013,7 +2047,7 @@
         "compositeScore": 16.5,
         "rank": 1,
         "isTopRecommended": true,
-        "rationale": "TOP #1 Escalón 5 ($92.482,50 ARS · 11-12 · Bet365 @1.17): 10/10 L10, 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Combinado en Bet365 con Chris Forino (@1.22) o Kieffer Moore (@1.22) da @1.43 (~$132.250 ARS).",
+        "rationale": "TOP #1 Escalón 6 ($115.603,13 ARS · 11-12 · Bet365 @1.17): 10/10 L10, 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Combinado en Bet365 con Chris Forino (@1.22) o Kieffer Moore (@1.22) da @1.43 (~$165.312 ARS).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2035,7 +2069,7 @@
         "compositeScore": 15.8,
         "rank": 2,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#2 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.9/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%) y 12/12 en Championship (100%). Ideal solo (@1.22 → $112.828) o doble Bet365 con El-Faouzi (@1.43).",
+        "rationale": "Escalón 6 (#2 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.9/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%) y 12/12 en Championship (100%). Ideal solo (@1.22 → $141.036) o doble Bet365 con El-Faouzi (@1.43).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2057,7 +2091,7 @@
         "compositeScore": 15.1,
         "rank": 3,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#3 · @1.15 BetMGM UK / @1.10 Bet365): 10/10 L10 (2.1/p), 19/20 L20 (95%), 38/40 L40 (95.0%!), 11/12 en HSV (91.7%), 36/40 local (90%) y 9/10 en Bundesliga. Titular fijo 5/5.",
+        "rationale": "Escalón 6 (#3 · @1.15 BetMGM UK / @1.10 Bet365): 10/10 L10 (2.1/p), 19/20 L20 (95%), 38/40 L40 (95.0%!), 11/12 en HSV (91.7%), 36/40 local (90%) y 9/10 en Bundesliga. Titular fijo 5/5.",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2079,7 +2113,7 @@
         "compositeScore": 14,
         "rank": 4,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#4 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.7/p), 18/20 L20 (90%), 34/40 L40 (85%) y 40/47 en Wrexham (85.1%). Titular 4/5. Excelente alternativa en Bet365 para combinar con El-Faouzi (@1.43).",
+        "rationale": "Escalón 6 (#4 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.7/p), 18/20 L20 (90%), 34/40 L40 (85%) y 40/47 en Wrexham (85.1%). Titular 4/5. Excelente alternativa en Bet365 para combinar con El-Faouzi (@1.43).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2101,7 +2135,7 @@
         "compositeScore": 14.9,
         "rank": 5,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#5 · Opción Simple Bet365 @1.40 → $129.475 ARS · 11:50 ART): sin riesgo de rotación individual. Al-Hilal 100% L5/L10 y 93% L15 (90% SPL) debajo de 3.5 goles frente a Al-Kholood 87% L15.",
+        "rationale": "Escalón 6 (#5 · Opción Simple Bet365 @1.40 → $161.844 ARS · 11:50 ART): sin riesgo de rotación individual. Al-Hilal 100% L5/L10 y 93% L15 (90% SPL) debajo de 3.5 goles frente a Al-Kholood 87% L15.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2123,7 +2157,7 @@
         "compositeScore": 13.1,
         "rank": 6,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#6 · LaLiga 17:00 ART · @1.20 Paddy Power / @1.13 Bet365): 10/10 L10 (1.8/p; L5: 2, 1, 3, 2, 2), 10/11 en Sevilla (90.9%) y 10/11 en LaLiga (90.9%). Titular 4/5.",
+        "rationale": "Escalón 6 (#6 · LaLiga 17:00 ART · @1.20 Paddy Power / @1.13 Bet365): 10/10 L10 (1.8/p; L5: 2, 1, 3, 2, 2), 10/11 en Sevilla (90.9%) y 10/11 en LaLiga (90.9%). Titular 4/5.",
         "lineupStatus": "XI_PREDICHO"
       }
     ],
@@ -2147,7 +2181,7 @@
         "compositeScore": 16.5,
         "rank": 1,
         "isTopRecommended": true,
-        "rationale": "TOP #1 Escalón 5 ($92.482,50 ARS · 11-12 · Bet365 @1.17): 10/10 L10, 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Combinado en Bet365 con Chris Forino (@1.22) o Kieffer Moore (@1.22) da @1.43 (~$132.250 ARS).",
+        "rationale": "TOP #1 Escalón 6 ($115.603,13 ARS · 11-12 · Bet365 @1.17): 10/10 L10, 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Combinado en Bet365 con Chris Forino (@1.22) o Kieffer Moore (@1.22) da @1.43 (~$165.312 ARS).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2169,7 +2203,7 @@
         "compositeScore": 15.8,
         "rank": 2,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#2 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.9/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%) y 12/12 en Championship (100%). Ideal solo (@1.22 → $112.828) o doble Bet365 con El-Faouzi (@1.43).",
+        "rationale": "Escalón 6 (#2 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.9/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%) y 12/12 en Championship (100%). Ideal solo (@1.22 → $141.036) o doble Bet365 con El-Faouzi (@1.43).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2191,7 +2225,7 @@
         "compositeScore": 15.1,
         "rank": 3,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#3 · @1.15 BetMGM UK / @1.10 Bet365): 10/10 L10 (2.1/p), 19/20 L20 (95%), 38/40 L40 (95.0%!), 11/12 en HSV (91.7%), 36/40 local (90%) y 9/10 en Bundesliga. Titular fijo 5/5.",
+        "rationale": "Escalón 6 (#3 · @1.15 BetMGM UK / @1.10 Bet365): 10/10 L10 (2.1/p), 19/20 L20 (95%), 38/40 L40 (95.0%!), 11/12 en HSV (91.7%), 36/40 local (90%) y 9/10 en Bundesliga. Titular fijo 5/5.",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2213,7 +2247,7 @@
         "compositeScore": 14,
         "rank": 4,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#4 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.7/p), 18/20 L20 (90%), 34/40 L40 (85%) y 40/47 en Wrexham (85.1%). Titular 4/5. Excelente alternativa en Bet365 para combinar con El-Faouzi (@1.43).",
+        "rationale": "Escalón 6 (#4 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.7/p), 18/20 L20 (90%), 34/40 L40 (85%) y 40/47 en Wrexham (85.1%). Titular 4/5. Excelente alternativa en Bet365 para combinar con El-Faouzi (@1.43).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2235,7 +2269,7 @@
         "compositeScore": 14.9,
         "rank": 5,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#5 · Opción Simple Bet365 @1.40 → $129.475 ARS · 11:50 ART): sin riesgo de rotación individual. Al-Hilal 100% L5/L10 y 93% L15 (90% SPL) debajo de 3.5 goles frente a Al-Kholood 87% L15.",
+        "rationale": "Escalón 6 (#5 · Opción Simple Bet365 @1.40 → $161.844 ARS · 11:50 ART): sin riesgo de rotación individual. Al-Hilal 100% L5/L10 y 93% L15 (90% SPL) debajo de 3.5 goles frente a Al-Kholood 87% L15.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2257,12 +2291,12 @@
         "compositeScore": 13.1,
         "rank": 6,
         "isTopRecommended": false,
-        "rationale": "Escalón 5 (#6 · LaLiga 17:00 ART · @1.20 Paddy Power / @1.13 Bet365): 10/10 L10 (1.8/p; L5: 2, 1, 3, 2, 2), 10/11 en Sevilla (90.9%) y 10/11 en LaLiga (90.9%). Titular 4/5.",
+        "rationale": "Escalón 6 (#6 · LaLiga 17:00 ART · @1.20 Paddy Power / @1.13 Bet365): 10/10 L10 (1.8/p; L5: 2, 1, 3, 2, 2), 10/11 en Sevilla (90.9%) y 10/11 en LaLiga (90.9%). Titular 4/5.",
         "lineupStatus": "XI_PREDICHO"
       }
     ],
-    "progressPct": 4.4718,
-    "updatedAtUtc": "2026-12-11T02:49:06.793Z",
+    "progressPct": 6.9056,
+    "updatedAtUtc": "2026-12-11T02:55:29.952Z",
     "opportunitiesDate": "2026-12-11"
   },
   "historicalReplayReference": {
@@ -2291,7 +2325,7 @@
       "compositeScore": 16.5,
       "rank": 1,
       "isTopRecommended": true,
-      "rationale": "TOP #1 Escalón 5 ($92.482,50 ARS · 11-12 · Bet365 @1.17): 10/10 L10, 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Combinado en Bet365 con Chris Forino (@1.22) o Kieffer Moore (@1.22) da @1.43 (~$132.250 ARS).",
+      "rationale": "TOP #1 Escalón 6 ($115.603,13 ARS · 11-12 · Bet365 @1.17): 10/10 L10, 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Combinado en Bet365 con Chris Forino (@1.22) o Kieffer Moore (@1.22) da @1.43 (~$165.312 ARS).",
       "lineupStatus": "XI_PREDICHO"
     },
     {
@@ -2313,7 +2347,7 @@
       "compositeScore": 15.8,
       "rank": 2,
       "isTopRecommended": false,
-      "rationale": "Escalón 5 (#2 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.9/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%) y 12/12 en Championship (100%). Ideal solo (@1.22 → $112.828) o doble Bet365 con El-Faouzi (@1.43).",
+      "rationale": "Escalón 6 (#2 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.9/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%) y 12/12 en Championship (100%). Ideal solo (@1.22 → $141.036) o doble Bet365 con El-Faouzi (@1.43).",
       "lineupStatus": "XI_PREDICHO"
     },
     {
@@ -2335,7 +2369,7 @@
       "compositeScore": 15.1,
       "rank": 3,
       "isTopRecommended": false,
-      "rationale": "Escalón 5 (#3 · @1.15 BetMGM UK / @1.10 Bet365): 10/10 L10 (2.1/p), 19/20 L20 (95%), 38/40 L40 (95.0%!), 11/12 en HSV (91.7%), 36/40 local (90%) y 9/10 en Bundesliga. Titular fijo 5/5.",
+      "rationale": "Escalón 6 (#3 · @1.15 BetMGM UK / @1.10 Bet365): 10/10 L10 (2.1/p), 19/20 L20 (95%), 38/40 L40 (95.0%!), 11/12 en HSV (91.7%), 36/40 local (90%) y 9/10 en Bundesliga. Titular fijo 5/5.",
       "lineupStatus": "XI_PREDICHO"
     },
     {
@@ -2357,7 +2391,7 @@
       "compositeScore": 14,
       "rank": 4,
       "isTopRecommended": false,
-      "rationale": "Escalón 5 (#4 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.7/p), 18/20 L20 (90%), 34/40 L40 (85%) y 40/47 en Wrexham (85.1%). Titular 4/5. Excelente alternativa en Bet365 para combinar con El-Faouzi (@1.43).",
+      "rationale": "Escalón 6 (#4 · Bet365 @1.22 · 17:00 ART): 10/10 L10 (1.7/p), 18/20 L20 (90%), 34/40 L40 (85%) y 40/47 en Wrexham (85.1%). Titular 4/5. Excelente alternativa en Bet365 para combinar con El-Faouzi (@1.43).",
       "lineupStatus": "XI_PREDICHO"
     },
     {
@@ -2379,7 +2413,7 @@
       "compositeScore": 14.9,
       "rank": 5,
       "isTopRecommended": false,
-      "rationale": "Escalón 5 (#5 · Opción Simple Bet365 @1.40 → $129.475 ARS · 11:50 ART): sin riesgo de rotación individual. Al-Hilal 100% L5/L10 y 93% L15 (90% SPL) debajo de 3.5 goles frente a Al-Kholood 87% L15.",
+      "rationale": "Escalón 6 (#5 · Opción Simple Bet365 @1.40 → $161.844 ARS · 11:50 ART): sin riesgo de rotación individual. Al-Hilal 100% L5/L10 y 93% L15 (90% SPL) debajo de 3.5 goles frente a Al-Kholood 87% L15.",
       "lineupStatus": "EQUIPO_VERIFICADO"
     },
     {
@@ -2401,7 +2435,7 @@
       "compositeScore": 13.1,
       "rank": 6,
       "isTopRecommended": false,
-      "rationale": "Escalón 5 (#6 · LaLiga 17:00 ART · @1.20 Paddy Power / @1.13 Bet365): 10/10 L10 (1.8/p; L5: 2, 1, 3, 2, 2), 10/11 en Sevilla (90.9%) y 10/11 en LaLiga (90.9%). Titular 4/5.",
+      "rationale": "Escalón 6 (#6 · LaLiga 17:00 ART · @1.20 Paddy Power / @1.13 Bet365): 10/10 L10 (1.8/p; L5: 2, 1, 3, 2, 2), 10/11 en Sevilla (90.9%) y 10/11 en LaLiga (90.9%). Titular 4/5.",
       "lineupStatus": "XI_PREDICHO"
     }
   ],
