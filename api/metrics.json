@@ -1,65 +1,73 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-09T22:28:53.066Z",
+  "updated_at": "2026-12-11T02:12:28.096Z",
   "summary": {
-    "total_bets": 260,
-    "settled_bets": 224,
-    "won_bets": 147,
-    "lost_bets": 77,
-    "void_bets": 36,
-    "pending_bets": 0,
-    "win_rate_pct": 65.6,
-    "total_staked_units": 224,
-    "net_profit_units": 14.54,
-    "roi_pct": 6.5,
+    "total_bets": 279,
+    "settled_bets": 242,
+    "won_bets": 161,
+    "lost_bets": 81,
+    "void_bets": 37,
+    "pending_bets": 1,
+    "win_rate_pct": 66.5,
+    "total_staked_units": 242,
+    "net_profit_units": 17.5,
+    "roi_pct": 7.2,
     "by_market": {
       "Remates totales": {
-        "total": 69,
-        "won": 40,
-        "lost": 14,
+        "total": 73,
+        "won": 43,
+        "lost": 15,
         "void": 15,
         "win_rate": "74.1%",
-        "profit": "+12.31U"
+        "profit": "+12.50U"
       },
-      "Faltas recibidas": {
-        "total": 8,
-        "won": 5,
-        "lost": 2,
-        "void": 1,
-        "win_rate": "71.4%",
-        "profit": "+1.11U"
+      "Entradas (Tackles)": {
+        "total": 15,
+        "won": 9,
+        "lost": 1,
+        "void": 5,
+        "win_rate": "90.0%",
+        "profit": "+3.96U"
       },
       "Remates al arco": {
-        "total": 25,
-        "won": 12,
-        "lost": 5,
-        "void": 8,
-        "win_rate": "70.6%",
-        "profit": "+1.62U"
-      },
-      "Goles de equipo": {
         "total": 28,
-        "won": 17,
-        "lost": 11,
-        "void": 0,
-        "win_rate": "60.7%",
-        "profit": "-0.73U"
+        "won": 13,
+        "lost": 7,
+        "void": 8,
+        "win_rate": "65.0%",
+        "profit": "+0.23U"
       },
-      "Córners de equipo": {
-        "total": 37,
-        "won": 21,
-        "lost": 15,
+      "Faltas recibidas": {
+        "total": 9,
+        "won": 6,
+        "lost": 2,
         "void": 1,
-        "win_rate": "58.3%",
-        "profit": "-1.58U"
+        "win_rate": "75.0%",
+        "profit": "+1.55U"
       },
       "Remates al arco de equipo": {
-        "total": 24,
-        "won": 14,
+        "total": 27,
+        "won": 17,
         "lost": 10,
         "void": 0,
-        "win_rate": "58.3%",
-        "profit": "-0.37U"
+        "win_rate": "63.0%",
+        "profit": "+1.64U"
+      },
+      "Córners de equipo": {
+        "total": 42,
+        "won": 25,
+        "lost": 16,
+        "void": 1,
+        "win_rate": "61.0%",
+        "profit": "-0.60U"
+      },
+      "Goles de equipo": {
+        "total": 29,
+        "won": 18,
+        "lost": 11,
+        "void": 0,
+        "win_rate": "62.1%",
+        "profit": "-0.20U"
       },
       "Tarjetas de equipo": {
         "total": 7,
@@ -93,14 +101,6 @@
         "win_rate": "71.4%",
         "profit": "+1.44U"
       },
-      "Entradas (Tackles)": {
-        "total": 13,
-        "won": 8,
-        "lost": 1,
-        "void": 4,
-        "win_rate": "88.9%",
-        "profit": "+3.76U"
-      },
       "Remates de equipo": {
         "total": 9,
         "won": 4,
@@ -109,13 +109,13 @@
         "win_rate": "44.4%",
         "profit": "-1.73U"
       },
-      "Tarjetas": {
-        "total": 1,
-        "won": 1,
+      "Doble Oportunidad": {
+        "total": 7,
+        "won": 7,
         "lost": 0,
         "void": 0,
         "win_rate": "100.0%",
-        "profit": "+0.73U"
+        "profit": "+1.22U"
       },
       "Tiros a puerta": {
         "total": 2,
@@ -125,13 +125,13 @@
         "win_rate": "0.0%",
         "profit": "-1.00U"
       },
-      "Doble Oportunidad": {
-        "total": 7,
-        "won": 7,
+      "Tarjetas": {
+        "total": 1,
+        "won": 1,
         "lost": 0,
         "void": 0,
         "win_rate": "100.0%",
-        "profit": "+1.22U"
+        "profit": "+0.73U"
       }
     }
   }
