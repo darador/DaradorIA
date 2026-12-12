@@ -1,7 +1,909 @@
 {
-  "last_updated": "2026-12-11T02:49:06.793Z",
+  "last_updated": "2026-12-12T20:25:48.059Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261212_rosario_central_cards_under_3_5",
+      "matchId": "rosario-central-v-river-plate.0ban80g",
+      "league": "Liga Profesional de Fútbol",
+      "league_badge": "🇦🇷 LPF Playoffs",
+      "match": "Rosario Central vs River Plate",
+      "time": "19:00 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "19:00 hs (ART)",
+      "team": "Rosario Central",
+      "opponent": "River Plate",
+      "player": "Rosario Central (Rosario Central vs River Plate)",
+      "market": "Tarjetas de equipo",
+      "line": "Menos de 3.5",
+      "odds": 1.67,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L15 (Rival 73% L15)",
+      "hit_rate_l10": "100% (10/10 LPF)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 79,
+      "implied_prob": 59.9,
+      "edge_pct": 19.1,
+      "ev_pct": "+31.9%",
+      "fair_odds": 1.27,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Top EV de la noche en Bet365 (@1.67; BE 59.9%): Rosario Central recibió ≤3 tarjetas en 100% L5, 100% L10 y 80% L15 (100% L10 en LPF), mientras los rivales de River quedaron en ≤3 tarjetas en 70% L10 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T22:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10 (100%) de Rosario Central debajo de 3.5 tarjetas a cuota @1.67 en Bet365 (BE 59.9%). Edge +19.1%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Rosario Central mantiene una disciplina sostenida en casa sin acumular 4 amonestaciones en sus últimos 10 partidos.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "River Plate provoca ≤3 tarjetas a su rival en 73% de sus últimos 15 partidos de LPF.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Playoffs Clausura LPF (19:00 ART, árbitro Yael Falcón Pérez): línea inflada a 3.5 por contexto eliminatorio.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Tarjetas de equipo Menos de 3.5 @ 1.67 (Bet365). Probabilidad proyectada 79.0% vs 59.9% implícita → Cuota justa 1.27 · Edge +19.1% · EV +31.9%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.67) sobre el fixture oficial 0ban80g.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_ne_rev_sot_under_5_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "New England Revolution",
+      "opponent": "Charlotte FC",
+      "player": "New England Revolution (New England Revolution vs Charlotte FC)",
+      "market": "Remates al arco de equipo",
+      "line": "Menos de 5.5",
+      "odds": 1.73,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L15 (MLS 80%)",
+      "hit_rate_l10": "90% (Rival 70% L10)",
+      "hit_rate_l5": "100% (Rival 80% L5)",
+      "avg_per_game": 3.6,
+      "real_prob": 74,
+      "implied_prob": 57.8,
+      "edge_pct": 16.2,
+      "ev_pct": "+28.0%",
+      "fair_odds": 1.35,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Valor fuerte en Bet365 (@1.73; BE 57.8%): New England Revolution registró ≤5 remates al arco en 100% L5, 90% L10 y 80% L15 en MLS, frente a un Charlotte FC que limitó a sus rivales a ≤5 SOT en 80% L5 y 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 90% L10 y 80% L15 propio + 80% L5 rival frente a 57.8% implícito (@1.73 Bet365). Edge +16.2%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "New England rara vez alcanza 6 remates a puerta en un mismo partido (solo 1 vez en sus últimos 10 juegos).",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Charlotte FC defiende bien el área central y restringe el volumen de tiros al arco rival.",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): duelo parejo en Foxborough con línea 5.5 bien pagada en Bet365.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Menos de 5.5 @ 1.73 (Bet365). Probabilidad proyectada 74.0% vs 57.8% implícita → Cuota justa 1.35 · Edge +16.2% · EV +28.0%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.73).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_tecnico_univ_goals_over_0_5",
+      "matchId": "delfin-v-tecnico-universitario.1uqw4sh",
+      "league": "LigaPro Serie A",
+      "league_badge": "🇪🇨 LigaPro",
+      "match": "Delfín vs Técnico Universitario",
+      "time": "18:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "18:30 hs (ART)",
+      "team": "Técnico Universitario",
+      "opponent": "Delfín",
+      "player": "Técnico Universitario (Delfín vs Técnico Universitario)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.5,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 100% L10)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 1.4,
+      "real_prob": 84,
+      "implied_prob": 66.7,
+      "edge_pct": 17.3,
+      "ev_pct": "+26.0%",
+      "fair_odds": 1.19,
+      "safety_score": 90,
+      "confidence": "90%",
+      "rationale": "Simetría goleadora brutal en Bet365 (@1.50; BE 66.7%): Técnico Universitario anotó en 100% L5, 90% L10 y 87% L15, mientras Delfín concedió al menos 1 gol en 100% L5, 100% L10 y 93% L15 (14 de sus últimos 15 partidos!).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T21:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100%/100% L5, 90%/100% L10 y 87%/93% L15 en LigaPro frente a 66.7% implícito en Bet365 (@1.50)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Técnico Universitario acumula 5 partidos seguidos anotando y convirtió en 9 de sus últimos 10 encuentros.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Delfín no logra dejar su arco en cero hace más de 10 fechas consecutivas (100% L10 encajando).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LigaPro Serie A Ecuador (18:30 ART): primer turno de la noche sudamericana.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.50 (Bet365). Probabilidad proyectada 84.0% vs 66.7% implícita → Cuota justa 1.19 · Edge +17.3% · EV +26.0%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Over Screener con precio activo en Bet365 (@1.50).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_saint_maximin_sot_0_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "Charlotte FC",
+      "opponent": "New England Revolution",
+      "player": "Allan Saint-Maximin (New England Revolution vs Charlotte FC)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.57,
+      "bookmaker": "Ladbrokes",
+      "hit_rate_l15": "73.3% (11/15 Charlotte · 75% L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 74,
+      "implied_prob": 63.7,
+      "edge_pct": 10.3,
+      "ev_pct": "+16.2%",
+      "fair_odds": 1.35,
+      "safety_score": 85,
+      "confidence": "85%",
+      "rationale": "Atacante desequilibrante con alto volumen de disparo (@1.57 Ladbrokes; BE 63.7%): 4/5 L5 (1, 3, 0, 2, 1 SOT), 9/10 L10 (90%, media 1.4 SOT/p y 3.1 remates/p), 15/20 L20 (75%) y 11/15 con Charlotte en MLS (73.3%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 63.7% implícito en L10 (90%), L20 (75%), L40 (67.5%) y MLS con Charlotte (73.3%). Sin alertas de disponibilidad."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Allan Saint-Maximin dispara 3.1 veces por partido en L10 y puso al menos 1 tiro al arco en 9 de sus últimas 10 titularidades.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Charlotte FC marcó en 10/10 recientes y New England encajó en 80% L10.",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): partido nocturno con espacios en transición para el extremo francés.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.57 (Ladbrokes). Probabilidad proyectada 74.0% vs 63.7% implícita → Cuota justa 1.35 · Edge +10.3% · EV +16.2%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 19:30 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_ne_rev_cards_under_2_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "New England Revolution",
+      "opponent": "Charlotte FC",
+      "player": "New England Revolution (New England Revolution vs Charlotte FC)",
+      "market": "Tarjetas de equipo",
+      "line": "Menos de 2.5",
+      "odds": 1.5,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L15 (Rival 80% L15)",
+      "hit_rate_l10": "80% (Rival 80% L10)",
+      "hit_rate_l5": "60% (Rival 80% L5)",
+      "avg_per_game": 1.5,
+      "real_prob": 77,
+      "implied_prob": 66.7,
+      "edge_pct": 10.3,
+      "ev_pct": "+15.5%",
+      "fair_odds": 1.3,
+      "safety_score": 85,
+      "confidence": "85%",
+      "rationale": "Simetría bilateral 80%/80% en Bet365 (@1.50; BE 66.7%): New England recibió ≤2 tarjetas en 80% L10 y 80% L15 en MLS, mientras los rivales de Charlotte quedaron en ≤2 tarjetas en 80% L5, 80% L10 y 80% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Convergencia exacta 80%/80% en L10 y L15 de MLS frente a 66.7% implícito en Bet365 (@1.50)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "New England mantiene baja tasa disciplinaria como local en MLS.",
+          "confidenceScore": 0.77,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Los rivales de Charlotte FC rara vez alcanzan 3 amonestaciones (80% debajo de 2.5 en L5/L10/L15).",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): arbitraje norteamericano suele administrar tarjetas en partidos de ritmo abierto.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Tarjetas de equipo Menos de 2.5 @ 1.50 (Bet365). Probabilidad proyectada 77.0% vs 66.7% implícita → Cuota justa 1.30 · Edge +10.3% · EV +15.5%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.50).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_charlotte_goals_over_0_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "Charlotte FC",
+      "opponent": "New England Revolution",
+      "player": "Charlotte FC (New England Revolution vs Charlotte FC)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.33,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 87% L15)",
+      "hit_rate_l10": "100% (10/10 MLS)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 85,
+      "implied_prob": 75.2,
+      "edge_pct": 9.8,
+      "ev_pct": "+13.1%",
+      "fair_odds": 1.18,
+      "safety_score": 93,
+      "confidence": "92%",
+      "rationale": "Ancla #1 del Escalón 6 en Bet365 (@1.33; BE 75.2%): Charlotte FC anotó en 100% L5, 100% L10 y 87% L15 en MLS, frente a un New England Revolution que concedió gol en 80% L5, 80% L10 y 87% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10 (100%) de Charlotte marcando y 87%/87% L15 bilateral frente a 75.2% implícito en Bet365 (@1.33). Sin riesgo de rotación."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Charlotte llega con racha de 10 partidos consecutivos anotando impulsado por Saint-Maximin y Pep Biel.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "New England recibió al menos 1 gol en 13 de sus últimos 15 encuentros de MLS (87%).",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): gran opción tanto para Daily como para Escalón 6 en simple (@1.33 Bet365).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.33 (Bet365). Probabilidad proyectada 85.0% vs 75.2% implícita → Cuota justa 1.18 · Edge +9.8% · EV +13.1%.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Over Screener con precio activo en Bet365 (@1.33).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_river_corners_over_3_5",
+      "matchId": "rosario-central-v-river-plate.0ban80g",
+      "league": "Liga Profesional de Fútbol",
+      "league_badge": "🇦🇷 LPF Playoffs",
+      "match": "Rosario Central vs River Plate",
+      "time": "19:00 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "19:00 hs (ART)",
+      "team": "River Plate",
+      "opponent": "Rosario Central",
+      "player": "River Plate (Rosario Central vs River Plate)",
+      "market": "Córners de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.38,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "73% L15 (90% L10 LPF)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 5.5,
+      "real_prob": 81,
+      "implied_prob": 72.5,
+      "edge_pct": 8.5,
+      "ev_pct": "+11.8%",
+      "fair_odds": 1.23,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Volumen ofensivo sostenido de River (@1.38 BetMGM UK; BE 72.5%): River Plate superó 3.5 córners en 80% L5 y 90% L10 (90% en LPF), frente a un Rosario Central que concedió 4+ córners en 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T22:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "9/10 L10 (90%) de River Plate y 70% L10 de concesión de Rosario Central frente a 72.5% implícito (@1.38)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "River promedia volumen elevado de remates y centros por costados incluso de visitante.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Rosario Central defiende bloque bajo en cruces eliminatorios, cediendo saques de esquina.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Playoffs Clausura LPF (19:00 ART): partido de alta intensidad en Rosario.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 3.5 @ 1.38 (BetMGM UK). Probabilidad proyectada 81.0% vs 72.5% implícita → Cuota justa 1.23 · Edge +8.5% · EV +11.8%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener sobre el fixture oficial 0ban80g.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_ne_rev_corners_under_6_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "New England Revolution",
+      "opponent": "Charlotte FC",
+      "player": "New England Revolution (New England Revolution vs Charlotte FC)",
+      "market": "Córners de equipo",
+      "line": "Menos de 6.5",
+      "odds": 1.4,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "67% L15 (Rival 100% L5)",
+      "hit_rate_l10": "80% (Rival 70% L10)",
+      "hit_rate_l5": "80% (Rival 100% L5)",
+      "avg_per_game": 4.5,
+      "real_prob": 79,
+      "implied_prob": 71.4,
+      "edge_pct": 7.6,
+      "ev_pct": "+10.6%",
+      "fair_odds": 1.27,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Línea alta en córners de local (@1.40 BetMGM UK; BE 71.4%): New England quedó en ≤6 córners en 80% L5 y 80% L10 en MLS, y Charlotte FC limitó a sus rivales a ≤6 córners en 100% L5 y 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "80%/100% L5 y 80%/70% L10 frente a 71.4% implícito (@1.40 BetMGM UK)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "New England rara vez produce 7 o más córners en un encuentro.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Charlotte FC bloquea desbordes exteriores (5/5 recientes evitando 7+ córners rivales).",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): complemento ideal en el partido principal de la noche.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 6.5 @ 1.40 (BetMGM UK). Probabilidad proyectada 79.0% vs 71.4% implícita → Cuota justa 1.27 · Edge +7.6% · EV +10.6%.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en BetMGM UK (@1.40).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_carabobo_goals_over_0_5",
+      "matchId": "carabobo-v-deportivo-tachira.10a6a5t",
+      "league": "Liga FUTVE",
+      "league_badge": "🇻🇪 Liga FUTVE",
+      "match": "Carabobo vs Deportivo Táchira",
+      "time": "18:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "18:30 hs (ART)",
+      "team": "Carabobo",
+      "opponent": "Deportivo Táchira",
+      "player": "Carabobo (Carabobo vs Deportivo Táchira)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.3,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "93% L15 (Rival 80% L15)",
+      "hit_rate_l10": "90% (Rival 70% L10)",
+      "hit_rate_l5": "80% (Rival 80% L5)",
+      "avg_per_game": 1.6,
+      "real_prob": 85,
+      "implied_prob": 76.9,
+      "edge_pct": 8.1,
+      "ev_pct": "+10.5%",
+      "fair_odds": 1.18,
+      "safety_score": 91,
+      "confidence": "90%",
+      "rationale": "Piso goleador local en Bet365 (@1.30; BE 76.9%): Carabobo anotó en 80% L5, 90% L10 y 93% L15 (14 de 15 partidos en Liga FUTVE), frente a un Táchira que recibió gol en 80% L5 y 80% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T21:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "93% L15 y 90% L10 local + 80% L5/L15 rival recibiendo gol frente a 76.9% implícito en Bet365 (@1.30)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Carabobo convirtió en 14 de sus últimos 15 partidos de Liga FUTVE.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Deportivo Táchira encajó goles en 4 de sus últimos 5 encuentros.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Liga FUTVE (18:30 ART): cruce fuerte en Valencia donde el local suele marcar.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.30 (Bet365). Probabilidad proyectada 85.0% vs 76.9% implícita → Cuota justa 1.18 · Edge +8.1% · EV +10.5%.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Over Screener con precio activo en Bet365 (@1.30).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_will_sands_foulswon_0_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "New England Revolution",
+      "opponent": "Charlotte FC",
+      "player": "Will Sands (New England Revolution vs Charlotte FC)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.2,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "89.6% (43/48 New England · 87.5% L40)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.1,
+      "real_prob": 89,
+      "implied_prob": 83.3,
+      "edge_pct": 5.7,
+      "ev_pct": "+6.8%",
+      "fair_odds": 1.12,
+      "safety_score": 94,
+      "confidence": "92%",
+      "rationale": "Ancla #2 del Escalón 6 (@1.20 BetMGM UK; BE 83.3%): 5/5 L5 (4, 4, 1, 2, 2 faltas recibidas), 10/10 L10 (100%, media 2.1/p), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular fijo 5/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.08,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 83.3% implícito en L10 (100%), L20 (85%), L40 (87.5%) y club (89.6%). Titular indiscutido 5/5 sin alertas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Will Sands recibió 13 faltas en sus últimos 5 partidos (media 2.6/p) y acertó en 43 de 48 titularidades con New England.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lateral izquierdo con proyección constante que choca con extremos físicos de Charlotte.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): titular garantizado 5/5 en Foxborough.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.20 (BetMGM UK). Probabilidad proyectada 89.0% vs 83.3% implícita → Cuota justa 1.12 · Edge +5.7% · EV +6.8%.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y en XI predicho. Validar T-60 a las 19:30 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261212_saint_maximin_foulswon_0_5",
+      "matchId": "new-england-revolution-v-charlotte-fc.1cphq8o",
+      "league": "MLS",
+      "league_badge": "🇺🇸 MLS",
+      "match": "New England Revolution vs Charlotte FC",
+      "time": "20:30 hs (ART)",
+      "date": "2026-12-12",
+      "eventDateLocal": "2026-12-12",
+      "kickoffTimeLocal": "20:30 hs (ART)",
+      "team": "Charlotte FC",
+      "opponent": "New England Revolution",
+      "player": "Allan Saint-Maximin (New England Revolution vs Charlotte FC)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.18,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "86.7% (13/15 Charlotte · 85% L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.3,
+      "real_prob": 87.5,
+      "implied_prob": 84.7,
+      "edge_pct": 2.8,
+      "ev_pct": "+3.2%",
+      "fair_odds": 1.14,
+      "safety_score": 92,
+      "confidence": "90%",
+      "rationale": "Piso ultra-seguro en MLS (@1.18 BetMGM UK; BE 84.7%): 5/5 L5 (1, 1, 2, 1, 2 faltas recibidas), 9/10 L10 (90%), 17/20 L20 (85%) y 13/15 desde su llegada a Charlotte en MLS (86.7%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-12T23:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Hoy",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 90% L10, 85% L20 y 86.7% en Charlotte/MLS frente a 84.7% implícito. Sin alertas de rotación."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Su perfil de regateador 1v1 genera infracciones en casi todas sus presentaciones con Charlotte (13/15).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "New England defiende con laterales agresivos (Will Sands 10/10 L10 cometiendo faltas).",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "MLS (20:30 ART): buena pata complementaria para el Parlay Builder del Reto Escalera.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.18 (BetMGM UK). Probabilidad proyectada 87.5% vs 84.7% implícita → Cuota justa 1.14 · Edge +2.8% · EV +3.2%.",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 19:30 ART.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
     {
       "id": "pick_20261211_soufiane_el_faouzi_foulswon_0_5",
       "matchId": "hamburger-sv-v-fc-schalke-04.1agd93y",
@@ -32,17 +934,17 @@
       "confidence": "95%",
       "rationale": "Ancla #1 del Escalón 5 (Reto Escalera) y Combinada Conservadora (@1.17 Bet365; BE 85.8%): 10/10 L10 (100%, 1.6/p), 19/20 L20 (95%), 37/40 L40 (92.5%), 45/48 en Schalke (93.8%), 41/43 visitante (95.3%) y 11/11 en Bundesliga (100%). Titular 4/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.06,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -82,7 +984,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 falta recibida (1 asistencia, 5 entradas · 90 min · titular RCM · Hamburger SV 1-3 FC Schalke 04)",
+      "profit_units": 0.17,
+      "profit_loss": 0.17,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_chris_forino_tackles_0_5",
@@ -114,17 +1021,17 @@
       "confidence": "93%",
       "rationale": "Ancla #2 del Escalón 5 en Bet365 (@1.22; BE 81.8%): 10/10 L10 (1.9 ent/p), 20/20 L20 (100%!), 36/40 L40 (90%), 50/60 en Bolton (83.3%), 38/46 local (82.6%) y 12/12 en Championship (100%). Apto y en XI predicho.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.08,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -164,7 +1071,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 entradas (90 min · titular RCB · Bolton Wanderers 1-0 Wrexham)",
+      "profit_units": 0.22,
+      "profit_loss": 0.22,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_martin_adeline_fouls_1_5",
@@ -196,17 +1108,17 @@
       "confidence": "86%",
       "rationale": "Top EV de jugador del viernes (@1.80 Betway / @1.50 Bet365; BE 55.6%): 4/5 L5 (2, 5, 2, 1, 2 faltas), 8/10 L10 (80%, media 2.1/p), 15/20 L20 (75%), 27/40 L40 (67.5%), 8/12 en HSV (66.7%) y 7/10 en Bundesliga (70%). Titular fijo 5/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -246,7 +1158,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 faltas cometidas (1 amarilla · 65 min · titular CDM · Hamburger SV 1-3 FC Schalke 04)",
+      "profit_units": 0.8,
+      "profit_loss": 0.8,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_chris_forino_shots_0_5",
@@ -278,17 +1195,17 @@
       "confidence": "85%",
       "rationale": "Central dominante en pelota parada con valor muy alto (@1.73 Paddy Power / @1.57 Bet365; BE 57.9%): 4/5 L5 (1, 1, 1, 2, 0), 14/20 L20 (70%), 43/60 con Bolton (71.7%), 35/46 de local (76.1%) y 8/12 en Championship (66.7%).",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -328,7 +1245,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates totales (90 min · titular RCB · Bolton Wanderers 1-0 Wrexham)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_patrizio_masini_fouls_1_5",
@@ -360,17 +1282,17 @@
       "confidence": "86%",
       "rationale": "Especialista en cortes tácticos en Serie A (@1.65 BetVictor / @1.50 Bet365; BE 60.6%): 5/5 L5 (3, 2, 2, 4, 2 faltas), 8/10 L10 (80%, 2.2/p), 16/20 L20 (80%), 9/11 en Frosinone (81.8%), 26/33 visitante (78.8%) y 25/40 en Serie A (62.5%). Titular 4/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -410,7 +1332,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "5 faltas cometidas (1 amarilla, 3 entradas · 90 min · titular RCDM · Udinese 2-3 Frosinone)",
+      "profit_units": 0.65,
+      "profit_loss": 0.65,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_jacques_ekomie_foulswon_0_5",
@@ -442,17 +1369,17 @@
       "confidence": "88%",
       "rationale": "Consistencia élite en todos los cortes (@1.42 BetMGM UK / @1.36 Bet365; BE 70.4%): 8/10 L10 (1.4/p; L5: 2, 2, 2, 3, 0), 16/20 L20 (80%), 32/40 L40 (80%), 13/15 en Wrexham (86.7%), 29/35 visitante (82.9%) y 13/15 en Championship (86.7%).",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.11,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -492,7 +1419,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 falta recibida (63 min · titular LWB · Bolton Wanderers 1-0 Wrexham)",
+      "profit_units": 0.42,
+      "profit_loss": 0.42,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_kike_salas_tackles_1_5",
@@ -524,17 +1456,17 @@
       "confidence": "84%",
       "rationale": "Defensor de alto volumen de quites en LaLiga (@1.53 Coral / @1.50 Bet365; BE 65.4%): 4/5 L5 (1, 2, 3, 3, 3 entradas), 8/10 L10 (80%, media 2.2/p), 15/20 L20 (75%), 29/40 L40 (72.5%) y 59/88 en Sevilla (67%). Titular 4/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -574,7 +1506,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 entradas (90 min · titular LCB · Elche 0-0 Sevilla)",
+      "profit_units": 0.53,
+      "profit_loss": 0.53,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_fares_ghedjemis_sot_0_5",
@@ -606,17 +1543,17 @@
       "confidence": "85%",
       "rationale": "Racha encendida en Serie A (@1.50 BetVictor; BE 66.7%): 5/5 L5 (3, 1, 1, 1, 3 SOT), 9/10 L10 (90%, media 1.5 SOT/p), 15/20 L20 (75%), 27/40 L40 (67.5%) y 9/12 en Serie A (75%). Titular fijo 5/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -656,7 +1593,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "4 remates al arco (6 remates, 1 gol, 1 asist. · 89 min · titular RW · Udinese 2-3 Frosinone)",
+      "profit_units": 0.5,
+      "profit_loss": 0.5,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_casper_tengstedt_sot_0_5",
@@ -688,17 +1630,17 @@
       "confidence": "86%",
       "rationale": "Nueve titular en gran momento con Toulouse (@1.36 Bet365; BE 73.4%): 9/10 L10 (90%, media 1.4 SOT/p y 3.6 remates totales/p), 8/9 desde su llegada a Toulouse (88.9%) y 8/9 en Ligue 1 (88.9%). Titular 5/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:45:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -738,7 +1680,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates al arco (3 remates · 90 min · titular ST · Auxerre 1-1 Toulouse)",
+      "profit_units": 0.36,
+      "profit_loss": 0.36,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_roy_revivo_fouls_0_5",
@@ -770,17 +1717,17 @@
       "confidence": "83%",
       "rationale": "Lateral agresivo en casa (@1.44 Paddy Power; BE 69.4%): 4/5 L5 (2, 1, 1, 0, 1 faltas), 8/10 L10 (80%), 29/40 L40 (72.5%), 8/11 en Elche (72.7%), 37/52 de local (71.2%) y 8/11 en LaLiga (72.7%). Titular 4/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T20:00:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.14,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -820,7 +1767,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 falta cometida (90 min · titular LB · Elche 0-0 Sevilla)",
+      "profit_units": 0.44,
+      "profit_loss": 0.44,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_club_aurora_goals_under_2_5",
@@ -852,17 +1804,17 @@
       "confidence": "86%",
       "rationale": "Gema de Valor en Bet365 (@1.73; BE 57.8%): Club Aurora anotó ≤2 goles en 100% L5, 100% L10 y 93% L15 (idéntico 100%/100%/93% en División Profesional), mientras Blooming evitó recibir 3+ goles en 80% L10 y 87% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T22:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -902,7 +1854,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 goles de Club Aurora (Club Aurora 2-1 Blooming)",
+      "profit_units": 0.73,
+      "profit_loss": 0.73,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_al_fateh_corners_over_2_5",
@@ -934,17 +1891,17 @@
       "confidence": "89%",
       "rationale": "Simetría bilateral perfecta (@1.54 BetMGM UK; BE 64.9%): Al-Fateh logró 3+ córners en 80% L5, 90% L10 y 87% L15 (90% SPL), y Al-Qadsiah concedió 3+ córners en exactamente 80% L5, 90% L10 y 87% L15 (90% SPL).",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T11:40:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.11,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -984,7 +1941,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "1 córner de Al-Fateh (Al-Qadsiah 8-1 Al-Fateh en córners · Al-Qadsiah 2-1 Al-Fateh)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_volendam_corners_over_2_5",
@@ -1016,17 +1978,17 @@
       "confidence": "85%",
       "rationale": "Gran valor en línea baja de córners (@1.64 BetMGM UK; BE 61.0%): FC Volendam superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% en Eerste Divisie), frente a un Heracles que concedió 3+ en 80% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:00:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1066,7 +2028,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "4 córners de FC Volendam (Heracles 5-4 Volendam en córners · Heracles Almelo 4-0 FC Volendam)",
+      "profit_units": 0.64,
+      "profit_loss": 0.64,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_melbourne_city_corners_under_6_5",
@@ -1098,17 +2065,17 @@
       "confidence": "86%",
       "rationale": "Doble simetría 90%/90% en A-League (@1.52 BetMGM UK; BE 65.8%): Melbourne City quedó en ≤6 córners en 80% L5 y 90% L10 (90% A-League) y Perth Glory limitó a sus rivales a ≤6 córners en 80% L5 y 90% L10 (90% A-League).",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T10:45:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.12,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1148,7 +2115,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 córners de Melbourne City (Perth Glory 5-2 Melbourne City en córners · Perth Glory 0-1 Melbourne City)",
+      "profit_units": 0.52,
+      "profit_loss": 0.52,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_al_hilal_goals_under_3_5",
@@ -1180,17 +2152,17 @@
       "confidence": "91%",
       "rationale": "Techo muy exigente en Bet365 (@1.40; BE 71.4%): Al-Hilal anotó ≤3 goles en 100% L5, 100% L10 y 93% L15 (90% SPL), y Al-Kholood evitó encajar 4+ goles en 80% L5/L10 y 87% L15 (80% SPL). Apto para Escalón 5 simple.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T14:50:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.1,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1230,7 +2202,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 goles de Al-Hilal (Al-Kholood 2-2 Al-Hilal)",
+      "profit_units": 0.4,
+      "profit_loss": 0.4,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_magdeburg_corners_under_6_5",
@@ -1262,17 +2239,17 @@
       "confidence": "89%",
       "rationale": "Muralla de Nürnberg en 2. Bundesliga (@1.41 BetMGM UK; BE 70.9%): Magdeburg quedó en ≤6 córners en 80% L5 y 80% L10 (80% liga), mientras Nürnberg limitó a sus rivales a ≤6 córners en 100% L5, 90% L10 y 100% en sus últimos 10 de 2. Bundesliga.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T17:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.11,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1312,7 +2289,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 córners de 1. FC Magdeburg (Magdeburg 2-6 Nürnberg en córners · 1. FC Magdeburg 1-1 1. FC Nürnberg)",
+      "profit_units": 0.41,
+      "profit_loss": 0.41,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261211_auxerre_goals_over_0_5",
@@ -1344,17 +2326,17 @@
       "confidence": "86%",
       "rationale": "Simetría bilateral de gol en Bet365 (@1.40; BE 71.4%): Auxerre marcó en 80% L10 y 87% L15 (80% Ligue 1), mientras Toulouse encajó al menos 1 gol en 100% L5, 80% L10 y 87% L15 (80% Ligue 1).",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-11T19:45:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Mañana",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.12,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -1394,7 +2376,12 @@
           "confidenceScore": 0.89,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 gol de Auxerre (Auxerre 1-1 Toulouse)",
+      "profit_units": 0.4,
+      "profit_loss": 0.4,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261210_guilherme_smith_shots_0_5",
@@ -2645,9 +3632,9 @@
       "rationale": "Piso perfecto de 15/15 en córners de equipo (@1.50 Paddy Power; BE 66.7%): Viktoria Plzeň logró 3+ córners en 100% L5, 100% L10 y 100% L15 (100% L5 y 80% L10 en UEL), frente a un Bournemouth que concedió 3+ en 80% L5 y 73% L15.",
       "elena_decision": "APROBADO",
       "operational_status": "ACEPTADO",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
       "is_finished": true,
       "category": "finalizados",
       "eventDateUtc": "2026-12-10T20:00:00Z",
@@ -2695,8 +3682,11 @@
           "recommendation": "FAVORABLE"
         }
       },
-      "result": "PENDIENTE",
-      "actual_stat": "Esperando teamStats oficiales de córners en StatsHub (Bournemouth 2-3 Viktoria Plzeň)"
+      "result": "FALLADA",
+      "actual_stat": "2 córners de Viktoria Plzeň (Bournemouth 10-2 Viktoria Plzeň en córners · Bournemouth 2-3 Plzeň)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "pick_20261210_dinamo_zagreb_sot_over_2_5",
@@ -36248,116 +37238,208 @@
   "last_settled_at": "2026-12-09T22:28:53.066Z",
   "parlays": [
     {
+      "id": "parlay-conservadora-20261212",
+      "name": "Combinada Conservadora Noche América (12-12)",
+      "type": "Conservadora",
+      "confidence": "87% (3/3 Independientes)",
+      "target_odds": 2.25,
+      "suggested_stake": "1.5%",
+      "legs": [
+        {
+          "match": "Carabobo vs Deportivo Táchira (Liga FUTVE · 18:30 ART)",
+          "selection": "Carabobo — Más de 0.5 Goles de equipo (90% L10 · 93% L15)",
+          "odds": 1.3
+        },
+        {
+          "match": "Rosario Central vs River Plate (Liga Profesional de Fútbol · 19:00 ART)",
+          "selection": "River Plate — Más de 2.5 Córners de equipo (90% L10 · 87% L15)",
+          "odds": 1.3
+        },
+        {
+          "match": "New England Revolution vs Charlotte FC (MLS · 20:30 ART)",
+          "selection": "Charlotte FC — Más de 0.5 Goles de equipo (100% L5/L10 · 87% L15)",
+          "odds": 1.33
+        }
+      ],
+      "rationale": "Trío 100% independiente de 3 ligas americanas esta noche (18:30, 19:00 y 20:30 ART) sin riesgo de rotación de jugadores. Cuota combinada @2.25.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-america-20261212",
+      "name": "Combinada Valor Noche América Bet365 (12-12)",
+      "type": "Valor",
+      "confidence": "78% (3 Mercados Top EV · Bet365)",
+      "target_odds": 4.33,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Delfín vs Técnico Universitario (LigaPro Serie A · 18:30 ART)",
+          "selection": "Técnico Universitario — Más de 0.5 Goles de equipo (100% L5 · Rival 100% L10)",
+          "odds": 1.5
+        },
+        {
+          "match": "Rosario Central vs River Plate (Liga Profesional de Fútbol · 19:00 ART)",
+          "selection": "Rosario Central — Menos de 3.5 Tarjetas de equipo (100% L5/L10)",
+          "odds": 1.67
+        },
+        {
+          "match": "New England Revolution vs Charlotte FC (MLS · 20:30 ART)",
+          "selection": "New England Revolution — Menos de 5.5 Remates al arco (100% L5 · 90% L10)",
+          "odds": 1.73
+        }
+      ],
+      "rationale": "Los 3 mercados de mayor EV estructural de esta noche (+26% a +32% EV), todos disponibles en Bet365 y en 3 cruces independientes. Cuota combinada @4.33.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-mix-jugadores-goles-20261212",
+      "name": "Combinada Valor Jugadores + Córners (12-12)",
+      "type": "Valor",
+      "confidence": "79% (3 Cruces Independientes)",
+      "target_odds": 3.25,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Delfín vs Técnico Universitario (LigaPro Serie A · 18:30 ART)",
+          "selection": "Técnico Universitario — Más de 0.5 Goles de equipo (90% L10 · Rival 100% L10)",
+          "odds": 1.5
+        },
+        {
+          "match": "Rosario Central vs River Plate (Liga Profesional de Fútbol · 19:00 ART)",
+          "selection": "River Plate — Más de 3.5 Córners de equipo (90% L10 LPF)",
+          "odds": 1.38
+        },
+        {
+          "match": "New England Revolution vs Charlotte FC (MLS · 20:30 ART)",
+          "selection": "Allan Saint-Maximin — Más de 0.5 Remates al arco (9/10 L10 · 73.3% MLS)",
+          "odds": 1.57
+        }
+      ],
+      "rationale": "Combinada mixta independiente recorriendo Ecuador, Argentina y MLS con un cierre de alto volumen de Saint-Maximin. Cuota combinada @3.25.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
       "id": "parlay-conservadora-20261211",
       "name": "Combinada Conservadora Top 5 + Championship (11-12)",
       "type": "Conservadora",
-      "confidence": "89% (3/3 Independientes · Bet365)",
+      "confidence": "✅ GANADA (+1.00 U) · 3/3 Acertadas",
       "target_odds": 2,
       "suggested_stake": "1.5%",
       "legs": [
         {
           "match": "Hamburger SV vs FC Schalke 04 (Bundesliga · 16:30 ART)",
-          "selection": "Soufiane El-Faouzi — Más de 0.5 Faltas recibidas (11/11 BL · 45/48 Schalke)",
+          "selection": "✅ Soufiane El-Faouzi — 1 falta recibida, 1 asist. (HSV 1-3 Schalke)",
           "odds": 1.17
         },
         {
           "match": "Bolton Wanderers vs Wrexham (Championship · 17:00 ART)",
-          "selection": "Chris Forino — Más de 0.5 Entradas (20/20 L20 · 12/12 Championship)",
+          "selection": "✅ Chris Forino — 2 entradas (Bolton 1-0 Wrexham)",
           "odds": 1.22
         },
         {
           "match": "Al-Kholood vs Al-Hilal (Saudi Pro League · 11:50 ART)",
-          "selection": "Al-Hilal — Menos de 3.5 Goles de equipo (100% L10 · 93% L15)",
+          "selection": "✅ Al-Hilal — 2 goles (Al-Kholood 2-2 Al-Hilal)",
           "odds": 1.4
         }
       ],
       "rationale": "Trío 100% independiente disponible completo en Bet365 combinando las dos anclas principales del Escalón 5 con el techo Under 3.5 goles de Al-Hilal (10/10 L10). Cuota combinada @2.00.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "parlay-valor-top5-20261211",
       "name": "Combinada Valor Jugadores Top 5 Europa (11-12)",
       "type": "Valor",
-      "confidence": "76% (Bundesliga + Serie A + LaLiga)",
+      "confidence": "✅ GANADA (+3.54 U) · 3/3 Acertadas",
       "target_odds": 4.54,
       "suggested_stake": "0.75%",
       "legs": [
         {
           "match": "Hamburger SV vs FC Schalke 04 (Bundesliga · 16:30 ART)",
-          "selection": "Martin Adeline — Más de 1.5 Faltas cometidas (8/10 L10 · 2.1/p · 5/5 tit.)",
+          "selection": "✅ Martin Adeline — 2 faltas cometidas (HSV 1-3 Schalke)",
           "odds": 1.8
         },
         {
           "match": "Udinese vs Frosinone (Serie A · 16:45 ART)",
-          "selection": "Patrizio Masini — Más de 1.5 Faltas cometidas (5/5 L5 · 81.8% Frosinone)",
+          "selection": "✅ Patrizio Masini — 5 faltas cometidas (Udinese 2-3 Frosinone)",
           "odds": 1.65
         },
         {
           "match": "Elche vs Sevilla (LaLiga · 17:00 ART)",
-          "selection": "Kike Salas — Más de 1.5 Entradas (8/10 L10 · 72.5% L40)",
+          "selection": "✅ Kike Salas — 2 entradas (Elche 0-0 Sevilla)",
           "odds": 1.53
         }
       ],
       "rationale": "Trío independiente en las tres grandes ligas europeas de la tarde-noche (Bundesliga, Serie A y LaLiga), todos con +13% a +26% EV estructural. Cuota combinada @4.54.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 3.54,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "parlay-simetria-equipos-20261211",
       "name": "Combinada Simetría Córners Internacional (11-12)",
       "type": "Conservadora",
-      "confidence": "84% (3 Cruces Simétricos)",
+      "confidence": "❌ FALLADA (-1.00 U) · 2 Acertadas · 1 Fallada",
       "target_odds": 3.56,
       "suggested_stake": "1.0%",
       "legs": [
         {
           "match": "Al-Qadsiah vs Al-Fateh (Saudi Pro League · 08:40 ART)",
-          "selection": "Al-Fateh — Más de 2.5 Córners de equipo (90%/90% L10 y SPL)",
+          "selection": "❌ Al-Fateh — 1 córner (Al-Qadsiah 2-1 Al-Fateh)",
           "odds": 1.54
         },
         {
           "match": "1. FC Magdeburg vs 1. FC Nürnberg (2. Bundesliga · 14:30 ART)",
-          "selection": "1. FC Magdeburg — Menos de 6.5 Córners de equipo (80% / Rival 100% 2.BL)",
+          "selection": "✅ 1. FC Magdeburg — 2 córners (Magdeburg 1-1 Nürnberg)",
           "odds": 1.41
         },
         {
           "match": "Heracles Almelo vs FC Volendam (Eerste Divisie · 16:00 ART)",
-          "selection": "FC Volendam — Más de 2.5 Córners de equipo (90% L10 · Rival 80% L10)",
+          "selection": "✅ FC Volendam — 4 córners (Heracles 4-0 Volendam)",
           "odds": 1.64
         }
       ],
       "rationale": "Tres partidos independientes con doble convergencia estadística en córners de equipo a lo largo de la jornada (08:40, 14:30 y 16:00 ART). Cuota combinada @3.56.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "parlay-valor-ataque-20261211",
       "name": "Combinada Valor Remates Europa (11-12)",
       "type": "Valor",
-      "confidence": "78% (Championship + Serie A + Ligue 1)",
+      "confidence": "❌ FALLADA (-1.00 U) · 2 Acertadas · 1 Fallada",
       "target_odds": 3.53,
       "suggested_stake": "0.75%",
       "legs": [
         {
           "match": "Bolton Wanderers vs Wrexham (Championship · 17:00 ART)",
-          "selection": "Chris Forino — Más de 0.5 Remates totales (76.1% Local · 71.7% Bolton)",
+          "selection": "❌ Chris Forino — 0 remates (Bolton 1-0 Wrexham)",
           "odds": 1.73
         },
         {
           "match": "Udinese vs Frosinone (Serie A · 16:45 ART)",
-          "selection": "Farès Ghedjemis — Más de 0.5 Remates al arco (5/5 L5 · 9/10 L10)",
+          "selection": "✅ Farès Ghedjemis — 4 remates al arco, 1 gol (Udinese 2-3 Frosinone)",
           "odds": 1.5
         },
         {
           "match": "Auxerre vs Toulouse (Ligue 1 · 16:45 ART)",
-          "selection": "Casper Tengstedt — Más de 0.5 Remates al arco (9/10 L10 · 8/9 Toulouse)",
+          "selection": "✅ Casper Tengstedt — 2 remates al arco (Auxerre 1-1 Toulouse)",
           "odds": 1.36
         }
       ],
       "rationale": "Trío independiente de remates en Championship, Serie A y Ligue 1, respaldado por volumen real de intentos y titularidades confirmadas. Cuota combinada @3.53.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "parlay-conservadora-20261210",
@@ -36423,7 +37505,7 @@
       "id": "parlay-equipos-simetria-20261210",
       "name": "Combinada Simetría Córners UEL (10-12)",
       "type": "Conservadora",
-      "confidence": "⏳ PENDIENTE · 2/2 Acertadas · Falta confirmar córners de Plzeň en StatsHub",
+      "confidence": "❌ FALLADA (-1.00 U) · 2 Acertadas · 1 Fallada",
       "target_odds": 2.9,
       "suggested_stake": "1.0%",
       "legs": [
@@ -36439,13 +37521,15 @@
         },
         {
           "match": "Bournemouth vs Viktoria Plzeň (UEFA Europa League · 17:00 ART)",
-          "selection": "⏳ Viktoria Plzeň — Más de 2.5 Córners (esperando teamStats oficiales · Bournemouth 2-3 Plzeň)",
+          "selection": "❌ Viktoria Plzeň — 2 córners (Bournemouth 2-3 Viktoria Plzeň)",
           "odds": 1.5
         }
       ],
       "rationale": "Trío independiente de córners de equipo en UEFA Europa League donde los 3 conjuntos acumulan 10/10 (100%) en sus últimos 10 partidos y enfrentan rivales permeables. Cuota combinada @2.90.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-12T20:22:26.444Z"
     },
     {
       "id": "parlay-valor-mix-20261210",
@@ -36977,15 +38061,17 @@
       "status": "PERDIDA"
     }
   ],
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "bookmaker": "bet365",
-  "generated_at": "2026-12-11T02:49:06.793Z",
-  "last_updated_art": "2026-12-10 23:50 hs (ART)",
+  "generated_at": "2026-12-12T20:25:48.059Z",
+  "last_updated_art": "2026-12-12 17:32 hs (ART)",
   "summary": {
-    "total_picks": 336,
+    "total_picks": 347,
     "dec10_picks": 18,
     "dec10_parlays": 4,
     "dec11_picks": 17,
-    "dec11_parlays": 4
+    "dec11_parlays": 4,
+    "dec12_picks": 11,
+    "dec12_parlays": 3
   }
 }
