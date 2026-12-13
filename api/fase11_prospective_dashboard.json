@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-12T20:25:48.059Z",
+  "generatedAtUtc": "2026-12-12T20:32:57.802Z",
   "phase": "FASE_11_PROSPECTIVE_OBSERVATION",
   "mode": "SIMULACIÓN — DINERO VIRTUAL",
   "autoExecutionAllowed": false,
@@ -813,7 +813,7 @@
     "autoExecutionAllowed": false,
     "objectiveStatus": "IN_PROGRESS",
     "initialCapital": 50000,
-    "currentCapital": 115603.13,
+    "currentCapital": 130053.53,
     "targetCapital": 1000000,
     "targetMultiplier": 20,
     "reinvestmentPct": 100,
@@ -821,44 +821,44 @@
     "referenceOdds": 1.2,
     "maxOdds": 1.35,
     "minEvPct": 0.5,
-    "currentStep": 6,
+    "currentStep": 7,
     "currentCycle": 2,
     "openBet": null,
     "committedStake": 0,
-    "cumulativeProfit": 65603.13,
+    "cumulativeProfit": 80053.53,
     "lastSettlement": {
-      "betId": "ladder_camino_20261210_step5_juventus_win",
+      "betId": "ladder_camino_20261212_step6_barcelona_win",
       "ladderId": "ladder_camino_al_millon_20261208",
       "cycle": 2,
-      "step": 5,
-      "snapshotId": "manual_bet365_20261210_step5",
-      "opportunityKey": "manual_bet365_20261210_step5",
-      "match": "Hapoel Be'er Sheva vs Juventus",
-      "competition": "UEFA Europa League",
+      "step": 6,
+      "snapshotId": "manual_bet365_20261212_step6",
+      "opportunityKey": "manual_bet365_20261212_step6",
+      "match": "Málaga C.F. vs Barcelona",
+      "competition": "LaLiga",
       "market": "Resultado final",
-      "selection": "Juventus (Victoria visitante)",
-      "line": "Juventus (2)",
-      "odds": 1.25,
+      "selection": "Barcelona (Victoria visitante · Pago anticipado)",
+      "line": "Barcelona (2)",
+      "odds": 1.125,
       "bookmaker": "bet365",
       "modelProbability": null,
       "expectedValuePct": null,
       "elenaDecision": "APROBADO_MANUAL",
       "riskManagerDecision": "APROBADO_MANUAL",
       "origin": "MANUAL_BET365_EVIDENCE",
-      "manualNotes": "Comprobante Bet365 GANADOR: Simple $92.482,50 @1.25 -> $115.603,13 ARS (Hapoel Beer Sheva 1-5 Juventus FT).",
-      "stake": 92482.5,
-      "potentialReturn": 115603.13,
-      "openedAtUtc": "2026-12-10T17:45:00.000Z",
+      "manualNotes": "Comprobante Bet365 GANADOR (Pago anticipado recibido): Simple $115.603,13 @1.12 (1/8 = 1.125) -> $130.053,53 ARS (Málaga C.F. 0-6 Barcelona FT).",
+      "stake": 115603.13,
+      "potentialReturn": 130053.53,
+      "openedAtUtc": "2026-12-12T17:30:00.000Z",
       "status": "WON",
       "outcome": "WON",
-      "capBefore": 92482.5,
-      "capAfter": 115603.13,
-      "profitDelta": 23120.63,
-      "settledAtUtc": "2026-12-10T19:45:00.000Z",
-      "source": "Comprobante Bet365 Verificado · 10/12/2026",
+      "capBefore": 115603.13,
+      "capAfter": 130053.53,
+      "profitDelta": 14450.4,
+      "settledAtUtc": "2026-12-12T19:20:00.000Z",
+      "source": "Comprobante Bet365 Verificado · 12/12/2026",
       "settlementType": "MANUAL",
       "settledBy": "Usuario (Evidencia Bet365)",
-      "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_5.png"
+      "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_6.png"
     },
     "stepHistory": [
       {
@@ -1030,6 +1030,40 @@
         "settlementType": "MANUAL",
         "settledBy": "Usuario (Evidencia Bet365)",
         "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_5.png"
+      },
+      {
+        "betId": "ladder_camino_20261212_step6_barcelona_win",
+        "ladderId": "ladder_camino_al_millon_20261208",
+        "cycle": 2,
+        "step": 6,
+        "snapshotId": "manual_bet365_20261212_step6",
+        "opportunityKey": "manual_bet365_20261212_step6",
+        "match": "Málaga C.F. vs Barcelona",
+        "competition": "LaLiga",
+        "market": "Resultado final",
+        "selection": "Barcelona (Victoria visitante · Pago anticipado)",
+        "line": "Barcelona (2)",
+        "odds": 1.125,
+        "bookmaker": "bet365",
+        "modelProbability": null,
+        "expectedValuePct": null,
+        "elenaDecision": "APROBADO_MANUAL",
+        "riskManagerDecision": "APROBADO_MANUAL",
+        "origin": "MANUAL_BET365_EVIDENCE",
+        "manualNotes": "Comprobante Bet365 GANADOR (Pago anticipado recibido): Simple $115.603,13 @1.12 (1/8 = 1.125) -> $130.053,53 ARS (Málaga C.F. 0-6 Barcelona FT).",
+        "stake": 115603.13,
+        "potentialReturn": 130053.53,
+        "openedAtUtc": "2026-12-12T17:30:00.000Z",
+        "status": "WON",
+        "outcome": "WON",
+        "capBefore": 115603.13,
+        "capAfter": 130053.53,
+        "profitDelta": 14450.4,
+        "settledAtUtc": "2026-12-12T19:20:00.000Z",
+        "source": "Comprobante Bet365 Verificado · 12/12/2026",
+        "settlementType": "MANUAL",
+        "settledBy": "Usuario (Evidencia Bet365)",
+        "evidenceImage": "assets/evidence/ladder/camino_al_millon_step_6.png"
       }
     ],
     "evaluatedOpportunities": [],
@@ -2047,7 +2081,7 @@
         "compositeScore": 15.6,
         "rank": 1,
         "isTopRecommended": true,
-        "rationale": "TOP #1 Escalón 6 ($115.603,13 ARS · 12-12 · 20:30 ART · Bet365 @1.33): prop de equipo sin riesgo de rotación. Charlotte anotó en 100% L5, 100% L10 y 87% L15 frente a New England recibiendo en 80% L5/L10 y 87% L15. En simple proyecta ~$153.752 ARS.",
+        "rationale": "TOP #1 Escalón 7 ($130.053,53 ARS · 12-12 · 20:30 ART · Bet365 @1.33): prop de equipo sin riesgo de rotación. Charlotte anotó en 100% L5, 100% L10 y 87% L15 frente a New England recibiendo en 80% L5/L10 y 87% L15. En simple proyecta ~$172.971 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2069,7 +2103,7 @@
         "compositeScore": 14.4,
         "rank": 2,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#2 · 20:30 ART · @1.20 BetMGM UK): 10/10 L10 (2.1/p; L5: 4, 4, 1, 2, 2), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular 5/5. Solo → ~$138.724 ARS o combinado con River +2.5 Córners (@1.56).",
+        "rationale": "Escalón 7 (#2 · 20:30 ART · @1.20 BetMGM UK): 10/10 L10 (2.1/p; L5: 4, 4, 1, 2, 2), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular 5/5. Solo → ~$156.064 ARS o combinado con River +2.5 Córners (@1.56).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2091,7 +2125,7 @@
         "compositeScore": 14.8,
         "rank": 3,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#3 · 19:00 ART · Playoffs LPF · @1.30): sin riesgo de rotación individual. River superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% LPF) frente a Rosario Central concediendo 3+ en 70% L10. Simple → ~$150.284 ARS.",
+        "rationale": "Escalón 7 (#3 · 19:00 ART · Playoffs LPF · @1.30): sin riesgo de rotación individual. River superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% LPF) frente a Rosario Central concediendo 3+ en 70% L10. Simple → ~$169.070 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2113,7 +2147,7 @@
         "compositeScore": 14.5,
         "rank": 4,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#4 · 18:30 ART · Bet365 @1.30): primer turno de la noche. Carabobo marcó en 90% L10 y 93% L15 (14/15 en Liga FUTVE) ante Táchira concediendo en 80% L5/L15. Simple Bet365 → ~$150.284 ARS.",
+        "rationale": "Escalón 7 (#4 · 18:30 ART · Bet365 @1.30): primer turno de la noche. Carabobo marcó en 90% L10 y 93% L15 (14/15 en Liga FUTVE) ante Táchira concediendo en 80% L5/L15. Simple Bet365 → ~$169.070 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2135,7 +2169,7 @@
         "compositeScore": 13.7,
         "rank": 5,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#5 · 20:30 ART · Bet365 @1.25): New England quedó debajo de 2.5 goles en 100% L5 y 80% L10/L15 en MLS, frente a Charlotte evitando 3+ goles en 80% L5 y 73% L15. Simple Bet365 → ~$144.504 ARS.",
+        "rationale": "Escalón 7 (#5 · 20:30 ART · Bet365 @1.25): New England quedó debajo de 2.5 goles en 100% L5 y 80% L10/L15 en MLS, frente a Charlotte evitando 3+ goles en 80% L5 y 73% L15. Simple Bet365 → ~$162.567 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2157,7 +2191,7 @@
         "compositeScore": 12.6,
         "rank": 6,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#6 · 20:30 ART · Pata para Parlay Builder @1.18): 5/5 L5, 9/10 L10, 17/20 L20 (85%) y 13/15 con Charlotte en MLS (86.7%). Titular 4/5. Combinado con Carabobo +0.5 (@1.30) da @1.53.",
+        "rationale": "Escalón 7 (#6 · 20:30 ART · Pata para Parlay Builder @1.18): 5/5 L5, 9/10 L10, 17/20 L20 (85%) y 13/15 con Charlotte en MLS (86.7%). Titular 4/5. Combinado con Carabobo +0.5 (@1.30) da @1.53.",
         "lineupStatus": "XI_PREDICHO"
       }
     ],
@@ -2181,7 +2215,7 @@
         "compositeScore": 15.6,
         "rank": 1,
         "isTopRecommended": true,
-        "rationale": "TOP #1 Escalón 6 ($115.603,13 ARS · 12-12 · 20:30 ART · Bet365 @1.33): prop de equipo sin riesgo de rotación. Charlotte anotó en 100% L5, 100% L10 y 87% L15 frente a New England recibiendo en 80% L5/L10 y 87% L15. En simple proyecta ~$153.752 ARS.",
+        "rationale": "TOP #1 Escalón 7 ($130.053,53 ARS · 12-12 · 20:30 ART · Bet365 @1.33): prop de equipo sin riesgo de rotación. Charlotte anotó en 100% L5, 100% L10 y 87% L15 frente a New England recibiendo en 80% L5/L10 y 87% L15. En simple proyecta ~$172.971 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2203,7 +2237,7 @@
         "compositeScore": 14.4,
         "rank": 2,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#2 · 20:30 ART · @1.20 BetMGM UK): 10/10 L10 (2.1/p; L5: 4, 4, 1, 2, 2), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular 5/5. Solo → ~$138.724 ARS o combinado con River +2.5 Córners (@1.56).",
+        "rationale": "Escalón 7 (#2 · 20:30 ART · @1.20 BetMGM UK): 10/10 L10 (2.1/p; L5: 4, 4, 1, 2, 2), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular 5/5. Solo → ~$156.064 ARS o combinado con River +2.5 Córners (@1.56).",
         "lineupStatus": "XI_PREDICHO"
       },
       {
@@ -2225,7 +2259,7 @@
         "compositeScore": 14.8,
         "rank": 3,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#3 · 19:00 ART · Playoffs LPF · @1.30): sin riesgo de rotación individual. River superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% LPF) frente a Rosario Central concediendo 3+ en 70% L10. Simple → ~$150.284 ARS.",
+        "rationale": "Escalón 7 (#3 · 19:00 ART · Playoffs LPF · @1.30): sin riesgo de rotación individual. River superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% LPF) frente a Rosario Central concediendo 3+ en 70% L10. Simple → ~$169.070 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2247,7 +2281,7 @@
         "compositeScore": 14.5,
         "rank": 4,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#4 · 18:30 ART · Bet365 @1.30): primer turno de la noche. Carabobo marcó en 90% L10 y 93% L15 (14/15 en Liga FUTVE) ante Táchira concediendo en 80% L5/L15. Simple Bet365 → ~$150.284 ARS.",
+        "rationale": "Escalón 7 (#4 · 18:30 ART · Bet365 @1.30): primer turno de la noche. Carabobo marcó en 90% L10 y 93% L15 (14/15 en Liga FUTVE) ante Táchira concediendo en 80% L5/L15. Simple Bet365 → ~$169.070 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2269,7 +2303,7 @@
         "compositeScore": 13.7,
         "rank": 5,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#5 · 20:30 ART · Bet365 @1.25): New England quedó debajo de 2.5 goles en 100% L5 y 80% L10/L15 en MLS, frente a Charlotte evitando 3+ goles en 80% L5 y 73% L15. Simple Bet365 → ~$144.504 ARS.",
+        "rationale": "Escalón 7 (#5 · 20:30 ART · Bet365 @1.25): New England quedó debajo de 2.5 goles en 100% L5 y 80% L10/L15 en MLS, frente a Charlotte evitando 3+ goles en 80% L5 y 73% L15. Simple Bet365 → ~$162.567 ARS.",
         "lineupStatus": "EQUIPO_VERIFICADO"
       },
       {
@@ -2291,12 +2325,12 @@
         "compositeScore": 12.6,
         "rank": 6,
         "isTopRecommended": false,
-        "rationale": "Escalón 6 (#6 · 20:30 ART · Pata para Parlay Builder @1.18): 5/5 L5, 9/10 L10, 17/20 L20 (85%) y 13/15 con Charlotte en MLS (86.7%). Titular 4/5. Combinado con Carabobo +0.5 (@1.30) da @1.53.",
+        "rationale": "Escalón 7 (#6 · 20:30 ART · Pata para Parlay Builder @1.18): 5/5 L5, 9/10 L10, 17/20 L20 (85%) y 13/15 con Charlotte en MLS (86.7%). Titular 4/5. Combinado con Carabobo +0.5 (@1.30) da @1.53.",
         "lineupStatus": "XI_PREDICHO"
       }
     ],
-    "progressPct": 6.9056,
-    "updatedAtUtc": "2026-12-12T20:25:48.059Z",
+    "progressPct": 8.4267,
+    "updatedAtUtc": "2026-12-12T20:32:57.802Z",
     "opportunitiesDate": "2026-12-12"
   },
   "historicalReplayReference": {
@@ -2325,7 +2359,7 @@
       "compositeScore": 15.6,
       "rank": 1,
       "isTopRecommended": true,
-      "rationale": "TOP #1 Escalón 6 ($115.603,13 ARS · 12-12 · 20:30 ART · Bet365 @1.33): prop de equipo sin riesgo de rotación. Charlotte anotó en 100% L5, 100% L10 y 87% L15 frente a New England recibiendo en 80% L5/L10 y 87% L15. En simple proyecta ~$153.752 ARS.",
+      "rationale": "TOP #1 Escalón 7 ($130.053,53 ARS · 12-12 · 20:30 ART · Bet365 @1.33): prop de equipo sin riesgo de rotación. Charlotte anotó en 100% L5, 100% L10 y 87% L15 frente a New England recibiendo en 80% L5/L10 y 87% L15. En simple proyecta ~$172.971 ARS.",
       "lineupStatus": "EQUIPO_VERIFICADO"
     },
     {
@@ -2347,7 +2381,7 @@
       "compositeScore": 14.4,
       "rank": 2,
       "isTopRecommended": false,
-      "rationale": "Escalón 6 (#2 · 20:30 ART · @1.20 BetMGM UK): 10/10 L10 (2.1/p; L5: 4, 4, 1, 2, 2), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular 5/5. Solo → ~$138.724 ARS o combinado con River +2.5 Córners (@1.56).",
+      "rationale": "Escalón 7 (#2 · 20:30 ART · @1.20 BetMGM UK): 10/10 L10 (2.1/p; L5: 4, 4, 1, 2, 2), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular 5/5. Solo → ~$156.064 ARS o combinado con River +2.5 Córners (@1.56).",
       "lineupStatus": "XI_PREDICHO"
     },
     {
@@ -2369,7 +2403,7 @@
       "compositeScore": 14.8,
       "rank": 3,
       "isTopRecommended": false,
-      "rationale": "Escalón 6 (#3 · 19:00 ART · Playoffs LPF · @1.30): sin riesgo de rotación individual. River superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% LPF) frente a Rosario Central concediendo 3+ en 70% L10. Simple → ~$150.284 ARS.",
+      "rationale": "Escalón 7 (#3 · 19:00 ART · Playoffs LPF · @1.30): sin riesgo de rotación individual. River superó 2.5 córners en 80% L5, 90% L10 y 87% L15 (90% LPF) frente a Rosario Central concediendo 3+ en 70% L10. Simple → ~$169.070 ARS.",
       "lineupStatus": "EQUIPO_VERIFICADO"
     },
     {
@@ -2391,7 +2425,7 @@
       "compositeScore": 14.5,
       "rank": 4,
       "isTopRecommended": false,
-      "rationale": "Escalón 6 (#4 · 18:30 ART · Bet365 @1.30): primer turno de la noche. Carabobo marcó en 90% L10 y 93% L15 (14/15 en Liga FUTVE) ante Táchira concediendo en 80% L5/L15. Simple Bet365 → ~$150.284 ARS.",
+      "rationale": "Escalón 7 (#4 · 18:30 ART · Bet365 @1.30): primer turno de la noche. Carabobo marcó en 90% L10 y 93% L15 (14/15 en Liga FUTVE) ante Táchira concediendo en 80% L5/L15. Simple Bet365 → ~$169.070 ARS.",
       "lineupStatus": "EQUIPO_VERIFICADO"
     },
     {
@@ -2413,7 +2447,7 @@
       "compositeScore": 13.7,
       "rank": 5,
       "isTopRecommended": false,
-      "rationale": "Escalón 6 (#5 · 20:30 ART · Bet365 @1.25): New England quedó debajo de 2.5 goles en 100% L5 y 80% L10/L15 en MLS, frente a Charlotte evitando 3+ goles en 80% L5 y 73% L15. Simple Bet365 → ~$144.504 ARS.",
+      "rationale": "Escalón 7 (#5 · 20:30 ART · Bet365 @1.25): New England quedó debajo de 2.5 goles en 100% L5 y 80% L10/L15 en MLS, frente a Charlotte evitando 3+ goles en 80% L5 y 73% L15. Simple Bet365 → ~$162.567 ARS.",
       "lineupStatus": "EQUIPO_VERIFICADO"
     },
     {
@@ -2435,7 +2469,7 @@
       "compositeScore": 12.6,
       "rank": 6,
       "isTopRecommended": false,
-      "rationale": "Escalón 6 (#6 · 20:30 ART · Pata para Parlay Builder @1.18): 5/5 L5, 9/10 L10, 17/20 L20 (85%) y 13/15 con Charlotte en MLS (86.7%). Titular 4/5. Combinado con Carabobo +0.5 (@1.30) da @1.53.",
+      "rationale": "Escalón 7 (#6 · 20:30 ART · Pata para Parlay Builder @1.18): 5/5 L5, 9/10 L10, 17/20 L20 (85%) y 13/15 con Charlotte en MLS (86.7%). Titular 4/5. Combinado con Carabobo +0.5 (@1.30) da @1.53.",
       "lineupStatus": "XI_PREDICHO"
     }
   ],
