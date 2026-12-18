@@ -1,7 +1,1486 @@
 {
-  "last_updated": "2026-12-12T20:25:48.059Z",
+  "last_updated": "2026-12-18T23:22:07.975Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261214_monza_shots_over_9_5",
+      "matchId": "juventus-v-monza.065qsr7",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Juventus vs Monza",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Monza",
+      "opponent": "Juventus",
+      "player": "Monza (Juventus vs Monza)",
+      "market": "Remates de equipo",
+      "line": "Más de 9.5",
+      "odds": 2,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L15 (Serie A 73%)",
+      "hit_rate_l10": "80% (8/10 · Serie A 80%)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 11.4,
+      "real_prob": 67,
+      "implied_prob": 50,
+      "edge_pct": 17,
+      "ev_pct": "+34.0%",
+      "fair_odds": 1.49,
+      "safety_score": 82,
+      "confidence": "82%",
+      "rationale": "Top EV de la jornada en Bet365 (@2.00; BE 50.0%): Monza superó 9.5 remates en 80% L5, 80% L10 y 80% L15 (80% L10 en Serie A), frente a una Juventus que concedió ≥10 disparos en 70% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T19:45:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.18,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Cuota par @2.00 (BE 50.0%) con 80% sostenido de Monza en L5/L10/L15 y 70% L10 concedido por Juventus. Edge +17.0%, EV +34.0%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Monza sostiene un volumen ofensivo alto incluso de visitante, registrando ≥10 remates en 8 de sus últimos 10 partidos de Serie A.",
+          "confidenceScore": 0.67,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Juventus suele ceder iniciativa tras adelantarse y permitió ≥10 remates a su rival en 70% de sus últimos 10 encuentros.",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A lunes noche en Turín (16:45 ART): mercado de equipo sin riesgo de rotación individual.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates de equipo Más de 9.5 @ 2 (Bet365). Probabilidad proyectada 67.0% vs 50% implícita → Cuota justa 1.49 · Edge +17% · EV +34.0%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Prop Screener con precio activo en Bet365 (@2.00).",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "FALLADA",
+      "actual_stat": "5 remates totales de Monza (Juventus 13-5 Monza en remates · Juventus 1-2 Monza)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_sparta_praha_corners_under_5_5",
+      "matchId": "fk-teplice-v-ac-sparta-praha.1q4aivb",
+      "league": "Czech First League",
+      "league_badge": "🇨🇿 Chance Liga",
+      "match": "FK Teplice vs AC Sparta Praha",
+      "time": "15:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "15:00 hs (ART)",
+      "team": "AC Sparta Praha",
+      "opponent": "FK Teplice",
+      "player": "AC Sparta Praha (FK Teplice vs AC Sparta Praha)",
+      "market": "Córners de equipo",
+      "line": "Menos de 5.5",
+      "odds": 2,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "73% L15",
+      "hit_rate_l10": "80% (8/10 · Liga 70%)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 4.1,
+      "real_prob": 65,
+      "implied_prob": 50,
+      "edge_pct": 15,
+      "ev_pct": "+30.0%",
+      "fair_odds": 1.54,
+      "safety_score": 81,
+      "confidence": "81%",
+      "rationale": "Fuerte valor en Bet365 (@2.00; BE 50.0%): AC Sparta Praha quedó en ≤5 córners en 100% L5, 80% L10 y 73% L15 (80% L5 en liga), y FK Teplice contuvo a sus rivales en ≤5 córners en 60% L5/L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T18:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.19,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5 y 80% L10 de Sparta Praha debajo de 5.5 córners pagando cuota par @2.00 en Bet365. Edge +15.0%, EV +30.0%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Sparta Praha ha reducido drásticamente su producción de saques de esquina en los últimos 5 partidos (5/5 bajo 5.5).",
+          "confidenceScore": 0.65,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "FK Teplice cierra bien los costados en casa y mantuvo al rival debajo de 5.5 córners en 60% de sus últimos 10 juegos.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Czech First League (15:00 ART): línea inflada por nombre de favorito visitante.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 5.5 @ 2 (Bet365). Probabilidad proyectada 65.0% vs 50% implícita → Cuota justa 1.54 · Edge +15% · EV +30.0%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en Bet365 (@2.00).",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "FALLADA",
+      "actual_stat": "10 córners de AC Sparta Praha (Teplice 3-10 Sparta Praha en córners · FK Teplice 3-1 Sparta Praha)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_karpaty_goals_under_2_5",
+      "matchId": "karpaty-lviv-v-fc-kryvbas-kryvyi-rih.0nj5iz6",
+      "league": "Ukrainian Premier League",
+      "league_badge": "🇺🇦 UPL",
+      "match": "Karpaty Lviv vs FC Kryvbas Kryvyi Rih",
+      "time": "13:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "13:00 hs (ART)",
+      "team": "Karpaty Lviv",
+      "opponent": "FC Kryvbas Kryvyi Rih",
+      "player": "Karpaty Lviv (Karpaty Lviv vs FC Kryvbas Kryvyi Rih)",
+      "market": "Goles de equipo",
+      "line": "Menos de 2.5",
+      "odds": 1.53,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "73% L15 (Rival 87% L15)",
+      "hit_rate_l10": "90% (9/10 · Rival 90%)",
+      "hit_rate_l5": "80% (Rival 100% L5)",
+      "avg_per_game": 1.1,
+      "real_prob": 82,
+      "implied_prob": 65.4,
+      "edge_pct": 16.6,
+      "ev_pct": "+25.5%",
+      "fair_odds": 1.22,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Simetría defensiva élite en Bet365 (@1.53; BE 65.4%): Karpaty Lviv marcó ≤2 goles en 90% L10 (90% L10 en liga), y FC Kryvbas no recibió 3+ goles en 100% L5, 90% L10 y 87% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T16:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble simetría 90% L10 equipo + 100% L5 / 90% L10 rival en Bet365 @1.53 (BE 65.4%). Edge +16.6%, EV +25.5%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Karpaty Lviv raramente supera los 2 goles anotados (9/10 L10 bajo 2.5 en todas las competencias y en UPL).",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Kryvbas exhibe bloque bajo muy sólido: 100% L5, 90% L10 y 87% L15 concediendo ≤2 goles.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "UPL lunes mediodía (13:00 ART): choque cerrado de baja anotación, sin riesgo de rotación.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 2.5 @ 1.53 (Bet365). Probabilidad proyectada 82.0% vs 65.4% implícita → Cuota justa 1.22 · Edge +16.6% · EV +25.5%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Prop verificado en StatsHub Team Under Screener con precio activo Bet365 (@1.53).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 goles de Karpaty Lviv (Karpaty Lviv 2-2 FC Kryvbas Kryvyi Rih)",
+      "profit_units": 0.53,
+      "profit_loss": 0.53,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_celta_vigo_sot_over_3_5",
+      "matchId": "espanyol-v-celta-vigo.1twjcn2",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Espanyol vs Celta Vigo",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Celta Vigo",
+      "opponent": "Espanyol",
+      "player": "Celta Vigo (Espanyol vs Celta Vigo)",
+      "market": "Remates al arco de equipo",
+      "line": "Más de 3.5",
+      "odds": 1.73,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "67% L15 (Rival 73% L15)",
+      "hit_rate_l10": "80% (8/10 · Rival 80%)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 4.5,
+      "real_prob": 71,
+      "implied_prob": 57.8,
+      "edge_pct": 13.2,
+      "ev_pct": "+22.8%",
+      "fair_odds": 1.41,
+      "safety_score": 83,
+      "confidence": "83%",
+      "rationale": "Cruce simétrico en LaLiga (@1.73 Bet365; BE 57.8%): Celta Vigo conectó ≥4 remates al arco en 80% L5 y 80% L10, mientras Espanyol concedió ≥4 remates al arco en 80% L10 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "80% L5/L10 de Celta Vigo y 80% L10 concedido por Espanyol a @1.73 Bet365 (BE 57.8%). Edge +13.2%, EV +22.8%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Celta Vigo genera alto volumen de remates francos a portería (8/10 recientes con 4+ SOT).",
+          "confidenceScore": 0.71,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Espanyol sufre en protección de arco: 80% L10 y 73% L15 recibiendo 4 o más remates a puerta.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Cierre de fecha de LaLiga (17:00 ART en Cornellà): mercado de equipo sin dependencia de un solo jugador.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Más de 3.5 @ 1.73 (Bet365). Probabilidad proyectada 71.0% vs 57.8% implícita → Cuota justa 1.41 · Edge +13.2% · EV +22.8%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio Bet365 (@1.73).",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "4 remates al arco de Celta Vigo (Espanyol 6-4 Celta en SOT · Espanyol 1-1 Celta Vigo)",
+      "profit_units": 0.73,
+      "profit_loss": 0.73,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_espanyol_corners_under_4_5",
+      "matchId": "espanyol-v-celta-vigo.1twjcn2",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Espanyol vs Celta Vigo",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Espanyol",
+      "opponent": "Celta Vigo",
+      "player": "Espanyol (Espanyol vs Celta Vigo)",
+      "market": "Córners de equipo",
+      "line": "Menos de 4.5",
+      "odds": 1.73,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "73% L15 (LaLiga 80% L15)",
+      "hit_rate_l10": "70% (Rival 80% L10)",
+      "hit_rate_l5": "60% (Rival 80% L5)",
+      "avg_per_game": 3.8,
+      "real_prob": 71,
+      "implied_prob": 57.8,
+      "edge_pct": 13.2,
+      "ev_pct": "+22.8%",
+      "fair_odds": 1.41,
+      "safety_score": 84,
+      "confidence": "84%",
+      "rationale": "Excelente simetría Under en Bet365 (@1.73; BE 57.8%): Espanyol registró ≤4 córners en 70% L10 y 80% L15 en LaLiga, frente a un Celta Vigo que limitó a sus rivales a ≤4 córners en 80% L5, 80% L10 y 73% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "80% L15 LaLiga de Espanyol bajo 4.5 córners y 80% L5/L10 defensivo de Celta Vigo a @1.73 Bet365. Edge +13.2%, EV +22.8%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Espanyol promedia pocos córners a favor en LaLiga (80% L15 en ≤4 córners).",
+          "confidenceScore": 0.71,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Celta Vigo controla posesión y minimiza centros rivales: 80% L5 y 80% L10 concediendo ≤4 córners.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga lunes (17:00 ART): perfil de posesión visitante favorece el Under de córners locales.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 4.5 @ 1.73 (Bet365). Probabilidad proyectada 71.0% vs 57.8% implícita → Cuota justa 1.41 · Edge +13.2% · EV +22.8%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio Bet365 (@1.73).",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "FALLADA",
+      "actual_stat": "11 córners de Espanyol (Espanyol 11-7 Celta en córners · Espanyol 1-1 Celta Vigo)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_viktoria_plzen_corners_under_6_5",
+      "matchId": "fc-zlin-v-viktoria-plzen.16arui2",
+      "league": "Czech First League",
+      "league_badge": "🇨🇿 Chance Liga",
+      "match": "FC Zlín vs Viktoria Plzeň",
+      "time": "13:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "13:00 hs (ART)",
+      "team": "Viktoria Plzeň",
+      "opponent": "FC Zlín",
+      "player": "Viktoria Plzeň (FC Zlín vs Viktoria Plzeň)",
+      "market": "Córners de equipo",
+      "line": "Menos de 6.5",
+      "odds": 1.67,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "73% L15 (Liga 80% L15)",
+      "hit_rate_l10": "70% (Rival Liga 80% L10)",
+      "hit_rate_l5": "80% (Rival 80% L5)",
+      "avg_per_game": 5.1,
+      "real_prob": 73,
+      "implied_prob": 59.9,
+      "edge_pct": 13.1,
+      "ev_pct": "+21.9%",
+      "fair_odds": 1.37,
+      "safety_score": 85,
+      "confidence": "85%",
+      "rationale": "Línea alta con simetría pareja en Bet365 (@1.67; BE 59.9%): Viktoria Plzeň quedó en ≤6 córners en 80% L5 y 80% L15 en liga, mientras FC Zlín mantuvo a sus rivales en ≤6 córners en 80% L5 y 80% L10 de liga.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ANULADA",
+      "sports_result": "ANULADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T16:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.15,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble 80% en liga (Plzeň 80% L5/L15 + Zlín 80% L5/L10) con línea generosa 6.5 @1.67 Bet365. Edge +13.1%, EV +21.9%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Viktoria Plzeň ha bajado su volumen de córners fuera de casa, cerrando 4 de sus últimos 5 con ≤6.",
+          "confidenceScore": 0.73,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "FC Zlín concede muy pocos saques de esquina en liga: 80% L10 y 73% L15 debajo de 6.5.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Czech First League (13:00 ART): línea 6.5 ofrece amplio margen de seguridad.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 6.5 @ 1.67 (Bet365). Probabilidad proyectada 73.0% vs 59.9% implícita → Cuota justa 1.37 · Edge +13.1% · EV +21.9%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio Bet365 (@1.67).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ANULADA",
+      "actual_stat": "Partido postergado / suspendido oficialmente (FC Zlín vs Viktoria Plzeň · VOID)",
+      "profit_units": 0,
+      "profit_loss": 0,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_koopmeiners_tackles_1_5",
+      "matchId": "juventus-v-monza.065qsr7",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Juventus vs Monza",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Juventus",
+      "opponent": "Monza",
+      "player": "Teun Koopmeiners (Juventus vs Monza)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 1.5",
+      "odds": 1.62,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "70% L20 SS · 80% como LCM (8/10)",
+      "hit_rate_l10": "90% (9/10 · avg 2.8; SS 3.0)",
+      "hit_rate_l5": "80% (4/5: 2,5,1,5,2)",
+      "avg_per_game": 2.8,
+      "real_prob": 74,
+      "implied_prob": 61.7,
+      "edge_pct": 12.3,
+      "ev_pct": "+19.9%",
+      "fair_odds": 1.35,
+      "safety_score": 84,
+      "confidence": "84%",
+      "rationale": "Cambio táctico + precio top de mercado en Bet365 (@1.62 con Super Sub; BE 61.9%): Koopmeiners registra 9/10 L10 (90%, media 2.8 entradas/p; 3.0 con Super Sub), 14/20 L20 SS (70%) y 8/10 jugando en su posición actual LCM (80%, 2.5/p SS). Monza concede 16.71 entradas/p visitante (vs 16.18 media Serie A).",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T19:45:00Z",
+      "lineup_status": "CONFIRMADA",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.16,
+      "minutes_expected": 85,
+      "sample_size": 20,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "9/10 L10 (avg 2.8) + cambio de rol a LCM (8/10 = 80%) + Bet365 Super Sub @1.62 (BE 61.9%). Edge +12.1%, EV +19.9%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "En sus últimas 10 titularidades hizo 2, 5, 1, 5, 2, 2, 2, 4, 3 y 2 entradas (9/10). Como LCM promedia 2.5 entradas/p con Super Sub.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Monza disputa balones en mediocampo y concede 16.71 entradas por partido fuera de casa (por encima de la media de Serie A: 16.18).",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Juventus local en Serie A (16:45 ART): Bet365 incluye cobertura Super Sub si sale reemplazado.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 1.5 @ 1.62 (Bet365). Probabilidad proyectada 74.0% vs 61.7% implícita → Cuota justa 1.35 · Edge +12.3% · EV +19.9%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, sin alertas en checkBet, 3/5 titular (+1 suplente) y proyectado en el XI inicial como LCM. Confirmar T-60.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "4 entradas (90 min · titular LCM · Juventus 1-2 Monza)",
+      "profit_units": 0.62,
+      "profit_loss": 0.62,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_johan_vasquez_shots_0_5",
+      "matchId": "atalanta-v-genoa.0qr6tgg",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Atalanta vs Genoa",
+      "time": "14:30 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "14:30 hs (ART)",
+      "team": "Genoa",
+      "opponent": "Atalanta",
+      "player": "Johan Vásquez (Atalanta vs Genoa)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.73,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "73% L15 · 64.3% como CB (27/42)",
+      "hit_rate_l10": "80% (8/10 · 7 seguidos)",
+      "hit_rate_l5": "100% (5/5: 2,1,1,1,2)",
+      "avg_per_game": 1,
+      "real_prob": 68,
+      "implied_prob": 57.8,
+      "edge_pct": 10.2,
+      "ev_pct": "+17.6%",
+      "fair_odds": 1.47,
+      "safety_score": 80,
+      "confidence": "80%",
+      "rationale": "Titular indiscutido (5/5 recientes, 0 salidas) con racha activa de 7 partidos seguidos rematando (2,1,1,1,2,1,1; 8/10 L10) a @1.73 en Bet365 (BE 57.9%). Matchup claramente favorable: Atalanta concede 15.43 remates/p en casa vs 13.56 promedio Serie A.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T17:30:00Z",
+      "lineup_status": "CONFIRMADA",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.2,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "5/5 titular fijo + 7 seguidos rematando (8/10 L10) + Atalanta concede 15.43 tiros/p en casa @1.73 Bet365. Edge +10.1%, EV +17.6%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Johan Vásquez remató en sus últimos 7 inicios consecutivos (100% L5, 80% L10) gracias a su peso en pelota parada y proyecciones.",
+          "confidenceScore": 0.68,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Atalanta permite 15.43 disparos por partido en Bérgamo frente a una media liguera de 13.56 (matchup favorece el Over).",
+          "confidenceScore": 0.78,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A primer turno (14:30 ART): defensa titular de 90 minutos completos + cobertura Super Sub Bet365.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.73 (Bet365). Probabilidad proyectada 68.0% vs 57.8% implícita → Cuota justa 1.47 · Edge +10.2% · EV +17.6%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto, 5/5 titularidades completas sin alertas en checkBet y proyectado en el XI de Genoa.",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (90 min · titular LCB · Atalanta 3-0 Genoa)",
+      "profit_units": 0.73,
+      "profit_loss": 0.73,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_dinamo_zagreb_goals_under_3_5",
+      "matchId": "nk-lokomotiva-zagreb-v-gnk-dinamo-zagreb.0ryl4s6",
+      "league": "HNL (Croacia)",
+      "league_badge": "🇭🇷 HNL",
+      "match": "NK Lokomotiva Zagreb vs GNK Dinamo Zagreb",
+      "time": "14:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "14:00 hs (ART)",
+      "team": "GNK Dinamo Zagreb",
+      "opponent": "NK Lokomotiva Zagreb",
+      "player": "GNK Dinamo Zagreb (NK Lokomotiva Zagreb vs GNK Dinamo Zagreb)",
+      "market": "Goles de equipo",
+      "line": "Menos de 3.5",
+      "odds": 1.3,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 100% L10)",
+      "hit_rate_l5": "80% (Rival 100% L5)",
+      "avg_per_game": 1.9,
+      "real_prob": 88,
+      "implied_prob": 76.9,
+      "edge_pct": 11.1,
+      "ev_pct": "+14.4%",
+      "fair_odds": 1.14,
+      "safety_score": 93,
+      "confidence": "93%",
+      "rationale": "Ancla #2 de Escalón 7 y Combinada Conservadora en Bet365 (@1.30; BE 76.9%): Dinamo Zagreb marcó ≤3 goles en 90% L10, mientras NK Lokomotiva NO recibió 4+ goles en 100% L5, 100% L10 y 93% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T17:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.07,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5/L10 y 93% L15 de Lokomotiva evitando 4 goles + 90% L10 de Dinamo Zagreb @1.30 Bet365. Edge +11.1%, EV +14.4%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Dinamo Zagreb quedó en ≤3 goles en 9 de sus últimos 10 encuentros (80% en HNL).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "NK Lokomotiva no concede 4 tantos desde hace más de 10 partidos seguidos (100% L5, 100% L10, 93% L15).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Derbi de Zagreb (14:00 ART): prop de equipo de máxima estabilidad sin riesgo de rotación individual.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 3.5 @ 1.3 (Bet365). Probabilidad proyectada 88.0% vs 76.9% implícita → Cuota justa 1.14 · Edge +11.1% · EV +14.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo Bet365 (@1.30).",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "FALLADA",
+      "actual_stat": "4 goles de GNK Dinamo Zagreb (NK Lokomotiva Zagreb 0-4 GNK Dinamo Zagreb)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_tottenham_goals_under_2_5",
+      "matchId": "hull-city-v-tottenham-hotspur.1s0x50j",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Hull City vs Tottenham Hotspur",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Tottenham Hotspur",
+      "opponent": "Hull City",
+      "player": "Tottenham Hotspur (Hull City vs Tottenham Hotspur)",
+      "market": "Goles de equipo",
+      "line": "Menos de 2.5",
+      "odds": 1.25,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 100% L15)",
+      "hit_rate_l10": "90% (Rival 100% L10 · PL 90%)",
+      "hit_rate_l5": "100% (5/5 · Rival 100% L5)",
+      "avg_per_game": 1.3,
+      "real_prob": 91,
+      "implied_prob": 80,
+      "edge_pct": 11,
+      "ev_pct": "+13.7%",
+      "fair_odds": 1.1,
+      "safety_score": 95,
+      "confidence": "95%",
+      "rationale": "TOP #1 ANCLA ESCALÓN 7 (Reto Escalera) en Bet365 (@1.25; BE 80.0%): simetría perfecta sin riesgo de rotación. Tottenham anotó ≤2 goles en 100% L5, 90% L10 y 87% L15 (90% L10 en Premier League), mientras Hull City NO concedió 3+ goles en 100% L5, 100% L10 y 100% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.05,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5/L10/L15 de Hull City concediendo ≤2 goles + 100% L5 / 90% L10 de Tottenham @1.25 Bet365 (BE 80.0%). Edge +11.0%, EV +13.8%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Tottenham Hotspur no supera los 2 goles en ninguno de sus últimos 5 partidos (100% L5, 90% L10, 87% L15).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hull City mantuvo a 15 de sus últimos 15 rivales en ≤2 goles (100% L5, 100% L10 y 100% L15).",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Monday Night Football Premier League (17:00 ART): mercado de equipo sin dependencia de alineación puntual.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 2.5 @ 1.25 (Bet365). Probabilidad proyectada 91.0% vs 80% implícita → Cuota justa 1.1 · Edge +11% · EV +13.7%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo Bet365 (@1.25).",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "0 goles de Tottenham Hotspur (Hull City 2-0 Tottenham Hotspur)",
+      "profit_units": 0.25,
+      "profit_loss": 0.25,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_celta_vigo_goals_under_1_5",
+      "matchId": "espanyol-v-celta-vigo.1twjcn2",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Espanyol vs Celta Vigo",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Celta Vigo",
+      "opponent": "Espanyol",
+      "player": "Celta Vigo (Espanyol vs Celta Vigo)",
+      "market": "Goles de equipo",
+      "line": "Menos de 1.5",
+      "odds": 1.4,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L15 (LaLiga 80% L10)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5 · Rival 80% L5)",
+      "avg_per_game": 0.9,
+      "real_prob": 81,
+      "implied_prob": 71.4,
+      "edge_pct": 9.6,
+      "ev_pct": "+13.4%",
+      "fair_odds": 1.23,
+      "safety_score": 87,
+      "confidence": "87%",
+      "rationale": "Fuerte sesgo Under visitante en Bet365 (@1.40; BE 71.4%): Celta Vigo anotó ≤1 gol en 100% L5, 90% L10 y 80% L15 (80% L10 en LaLiga), frente a un Espanyol que dejó a sus rivales en ≤1 gol en 80% L5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 90% L10 y 80% L15 de Celta Vigo bajo 1.5 goles con 80% L5 defensivo de Espanyol @1.40 Bet365. Edge +9.6%, EV +13.4%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Celta Vigo encadena 5/5 partidos anotando 0 o 1 gol y 9/10 en su muestra L10.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Espanyol mejoró su solidez en casa y contuvo a 4 de sus últimos 5 rivales en ≤1 gol.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga lunes (17:00 ART): el total del partido cotiza Under 2.5 favorito (@1.73 Bet365), respaldando baja eficacia visitante.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 1.5 @ 1.4 (Bet365). Probabilidad proyectada 81.0% vs 71.4% implícita → Cuota justa 1.23 · Edge +9.6% · EV +13.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener y getMatchOdds con precio Bet365 (@1.40).",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 gol de Celta Vigo (Espanyol 1-1 Celta Vigo)",
+      "profit_units": 0.4,
+      "profit_loss": 0.4,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_belloumi_shots_1_5",
+      "matchId": "hull-city-v-tottenham-hotspur.1s0x50j",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Hull City vs Tottenham Hotspur",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Hull City",
+      "opponent": "Tottenham Hotspur",
+      "player": "Mohamed Belloumi (Hull City vs Tottenham Hotspur)",
+      "market": "Remates totales",
+      "line": "Más de 1.5",
+      "odds": 1.36,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L20 SS · 77.5% L40 SS (31/40)",
+      "hit_rate_l10": "80% (8/10 · avg 2.7; SS 3.6)",
+      "hit_rate_l5": "80% (4/5: 3,2,3,1,4)",
+      "avg_per_game": 2.7,
+      "real_prob": 81,
+      "implied_prob": 73.5,
+      "edge_pct": 7.5,
+      "ev_pct": "+10.2%",
+      "fair_odds": 1.23,
+      "safety_score": 91,
+      "confidence": "91%",
+      "rationale": "Volumen de remates ultra consistente en Bet365 (@1.36 con Super Sub; BE 73.4%): Belloumi supera 1.5 tiros en 8/10 L10 (media 2.7/p; 3.6/p con Super Sub), 16/20 L20 SS (80%), 31/40 L40 SS (77.5%), 27/33 en Hull City SS (81.8%) y 9/11 en Premier League (81.8%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ANULADA_NO_TITULAR",
+      "sports_result": "ANULADA_NO_TITULAR",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "NO_TITULAR",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 82,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Consistencia en TODOS los horizontes: L10 80%, L20 SS 80%, L40 SS 77.5%, Hull SS 81.8% y PL 81.8% @1.36 Bet365. Edge +7.6%, EV +10.2%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "En sus últimas 10 titularidades registró 3, 2, 3, 1, 4, 3, 5, 3, 2 y 1 remates (3.6/p con Super Sub).",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hull City ataca vertical por banda derecha con Belloumi como principal finalizador exterior.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League lunes noche (17:00 ART): Bet365 Super Sub cubre cualquier sustitución ofensiva.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 1.5 @ 1.36 (Bet365). Probabilidad proyectada 81.0% vs 73.5% implícita → Cuota justa 1.23 · Edge +7.5% · EV +10.2%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto, sin alertas en checkBet, 3/5 titular (+1 sub) y proyectado en el XI titular como RW.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ANULADA_NO_TITULAR",
+      "actual_stat": "No titular (ingresó 22 min desde el banco, 2 remates · política estricta de titularidad · Hull City 2-0 Tottenham)",
+      "profit_units": 0,
+      "profit_loss": 0,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_de_ketelaere_shots_1_5",
+      "matchId": "atalanta-v-genoa.0qr6tgg",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Atalanta vs Genoa",
+      "time": "14:30 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "14:30 hs (ART)",
+      "team": "Atalanta",
+      "opponent": "Genoa",
+      "player": "Charles De Ketelaere (Atalanta vs Genoa)",
+      "market": "Remates totales",
+      "line": "Más de 1.5",
+      "odds": 1.5,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "71.7% local SS (38/53) · 75% CAM (9/12)",
+      "hit_rate_l10": "70% (7/10 · avg 2.4; SS 2.9)",
+      "hit_rate_l5": "80% (4/5: 4,2,0,3,2)",
+      "avg_per_game": 2.4,
+      "real_prob": 73,
+      "implied_prob": 66.7,
+      "edge_pct": 6.3,
+      "ev_pct": "+9.5%",
+      "fair_odds": 1.37,
+      "safety_score": 83,
+      "confidence": "83%",
+      "rationale": "Foco ofensivo local con respaldo de sede y Super Sub en Bet365 (@1.50; BE 66.7%): De Ketelaere promedia 2.4 remates/p en L10 (2.9/p SS), suma 38/53 de local con Super Sub (71.7%), 9/12 como CAM (75%) y 31/42 como RF SS (73.8%), ante un Genoa que concede 15.5 remates/p visitante.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T17:30:00Z",
+      "lineup_status": "CONFIRMADA",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.17,
+      "minutes_expected": 80,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Local SS 71.7% (38/53), CAM 75% (9/12), RF SS 73.8% y L5 80% @1.50 Bet365 (BE 66.7%). Edge +6.3%, EV +9.5%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "De Ketelaere suma 4, 2, 0, 3 y 2 remates en sus últimos 5 inicios (2.9/p con Super Sub en L10).",
+          "confidenceScore": 0.73,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Atalanta es claro favorito local (@1.80) con proyección ofensiva alta; Genoa concede 15.5 disparos por salida.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A en Bérgamo (14:30 ART): cobertura Super Sub activa en Bet365.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 1.5 @ 1.5 (Bet365). Probabilidad proyectada 73.0% vs 66.7% implícita → Cuota justa 1.37 · Edge +6.3% · EV +9.5%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto, 4/5 titular (+1 sub, 0 DNP), sin alertas en checkBet y proyectado en el XI de Atalanta.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 remates totales (66 min · titular CAM · Atalanta 3-0 Genoa)",
+      "profit_units": 0.5,
+      "profit_loss": 0.5,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_tonali_fouls_0_5",
+      "matchId": "hull-city-v-tottenham-hotspur.1s0x50j",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Hull City vs Tottenham Hotspur",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Tottenham Hotspur",
+      "opponent": "Hull City",
+      "player": "Sandro Tonali (Hull City vs Tottenham Hotspur)",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.3,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "80% L20 SS · 84.6% Tottenham SS (11/13)",
+      "hit_rate_l10": "100% SS (10/10 · 9/10 directo)",
+      "hit_rate_l5": "100% (5/5: 2,2,2,2,1)",
+      "avg_per_game": 1.5,
+      "real_prob": 84,
+      "implied_prob": 76.9,
+      "edge_pct": 7.1,
+      "ev_pct": "+9.2%",
+      "fair_odds": 1.19,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Pivote con racha impecable desde su cambio a RCDM en Bet365 (@1.30 con Super Sub; BE 76.9%): 10/10 L10 SS (100%, 1.5/p), 5/5 L5 con 2,2,2,2,1 faltas, 16/20 L20 SS (80%), 11/13 en Tottenham SS (84.6%) y 8/8 jugando de RCDM (100%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ANULADA_NO_TITULAR",
+      "sports_result": "ANULADA_NO_TITULAR",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "NO_TITULAR",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 85,
+      "sample_size": 20,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10 SS, 8/8 como RCDM (100%) y 11/13 en Tottenham SS (84.6%) @1.30 Bet365 (BE 76.9%). Edge +7.1%, EV +9.2%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Tonali cometió 2, 2, 2, 2 y 1 faltas en sus últimas 5 titularidades (100% L10 con Super Sub, 100% en su rol RCDM).",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Como pivote defensivo derecho en Tottenham absorbe cortes de transición constantes contra Hull City.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League lunes (17:00 ART): Bet365 ofrece @1.30 frente a @1.20–1.25 de Coral/Ladbrokes/Paddy Power.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 0.5 @ 1.3 (Bet365). Probabilidad proyectada 84.0% vs 76.9% implícita → Cuota justa 1.19 · Edge +7.1% · EV +9.2%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto, 4/5 titular reciente, sin alertas en checkBet y proyectado en el XI de Tottenham.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ANULADA_NO_TITULAR",
+      "actual_stat": "No jugó / No titular (0 min · ausente del acta oficial · Hull City 2-0 Tottenham)",
+      "profit_units": 0,
+      "profit_loss": 0,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_kudus_foulswon_0_5",
+      "matchId": "hull-city-v-tottenham-hotspur.1s0x50j",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Hull City vs Tottenham Hotspur",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Tottenham Hotspur",
+      "opponent": "Hull City",
+      "player": "Mohammed Kudus (Hull City vs Tottenham Hotspur)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.33,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "82% L100 SS · 82.4% PL SS (70/85)",
+      "hit_rate_l10": "90% SS (9/10 · avg 1.6 SS)",
+      "hit_rate_l5": "100% SS (5/5: 2,2,1,1,4)",
+      "avg_per_game": 1.6,
+      "real_prob": 82,
+      "implied_prob": 75.2,
+      "edge_pct": 6.8,
+      "ev_pct": "+9.1%",
+      "fair_odds": 1.22,
+      "safety_score": 90,
+      "confidence": "90%",
+      "rationale": "Desfase enorme de precio en Bet365 (@1.33 vs @1.12–1.20 en el resto del mercado; BE 75.0%): con Super Sub, Kudus cubre la línea en 9/10 L10 (90%, 1.6/p), 41/50 visitante SS (82%), 70/85 en Premier League SS (82.4%) y 82/100 club SS (82%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "CONFIRMADA",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Outlier de precio Bet365 @1.33 (mercado en @1.12–1.20) + 9/10 L10 SS y 82.4% en 85 partidos PL SS. Edge +7.0%, EV +9.1%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Kudus recibió 2, 2, 1, 0 y 4 faltas (2, 2, 1, 1 y 4 con Super Sub) en sus últimos 5 inicios y promedia 1.98/p en Premier League SS.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Regateador de 1v1 constante que obliga a faltas tácticas de los defensores locales en banda.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League lunes (17:00 ART): precio muy superior al consenso del mercado + Bet365 Super Sub.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.33 (Bet365). Probabilidad proyectada 82.0% vs 75.2% implícita → Cuota justa 1.22 · Edge +6.8% · EV +9.1%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto, 4/5 titular (+1 sub, 0 DNP), sin alertas en checkBet y proyectado titular.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "3 faltas recibidas (90 min · titular RW · Hull City 2-0 Tottenham Hotspur)",
+      "profit_units": 0.33,
+      "profit_loss": 0.33,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_pedro_porro_tackles_0_5",
+      "matchId": "hull-city-v-tottenham-hotspur.1s0x50j",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Hull City vs Tottenham Hotspur",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Tottenham Hotspur",
+      "opponent": "Hull City",
+      "player": "Pedro Porro (Hull City vs Tottenham Hotspur)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 0.5",
+      "odds": 1.17,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87.5% L40 SS · 94.4% PL SS (67/71)",
+      "hit_rate_l10": "100% (10/10 · avg 1.9; SS 2.3)",
+      "hit_rate_l5": "100% (5/5: 2,1,1,2,1)",
+      "avg_per_game": 2.3,
+      "real_prob": 92,
+      "implied_prob": 85.5,
+      "edge_pct": 6.5,
+      "ev_pct": "+7.6%",
+      "fair_odds": 1.09,
+      "safety_score": 96,
+      "confidence": "96%",
+      "rationale": "Ancla #1 de jugador para Escalón 7 y Combinada Conservadora (@1.17 Bet365 vs @1.04–1.07 resto del mercado; BE 85.5%): 10/10 L10 (100%, 2.3/p SS), 35/40 L40 SS (87.5%), 87/100 club SS (87%), 79/90 como RB SS (87.8%) y 67/71 en Premier League SS (94.4%!).",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T20:00:00Z",
+      "lineup_status": "CONFIRMADA",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.04,
+      "minutes_expected": 88,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "67/71 (94.4%) en Premier League SS + 10/10 L10 + precio outlier @1.17 Bet365 (resto en @1.04–1.07). Edge +6.5%, EV +7.6%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Pedro Porro encadena 10/10 titularidades con al menos 1 entrada (2,1,1,2,1,1,1,5,1,4) y 94.4% histórico en Premier League con Super Sub.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Lateral derecho muy activo en duelos defensivos sobre el carril donde ataca el extremo local.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (17:00 ART): Bet365 paga @1.17 con Super Sub cuando Coral/Ladbrokes/BetMGM pagan @1.04.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 0.5 @ 1.17 (Bet365). Probabilidad proyectada 92.0% vs 85.5% implícita → Cuota justa 1.09 · Edge +6.5% · EV +7.6%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto, 4/5 titular reciente, sin alertas en checkBet y proyectado en el XI de Tottenham.",
+          "confidenceScore": 0.96,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "3 entradas (90 min · titular RB · Hull City 2-0 Tottenham Hotspur)",
+      "profit_units": 0.17,
+      "profit_loss": 0.17,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "pick_20261214_bremer_tackles_0_5",
+      "matchId": "juventus-v-monza.065qsr7",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Juventus vs Monza",
+      "time": "16:45 hs (ART)",
+      "date": "2026-12-14",
+      "eventDateLocal": "2026-12-14",
+      "kickoffTimeLocal": "16:45 hs (ART)",
+      "team": "Juventus",
+      "opponent": "Monza",
+      "player": "Gleison Bremer (Juventus vs Monza)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 0.5",
+      "odds": 1.22,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "85% L20 · 95.5% como RCB (21/22)",
+      "hit_rate_l10": "90% (9/10 · avg 1.3; SS 1.4)",
+      "hit_rate_l5": "80% (4/5: 1,1,0,3,2)",
+      "avg_per_game": 1.4,
+      "real_prob": 88,
+      "implied_prob": 82,
+      "edge_pct": 6,
+      "ev_pct": "+7.4%",
+      "fair_odds": 1.14,
+      "safety_score": 93,
+      "confidence": "93%",
+      "rationale": "Ancla de alta solidez en Bet365 (@1.22 vs @1.09–1.11 en BetMGM/Coral/Ladbrokes; BE 81.8%): Bremer registra 9/10 L10 (90%), 17/20 L20 (85%), 32/40 L40 (80%) y 21/22 jugando como RCB (95.5%, 1.68/p SS). Monza concede 16.71 entradas/p visitante vs 16.18 media Serie A.",
+      "elena_decision": "APROBADO",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
+      "eventDateUtc": "2026-12-14T19:45:00Z",
+      "lineup_status": "CONFIRMADA",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Finalizado",
+      "uncertainty_index": 0.07,
+      "minutes_expected": 90,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "21/22 como RCB (95.5%), 17/20 L20 (85%), 9/10 L10 y precio outlier @1.22 Bet365. Edge +6.2%, EV +7.4%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Bremer suma 15 de los últimos 16 inicios con al menos 1 entrada y 95.5% de efectividad como marcador central derecho.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Monza concede 16.71 entradas por partido fuera de casa, ligeramente sobre el promedio de Serie A (16.18).",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A lunes en Turín (16:45 ART): precio líder en Bet365 con cobertura Super Sub.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 0.5 @ 1.22 (Bet365). Probabilidad proyectada 88.0% vs 82% implícita → Cuota justa 1.14 · Edge +6% · EV +7.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 3/5 titular reciente tras dosificación, sin alertas en checkBet y proyectado en el XI de Juventus.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "3 entradas (90 min · titular CB · Juventus 1-2 Monza)",
+      "profit_units": 0.22,
+      "profit_loss": 0.22,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
     {
       "id": "pick_20261212_rosario_central_cards_under_3_5",
       "matchId": "rosario-central-v-river-plate.0ban80g",
@@ -32,17 +1511,17 @@
       "confidence": "88%",
       "rationale": "Top EV de la noche en Bet365 (@1.67; BE 59.9%): Rosario Central recibió ≤3 tarjetas en 100% L5, 100% L10 y 80% L15 (100% L10 en LPF), mientras los rivales de River quedaron en ≤3 tarjetas en 70% L10 y 73% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T22:00:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.12,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -82,7 +1561,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 tarjetas amarillas, 0 rojas (Sández 18', Ovando 90+4' · Rosario Central 0-0 River Plate FT, 2-4 pen.)",
+      "profit_units": 0.67,
+      "profit_loss": 0.67,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_ne_rev_sot_under_5_5",
@@ -114,17 +1598,17 @@
       "confidence": "86%",
       "rationale": "Valor fuerte en Bet365 (@1.73; BE 57.8%): New England Revolution registró ≤5 remates al arco en 100% L5, 90% L10 y 80% L15 en MLS, frente a un Charlotte FC que limitó a sus rivales a ≤5 SOT en 80% L5 y 70% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -164,7 +1648,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "5 remates al arco (17 remates totales · New England Revolution 2-0 Charlotte FC FT)",
+      "profit_units": 0.73,
+      "profit_loss": 0.73,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_tecnico_univ_goals_over_0_5",
@@ -196,17 +1685,17 @@
       "confidence": "90%",
       "rationale": "Simetría goleadora brutal en Bet365 (@1.50; BE 66.7%): Técnico Universitario anotó en 100% L5, 90% L10 y 87% L15, mientras Delfín concedió al menos 1 gol en 100% L5, 100% L10 y 93% L15 (14 de sus últimos 15 partidos!).",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T21:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.11,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -246,7 +1735,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 goles (12 remates, 3 al arco pese a roja rival al 4' · Delfín 1-0 Técnico Universitario FT)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_saint_maximin_sot_0_5",
@@ -278,17 +1772,17 @@
       "confidence": "85%",
       "rationale": "Atacante desequilibrante con alto volumen de disparo (@1.57 Ladbrokes; BE 63.7%): 4/5 L5 (1, 3, 0, 2, 1 SOT), 9/10 L10 (90%, media 1.4 SOT/p y 3.1 remates/p), 15/20 L20 (75%) y 11/15 con Charlotte en MLS (73.3%). Titular 4/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -328,7 +1822,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 remates al arco (3 remates totales: 1 afuera, 2 bloqueados · 90 min · titular LW · NE Revolution 2-0 Charlotte FC)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_ne_rev_cards_under_2_5",
@@ -360,17 +1859,17 @@
       "confidence": "85%",
       "rationale": "Simetría bilateral 80%/80% en Bet365 (@1.50; BE 66.7%): New England recibió ≤2 tarjetas en 80% L10 y 80% L15 en MLS, mientras los rivales de Charlotte quedaron en ≤2 tarjetas en 80% L5, 80% L10 y 80% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.13,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -410,7 +1909,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 tarjeta amarilla, 0 rojas (Mamadou Fofana 86' · New England Revolution 2-0 Charlotte FC FT)",
+      "profit_units": 0.5,
+      "profit_loss": 0.5,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_charlotte_goals_over_0_5",
@@ -442,17 +1946,17 @@
       "confidence": "92%",
       "rationale": "Ancla #1 del Escalón 6 en Bet365 (@1.33; BE 75.2%): Charlotte FC anotó en 100% L5, 100% L10 y 87% L15 en MLS, frente a un New England Revolution que concedió gol en 80% L5, 80% L10 y 87% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.09,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -492,7 +1996,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 goles (13 remates, 4 al arco, 0.82 xG · New England Revolution 2-0 Charlotte FC FT)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_river_corners_over_3_5",
@@ -524,17 +2033,17 @@
       "confidence": "88%",
       "rationale": "Volumen ofensivo sostenido de River (@1.38 BetMGM UK; BE 72.5%): River Plate superó 3.5 córners en 80% L5 y 90% L10 (90% en LPF), frente a un Rosario Central que concedió 4+ córners en 70% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T22:00:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.11,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -574,7 +2083,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "4 córners en 90 min (2 PT + 2 ST; 7 con alargue · Rosario Central 0-0 River Plate FT)",
+      "profit_units": 0.38,
+      "profit_loss": 0.38,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_ne_rev_corners_under_6_5",
@@ -606,17 +2120,17 @@
       "confidence": "86%",
       "rationale": "Línea alta en córners de local (@1.40 BetMGM UK; BE 71.4%): New England quedó en ≤6 córners en 80% L5 y 80% L10 en MLS, y Charlotte FC limitó a sus rivales a ≤6 córners en 100% L5 y 70% L10.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.12,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -656,7 +2170,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "2 córners (1 PT + 1 ST · New England Revolution 2-0 Charlotte FC FT)",
+      "profit_units": 0.4,
+      "profit_loss": 0.4,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_carabobo_goals_over_0_5",
@@ -688,17 +2207,17 @@
       "confidence": "90%",
       "rationale": "Piso goleador local en Bet365 (@1.30; BE 76.9%): Carabobo anotó en 80% L5, 90% L10 y 93% L15 (14 de 15 partidos en Liga FUTVE), frente a un Táchira que recibió gol en 80% L5 y 80% L15.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T21:30:00Z",
       "lineup_status": "EQUIPO_VERIFICADO",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.1,
       "minutes_expected": 90,
       "sample_size": 15,
@@ -738,7 +2257,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 gol (Joshuan Berríos 26' · Carabobo 1-1 Deportivo Táchira FT)",
+      "profit_units": 0.3,
+      "profit_loss": 0.3,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_will_sands_foulswon_0_5",
@@ -770,17 +2294,17 @@
       "confidence": "92%",
       "rationale": "Ancla #2 del Escalón 6 (@1.20 BetMGM UK; BE 83.3%): 5/5 L5 (4, 4, 1, 2, 2 faltas recibidas), 10/10 L10 (100%, media 2.1/p), 17/20 L20 (85%), 35/40 L40 (87.5%) y 43/48 con New England (89.6%). Titular fijo 5/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "ACERTADA",
+      "sports_result": "ACERTADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.08,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -820,7 +2344,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "ACERTADA",
+      "actual_stat": "1 falta recibida (3 entradas, 0.19 xA · 90 min · titular LB · New England Revolution 2-0 Charlotte FC)",
+      "profit_units": 0.2,
+      "profit_loss": 0.2,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261212_saint_maximin_foulswon_0_5",
@@ -852,17 +2381,17 @@
       "confidence": "90%",
       "rationale": "Piso ultra-seguro en MLS (@1.18 BetMGM UK; BE 84.7%): 5/5 L5 (1, 1, 2, 1, 2 faltas recibidas), 9/10 L10 (90%), 17/20 L20 (85%) y 13/15 desde su llegada a Charlotte en MLS (86.7%). Titular 4/5.",
       "elena_decision": "APROBADO",
-      "operational_status": "PENDIENTE",
-      "status": "PENDIENTE",
-      "sports_result": "PENDIENTE",
-      "is_settled": false,
-      "is_finished": false,
-      "category": "proximos",
+      "operational_status": "ACEPTADO",
+      "status": "FALLADA",
+      "sports_result": "FALLADA",
+      "is_settled": true,
+      "is_finished": true,
+      "category": "finalizados",
       "eventDateUtc": "2026-12-12T23:30:00Z",
-      "lineup_status": "XI_PREDICHO",
+      "lineup_status": "CONFIRMADA",
       "shadow_mode": false,
       "is_operative_recommendation": true,
-      "proximity_badge": "Hoy",
+      "proximity_badge": "Finalizado",
       "uncertainty_index": 0.09,
       "minutes_expected": 84,
       "sample_size": 40,
@@ -902,7 +2431,12 @@
           "confidenceScore": 0.88,
           "recommendation": "FAVORABLE"
         }
-      }
+      },
+      "result": "FALLADA",
+      "actual_stat": "0 faltas recibidas (3 remates · 90 min · titular LW · New England Revolution 2-0 Charlotte FC)",
+      "profit_units": -1,
+      "profit_loss": -1,
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "pick_20261211_soufiane_el_faouzi_foulswon_0_5",
@@ -28300,23 +29834,23 @@
     }
   ],
   "summary_metrics": {
-    "total_picks": 301,
-    "approved_count": 247,
-    "pending_count": 2,
+    "total_picks": 364,
+    "approved_count": 310,
+    "pending_count": 17,
     "expired_count": 0,
-    "settled_count": 280,
+    "settled_count": 328,
     "rejected_count": 0,
-    "avg_odds": 1.62,
+    "avg_odds": 1.52,
     "avg_hit_rate_l5": "88.1%",
-    "avg_edge_pct": "10.2%",
-    "today_count": 22,
-    "lineups_confirmed_today": 19,
+    "avg_edge_pct": "10.7%",
+    "today_count": 17,
+    "lineups_confirmed_today": 17,
     "tomorrow_count": 0
   },
-  "total_analyzed": 180,
+  "total_analyzed": 62,
   "shadow_mode": true,
   "is_operative_recommendation": false,
-  "updated_at": "2026-12-09T22:28:53.066Z",
+  "updated_at": "2026-12-15T01:50:20.598Z",
   "research_center": [
     {
       "id": "cand_1795110774831_w9sj8j",
@@ -37235,91 +38769,233 @@
       }
     }
   ],
-  "last_settled_at": "2026-12-09T22:28:53.066Z",
+  "last_settled_at": "2026-12-15T01:50:20.598Z",
   "parlays": [
+    {
+      "id": "parlay-conservadora-20261214",
+      "name": "Combinada Conservadora Europa Equipos (14-12)",
+      "type": "Conservadora",
+      "confidence": "❌ FALLADA (-1.00 U) · 2 Acertadas · 1 Fallada",
+      "target_odds": 2.49,
+      "suggested_stake": "1.5%",
+      "legs": [
+        {
+          "match": "Karpaty Lviv vs FC Kryvbas Kryvyi Rih (Ukrainian Premier League · 13:00 ART)",
+          "selection": "✅ Karpaty Lviv — 2 goles (Karpaty 2-2 Kryvbas)",
+          "odds": 1.53
+        },
+        {
+          "match": "NK Lokomotiva Zagreb vs GNK Dinamo Zagreb (HNL · 14:00 ART)",
+          "selection": "❌ GNK Dinamo Zagreb — 4 goles (Lokomotiva 0-4 Dinamo Zagreb)",
+          "odds": 1.3
+        },
+        {
+          "match": "Hull City vs Tottenham Hotspur (Premier League · 17:00 ART)",
+          "selection": "✅ Tottenham Hotspur — 0 goles (Hull City 2-0 Tottenham)",
+          "odds": 1.25
+        }
+      ],
+      "rationale": "Trío 100% independiente de mercados de equipo (UPL, HNL y Premier League) con 0 riesgo de rotación individual y simetrías defensivas de 90–100%. Cuota combinada @2.49 en Bet365.",
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "parlay-conservadora-jugadores-20261214",
+      "name": "Combinada Conservadora Titulares Top 5 (14-12)",
+      "type": "Conservadora",
+      "confidence": "✅ GANADA (+1.14 U) · 3/3 Acertadas",
+      "target_odds": 2.14,
+      "suggested_stake": "1.5%",
+      "legs": [
+        {
+          "match": "Atalanta vs Genoa (Serie A · 14:30 ART)",
+          "selection": "✅ Charles De Ketelaere — 2 remates totales (Atalanta 3-0 Genoa)",
+          "odds": 1.5
+        },
+        {
+          "match": "Juventus vs Monza (Serie A · 16:45 ART)",
+          "selection": "✅ Gleison Bremer — 3 entradas (Juventus 1-2 Monza)",
+          "odds": 1.22
+        },
+        {
+          "match": "Hull City vs Tottenham Hotspur (Premier League · 17:00 ART)",
+          "selection": "✅ Pedro Porro — 3 entradas (Hull City 2-0 Tottenham)",
+          "odds": 1.17
+        }
+      ],
+      "rationale": "Trío independiente de titulares verificados con checkBet en Serie A y Premier League, los 3 protegidos por Bet365 Super Sub. Cuota combinada @2.14.",
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 1.14,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "parlay-valor-top5-20261214",
+      "name": "Combinada Valor Jugadores Top 5 Europa (14-12)",
+      "type": "Valor",
+      "confidence": "✅ GANADA (+1.80 U · Cuota efectiva @2.80 tras VOID Belloumi) · 2 Acertadas · 1 Anulada",
+      "target_odds": 3.81,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Atalanta vs Genoa (Serie A · 14:30 ART)",
+          "selection": "✅ Johan Vásquez — 2 remates totales (Atalanta 3-0 Genoa)",
+          "odds": 1.73
+        },
+        {
+          "match": "Juventus vs Monza (Serie A · 16:45 ART)",
+          "selection": "✅ Teun Koopmeiners — 4 entradas (Juventus 1-2 Monza)",
+          "odds": 1.62
+        },
+        {
+          "match": "Hull City vs Tottenham Hotspur (Premier League · 17:00 ART)",
+          "selection": "🚫 Mohamed Belloumi — Anulada (No titular · ingresó 22 min desde el banco)",
+          "odds": 1.36
+        }
+      ],
+      "rationale": "Tres props de jugadores con fuerte ventaja estadística y cobertura Bet365 Super Sub en 3 partidos independientes de Serie A y Premier League. Cuota combinada @3.81.",
+      "status": "GANADA",
+      "result": "GANADA",
+      "profit_units": 1.8,
+      "effective_odds": 2.8,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
+    {
+      "id": "parlay-valor-simetria-20261214",
+      "name": "Combinada Valor Simetría Córners + Remates (14-12)",
+      "type": "Valor",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Anulada · 2 Falladas",
+      "target_odds": 5.78,
+      "suggested_stake": "0.5%",
+      "legs": [
+        {
+          "match": "FC Zlín vs Viktoria Plzeň (Czech First League · 13:00 ART)",
+          "selection": "🚫 Viktoria Plzeň — Anulada (Partido postergado)",
+          "odds": 1.67
+        },
+        {
+          "match": "Espanyol vs Celta Vigo (LaLiga · 17:00 ART)",
+          "selection": "❌ Espanyol — 11 córners (Espanyol 1-1 Celta Vigo)",
+          "odds": 1.73
+        },
+        {
+          "match": "Juventus vs Monza (Serie A · 16:45 ART)",
+          "selection": "❌ Monza — 5 remates totales (Juventus 1-2 Monza)",
+          "odds": 2
+        }
+      ],
+      "rationale": "Combinada de alto valor (+21% a +34% EV por pierna) 100% sobre mercados de equipo independientes en República Checa, España e Italia. Cuota combinada @5.78 en Bet365.",
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "profit_units": -1,
+      "settled_at": "2026-12-18T23:22:07.975Z"
+    },
     {
       "id": "parlay-conservadora-20261212",
       "name": "Combinada Conservadora Noche América (12-12)",
       "type": "Conservadora",
-      "confidence": "87% (3/3 Independientes)",
+      "confidence": "❌ FALLADA (-1.00 U) · 2 Acertadas · 1 Fallada",
       "target_odds": 2.25,
       "suggested_stake": "1.5%",
       "legs": [
         {
           "match": "Carabobo vs Deportivo Táchira (Liga FUTVE · 18:30 ART)",
-          "selection": "Carabobo — Más de 0.5 Goles de equipo (90% L10 · 93% L15)",
-          "odds": 1.3
+          "selection": "Carabobo — 1 gol (Joshuan Berríos 26' · Carabobo 1-1 Dep. Táchira)",
+          "odds": 1.3,
+          "status": "WON",
+          "actualStat": "1 gol (Joshuan Berríos 26' · Carabobo 1-1 Deportivo Táchira FT)"
         },
         {
           "match": "Rosario Central vs River Plate (Liga Profesional de Fútbol · 19:00 ART)",
-          "selection": "River Plate — Más de 2.5 Córners de equipo (90% L10 · 87% L15)",
-          "odds": 1.3
+          "selection": "River Plate — 4 córners en 90 min / 7 AET (Rosario Central 0-0 River Plate)",
+          "odds": 1.3,
+          "status": "WON",
+          "actualStat": "4 córners en 90 min (2 PT + 2 ST; 7 con alargue · Rosario Central 0-0 River Plate FT)"
         },
         {
           "match": "New England Revolution vs Charlotte FC (MLS · 20:30 ART)",
-          "selection": "Charlotte FC — Más de 0.5 Goles de equipo (100% L5/L10 · 87% L15)",
-          "odds": 1.33
+          "selection": "Charlotte FC — 0 goles (New England Revolution 2-0 Charlotte FC)",
+          "odds": 1.33,
+          "status": "LOST",
+          "actualStat": "0 goles (13 remates, 4 al arco · New England Revolution 2-0 Charlotte FC FT)"
         }
       ],
       "rationale": "Trío 100% independiente de 3 ligas americanas esta noche (18:30, 19:00 y 20:30 ART) sin riesgo de rotación de jugadores. Cuota combinada @2.25.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "parlay-valor-america-20261212",
       "name": "Combinada Valor Noche América Bet365 (12-12)",
       "type": "Valor",
-      "confidence": "78% (3 Mercados Top EV · Bet365)",
+      "confidence": "❌ FALLADA (-1.00 U) · 2 Acertadas · 1 Fallada",
       "target_odds": 4.33,
       "suggested_stake": "0.75%",
       "legs": [
         {
           "match": "Delfín vs Técnico Universitario (LigaPro Serie A · 18:30 ART)",
-          "selection": "Técnico Universitario — Más de 0.5 Goles de equipo (100% L5 · Rival 100% L10)",
-          "odds": 1.5
+          "selection": "Técnico Universitario — 0 goles (Delfín 1-0 Técnico Universitario)",
+          "odds": 1.5,
+          "status": "LOST",
+          "actualStat": "0 goles (12 remates, 3 al arco pese a roja rival al 4' · Delfín 1-0 Técnico Universitario FT)"
         },
         {
           "match": "Rosario Central vs River Plate (Liga Profesional de Fútbol · 19:00 ART)",
-          "selection": "Rosario Central — Menos de 3.5 Tarjetas de equipo (100% L5/L10)",
-          "odds": 1.67
+          "selection": "Rosario Central — 2 tarjetas amarillas (Rosario Central 0-0 River Plate)",
+          "odds": 1.67,
+          "status": "WON",
+          "actualStat": "2 tarjetas amarillas, 0 rojas (Sández 18', Ovando 90+4' · Rosario Central 0-0 River Plate FT)"
         },
         {
           "match": "New England Revolution vs Charlotte FC (MLS · 20:30 ART)",
-          "selection": "New England Revolution — Menos de 5.5 Remates al arco (100% L5 · 90% L10)",
-          "odds": 1.73
+          "selection": "New England Revolution — 5 remates al arco (NE Revolution 2-0 Charlotte FC)",
+          "odds": 1.73,
+          "status": "WON",
+          "actualStat": "5 remates al arco (17 remates · New England Revolution 2-0 Charlotte FC FT)"
         }
       ],
       "rationale": "Los 3 mercados de mayor EV estructural de esta noche (+26% a +32% EV), todos disponibles en Bet365 y en 3 cruces independientes. Cuota combinada @4.33.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "parlay-mix-jugadores-goles-20261212",
       "name": "Combinada Valor Jugadores + Córners (12-12)",
       "type": "Valor",
-      "confidence": "79% (3 Cruces Independientes)",
+      "confidence": "❌ FALLADA (-1.00 U) · 1 Acertada · 2 Falladas",
       "target_odds": 3.25,
       "suggested_stake": "0.75%",
       "legs": [
         {
           "match": "Delfín vs Técnico Universitario (LigaPro Serie A · 18:30 ART)",
-          "selection": "Técnico Universitario — Más de 0.5 Goles de equipo (90% L10 · Rival 100% L10)",
-          "odds": 1.5
+          "selection": "Técnico Universitario — 0 goles (Delfín 1-0 Técnico Universitario)",
+          "odds": 1.5,
+          "status": "LOST",
+          "actualStat": "0 goles (Delfín 1-0 Técnico Universitario FT)"
         },
         {
           "match": "Rosario Central vs River Plate (Liga Profesional de Fútbol · 19:00 ART)",
-          "selection": "River Plate — Más de 3.5 Córners de equipo (90% L10 LPF)",
-          "odds": 1.38
+          "selection": "River Plate — 4 córners en 90 min / 7 AET (Rosario Central 0-0 River Plate)",
+          "odds": 1.38,
+          "status": "WON",
+          "actualStat": "4 córners en 90 min (2 PT + 2 ST; 7 con alargue · Rosario Central 0-0 River Plate FT)"
         },
         {
           "match": "New England Revolution vs Charlotte FC (MLS · 20:30 ART)",
-          "selection": "Allan Saint-Maximin — Más de 0.5 Remates al arco (9/10 L10 · 73.3% MLS)",
-          "odds": 1.57
+          "selection": "Allan Saint-Maximin — 0 remates al arco (3 remates · 90 min · NE Revolution 2-0 Charlotte FC)",
+          "odds": 1.57,
+          "status": "LOST",
+          "actualStat": "0 remates al arco (3 remates, 90 min · titular LW · New England Revolution 2-0 Charlotte FC)"
         }
       ],
       "rationale": "Combinada mixta independiente recorriendo Ecuador, Argentina y MLS con un cierre de alto volumen de Saint-Maximin. Cuota combinada @3.25.",
-      "status": "PENDIENTE",
-      "result": "PENDIENTE"
+      "status": "PERDIDA",
+      "result": "PERDIDA",
+      "settled_at": "2026-12-15T01:50:20.598Z"
     },
     {
       "id": "parlay-conservadora-20261211",
@@ -38061,17 +39737,19 @@
       "status": "PERDIDA"
     }
   ],
-  "date": "2026-12-12",
-  "bookmaker": "bet365",
-  "generated_at": "2026-12-12T20:25:48.059Z",
-  "last_updated_art": "2026-12-12 17:32 hs (ART)",
+  "date": "2026-12-14",
+  "bookmaker": "Bet365",
+  "generated_at": "2026-12-18T23:22:07.975Z",
+  "last_updated_art": "2026-12-18 20:25 hs (ART)",
   "summary": {
-    "total_picks": 347,
+    "total_picks": 364,
     "dec10_picks": 18,
     "dec10_parlays": 4,
     "dec11_picks": 17,
     "dec11_parlays": 4,
     "dec12_picks": 11,
-    "dec12_parlays": 3
+    "dec12_parlays": 3,
+    "dec14_picks": 17,
+    "dec14_parlays": 4
   }
 }

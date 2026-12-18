@@ -1,89 +1,97 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-12T20:22:26.444Z",
+  "updated_at": "2026-12-18T23:22:07.975Z",
   "summary": {
-    "total_bets": 297,
-    "settled_bets": 260,
-    "won_bets": 176,
-    "lost_bets": 84,
-    "void_bets": 37,
+    "total_bets": 325,
+    "settled_bets": 285,
+    "won_bets": 193,
+    "lost_bets": 92,
+    "void_bets": 40,
     "pending_bets": 0,
     "win_rate_pct": 67.7,
-    "total_staked_units": 260,
-    "net_profit_units": 21.69,
-    "roi_pct": 8.3,
+    "total_staked_units": 285,
+    "net_profit_units": 21.35,
+    "roi_pct": 7.5,
     "by_market": {
-      "Faltas recibidas": {
-        "total": 11,
-        "won": 8,
-        "lost": 2,
-        "void": 1,
-        "win_rate": "80.0%",
-        "profit": "+2.14U"
+      "Remates de equipo": {
+        "total": 10,
+        "won": 4,
+        "lost": 6,
+        "void": 0,
+        "win_rate": "40.0%",
+        "profit": "-2.73U"
+      },
+      "Córners de equipo": {
+        "total": 52,
+        "won": 30,
+        "lost": 20,
+        "void": 2,
+        "win_rate": "60.0%",
+        "profit": "-2.25U"
+      },
+      "Goles de equipo": {
+        "total": 39,
+        "won": 25,
+        "lost": 14,
+        "void": 0,
+        "win_rate": "64.1%",
+        "profit": "-0.19U"
+      },
+      "Remates al arco de equipo": {
+        "total": 29,
+        "won": 19,
+        "lost": 10,
+        "void": 0,
+        "win_rate": "65.5%",
+        "profit": "+3.10U"
       },
       "Entradas (Tackles)": {
-        "total": 17,
-        "won": 11,
+        "total": 20,
+        "won": 14,
         "lost": 1,
         "void": 5,
-        "win_rate": "91.7%",
-        "profit": "+4.71U"
+        "win_rate": "93.3%",
+        "profit": "+5.72U"
+      },
+      "Remates totales": {
+        "total": 77,
+        "won": 45,
+        "lost": 16,
+        "void": 16,
+        "win_rate": "73.8%",
+        "profit": "+12.73U"
       },
       "Faltas cometidas": {
-        "total": 22,
+        "total": 23,
         "won": 11,
         "lost": 7,
-        "void": 4,
+        "void": 5,
         "win_rate": "61.1%",
         "profit": "+0.49U"
       },
-      "Remates totales": {
-        "total": 74,
-        "won": 43,
-        "lost": 16,
-        "void": 15,
-        "win_rate": "72.9%",
-        "profit": "+11.50U"
-      },
-      "Remates al arco": {
-        "total": 30,
-        "won": 15,
-        "lost": 7,
-        "void": 8,
-        "win_rate": "68.2%",
-        "profit": "+1.09U"
-      },
-      "Goles de equipo": {
-        "total": 32,
-        "won": 21,
-        "lost": 11,
-        "void": 0,
-        "win_rate": "65.6%",
-        "profit": "+1.33U"
-      },
-      "Córners de equipo": {
-        "total": 47,
-        "won": 28,
-        "lost": 18,
+      "Faltas recibidas": {
+        "total": 14,
+        "won": 10,
+        "lost": 3,
         "void": 1,
-        "win_rate": "60.9%",
-        "profit": "-1.03U"
-      },
-      "Remates al arco de equipo": {
-        "total": 27,
-        "won": 17,
-        "lost": 10,
-        "void": 0,
-        "win_rate": "63.0%",
-        "profit": "+1.64U"
+        "win_rate": "76.9%",
+        "profit": "+1.67U"
       },
       "Tarjetas de equipo": {
-        "total": 7,
-        "won": 5,
+        "total": 9,
+        "won": 7,
         "lost": 2,
         "void": 0,
-        "win_rate": "71.4%",
-        "profit": "+1.16U"
+        "win_rate": "77.8%",
+        "profit": "+2.33U"
+      },
+      "Remates al arco": {
+        "total": 31,
+        "won": 15,
+        "lost": 8,
+        "void": 8,
+        "win_rate": "65.2%",
+        "profit": "+0.09U"
       },
       "Gol o Asistencia": {
         "total": 2,
@@ -100,14 +108,6 @@
         "void": 2,
         "win_rate": "71.4%",
         "profit": "+1.44U"
-      },
-      "Remates de equipo": {
-        "total": 9,
-        "won": 4,
-        "lost": 5,
-        "void": 0,
-        "win_rate": "44.4%",
-        "profit": "-1.73U"
       },
       "Doble Oportunidad": {
         "total": 7,
