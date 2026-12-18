@@ -1,7 +1,1483 @@
 {
-  "last_updated": "2026-12-18T23:22:07.975Z",
+  "last_updated": "2026-12-18T23:35:15.976Z",
   "platform": "DaradorBET",
   "top_picks": [
+    {
+      "id": "pick_20261219_benat_turrientes_shots_0_5",
+      "matchId": "barcelona-v-real-sociedad.027v6oq",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Barcelona vs Real Sociedad",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Sociedad",
+      "opponent": "Barcelona",
+      "player": "Beñat Turrientes (Barcelona vs Real Sociedad)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.85,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "72.5% (29/40 L40 · 90% L20)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.7,
+      "real_prob": 72,
+      "implied_prob": 54.1,
+      "edge_pct": 17.9,
+      "ev_pct": "+33.2%",
+      "fair_odds": 1.39,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Top EV de jugador del sábado (@1.85 BetMGM UK / @1.67 Bet365; BE 54.1%): 5/5 L5 (1, 3, 1, 3, 2 remates), 10/10 L10 (100%, media 1.7/p), 18/20 L20 (90%), 29/40 L40 (72.5%), 50/73 con Real Sociedad (68.5%), 30/48 visitante (62.5%) y 34/55 en LaLiga (61.8%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 54.1% implícito en TODOS los horizontes: L10 (100%), L20 (90%), L40 (72.5%), club (68.5%), visitante (62.5%) y LaLiga (61.8%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Beñat Turrientes registró al menos 1 disparo en 10 titularidades consecutivas (media 1.70 rem/p) y en 18 de sus últimas 20.",
+          "confidenceScore": 0.72,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Real Sociedad supera 2.5 SOT en 90% L10 y llega desde segunda línea contra la línea adelantada de Barcelona.",
+          "confidenceScore": 0.74,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga sábado noche (17:00 ART): el precio @1.85 descuenta en exceso la visita al Camp Nou/Montjuïc.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.85 (BetMGM UK). Probabilidad proyectada 72.0% vs 54.1% implícita → Cuota justa 1.39 · Edge +17.9% · EV +33.2%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_younes_ebnoutalib_sot_0_5",
+      "matchId": "bayer-04-leverkusen-v-eintracht-frankfur.0sjlahg",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
+      "time": "11:30 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "11:30 hs (ART)",
+      "team": "Eintracht Frankfurt",
+      "opponent": "Bayer 04 Leverkusen",
+      "player": "Younes Ebnoutalib (Bayer 04 Leverkusen vs Eintracht Frankfurt)",
+      "market": "Remates al arco",
+      "line": "Más de 0.5",
+      "odds": 1.62,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "85.7% (12/14 Frankfurt · 85% L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.4,
+      "real_prob": 79,
+      "implied_prob": 61.7,
+      "edge_pct": 17.3,
+      "ev_pct": "+28.0%",
+      "fair_odds": 1.27,
+      "safety_score": 89,
+      "confidence": "89%",
+      "rationale": "Gema de Bet365 en Bundesliga (@1.62; BE 61.9%): titular fijo 5/5, 9/10 L10 (90%, media 1.4 SOT/p), 17/20 L20 (85%), 24/29 histórico (82.8%), 12/14 en Frankfurt (85.7%), 12/16 visitante (75%) y 10/12 en Bundesliga (83.3%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T14:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Edge masivo (+17.1 pp) en Bet365 (@1.62): todos los splits superan 75% (85.7% Frankfurt, 83.3% Bundesliga). Titular 5/5 sin alertas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Younes Ebnoutalib puso al menos 1 remate al arco en 12 de sus 14 titularidades con Eintracht Frankfurt.",
+          "confidenceScore": 0.79,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Leverkusen vs Frankfurt es un duelo alemán tradicionalmente abierto con ataques rápidos y volumen de remates.",
+          "confidenceScore": 0.81,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Bundesliga (11:30 ART): BayArena, cruce directo de zona alta con ritmo vertical.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco Más de 0.5 @ 1.62 (Bet365). Probabilidad proyectada 79.0% vs 61.7% implícita → Cuota justa 1.27 · Edge +17.3% · EV +28.0%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 partidos recientes y en XI predicho. Validar T-60 a las 10:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_victor_torp_shots_0_5",
+      "matchId": "bournemouth-v-coventry-city.18ijhm2",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Bournemouth vs Coventry City",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Coventry City",
+      "opponent": "Bournemouth",
+      "player": "Victor Torp (Bournemouth vs Coventry City)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.4,
+      "bookmaker": "William Hill",
+      "hit_rate_l15": "85% (34/40 L40 · 100% PL)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.2,
+      "real_prob": 85,
+      "implied_prob": 71.4,
+      "edge_pct": 13.6,
+      "ev_pct": "+19.0%",
+      "fair_odds": 1.18,
+      "safety_score": 91,
+      "confidence": "90%",
+      "rationale": "Piso sobresaliente en Premier League (@1.40 William Hill / @1.30 Bet365; BE 71.4%): 5/5 L5 (2, 2, 3, 1, 3 remates), 10/10 L10 (100%, media 2.2/p), 17/20 L20 (85%), 34/40 L40 (85%), 57/70 en Coventry (81.4%), 41/52 visitante (78.8%) y 6/6 en Premier League (100%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 71.4% implícito en todos los cortes: L10 (100%), L40 (85%), club (81.4%), visitante (78.8%) y Premier League (100%)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Victor Torp promedia 2.20 remates por partido en L10 con pegada exterior y ejecuciones a balón parado.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Bournemouth juega con ritmo alto en casa y concede disparos desde la frontal del área.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): Vitality Stadium, cruce con espacios en transición.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.40 (William Hill). Probabilidad proyectada 85.0% vs 71.4% implícita → Cuota justa 1.18 · Edge +13.6% · EV +19.0%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 11:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_santiago_castaneda_foulswon_0_5",
+      "matchId": "fc-augsburg-v-sc-paderborn-07.01lk4g4",
+      "league": "Bundesliga",
+      "league_badge": "🇩🇪 Bundesliga",
+      "match": "FC Augsburg vs SC Paderborn 07",
+      "time": "11:30 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "11:30 hs (ART)",
+      "team": "SC Paderborn 07",
+      "opponent": "FC Augsburg",
+      "player": "Santiago Castañeda (FC Augsburg vs SC Paderborn 07)",
+      "market": "Faltas recibidas",
+      "line": "Más de 0.5",
+      "odds": 1.4,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "86.7% (13/15 Bundesliga · 90% L20)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.9,
+      "real_prob": 83,
+      "implied_prob": 71.4,
+      "edge_pct": 11.6,
+      "ev_pct": "+16.2%",
+      "fair_odds": 1.2,
+      "safety_score": 88,
+      "confidence": "88%",
+      "rationale": "Titular indiscutido 5/5 en Bet365 (@1.40; BE 71.4%): 5/5 L5 (1, 2, 1, 2, 2 faltas recibidas), 9/10 L10 (90%, media 1.9/p), 18/20 L20 (90%), 30/40 L40 (75%) y 13/15 en Bundesliga (86.7%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T14:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.11,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "90% L10/L20 y 86.7% en Bundesliga (13/15) frente a 71.4% implícito en Bet365 (@1.40). Titular 5/5."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Santiago Castañeda recibió al menos 1 falta en 18 de sus últimas 20 titularidades (media 1.9/p en L10).",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Augsburg presiona físico en casa (Fellhauer 9/10 L10 cometiendo falta), generando cortes sobre el pivote rival.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Bundesliga (11:30 ART): WWK Arena, duelo intenso de mitad de tabla.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 0.5 @ 1.40 (Bet365). Probabilidad proyectada 83.0% vs 71.4% implícita → Cuota justa 1.20 · Edge +11.6% · EV +16.2%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y en XI predicho. Validar T-60 a las 10:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_elliot_anderson_foulswon_1_5",
+      "matchId": "manchester-city-v-hull-city.0chqpsi",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Manchester City vs Hull City",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Manchester City",
+      "opponent": "Hull City",
+      "player": "Elliot Anderson (Manchester City vs Hull City)",
+      "market": "Faltas recibidas",
+      "line": "Más de 1.5",
+      "odds": 1.44,
+      "bookmaker": "William Hill",
+      "hit_rate_l15": "80% (16/20 en Man City)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.1,
+      "real_prob": 80,
+      "implied_prob": 69.4,
+      "edge_pct": 10.6,
+      "ev_pct": "+15.2%",
+      "fair_odds": 1.25,
+      "safety_score": 87,
+      "confidence": "87%",
+      "rationale": "Imán de faltas en Manchester City (@1.44 William Hill / @1.33 Bet365; BE 69.4%): 5/5 L5 con exactamente 2 faltas recibidas en cada juego, 9/10 L10 (90%, media 2.1/p) y 16/20 desde su llegada al City (80%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 90% L10 y 80% en sus 20 titularidades con Manchester City frente a 69.4% implícito. Sin alertas."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Elliot Anderson recibió 2+ faltas en 16 de 20 titularidades con el City y 1+ falta en 20/20 (100%).",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hull City defiende en bloque muy bajo (14 faltas cometidas vs Tottenham) y recurre a cortes tácticos ante la posesión del City.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): Etihad Stadium, dominio prolongado de balón local.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas recibidas Más de 1.5 @ 1.44 (William Hill). Probabilidad proyectada 80.0% vs 69.4% implícita → Cuota justa 1.25 · Edge +10.6% · EV +15.2%.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 4/5 titularidades recientes y en XI predicho. Validar T-60 a las 11:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_david_affengruber_fouls_0_5",
+      "matchId": "leeds-united-v-fulham.13zaxv7",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Leeds United vs Fulham",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Fulham",
+      "opponent": "Leeds United",
+      "player": "David Affengruber (Leeds United vs Fulham)",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.4,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "83.3% (10/12 Fulham y PL)",
+      "hit_rate_l10": "90% (9/10)",
+      "hit_rate_l5": "80% (4/5)",
+      "avg_per_game": 1.8,
+      "real_prob": 80,
+      "implied_prob": 71.4,
+      "edge_pct": 8.6,
+      "ev_pct": "+12.0%",
+      "fair_odds": 1.25,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Central físico titular fijo 5/5 (@1.40 Paddy Power; BE 71.4%): 9/10 L10 (90%, media 1.8 faltas/p), 15/20 L20 (75%) y 10/12 desde su llegada a Fulham y en Premier League (83.3%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "90% L10 y 83.3% en Fulham/Premier League frente a 71.4% implícito. Titular indiscutido 5/5."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "David Affengruber promedia 1.8 faltas por titularidad en L10 con picos de 3 infracciones en partidos físicos.",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Leeds ataca vertical en Elland Road con ritmo intenso (Bogle 9/10 L10 recibiendo falta).",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): Elland Road, ambiente intenso y duelos físicos constantes.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 0.5 @ 1.40 (Paddy Power). Probabilidad proyectada 80.0% vs 71.4% implícita → Cuota justa 1.25 · Edge +8.6% · EV +12.0%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 5/5 recientes y en XI predicho. Validar T-60 a las 11:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_nico_paz_shots_1_5",
+      "matchId": "milan-v-como.0mxxein",
+      "league": "Serie A",
+      "league_badge": "🇮🇹 Serie A",
+      "match": "Milan vs Como",
+      "time": "14:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "14:00 hs (ART)",
+      "team": "Como",
+      "opponent": "Milan",
+      "player": "Nico Paz (Milan vs Como)",
+      "market": "Remates totales",
+      "line": "Más de 1.5",
+      "odds": 1.2,
+      "bookmaker": "Coral",
+      "hit_rate_l15": "95% (38/40 L40 · 93% Como)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 3.8,
+      "real_prob": 93,
+      "implied_prob": 83.3,
+      "edge_pct": 9.7,
+      "ev_pct": "+11.6%",
+      "fair_odds": 1.08,
+      "safety_score": 97,
+      "confidence": "95%",
+      "rationale": "Ancla #1 del Escalón 7 (Reto Escalera · @1.20 Coral; BE 83.3%): 5/5 L5 (3, 2, 2, 5, 7 remates), 10/10 L10 (100%, media 3.8 rem/p!!), 19/20 L20 (95%), 38/40 L40 (95%), 80/86 con Como (93%), 44/49 visitante (89.8%) y 70/76 en Serie A (92.1%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T17:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.06,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "El piso más consistente de toda Europa: 95% L40, 93% en Como y 92.1% en Serie A con media de 3.8 remates/p frente a 83.3% implícito."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Nico Paz remata casi 4 veces por partido (3.80 L10) y cubrió 2+ tiros en 80 de 86 titularidades con Como.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Como gira ofensivamente alrededor de Nico Paz, encargado de tiros libres y remates desde la frontal incluso en San Siro.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Serie A (14:00 ART): San Siro, escaparate top donde Nico Paz mantiene volumen intacto fuera de casa (89.8%).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 1.5 @ 1.20 (Coral). Probabilidad proyectada 93.0% vs 83.3% implícita → Cuota justa 1.08 · Edge +9.7% · EV +11.6%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 13:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_mikel_oyarzabal_shots_0_5",
+      "matchId": "barcelona-v-real-sociedad.027v6oq",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Barcelona vs Real Sociedad",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Sociedad",
+      "opponent": "Barcelona",
+      "player": "Mikel Oyarzabal (Barcelona vs Real Sociedad)",
+      "market": "Remates totales",
+      "line": "Más de 0.5",
+      "odds": 1.25,
+      "bookmaker": "Paddy Power",
+      "hit_rate_l15": "90% (36/40 L40 · 84% LaLiga)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.7,
+      "real_prob": 89,
+      "implied_prob": 80,
+      "edge_pct": 9,
+      "ev_pct": "+11.3%",
+      "fair_odds": 1.12,
+      "safety_score": 95,
+      "confidence": "93%",
+      "rationale": "Ancla #3 del Escalón 7 (@1.25 Paddy Power / @1.22 Bet365; BE 80.0%): 5/5 L5 (3, 3, 4, 2, 3 remates), 10/10 L10 (100%, media 2.7/p), 18/20 L20 (90%), 36/40 L40 (90%), 41/51 visitante (80.4%) y 63/75 en LaLiga (84%). Titular 4/5.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T20:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.08,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Supera el 80% implícito en todos los cortes: L10 (100%), L20 (90%), L40 (90%), visitante (80.4%) y LaLiga (84%). Disponible en Bet365 (@1.22)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Mikel Oyarzabal acumula 15 remates en sus últimos 5 partidos (media 3.0/p) y acertó en 36/40 titularidades L40.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Capitán, ejecutor de penales y referencia ofensiva de Real Sociedad ante la defensa adelantada de Barcelona.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga (17:00 ART): excelente pata para combinar en Bet365 con Jhon Solís (@1.20 × @1.22 = @1.46).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates totales Más de 0.5 @ 1.25 (Paddy Power). Probabilidad proyectada 89.0% vs 80.0% implícita → Cuota justa 1.12 · Edge +9.0% · EV +11.3%.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, 4/5 titularidades recientes y en XI predicho. Validar T-60 a las 16:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_jhon_solis_tackles_0_5",
+      "matchId": "birmingham-city-v-west-ham-united.0sq8svz",
+      "league": "Championship",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Championship",
+      "match": "Birmingham City vs West Ham United",
+      "time": "09:30 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "09:30 hs (ART)",
+      "team": "Birmingham City",
+      "opponent": "West Ham United",
+      "player": "Jhon Solís (Birmingham City vs West Ham United)",
+      "market": "Entradas (Tackles)",
+      "line": "Más de 0.5",
+      "odds": 1.2,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "93.9% (31/33 Birmingham · 90% L40)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 1.5,
+      "real_prob": 92,
+      "implied_prob": 83.3,
+      "edge_pct": 8.7,
+      "ev_pct": "+10.4%",
+      "fair_odds": 1.09,
+      "safety_score": 96,
+      "confidence": "94%",
+      "rationale": "Ancla #2 del Escalón 7 en Bet365 (@1.20; BE 83.3%): 5/5 L5 (5, 1, 1, 1, 1 entradas), 10/10 L10 (100%), 19/20 L20 (95%), 36/40 L40 (90%), 31/33 en Birmingham (93.9%), 25/28 local (89.3%) y 28/30 en Championship (93.3%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T12:30:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.07,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "93.9% en Birmingham, 93.3% en Championship y 95% L20 frente a 83.3% implícito en Bet365 (@1.20)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Jhon Solís registró al menos 1 entrada en 31 de 33 titularidades con Birmingham (y 5 entradas en su último partido).",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Enfrenta a West Ham en duelo intenso de primer turno en Championship con alta disputa en el centro del campo.",
+          "confidenceScore": 0.94,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Championship (09:30 ART): St. Andrew’s, excelente apertura matutina para doble de Escalón 7.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Entradas (Tackles) Más de 0.5 @ 1.20 (Bet365). Probabilidad proyectada 92.0% vs 83.3% implícita → Cuota justa 1.09 · Edge +8.7% · EV +10.4%.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 08:30 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_jayden_bogle_fouls_0_5",
+      "matchId": "leeds-united-v-fulham.13zaxv7",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Leeds United vs Fulham",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Leeds United",
+      "opponent": "Fulham",
+      "player": "Jayden Bogle (Leeds United vs Fulham)",
+      "market": "Faltas cometidas",
+      "line": "Más de 0.5",
+      "odds": 1.25,
+      "bookmaker": "BetVictor",
+      "hit_rate_l15": "87.5% (35/40 L40 · 95% L20)",
+      "hit_rate_l10": "100% (10/10)",
+      "hit_rate_l5": "100% (5/5)",
+      "avg_per_game": 2.1,
+      "real_prob": 87,
+      "implied_prob": 80,
+      "edge_pct": 7,
+      "ev_pct": "+8.7%",
+      "fair_odds": 1.15,
+      "safety_score": 92,
+      "confidence": "90%",
+      "rationale": "Racha implacable de faltas en Premier League (@1.25 BetVictor / @1.22 Bet365; BE 80.0%): 5/5 L5 (2, 3, 2, 4, 3 faltas!!), 10/10 L10 (100%, media 2.1/p), 19/20 L20 (95%), 35/40 L40 (87.5%) y 74/92 en Leeds (80.4%).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "XI_PREDICHO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 84,
+      "sample_size": 40,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "10/10 L10 con media de 2.1 faltas/p (14 faltas en los últimos 5 juegos) y 95% L20 frente a 80% implícito."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Jayden Bogle cometió al menos 2 faltas en sus últimos 5 partidos seguidos y al menos 1 en 19 de 20.",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Fulham ataca con extremos veloces obligando al lateral derecho de Leeds a cortes constantes en repliegue.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): Elland Road, cruce físico de alto ritmo.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Faltas cometidas Más de 0.5 @ 1.25 (BetVictor). Probabilidad proyectada 87.0% vs 80.0% implícita → Cuota justa 1.15 · Edge +7.0% · EV +8.7%.",
+          "confidenceScore": 0.84,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Apto físicamente, titular en 4/5 recientes y en XI predicho. Validar T-60 a las 11:00 ART.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_fulham_sot_over_2_5",
+      "matchId": "leeds-united-v-fulham.13zaxv7",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Leeds United vs Fulham",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Fulham",
+      "opponent": "Leeds United",
+      "player": "Fulham (Leeds United vs Fulham)",
+      "market": "Remates al arco de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.5,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "100% L15 (Rival 93% L15)",
+      "hit_rate_l10": "100% (10/10 PL)",
+      "hit_rate_l5": "100% (Rival 80% L5)",
+      "avg_per_game": 5.1,
+      "real_prob": 86,
+      "implied_prob": 66.7,
+      "edge_pct": 19.3,
+      "ev_pct": "+29.0%",
+      "fair_odds": 1.16,
+      "safety_score": 93,
+      "confidence": "92%",
+      "rationale": "Prop de equipo #1 de la jornada (@1.50 BetMGM UK; BE 66.7%): Fulham registró 3+ remates al arco en 100% L5, 100% L10 y 100% L15 (100% en Premier League), mientras Leeds concedió 3+ SOT en 80% L5, 90% L10 y 93% L15 (90% PL).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "15/15 (100%) de Fulham cruzado con 14/15 (93%) de concesión de Leeds frente a 66.7% implícito (@1.50). Edge +19.3%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Fulham superó la línea de 2.5 SOT en todos y cada uno de sus últimos 15 partidos oficiales.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Leeds concede volumen elevado de tiros a puerta (90% L10 en Premier League).",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): línea excepcionalmente accesible (solo 3 remates al arco).",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Más de 2.5 @ 1.50 (BetMGM UK). Probabilidad proyectada 86.0% vs 66.7% implícita → Cuota justa 1.16 · Edge +19.3% · EV +29.0%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.50).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_barcelona_corners_under_8_5",
+      "matchId": "barcelona-v-real-sociedad.027v6oq",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Barcelona vs Real Sociedad",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Barcelona",
+      "opponent": "Real Sociedad",
+      "player": "Barcelona (Barcelona vs Real Sociedad)",
+      "market": "Córners de equipo",
+      "line": "Menos de 8.5",
+      "odds": 1.52,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "93% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "100% (Rival 80% L5)",
+      "avg_per_game": 5.7,
+      "real_prob": 83,
+      "implied_prob": 65.8,
+      "edge_pct": 17.2,
+      "ev_pct": "+26.2%",
+      "fair_odds": 1.2,
+      "safety_score": 90,
+      "confidence": "90%",
+      "rationale": "Techo inflado con simetría 93%/93% (@1.52 BetMGM UK; BE 65.8%): Barcelona quedó en ≤8 córners en 100% L5, 90% L10 y 93% L15, y Real Sociedad evitó conceder 9+ córners en 80% L5, 90% L10 y 93% L15.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Doble convergencia 90%/90% L10 y 93%/93% L15 con techo altísimo (9+ córners requeridos para fallar) a cuota @1.52."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Barcelona finaliza jugadas por carriles interiores con precisión antes que acumular 9 córners.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Real Sociedad disputa la posesión y reduce el volumen de saques de esquina en contra (93% L15 debajo de 8.5).",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga (17:00 ART): partidazo de sábado noche con línea exagerada en 8.5.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 8.5 @ 1.52 (BetMGM UK). Probabilidad proyectada 83.0% vs 65.8% implícita → Cuota justa 1.20 · Edge +17.2% · EV +26.2%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en BetMGM UK (@1.52).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_real_sociedad_corners_over_2_5",
+      "matchId": "barcelona-v-real-sociedad.027v6oq",
+      "league": "LaLiga",
+      "league_badge": "🇪🇸 LaLiga",
+      "match": "Barcelona vs Real Sociedad",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "Real Sociedad",
+      "opponent": "Barcelona",
+      "player": "Real Sociedad (Barcelona vs Real Sociedad)",
+      "market": "Córners de equipo",
+      "line": "Más de 2.5",
+      "odds": 1.65,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "80% L15 (100% L5)",
+      "hit_rate_l10": "90% (Rival 80% L10)",
+      "hit_rate_l5": "100% (Rival 80% L5)",
+      "avg_per_game": 4.8,
+      "real_prob": 76,
+      "implied_prob": 60.6,
+      "edge_pct": 15.4,
+      "ev_pct": "+25.4%",
+      "fair_odds": 1.32,
+      "safety_score": 86,
+      "confidence": "86%",
+      "rationale": "Gran valor en línea mínima de 2.5 (@1.65 BetMGM UK; BE 60.6%): Real Sociedad logró 3+ córners en 100% L5, 90% L10 y 80% L15, frente a un Barcelona que concedió 3+ córners en 80% L5 y 80% L10.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.13,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100%/80% L5 y 90%/80% L10 frente a 60.6% implícito (@1.65). Edge +15.4%."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Real Sociedad ataca con amplitud por Kubo y laterales, generando al menos 3 córners en 9 de sus últimos 10 juegos.",
+          "confidenceScore": 0.76,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Barcelona juega con línea alta y concede transiciones por banda que derivan en córners (80% L10).",
+          "confidenceScore": 0.78,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "LaLiga (17:00 ART): cuota @1.65 muy atractiva por solo 3 córners visitantes.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Más de 2.5 @ 1.65 (BetMGM UK). Probabilidad proyectada 76.0% vs 60.6% implícita → Cuota justa 1.32 · Edge +15.4% · EV +25.4%.",
+          "confidenceScore": 0.95,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.65).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_st_johnstone_goals_over_0_5",
+      "matchId": "hibernian-v-st-johnstone.0jbfc29",
+      "league": "Scottish Premiership",
+      "league_badge": "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish Prem",
+      "match": "Hibernian vs St. Johnstone",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "St. Johnstone",
+      "opponent": "Hibernian",
+      "player": "St. Johnstone (Hibernian vs St. Johnstone)",
+      "market": "Goles de equipo",
+      "line": "Más de 0.5",
+      "odds": 1.44,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 93% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 1.6,
+      "real_prob": 85,
+      "implied_prob": 69.4,
+      "edge_pct": 15.6,
+      "ev_pct": "+22.4%",
+      "fair_odds": 1.18,
+      "safety_score": 90,
+      "confidence": "90%",
+      "rationale": "Simetría goleadora élite en Bet365 (@1.44; BE 69.4%): St. Johnstone anotó en 100% L5, 90% L10 y 87% L15 (90% Scottish Prem), y Hibernian recibió gol en 100% L5, 90% L10 y 93% L15 (90% Scottish Prem).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100%/100% L5, 90%/90% L10 en liga y 87%/93% L15 frente a 69.4% implícito en Bet365 (@1.44)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "St. Johnstone acumula 5 partidos seguidos marcando y convirtió en 9 de sus últimos 10 compromisos.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hibernian encajó al menos 1 gol en 14 de sus últimos 15 partidos oficiales (93%).",
+          "confidenceScore": 0.87,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Scottish Premiership (12:00 ART): Easter Road, duelo históricamente abierto.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Más de 0.5 @ 1.44 (Bet365). Probabilidad proyectada 85.0% vs 69.4% implícita → Cuota justa 1.18 · Edge +15.6% · EV +22.4%.",
+          "confidenceScore": 0.93,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en Bet365 (@1.44).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_heerenveen_sot_over_4_5",
+      "matchId": "fc-utrecht-v-sc-heerenveen.1sw4nvz",
+      "league": "Eredivisie",
+      "league_badge": "🇳🇱 Eredivisie",
+      "match": "FC Utrecht vs SC Heerenveen",
+      "time": "17:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "17:00 hs (ART)",
+      "team": "SC Heerenveen",
+      "opponent": "FC Utrecht",
+      "player": "SC Heerenveen (FC Utrecht vs SC Heerenveen)",
+      "market": "Remates al arco de equipo",
+      "line": "Más de 4.5",
+      "odds": 1.5,
+      "bookmaker": "BetMGM UK",
+      "hit_rate_l15": "87% L15 (90% Eredivisie)",
+      "hit_rate_l10": "90% (Rival 80% L10)",
+      "hit_rate_l5": "100% (Rival 80% L5)",
+      "avg_per_game": 6.2,
+      "real_prob": 80,
+      "implied_prob": 66.7,
+      "edge_pct": 13.3,
+      "ev_pct": "+20.0%",
+      "fair_odds": 1.25,
+      "safety_score": 87,
+      "confidence": "87%",
+      "rationale": "Producción ofensiva imparable en Eredivisie (@1.50 BetMGM UK; BE 66.7%): SC Heerenveen superó 4.5 remates al arco en 100% L5, 90% L10 y 87% L15 (90% Eredivisie), mientras Utrecht concedió 5+ SOT en 80% L5 y 80% L10 (80% liga).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T20:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.12,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100% L5, 90% L10 Eredivisie propio + 80% L5/L10 rival frente a 66.7% implícito (@1.50)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Heerenveen promedia más de 6 remates a puerta por partido en Eredivisie.",
+          "confidenceScore": 0.8,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "FC Utrecht permite transiciones abiertas y concedió 5+ SOT en 8 de sus últimos 10 juegos.",
+          "confidenceScore": 0.82,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Eredivisie (17:00 ART): Stadion Galgenwaard, fútbol ofensivo neerlandés.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Más de 4.5 @ 1.50 (BetMGM UK). Probabilidad proyectada 80.0% vs 66.7% implícita → Cuota justa 1.25 · Edge +13.3% · EV +20.0%.",
+          "confidenceScore": 0.91,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Over Screener con precio activo en BetMGM UK (@1.50).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_brentford_corners_under_6_5",
+      "matchId": "brentford-v-newcastle-united.07h0eyg",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Brentford vs Newcastle United",
+      "time": "09:30 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "09:30 hs (ART)",
+      "team": "Brentford",
+      "opponent": "Newcastle United",
+      "player": "Brentford (Brentford vs Newcastle United)",
+      "market": "Córners de equipo",
+      "line": "Menos de 6.5",
+      "odds": 1.45,
+      "bookmaker": "All British Casino",
+      "hit_rate_l15": "87% L15 (Rival 87% L15)",
+      "hit_rate_l10": "90% (Rival 90% L10)",
+      "hit_rate_l5": "80% (Rival 100% L5)",
+      "avg_per_game": 4.3,
+      "real_prob": 83,
+      "implied_prob": 69,
+      "edge_pct": 14,
+      "ev_pct": "+20.4%",
+      "fair_odds": 1.2,
+      "safety_score": 90,
+      "confidence": "90%",
+      "rationale": "Doble convergencia 90%/90% en Premier League (@1.45; BE 69.0%): Brentford quedó en ≤6 córners en 80% L5, 90% L10 y 87% L15 (90% PL), y Newcastle limitó a sus rivales a ≤6 córners en 100% L5, 90% L10 y 87% L15 (90% PL).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T12:30:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.1,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "Simetría exacta 90%/90% L10 PL y 87%/87% L15 frente a 69.0% implícito (@1.45)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Brentford ataca directo con menor dependencia de acumulación masiva de córners.",
+          "confidenceScore": 0.83,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Newcastle defiende con solidez las bandas y encadena 5/5 partidos sin conceder 7 córners.",
+          "confidenceScore": 0.85,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (09:30 ART): primer turno de sábado en Gtech Community Stadium.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Córners de equipo Menos de 6.5 @ 1.45 (All British Casino). Probabilidad proyectada 83.0% vs 69.0% implícita → Cuota justa 1.20 · Edge +14.0% · EV +20.4%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo (@1.45).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_mancity_goals_under_3_5",
+      "matchId": "manchester-city-v-hull-city.0chqpsi",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Manchester City vs Hull City",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Manchester City",
+      "opponent": "Hull City",
+      "player": "Manchester City (Manchester City vs Hull City)",
+      "market": "Goles de equipo",
+      "line": "Menos de 3.5",
+      "odds": 1.33,
+      "bookmaker": "Bet365",
+      "hit_rate_l15": "87% L15 (Rival 100% L15)",
+      "hit_rate_l10": "90% (100% PL ambos)",
+      "hit_rate_l5": "80% (Rival 100% L5)",
+      "avg_per_game": 2.1,
+      "real_prob": 88,
+      "implied_prob": 75.2,
+      "edge_pct": 12.8,
+      "ev_pct": "+17.0%",
+      "fair_odds": 1.14,
+      "safety_score": 93,
+      "confidence": "92%",
+      "rationale": "Fortaleza Under en Bet365 (@1.33; BE 75.2%): Manchester City anotó ≤3 goles en 100% de sus últimos 10 partidos de Premier League, y Hull City evitó encajar 4+ goles en 100% L5, 100% L10 y 100% L15 (15/15!). Apto también para Escalón 7 simple.",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "100%/100% en Premier League L10 y 15/15 de Hull sin recibir 4 goles frente a 75.2% implícito en Bet365 (@1.33)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Manchester City controla partidos de 2-0 / 3-0 rotando piernas en la segunda mitad.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hull City viene de vencer 2-0 a Tottenham y jamás recibió 4 goles en sus últimos 15 juegos.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): Etihad Stadium, línea inflada a 3.5 por nombre del local.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Goles de equipo Menos de 3.5 @ 1.33 (Bet365). Probabilidad proyectada 88.0% vs 75.2% implícita → Cuota justa 1.14 · Edge +12.8% · EV +17.0%.",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo en Bet365 (@1.33).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
+    {
+      "id": "pick_20261219_mancity_sot_under_8_5",
+      "matchId": "manchester-city-v-hull-city.0chqpsi",
+      "league": "Premier League",
+      "league_badge": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League",
+      "match": "Manchester City vs Hull City",
+      "time": "12:00 hs (ART)",
+      "date": "2026-12-19",
+      "eventDateLocal": "2026-12-19",
+      "kickoffTimeLocal": "12:00 hs (ART)",
+      "team": "Manchester City",
+      "opponent": "Hull City",
+      "player": "Manchester City (Manchester City vs Hull City)",
+      "market": "Remates al arco de equipo",
+      "line": "Menos de 8.5",
+      "odds": 1.37,
+      "bookmaker": "All British Casino",
+      "hit_rate_l15": "100% L15 (Rival 93% L15)",
+      "hit_rate_l10": "100% (10/10 PL)",
+      "hit_rate_l5": "100% (Rival 100% L5)",
+      "avg_per_game": 5.5,
+      "real_prob": 88,
+      "implied_prob": 73,
+      "edge_pct": 15,
+      "ev_pct": "+20.6%",
+      "fair_odds": 1.14,
+      "safety_score": 93,
+      "confidence": "92%",
+      "rationale": "Techo extremo 15/15 (@1.37; BE 73.0%): Manchester City quedó en ≤8 remates al arco en 100% L5, 100% L10 y 100% L15 (100% PL), mientras Hull City evitó recibir 9+ SOT en 100% L5, 90% L10 y 93% L15 (90% PL).",
+      "elena_decision": "APROBADO",
+      "operational_status": "PENDIENTE",
+      "status": "PENDIENTE",
+      "sports_result": "PENDIENTE",
+      "is_settled": false,
+      "is_finished": false,
+      "category": "proximos",
+      "eventDateUtc": "2026-12-19T15:00:00Z",
+      "lineup_status": "EQUIPO_VERIFICADO",
+      "shadow_mode": false,
+      "is_operative_recommendation": true,
+      "proximity_badge": "Mañana",
+      "uncertainty_index": 0.09,
+      "minutes_expected": 90,
+      "sample_size": 15,
+      "model_applied": "StatsHub-Structural-EV",
+      "risk_verdict": {
+        "finalStatus": "APROBADO",
+        "finalReason": "15/15 (100%) de Manchester City por debajo de 8.5 SOT frente a 73.0% implícito (@1.37)."
+      },
+      "agent_reports": {
+        "playerAnalyst": {
+          "agentName": "Sofía (Player Analyst)",
+          "summary": "Manchester City prioriza calidad de remate (xG alto con 5-7 SOT) antes que 9+ disparos entre los tres palos.",
+          "confidenceScore": 0.88,
+          "recommendation": "FAVORABLE"
+        },
+        "teamAnalyst": {
+          "agentName": "Valentina (Team Analyst)",
+          "tacticalSummary": "Hull City acumula bloqueos dentro del área (7 bloqueados vs Tottenham) reduciendo tiros efectivos al arco.",
+          "confidenceScore": 0.9,
+          "recommendation": "FAVORABLE"
+        },
+        "matchContext": {
+          "agentName": "Camila (Match Context)",
+          "contextSummary": "Premier League (12:00 ART): línea sobreextendida en 8.5.",
+          "confidenceScore": 0.86,
+          "recommendation": "FAVORABLE"
+        },
+        "oddsAnalyst": {
+          "agentName": "Renata (Odds Analyst)",
+          "marketAnalysis": "Remates al arco de equipo Menos de 8.5 @ 1.37 (All British Casino). Probabilidad proyectada 88.0% vs 73.0% implícita → Cuota justa 1.14 · Edge +15.0% · EV +20.6%.",
+          "confidenceScore": 0.92,
+          "recommendation": "FAVORABLE"
+        },
+        "matchIntel": {
+          "agentName": "Lucía (Match Intelligence)",
+          "summary": "Verificado en StatsHub Team Under Screener con precio activo (@1.37).",
+          "confidenceScore": 0.89,
+          "recommendation": "FAVORABLE"
+        }
+      }
+    },
     {
       "id": "pick_20261214_monza_shots_over_9_5",
       "matchId": "juventus-v-monza.065qsr7",
@@ -38772,6 +40248,118 @@
   "last_settled_at": "2026-12-15T01:50:20.598Z",
   "parlays": [
     {
+      "id": "parlay-conservadora-20261219",
+      "name": "Combinada Conservadora Anclas Escalón 7 (19-12)",
+      "type": "Conservadora",
+      "confidence": "91% (3/3 Anclas 90-95% L40)",
+      "target_odds": 1.8,
+      "suggested_stake": "1.5%",
+      "legs": [
+        {
+          "match": "Birmingham City vs West Ham United (Championship · 09:30 ART)",
+          "selection": "Jhon Solís — Más de 0.5 Entradas (10/10 L10 · 31/33 Birmingham)",
+          "odds": 1.2
+        },
+        {
+          "match": "Milan vs Como (Serie A · 14:00 ART)",
+          "selection": "Nico Paz — Más de 1.5 Remates totales (38/40 L40 · 80/86 Como)",
+          "odds": 1.2
+        },
+        {
+          "match": "Barcelona vs Real Sociedad (LaLiga · 17:00 ART)",
+          "selection": "Mikel Oyarzabal — Más de 0.5 Remates totales (10/10 L10 · 36/40 L40)",
+          "odds": 1.25
+        }
+      ],
+      "rationale": "Trío 100% independiente formado por las 3 anclas principales del Escalón 7 (Championship, Serie A y LaLiga), todos con 10/10 L10 y 90-95% en L40. Cuota combinada @1.80.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-conservadora-equipos-20261219",
+      "name": "Combinada Conservadora Simetría Premier + LaLiga (19-12)",
+      "type": "Conservadora",
+      "confidence": "87% (3/3 Equipos · 0 Riesgo Rotación)",
+      "target_odds": 3.03,
+      "suggested_stake": "1.25%",
+      "legs": [
+        {
+          "match": "Leeds United vs Fulham (Premier League · 12:00 ART)",
+          "selection": "Fulham — Más de 2.5 Remates al arco (15/15 propio · 14/15 Leeds)",
+          "odds": 1.5
+        },
+        {
+          "match": "Manchester City vs Hull City (Premier League · 12:00 ART)",
+          "selection": "Manchester City — Menos de 3.5 Goles (100% PL ambos · 15/15 Hull)",
+          "odds": 1.33
+        },
+        {
+          "match": "Barcelona vs Real Sociedad (LaLiga · 17:00 ART)",
+          "selection": "Barcelona — Menos de 8.5 Córners (93%/93% L15 bilateral)",
+          "odds": 1.52
+        }
+      ],
+      "rationale": "Trío 100% independiente de mercados de equipo en Premier League y LaLiga con pisos bilaterales de 90–100% y sin riesgo de rotación individual. Cuota combinada @3.03.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-jugadores-20261219",
+      "name": "Combinada Valor Jugadores Top 5 Europa (19-12)",
+      "type": "Valor",
+      "confidence": "78% (Bundesliga + Premier + LaLiga)",
+      "target_odds": 4.2,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Bayer 04 Leverkusen vs Eintracht Frankfurt (Bundesliga · 11:30 ART)",
+          "selection": "Younes Ebnoutalib — Más de 0.5 Remates al arco (12/14 Frankfurt · 5/5 tit.)",
+          "odds": 1.62
+        },
+        {
+          "match": "Bournemouth vs Coventry City (Premier League · 12:00 ART)",
+          "selection": "Victor Torp — Más de 0.5 Remates totales (10/10 L10 · 6/6 PL)",
+          "odds": 1.4
+        },
+        {
+          "match": "Barcelona vs Real Sociedad (LaLiga · 17:00 ART)",
+          "selection": "Beñat Turrientes — Más de 0.5 Remates totales (10/10 L10 · 18/20 L20)",
+          "odds": 1.85
+        }
+      ],
+      "rationale": "Los 3 player props de mayor EV estructural del sábado (+19% a +33% EV cada uno) en 3 partidos independientes de Bundesliga, Premier League y LaLiga. Cuota combinada @4.20.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
+      "id": "parlay-valor-simetria-20261219",
+      "name": "Combinada Valor Equipos Europa (19-12)",
+      "type": "Valor",
+      "confidence": "82% (Premier + Escocia + Eredivisie)",
+      "target_odds": 3.13,
+      "suggested_stake": "0.75%",
+      "legs": [
+        {
+          "match": "Brentford vs Newcastle United (Premier League · 09:30 ART)",
+          "selection": "Brentford — Menos de 6.5 Córners (90%/90% L10 PL)",
+          "odds": 1.45
+        },
+        {
+          "match": "Hibernian vs St. Johnstone (Scottish Premiership · 12:00 ART)",
+          "selection": "St. Johnstone — Más de 0.5 Goles (100%/100% L5 · 90%/90% L10)",
+          "odds": 1.44
+        },
+        {
+          "match": "FC Utrecht vs SC Heerenveen (Eredivisie · 17:00 ART)",
+          "selection": "SC Heerenveen — Más de 4.5 Remates al arco (100% L5 · 90% Eredivisie)",
+          "odds": 1.5
+        }
+      ],
+      "rationale": "Combinada independiente de mercados de equipo con convergencia bilateral en tres ligas europeas (09:30, 12:00 y 17:00 ART). Cuota combinada @3.13.",
+      "status": "PENDIENTE",
+      "result": "PENDIENTE"
+    },
+    {
       "id": "parlay-conservadora-20261214",
       "name": "Combinada Conservadora Europa Equipos (14-12)",
       "type": "Conservadora",
@@ -39737,12 +41325,12 @@
       "status": "PERDIDA"
     }
   ],
-  "date": "2026-12-14",
+  "date": "2026-12-18",
   "bookmaker": "Bet365",
-  "generated_at": "2026-12-18T23:22:07.975Z",
-  "last_updated_art": "2026-12-18 20:25 hs (ART)",
+  "generated_at": "2026-12-18T23:35:15.976Z",
+  "last_updated_art": "2026-12-18 20:36 hs (ART)",
   "summary": {
-    "total_picks": 364,
+    "total_picks": 382,
     "dec10_picks": 18,
     "dec10_parlays": 4,
     "dec11_picks": 17,
@@ -39750,6 +41338,8 @@
     "dec12_picks": 11,
     "dec12_parlays": 3,
     "dec14_picks": 17,
-    "dec14_parlays": 4
+    "dec14_parlays": 4,
+    "dec19_picks": 18,
+    "dec19_parlays": 4
   }
 }
